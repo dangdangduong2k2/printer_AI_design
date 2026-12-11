@@ -1,0 +1,8 @@
+﻿=== min edge 0.030 mm
+{'old concave': 578, 'new concave': 531, 'old acute tip': 49, 'new acute tip': 49} | concave corners removed vs old: 47
+concave corners only on NEW board: 0
+convex acute tips (<60) only on NEW board: 0
+=== min edge 0.003 mm
+{'old concave': 977, 'new concave': 928, 'old acute tip': 167, 'new acute tip': 167} | concave corners removed vs old: 49
+concave corners only on NEW board: 0
+convex acute tips (<60) only on NEW board: 0

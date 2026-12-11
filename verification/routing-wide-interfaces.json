@@ -1,0 +1,869 @@
+{
+  "board_sha256": "081176408fdf22dfdd27cac2c416fb05290f81ff603661fd60b804bc8b09e95c",
+  "baseline_sha256": "5c79f9c7ba8d80d709d7fd74bfd5b2839fbdbab99e2a16ac766de3946506a620",
+  "net_count": 37,
+  "edited_nets": [
+    "/CH340_DTR",
+    "/EN",
+    "/ETH_CHASSIS",
+    "/IO0",
+    "/W5500_CS",
+    "/W5500_IRQ",
+    "Net-(C37-Pad2)",
+    "Net-(U12-EXRES1)"
+  ],
+  "previous_segments": 394,
+  "current_segments": 387,
+  "via_count": 58,
+  "all_connectivity_groups_preserved": true,
+  "critical_pairs_and_crystal_pad_track_and_filled_copper_unchanged": true,
+  "return_reference_changed_signal_layers": [
+    [
+      "/W5500_CS",
+      "F.Cu"
+    ]
+  ],
+  "reference_summary": "No worse longest gap or total uncovered projection outside real drill clearances on the 20 tested W5500 signal/layer combinations.",
+  "method": "Native copper union per net/layer. Scan polygon turns using 0.058 mm tangential windows, and candidate open conductor paths of up to six segments using actual clearance and fixed pad approach. Centerline right-angle entries inside solder pads and split branches must be inspected on the copper union.",
+  "constraints": [
+    "USB/MDI differential-pair and crystal routing preserved.",
+    "W5500 MOSI B.Cu equivalent length shortcut rejected: adjacent ground return gap increased from 3.9393 to 7.2315 mm on trial refill.",
+    "Remaining 90-degree centerline entries are inside R28.1/C16.2/C30.2/C36.2/U5.1/U5.3, or at the intentionally chamfered C37 and IO0 branches."
+  ],
+  "nets": {
+    "/ACT": {
+      "pads": 2,
+      "routed_layers": [
+        "F.Cu",
+        "B.Cu"
+      ],
+      "vias": 2,
+      "previous_segments": 10,
+      "current_segments": 10,
+      "previous_length_mm": 40.62731,
+      "length_mm": 40.62731,
+      "previous_exposed_metal_or_void_angles_below_83deg": [],
+      "current_exposed_metal_or_void_angles_below_83deg": [],
+      "notes": [],
+      "remaining_centerline_markers": []
+    },
+    "/CH340_D+": {
+      "pads": 3,
+      "routed_layers": [
+        "F.Cu"
+      ],
+      "vias": 0,
+      "previous_segments": 10,
+      "current_segments": 10,
+      "previous_length_mm": 15.49391,
+      "length_mm": 15.49391,
+      "previous_exposed_metal_or_void_angles_below_83deg": [],
+      "current_exposed_metal_or_void_angles_below_83deg": [],
+      "notes": [],
+      "remaining_centerline_markers": []
+    },
+    "/CH340_D-": {
+      "pads": 3,
+      "routed_layers": [
+        "F.Cu"
+      ],
+      "vias": 0,
+      "previous_segments": 9,
+      "current_segments": 9,
+      "previous_length_mm": 14.04416,
+      "length_mm": 14.04416,
+      "previous_exposed_metal_or_void_angles_below_83deg": [],
+      "current_exposed_metal_or_void_angles_below_83deg": [],
+      "notes": [],
+      "remaining_centerline_markers": []
+    },
+    "/CH340_DTR": {
+      "pads": 3,
+      "routed_layers": [
+        "F.Cu",
+        "B.Cu"
+      ],
+      "vias": 2,
+      "previous_segments": 11,
+      "current_segments": 11,
+      "previous_length_mm": 27.28007,
+      "length_mm": 27.28007,
+      "previous_exposed_metal_or_void_angles_below_83deg": [
+        {
+          "layer": "F.Cu",
+          "xy": [
+            79.678,
+            31.425
+          ],
+          "copper_angle": 277.5
+        }
+      ],
+      "current_exposed_metal_or_void_angles_below_83deg": [],
+      "notes": [
+        "R134.1 transition"
+      ],
+      "remaining_centerline_markers": [
+        {
+          "layer": "F.Cu",
+          "xy": [
+            79.0,
+            29.9125
+          ],
+          "angle": 90.0,
+          "endpoints": [
+            [
+              79.0,
+              30.57
+            ],
+            [
+              80.3375,
+              29.9125
+            ]
+          ],
+          "terminal": true
+        }
+      ]
+    },
+    "/EN": {
+      "pads": 5,
+      "routed_layers": [
+        "F.Cu",
+        "In2.Cu",
+        "B.Cu"
+      ],
+      "vias": 6,
+      "previous_segments": 27,
+      "current_segments": 25,
+      "previous_length_mm": 111.66111,
+      "length_mm": 111.53271,
+      "previous_exposed_metal_or_void_angles_below_83deg": [],
+      "current_exposed_metal_or_void_angles_below_83deg": [],
+      "notes": [
+        "clear jog"
+      ],
+      "remaining_centerline_markers": [
+        {
+          "layer": "F.Cu",
+          "xy": [
+            36.95,
+            56.0
+          ],
+          "angle": 90.0,
+          "endpoints": [
+            [
+              36.95,
+              57.3
+            ],
+            [
+              38.0,
+              56.0
+            ]
+          ],
+          "terminal": true
+        },
+        {
+          "layer": "F.Cu",
+          "xy": [
+            36.95,
+            56.0
+          ],
+          "angle": 90.0,
+          "endpoints": [
+            [
+              36.95,
+              54.7
+            ],
+            [
+              38.0,
+              56.0
+            ]
+          ],
+          "terminal": true
+        }
+      ]
+    },
+    "/ETH_CHASSIS": {
+      "pads": 4,
+      "routed_layers": [
+        "F.Cu",
+        "B.Cu"
+      ],
+      "vias": 0,
+      "previous_segments": 13,
+      "current_segments": 13,
+      "previous_length_mm": 48.27888,
+      "length_mm": 48.27888,
+      "previous_exposed_metal_or_void_angles_below_83deg": [
+        {
+          "layer": "B.Cu",
+          "xy": [
+            63.5734,
+            9.9453
+          ],
+          "copper_angle": 282.4
+        },
+        {
+          "layer": "B.Cu",
+          "xy": [
+            47.455,
+            9.9382
+          ],
+          "copper_angle": 282.8
+        }
+      ],
+      "current_exposed_metal_or_void_angles_below_83deg": [],
+      "notes": [
+        "SH2 top",
+        "SH1 bottom",
+        "SH2 bottom"
+      ],
+      "remaining_centerline_markers": []
+    },
+    "/IO0": {
+      "pads": 5,
+      "routed_layers": [
+        "F.Cu",
+        "In2.Cu",
+        "B.Cu"
+      ],
+      "vias": 8,
+      "previous_segments": 41,
+      "current_segments": 40,
+      "previous_length_mm": 139.65851,
+      "length_mm": 138.03719,
+      "previous_exposed_metal_or_void_angles_below_83deg": [],
+      "current_exposed_metal_or_void_angles_below_83deg": [],
+      "notes": [
+        "clear jog",
+        "GPIO0 tap stem",
+        "GPIO0 tap trunk",
+        "GPIO0 tee -1",
+        "GPIO0 tee 1",
+        "GPIO0 via"
+      ],
+      "remaining_centerline_markers": [
+        {
+          "layer": "F.Cu",
+          "xy": [
+            18.75,
+            60.0
+          ],
+          "angle": 90.0,
+          "endpoints": [
+            [
+              17.2,
+              60.0
+            ],
+            [
+              18.75,
+              59.0
+            ]
+          ],
+          "terminal": true
+        },
+        {
+          "layer": "F.Cu",
+          "xy": [
+            18.75,
+            60.0
+          ],
+          "angle": 90.0,
+          "endpoints": [
+            [
+              19.75,
+              60.0
+            ],
+            [
+              18.75,
+              59.0
+            ]
+          ],
+          "terminal": true
+        }
+      ]
+    },
+    "/LINK": {
+      "pads": 2,
+      "routed_layers": [
+        "F.Cu",
+        "B.Cu"
+      ],
+      "vias": 2,
+      "previous_segments": 6,
+      "current_segments": 6,
+      "previous_length_mm": 30.17843,
+      "length_mm": 30.17843,
+      "previous_exposed_metal_or_void_angles_below_83deg": [],
+      "current_exposed_metal_or_void_angles_below_83deg": [],
+      "notes": [],
+      "remaining_centerline_markers": []
+    },
+    "/RX": {
+      "pads": 2,
+      "routed_layers": [
+        "F.Cu",
+        "B.Cu"
+      ],
+      "vias": 2,
+      "previous_segments": 7,
+      "current_segments": 7,
+      "previous_length_mm": 70.63124,
+      "length_mm": 70.63124,
+      "previous_exposed_metal_or_void_angles_below_83deg": [],
+      "current_exposed_metal_or_void_angles_below_83deg": [],
+      "notes": [],
+      "remaining_centerline_markers": []
+    },
+    "/RX+": {
+      "pads": 3,
+      "routed_layers": [
+        "F.Cu"
+      ],
+      "vias": 0,
+      "previous_segments": 11,
+      "current_segments": 11,
+      "previous_length_mm": 9.74194,
+      "length_mm": 9.74194,
+      "previous_exposed_metal_or_void_angles_below_83deg": [],
+      "current_exposed_metal_or_void_angles_below_83deg": [],
+      "notes": [],
+      "remaining_centerline_markers": [
+        {
+          "layer": "F.Cu",
+          "xy": [
+            52.6,
+            22.45
+          ],
+          "angle": 90.0,
+          "endpoints": [
+            [
+              51.69,
+              22.45
+            ],
+            [
+              52.6,
+              23.29
+            ]
+          ],
+          "terminal": true
+        }
+      ]
+    },
+    "/RX-": {
+      "pads": 3,
+      "routed_layers": [
+        "F.Cu"
+      ],
+      "vias": 0,
+      "previous_segments": 7,
+      "current_segments": 7,
+      "previous_length_mm": 6.03847,
+      "length_mm": 6.03847,
+      "previous_exposed_metal_or_void_angles_below_83deg": [],
+      "current_exposed_metal_or_void_angles_below_83deg": [],
+      "notes": [],
+      "remaining_centerline_markers": [
+        {
+          "layer": "F.Cu",
+          "xy": [
+            56.79,
+            22.45
+          ],
+          "angle": 90.0,
+          "endpoints": [
+            [
+              56.79,
+              23.2175
+            ],
+            [
+              55.94,
+              22.45
+            ]
+          ],
+          "terminal": true
+        }
+      ]
+    },
+    "/TX": {
+      "pads": 2,
+      "routed_layers": [
+        "F.Cu",
+        "B.Cu"
+      ],
+      "vias": 2,
+      "previous_segments": 7,
+      "current_segments": 7,
+      "previous_length_mm": 77.72169,
+      "length_mm": 77.72169,
+      "previous_exposed_metal_or_void_angles_below_83deg": [],
+      "current_exposed_metal_or_void_angles_below_83deg": [],
+      "notes": [],
+      "remaining_centerline_markers": []
+    },
+    "/TX+": {
+      "pads": 3,
+      "routed_layers": [
+        "F.Cu"
+      ],
+      "vias": 0,
+      "previous_segments": 12,
+      "current_segments": 12,
+      "previous_length_mm": 16.7619,
+      "length_mm": 16.7619,
+      "previous_exposed_metal_or_void_angles_below_83deg": [],
+      "current_exposed_metal_or_void_angles_below_83deg": [],
+      "notes": [],
+      "remaining_centerline_markers": []
+    },
+    "/TX-": {
+      "pads": 3,
+      "routed_layers": [
+        "F.Cu"
+      ],
+      "vias": 0,
+      "previous_segments": 12,
+      "current_segments": 12,
+      "previous_length_mm": 16.7619,
+      "length_mm": 16.7619,
+      "previous_exposed_metal_or_void_angles_below_83deg": [],
+      "current_exposed_metal_or_void_angles_below_83deg": [],
+      "notes": [],
+      "remaining_centerline_markers": []
+    },
+    "/W5500_CLK": {
+      "pads": 2,
+      "routed_layers": [
+        "F.Cu",
+        "B.Cu"
+      ],
+      "vias": 2,
+      "previous_segments": 14,
+      "current_segments": 14,
+      "previous_length_mm": 26.77438,
+      "length_mm": 26.77438,
+      "previous_exposed_metal_or_void_angles_below_83deg": [],
+      "current_exposed_metal_or_void_angles_below_83deg": [],
+      "notes": [],
+      "remaining_centerline_markers": []
+    },
+    "/W5500_CS": {
+      "pads": 2,
+      "routed_layers": [
+        "F.Cu",
+        "In2.Cu",
+        "B.Cu"
+      ],
+      "vias": 4,
+      "previous_segments": 16,
+      "current_segments": 14,
+      "previous_length_mm": 25.77214,
+      "length_mm": 25.48634,
+      "previous_exposed_metal_or_void_angles_below_83deg": [],
+      "current_exposed_metal_or_void_angles_below_83deg": [],
+      "notes": [
+        "clear jog"
+      ],
+      "remaining_centerline_markers": []
+    },
+    "/W5500_IRQ": {
+      "pads": 3,
+      "routed_layers": [
+        "F.Cu",
+        "B.Cu"
+      ],
+      "vias": 3,
+      "previous_segments": 19,
+      "current_segments": 19,
+      "previous_length_mm": 43.00084,
+      "length_mm": 43.00084,
+      "previous_exposed_metal_or_void_angles_below_83deg": [
+        {
+          "layer": "F.Cu",
+          "xy": [
+            58.1679,
+            34.0584
+          ],
+          "copper_angle": 278.6
+        }
+      ],
+      "current_exposed_metal_or_void_angles_below_83deg": [],
+      "notes": [
+        "U12.36 transition"
+      ],
+      "remaining_centerline_markers": []
+    },
+    "/W5500_MISO": {
+      "pads": 2,
+      "routed_layers": [
+        "F.Cu",
+        "In2.Cu",
+        "B.Cu"
+      ],
+      "vias": 4,
+      "previous_segments": 16,
+      "current_segments": 16,
+      "previous_length_mm": 52.04283,
+      "length_mm": 52.04283,
+      "previous_exposed_metal_or_void_angles_below_83deg": [],
+      "current_exposed_metal_or_void_angles_below_83deg": [],
+      "notes": [],
+      "remaining_centerline_markers": []
+    },
+    "/W5500_MOSI": {
+      "pads": 2,
+      "routed_layers": [
+        "F.Cu",
+        "B.Cu"
+      ],
+      "vias": 4,
+      "previous_segments": 21,
+      "current_segments": 21,
+      "previous_length_mm": 53.62596,
+      "length_mm": 53.62596,
+      "previous_exposed_metal_or_void_angles_below_83deg": [],
+      "current_exposed_metal_or_void_angles_below_83deg": [],
+      "notes": [],
+      "remaining_centerline_markers": []
+    },
+    "/W5500_RST": {
+      "pads": 3,
+      "routed_layers": [
+        "F.Cu",
+        "B.Cu"
+      ],
+      "vias": 8,
+      "previous_segments": 21,
+      "current_segments": 21,
+      "previous_length_mm": 48.22708,
+      "length_mm": 48.22708,
+      "previous_exposed_metal_or_void_angles_below_83deg": [],
+      "current_exposed_metal_or_void_angles_below_83deg": [],
+      "notes": [],
+      "remaining_centerline_markers": []
+    },
+    "/XI": {
+      "pads": 4,
+      "routed_layers": [
+        "F.Cu"
+      ],
+      "vias": 0,
+      "previous_segments": 11,
+      "current_segments": 11,
+      "previous_length_mm": 10.65317,
+      "length_mm": 10.65317,
+      "previous_exposed_metal_or_void_angles_below_83deg": [],
+      "current_exposed_metal_or_void_angles_below_83deg": [],
+      "notes": [],
+      "remaining_centerline_markers": [
+        {
+          "layer": "F.Cu",
+          "xy": [
+            53.9,
+            40.35
+          ],
+          "angle": 90.0,
+          "endpoints": [
+            [
+              53.9,
+              42.4
+            ],
+            [
+              52.94,
+              40.35
+            ]
+          ],
+          "terminal": true
+        }
+      ]
+    },
+    "/XO": {
+      "pads": 4,
+      "routed_layers": [
+        "F.Cu"
+      ],
+      "vias": 0,
+      "previous_segments": 7,
+      "current_segments": 7,
+      "previous_length_mm": 7.13958,
+      "length_mm": 7.13958,
+      "previous_exposed_metal_or_void_angles_below_83deg": [],
+      "current_exposed_metal_or_void_angles_below_83deg": [],
+      "notes": [],
+      "remaining_centerline_markers": [
+        {
+          "layer": "F.Cu",
+          "xy": [
+            56.1,
+            38.65
+          ],
+          "angle": 90.0,
+          "endpoints": [
+            [
+              58.4,
+              38.65
+            ],
+            [
+              56.1,
+              37.6575
+            ]
+          ],
+          "terminal": true
+        }
+      ]
+    },
+    "Net-(C37-Pad2)": {
+      "pads": 4,
+      "routed_layers": [
+        "F.Cu",
+        "B.Cu"
+      ],
+      "vias": 3,
+      "previous_segments": 11,
+      "current_segments": 11,
+      "previous_length_mm": 26.70527,
+      "length_mm": 26.70527,
+      "previous_exposed_metal_or_void_angles_below_83deg": [],
+      "current_exposed_metal_or_void_angles_below_83deg": [],
+      "notes": [
+        "C37 center tap tee"
+      ],
+      "remaining_centerline_markers": [
+        {
+          "layer": "B.Cu",
+          "xy": [
+            54.47,
+            18.95
+          ],
+          "angle": 90.0,
+          "endpoints": [
+            [
+              48.825,
+              18.95
+            ],
+            [
+              54.47,
+              19.545
+            ]
+          ],
+          "terminal": true
+        }
+      ]
+    },
+    "Net-(C39-Pad2)": {
+      "pads": 3,
+      "routed_layers": [
+        "F.Cu",
+        "In2.Cu",
+        "B.Cu"
+      ],
+      "vias": 2,
+      "previous_segments": 7,
+      "current_segments": 7,
+      "previous_length_mm": 20.38925,
+      "length_mm": 20.38925,
+      "previous_exposed_metal_or_void_angles_below_83deg": [],
+      "current_exposed_metal_or_void_angles_below_83deg": [],
+      "notes": [],
+      "remaining_centerline_markers": []
+    },
+    "Net-(J4-Pad10)": {
+      "pads": 2,
+      "routed_layers": [
+        "F.Cu"
+      ],
+      "vias": 0,
+      "previous_segments": 7,
+      "current_segments": 7,
+      "previous_length_mm": 17.32659,
+      "length_mm": 17.32659,
+      "previous_exposed_metal_or_void_angles_below_83deg": [],
+      "current_exposed_metal_or_void_angles_below_83deg": [],
+      "notes": [],
+      "remaining_centerline_markers": []
+    },
+    "Net-(J4-Pad11)": {
+      "pads": 2,
+      "routed_layers": [
+        "F.Cu"
+      ],
+      "vias": 0,
+      "previous_segments": 3,
+      "current_segments": 3,
+      "previous_length_mm": 8.09313,
+      "length_mm": 8.09313,
+      "previous_exposed_metal_or_void_angles_below_83deg": [],
+      "current_exposed_metal_or_void_angles_below_83deg": [],
+      "notes": [],
+      "remaining_centerline_markers": []
+    },
+    "Net-(J4-RD+)": {
+      "pads": 2,
+      "routed_layers": [
+        "F.Cu"
+      ],
+      "vias": 0,
+      "previous_segments": 6,
+      "current_segments": 6,
+      "previous_length_mm": 10.34754,
+      "length_mm": 10.34754,
+      "previous_exposed_metal_or_void_angles_below_83deg": [],
+      "current_exposed_metal_or_void_angles_below_83deg": [],
+      "notes": [],
+      "remaining_centerline_markers": []
+    },
+    "Net-(J4-RD-)": {
+      "pads": 2,
+      "routed_layers": [
+        "F.Cu"
+      ],
+      "vias": 0,
+      "previous_segments": 11,
+      "current_segments": 11,
+      "previous_length_mm": 11.94536,
+      "length_mm": 11.94536,
+      "previous_exposed_metal_or_void_angles_below_83deg": [],
+      "current_exposed_metal_or_void_angles_below_83deg": [],
+      "notes": [],
+      "remaining_centerline_markers": []
+    },
+    "Net-(R72-Pad1)": {
+      "pads": 2,
+      "routed_layers": [
+        "F.Cu"
+      ],
+      "vias": 0,
+      "previous_segments": 5,
+      "current_segments": 5,
+      "previous_length_mm": 8.53838,
+      "length_mm": 8.53838,
+      "previous_exposed_metal_or_void_angles_below_83deg": [],
+      "current_exposed_metal_or_void_angles_below_83deg": [],
+      "notes": [],
+      "remaining_centerline_markers": []
+    },
+    "Net-(U12-1V2O)": {
+      "pads": 2,
+      "routed_layers": [
+        "F.Cu"
+      ],
+      "vias": 0,
+      "previous_segments": 3,
+      "current_segments": 3,
+      "previous_length_mm": 3.60527,
+      "length_mm": 3.60527,
+      "previous_exposed_metal_or_void_angles_below_83deg": [],
+      "current_exposed_metal_or_void_angles_below_83deg": [],
+      "notes": [],
+      "remaining_centerline_markers": []
+    },
+    "Net-(U12-EXRES1)": {
+      "pads": 2,
+      "routed_layers": [
+        "F.Cu"
+      ],
+      "vias": 0,
+      "previous_segments": 5,
+      "current_segments": 3,
+      "previous_length_mm": 6.05323,
+      "length_mm": 6.05323,
+      "previous_exposed_metal_or_void_angles_below_83deg": [],
+      "current_exposed_metal_or_void_angles_below_83deg": [],
+      "notes": [
+        "clear jog"
+      ],
+      "remaining_centerline_markers": []
+    },
+    "Net-(U12-PMODE0)": {
+      "pads": 2,
+      "routed_layers": [
+        "F.Cu"
+      ],
+      "vias": 0,
+      "previous_segments": 5,
+      "current_segments": 5,
+      "previous_length_mm": 3.82939,
+      "length_mm": 3.82939,
+      "previous_exposed_metal_or_void_angles_below_83deg": [],
+      "current_exposed_metal_or_void_angles_below_83deg": [],
+      "notes": [],
+      "remaining_centerline_markers": []
+    },
+    "Net-(U12-PMODE1)": {
+      "pads": 2,
+      "routed_layers": [
+        "F.Cu"
+      ],
+      "vias": 0,
+      "previous_segments": 3,
+      "current_segments": 3,
+      "previous_length_mm": 2.52855,
+      "length_mm": 2.52855,
+      "previous_exposed_metal_or_void_angles_below_83deg": [],
+      "current_exposed_metal_or_void_angles_below_83deg": [],
+      "notes": [],
+      "remaining_centerline_markers": []
+    },
+    "Net-(U12-PMODE2)": {
+      "pads": 2,
+      "routed_layers": [
+        "F.Cu"
+      ],
+      "vias": 0,
+      "previous_segments": 5,
+      "current_segments": 5,
+      "previous_length_mm": 4.32939,
+      "length_mm": 4.32939,
+      "previous_exposed_metal_or_void_angles_below_83deg": [],
+      "current_exposed_metal_or_void_angles_below_83deg": [],
+      "notes": [],
+      "remaining_centerline_markers": []
+    },
+    "Net-(U12-TOCAP)": {
+      "pads": 2,
+      "routed_layers": [
+        "F.Cu"
+      ],
+      "vias": 0,
+      "previous_segments": 3,
+      "current_segments": 3,
+      "previous_length_mm": 2.42892,
+      "length_mm": 2.42892,
+      "previous_exposed_metal_or_void_angles_below_83deg": [],
+      "current_exposed_metal_or_void_angles_below_83deg": [],
+      "notes": [],
+      "remaining_centerline_markers": []
+    },
+    "Net-(U4-CTS#)": {
+      "pads": 2,
+      "routed_layers": [
+        "F.Cu",
+        "In2.Cu"
+      ],
+      "vias": 2,
+      "previous_segments": 6,
+      "current_segments": 6,
+      "previous_length_mm": 16.5931,
+      "length_mm": 16.5931,
+      "previous_exposed_metal_or_void_angles_below_83deg": [],
+      "current_exposed_metal_or_void_angles_below_83deg": [],
+      "notes": [],
+      "remaining_centerline_markers": []
+    },
+    "Net-(U4-RTS#)": {
+      "pads": 2,
+      "routed_layers": [
+        "F.Cu",
+        "In2.Cu"
+      ],
+      "vias": 2,
+      "previous_segments": 6,
+      "current_segments": 6,
+      "previous_length_mm": 9.46041,
+      "length_mm": 9.46041,
+      "previous_exposed_metal_or_void_angles_below_83deg": [],
+      "current_exposed_metal_or_void_angles_below_83deg": [],
+      "notes": [],
+      "remaining_centerline_markers": []
+    }
+  }
+}

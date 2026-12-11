@@ -1,0 +1,23 @@
+{
+  "notes": "Hand calculations, not SPICE or measured optical performance. Supply tolerance assumption +/-5%; nominal resistor values except hard-limit bound.",
+  "led_current_mA_at_Vf_1p2V": {
+    "rheostat_0ohm": 20.999999999999996,
+    "rheostat_1000ohm": 1.9090909090909087
+  },
+  "led_short_upper_bound_mA_Vcc_plus5pct_R_minus1pct": 35.0,
+  "external_hysteresis_mV_ideal": {
+    "pot_end": 71.0371819960861,
+    "pot_midpoint": 78.91654465592973
+  },
+  "internal_hysteresis_mV_datasheet_25C": {
+    "min": 2,
+    "typ": 7,
+    "max": 17
+  },
+  "dark_rc_time_constant_us": 241.99999999999997,
+  "dark_10_90_rise_us_RC_only": 531.7283477153651,
+  "distance_mm_per_RC_tau_at_60mm_s": 0.014519999999999998,
+  "example_1mm_gap_time_ms_at_60mm_s": 16.666666666666668,
+  "actual_minimum_gap_width_mm": null,
+  "acceptance": "Measure two media voltages and their noise envelope; switching thresholds must fit between them. Test actual minimum gap and ribbon at full speed; adjust optics/current/load if optical contrast is insufficient."
+}

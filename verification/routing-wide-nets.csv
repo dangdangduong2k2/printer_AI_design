@@ -1,0 +1,105 @@
+﻿Net,Lớp có đồng đi dây hoặc đổ vùng,Đoạn dây trước,Đoạn dây sau,Via trước,Via sau,Điểm góc do phép quét phát hiện trước,Điểm góc do phép quét phát hiện sau,Đã sửa dây/via/vai đồng,Giữ kết nối tất cả các pad
++24,"B.Cu, F.Cu",5,5,35,35,4,4,,Có
++3.3,"B.Cu, F.Cu",62,62,44,44,33,30,Có,Có
++3.3_MCU_Ex,"F.Cu, In2.Cu",16,16,9,9,2,0,Có,Có
++5,"F.Cu, In2.Cu",38,33,27,27,2,2,Có,Có
+/ACT,"B.Cu, F.Cu",10,10,2,2,0,0,,Có
+/CH340_D+,F.Cu,10,10,0,0,0,0,,Có
+/CH340_D-,F.Cu,9,9,0,0,0,0,,Có
+/CH340_DTR,"B.Cu, F.Cu",11,11,2,2,1,0,Có,Có
+/CLK,F.Cu,10,10,0,0,0,0,,Có
+/DI1,"B.Cu, F.Cu",17,17,1,1,0,0,,Có
+/DI2,F.Cu,22,20,0,0,0,0,Có,Có
+/DIR,"B.Cu, F.Cu, In2.Cu",33,32,5,5,0,0,Có,Có
+/DO2,"B.Cu, F.Cu",14,12,1,1,0,0,Có,Có
+/EN,"B.Cu, F.Cu, In2.Cu",27,25,6,6,0,0,Có,Có
+/ETH_CHASSIS,"B.Cu, F.Cu",13,13,0,0,3,0,Có,Có
+/IO0,"B.Cu, F.Cu, In2.Cu",41,40,8,8,0,0,Có,Có
+/IO15,F.Cu,9,9,0,0,0,0,,Có
+/IO38,"B.Cu, F.Cu, In2.Cu",19,19,5,5,0,0,,Có
+/IO41,"F.Cu, In2.Cu",15,15,2,2,0,0,,Có
+/IO42,"B.Cu, F.Cu, In2.Cu",16,16,6,6,0,0,,Có
+/IO5,F.Cu,14,14,0,0,0,0,,Có
+/IO6,"B.Cu, F.Cu, In2.Cu",21,21,5,5,0,0,,Có
+/IO7,"B.Cu, F.Cu, In2.Cu",13,13,5,5,0,0,,Có
+/IO8,"B.Cu, F.Cu, In2.Cu",18,18,6,6,0,0,,Có
+/LAT,F.Cu,16,16,0,0,0,0,,Có
+/LINK,"B.Cu, F.Cu",6,6,2,2,0,0,,Có
+/M0,"B.Cu, F.Cu, In2.Cu",19,19,5,5,0,0,,Có
+/M1,"B.Cu, F.Cu, In2.Cu",20,19,4,4,0,0,Có,Có
+/M2,"B.Cu, F.Cu, In2.Cu",25,25,5,5,0,0,,Có
+/MOTOR TB6600HG/A1,F.Cu,7,7,0,0,0,0,,Có
+/MOTOR TB6600HG/A2,B.Cu,13,13,0,0,0,0,,Có
+/MOTOR TB6600HG/B1,In2.Cu,7,7,0,0,0,0,,Có
+/MOTOR TB6600HG/B2,In2.Cu,7,7,0,0,0,0,,Có
+/MOTOR TB6600HG/VMOTOR,"F.Cu, In2.Cu",0,0,34,34,20,0,Có,Có
+/MOTOR TB6600HG/VREF,"F.Cu, In2.Cu",18,17,5,5,1,0,Có,Có
+/MOTOR TB6600HG/VREG_5V,"B.Cu, F.Cu",9,9,2,2,0,0,,Có
+/MOTOR_EN,"B.Cu, F.Cu, In2.Cu",31,30,7,7,0,0,Có,Có
+/MOTOR_RESET,"F.Cu, In2.Cu",25,24,5,5,0,0,Có,Có
+/MOTOR_TQ,"B.Cu, F.Cu, In2.Cu",23,23,6,6,0,0,Có,Có
+/PULSE,"B.Cu, F.Cu, In2.Cu",36,31,3,3,0,0,Có,Có
+/RX,"B.Cu, F.Cu",7,7,2,2,0,0,,Có
+/RX+,F.Cu,11,11,0,0,0,0,,Có
+/RX-,F.Cu,7,7,0,0,0,0,,Có
+/SCL,"F.Cu, In2.Cu",13,13,4,4,0,0,,Có
+/SDA,"B.Cu, F.Cu, In2.Cu",18,18,6,6,0,0,,Có
+/STB1,"B.Cu, F.Cu, In2.Cu",21,19,2,2,0,0,Có,Có
+/STB2,"F.Cu, In2.Cu",16,14,1,1,0,0,Có,Có
+/STB3,"F.Cu, In2.Cu",14,14,1,1,0,0,,Có
+/STB4,F.Cu,14,14,0,0,0,0,,Có
+/STB_5V,F.Cu,8,8,0,0,0,0,,Có
+/TM1,F.Cu,8,8,0,0,0,0,,Có
+/TX,"B.Cu, F.Cu",7,7,2,2,0,0,,Có
+/TX+,F.Cu,12,12,0,0,0,0,,Có
+/TX-,F.Cu,12,12,0,0,0,0,,Có
+/VH,"B.Cu, F.Cu",0,0,12,12,20,20,,Có
+/W5500_CLK,"B.Cu, F.Cu",14,14,2,2,0,0,,Có
+/W5500_CS,"B.Cu, F.Cu, In2.Cu",16,14,4,4,0,0,Có,Có
+/W5500_IRQ,"B.Cu, F.Cu",19,19,3,3,0,0,Có,Có
+/W5500_MISO,"B.Cu, F.Cu, In2.Cu",16,16,4,4,0,0,,Có
+/W5500_MOSI,"B.Cu, F.Cu",21,21,4,4,0,0,,Có
+/W5500_RST,"B.Cu, F.Cu",21,21,8,8,0,0,,Có
+/XI,F.Cu,11,11,0,0,0,0,,Có
+/XO,F.Cu,7,7,0,0,0,0,,Có
+3.3VA,"F.Cu, In2.Cu",37,31,16,16,7,0,Có,Có
+GND,"B.Cu, F.Cu, In1.Cu, In2.Cu",65,65,114,114,68,15,Có,Có
+Net-(C37-Pad2),"B.Cu, F.Cu",11,11,3,3,0,0,Có,Có
+Net-(C39-Pad2),"B.Cu, F.Cu, In2.Cu",7,7,2,2,0,0,,Có
+Net-(D1-BOT),F.Cu,9,10,0,0,1,0,Có,Có
+Net-(D10-A),"F.Cu, In2.Cu",20,20,1,1,0,0,,Có
+Net-(D2-A),F.Cu,11,11,0,0,0,0,,Có
+Net-(D5-A),F.Cu,3,3,0,0,0,0,,Có
+Net-(J4-Pad10),F.Cu,7,7,0,0,0,0,,Có
+Net-(J4-Pad11),F.Cu,3,3,0,0,0,0,,Có
+Net-(J4-RD+),F.Cu,6,6,0,0,0,0,,Có
+Net-(J4-RD-),F.Cu,11,11,0,0,0,0,,Có
+Net-(JDC1-T),B.Cu,0,0,0,0,2,2,,Có
+Net-(Q5-B),F.Cu,10,10,0,0,0,0,,Có
+Net-(Q5-C),F.Cu,3,3,0,0,0,0,,Có
+Net-(Q6-B),F.Cu,10,10,0,0,0,0,,Có
+Net-(Q6-C),F.Cu,6,6,0,0,0,0,,Có
+Net-(R118-Pad1),"B.Cu, F.Cu, In2.Cu",11,10,2,2,1,0,Có,Có
+Net-(R119-Pad2),"F.Cu, In2.Cu",9,9,3,3,0,0,,Có
+Net-(R72-Pad1),F.Cu,5,5,0,0,0,0,,Có
+Net-(U1-BOOT),F.Cu,2,3,0,0,1,0,Có,Có
+Net-(U12-1V2O),F.Cu,3,3,0,0,0,0,,Có
+Net-(U12-EXRES1),F.Cu,5,3,0,0,0,0,Có,Có
+Net-(U12-PMODE0),F.Cu,5,5,0,0,0,0,,Có
+Net-(U12-PMODE1),F.Cu,3,3,0,0,0,0,,Có
+Net-(U12-PMODE2),F.Cu,5,5,0,0,0,0,,Có
+Net-(U12-TOCAP),F.Cu,3,3,0,0,0,0,,Có
+Net-(U3-ALERT),"F.Cu, In2.Cu",7,7,2,2,0,0,,Có
+Net-(U3-MO),"F.Cu, In2.Cu",9,8,2,2,1,0,Có,Có
+Net-(U3-NFA),F.Cu,1,1,0,0,0,0,,Có
+Net-(U3-NFB),F.Cu,3,3,0,0,0,0,,Có
+Net-(U3-OSC),F.Cu,1,1,0,0,0,0,,Có
+Net-(U4-CTS#),"F.Cu, In2.Cu",6,6,2,2,0,0,,Có
+Net-(U4-RTS#),"F.Cu, In2.Cu",6,6,2,2,0,0,,Có
+Net-(U8-B0),F.Cu,5,5,0,0,0,0,,Có
+Net-(U8-B1),F.Cu,5,5,0,0,0,0,,Có
+Net-(U8-B2),F.Cu,5,5,0,0,0,0,,Có
+Net-(U8-B3),F.Cu,5,5,0,0,0,0,,Có
+Net-(U9-A0),F.Cu,11,10,0,0,0,0,Có,Có
+Net-(U9-A1),F.Cu,5,5,0,0,0,0,,Có
+Net-(U9-A2),F.Cu,9,6,0,0,0,0,Có,Có

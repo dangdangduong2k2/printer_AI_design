@@ -1,0 +1,58 @@
+{
+  "changed": [
+    {
+      "type": "sheet",
+      "uuid": "2fbdddc1-4d8a-41b8-a7ba-40ef7936f526"
+    },
+    {
+      "type": "wire",
+      "uuid": "a0d11614-4168-44bc-8461-c5911f3d7a59"
+    },
+    {
+      "type": "label",
+      "uuid": "ba9ef7ed-cb0c-4bfa-86f1-2d29f895b6ab"
+    },
+    {
+      "type": "wire",
+      "uuid": "001b96c7-1b4e-4132-abea-b0b5ca75fea6"
+    },
+    {
+      "type": "label",
+      "uuid": "39fd1fd8-300f-4125-ab60-b03f92cf197d"
+    },
+    {
+      "type": "wire",
+      "uuid": "ab3a5e70-2389-4bf5-9a65-e93943e526e4"
+    },
+    {
+      "type": "label",
+      "uuid": "e0fc3e98-b600-4367-beb0-654cb081a023"
+    },
+    {
+      "type": "wire",
+      "uuid": "a91bcfe3-c66c-4b2a-bf75-3abb0e0ac053"
+    },
+    {
+      "type": "label",
+      "uuid": "616fdc02-a245-41bf-941f-617e133f43e8"
+    },
+    {
+      "type": "wire",
+      "uuid": "ee6aaf71-c13c-43d3-8436-448d63fae5c6"
+    },
+    {
+      "type": "label",
+      "uuid": "10e0aea9-2db0-46d4-9d58-5f8dc6202943"
+    },
+    {
+      "type": "text",
+      "uuid": "1a5b2358-65d6-47f0-96da-2ac952ad4dae"
+    }
+  ],
+  "before_sha256": "6ef6be15e40a05719ff1527bc9080b46f32052be5fda2b189ebc89fd5812f509",
+  "after_sha256": "7090516c35fc6c299afbd4cee84ea1869ff7d295e9aec0001d3189b7dce74148",
+  "size_mm": [
+    55.88,
+    25.4
+  ]
+}

@@ -1,0 +1,20 @@
+﻿Net,Trước khi sửa,Sau khi rà,Bằng chứng,Lớp tại điểm cần rà,X / Y đầu (mm),X / Y cuối (mm),Đồng tại hình chiếu giữa đoạn đầu tiên,Chiều dài tuyến trong keepout J4 (mm),Ghi chú
+/DI1,Cần xác minh,Đã kiểm chứng,local.json,,,,,0.0,
+/Gap2,Cần xác minh,Đã kiểm chứng,local.json,,,,,0.0,
+/IO6,Cần xác minh,Đã kiểm chứng,local.json,,,,,0.0,
+/M1,Cần xác minh,Đã kiểm chứng,local.json,,,,,0.0,
+/MOTOR_EN,Cần xác minh,Đã kiểm chứng,window.json,,,,,0.0,
+/MOTOR_TQ,Cần xác minh,Đã kiểm chứng,local.json,,,,,0.0,
+/ONE16-BIT IO EXPANDER/SPARE5,Cần xác minh,Đã kiểm chứng,local.json,,,,,0.0,
+/OPTICAL DIGITAL SENSORS/G2_RAW,Cần xác minh,Đã kiểm chứng,local.json,,,,,0.0,
+/RB,Cần xác minh,Đã kiểm chứng,local.json,,,,,0.0,
+/STB1,Cần xác minh,Đã kiểm chứng,local.json,,,,,0.0,
+/TX2,Cần xác minh,Đã kiểm chứng,tx2-toan-tuyen.json,,,,,0.0,
+Net-(C37-Pad2),Cần xác minh,Đạt phía hệ thống đến biên J4 (E13),,B.Cu,54.870 / 14.450,54.870 / 15.817,In2.Cu (khe đồng),4.602,"Đã lần hết đường hồi phía ngoài J4. Bên trong vùng cấm mặt phẳng dài 4.602 mm, theo E13."
+Net-(C39-Pad2),Cần xác minh,Đạt phía hệ thống đến biên J4 (E13),,In2.Cu,56.140 / 16.990,55.530 / 16.380,In1.Cu (khe đồng),10.572,"Đã lần hết đường hồi phía ngoài J4. Bên trong vùng cấm mặt phẳng dài 10.572 mm, theo E13."
+Net-(J4-Pad10),Cần xác minh,Đạt phía hệ thống đến biên J4 (E13),,F.Cu,59.590 / 3.210,59.590 / 4.250,In1.Cu (khe đồng),6.468,"Đã lần hết đường hồi phía ngoài J4. Bên trong vùng cấm mặt phẳng dài 6.468 mm, theo E13."
+Net-(J4-Pad11),Cần xác minh,Đạt phía hệ thống đến biên J4 (E13),,F.Cu,51.410 / 4.237,50.860 / 4.787,In1.Cu (khe đồng),6.393,"Đã lần hết đường hồi phía ngoài J4. Bên trong vùng cấm mặt phẳng dài 6.393 mm, theo E13."
+Net-(J4-RD+),Cần xác minh,Đạt phía hệ thống đến biên J4 (E13),,F.Cu,52.190 / 16.400,53.010 / 15.580,In1.Cu (khe đồng),8.533,"Đã lần hết đường hồi phía ngoài J4. Bên trong vùng cấm mặt phẳng dài 8.533 mm, theo E13."
+Net-(J4-RD-),Cần xác minh,Đạt phía hệ thống đến biên J4 (E13),,F.Cu,54.892 / 16.395,54.892 / 16.700,In1.Cu (khe đồng),6.864,"Đã lần hết đường hồi phía ngoài J4. Bên trong vùng cấm mặt phẳng dài 6.864 mm, theo E13."
+Net-(R118-Pad1),Cần xác minh,Đã kiểm chứng,local.json,,,,,0.0,
+Net-(U9-P04),Cần xác minh,Đã kiểm chứng,local.json,,,,,0.0,

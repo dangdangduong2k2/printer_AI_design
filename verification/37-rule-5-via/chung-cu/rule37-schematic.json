@@ -1,0 +1,276 @@
+{
+  "sheets": {
+    "schematic": [
+      {
+        "net": "ACT",
+        "wire_groups_before": 2,
+        "wire_groups_after": 1,
+        "pins": [
+          "R69.2",
+          "U12.27"
+        ]
+      },
+      {
+        "net": "CH340_D+",
+        "wire_groups_before": 2,
+        "wire_groups_after": 1,
+        "pins": [
+          "D13.2",
+          "PUSB1.3",
+          "U4.1"
+        ]
+      },
+      {
+        "net": "CH340_D-",
+        "wire_groups_before": 2,
+        "wire_groups_after": 1,
+        "pins": [
+          "D12.2",
+          "PUSB1.2",
+          "U4.2"
+        ]
+      },
+      {
+        "net": "CLK",
+        "wire_groups_before": 3,
+        "wire_groups_after": 1,
+        "pins": [
+          "H1.16",
+          "R70.1",
+          "R77.1"
+        ]
+      },
+      {
+        "net": "DI1",
+        "wire_groups_before": 4,
+        "wire_groups_after": 1,
+        "pins": [
+          "H1.10",
+          "R55.2",
+          "R59.1",
+          "R73.1"
+        ]
+      },
+      {
+        "net": "DI2",
+        "wire_groups_before": 3,
+        "wire_groups_after": 1,
+        "pins": [
+          "H1.9",
+          "R64.1",
+          "R75.1"
+        ]
+      },
+      {
+        "net": "DO2",
+        "wire_groups_before": 2,
+        "wire_groups_after": 1,
+        "pins": [
+          "H1.11",
+          "R55.1"
+        ]
+      },
+      {
+        "net": "LAT",
+        "wire_groups_before": 3,
+        "wire_groups_after": 1,
+        "pins": [
+          "H1.14",
+          "R74.1",
+          "R79.1"
+        ]
+      },
+      {
+        "net": "LINK",
+        "wire_groups_before": 2,
+        "wire_groups_after": 1,
+        "pins": [
+          "R66.2",
+          "U12.25"
+        ]
+      },
+      {
+        "net": "RX+",
+        "wire_groups_before": 2,
+        "wire_groups_after": 1,
+        "pins": [
+          "C36.2",
+          "R62.1",
+          "U12.6"
+        ]
+      },
+      {
+        "net": "RX-",
+        "wire_groups_before": 2,
+        "wire_groups_after": 1,
+        "pins": [
+          "C30.2",
+          "R60.2",
+          "U12.5"
+        ]
+      },
+      {
+        "net": "STB1",
+        "wire_groups_before": 2,
+        "wire_groups_after": 1,
+        "pins": [
+          "H1.18",
+          "R10.1",
+          "R4.1"
+        ]
+      },
+      {
+        "net": "STB2",
+        "wire_groups_before": 2,
+        "wire_groups_after": 1,
+        "pins": [
+          "H1.20",
+          "R44.1",
+          "R47.1"
+        ]
+      },
+      {
+        "net": "STB3",
+        "wire_groups_before": 2,
+        "wire_groups_after": 1,
+        "pins": [
+          "H1.21",
+          "R49.1",
+          "R51.1"
+        ]
+      },
+      {
+        "net": "STB4",
+        "wire_groups_before": 2,
+        "wire_groups_after": 1,
+        "pins": [
+          "H1.19",
+          "R52.1",
+          "R53.1"
+        ]
+      },
+      {
+        "net": "STB_5V",
+        "wire_groups_before": 2,
+        "wire_groups_after": 1,
+        "pins": [
+          "R4.2",
+          "R44.2",
+          "R49.2",
+          "R52.2",
+          "U8.14"
+        ]
+      },
+      {
+        "net": "TM1",
+        "wire_groups_before": 2,
+        "wire_groups_after": 1,
+        "pins": [
+          "C35.2",
+          "C58.2",
+          "H1.13",
+          "R43.2",
+          "R45.1"
+        ]
+      },
+      {
+        "net": "TX+",
+        "wire_groups_before": 2,
+        "wire_groups_after": 1,
+        "pins": [
+          "J4.1",
+          "R71.1",
+          "U12.2"
+        ]
+      },
+      {
+        "net": "TX-",
+        "wire_groups_before": 2,
+        "wire_groups_after": 1,
+        "pins": [
+          "J4.2",
+          "R67.2",
+          "U12.1"
+        ]
+      },
+      {
+        "net": "XI",
+        "wire_groups_before": 2,
+        "wire_groups_after": 1,
+        "pins": [
+          "C29.1",
+          "R57.1",
+          "U12.30",
+          "U5.1"
+        ]
+      },
+      {
+        "net": "XO",
+        "wire_groups_before": 2,
+        "wire_groups_after": 1,
+        "pins": [
+          "C32.1",
+          "R57.2",
+          "U12.31",
+          "U5.3"
+        ]
+      }
+    ],
+    "optical-digital": [
+      {
+        "net": "G1_SENSE",
+        "wire_groups_before": 2,
+        "wire_groups_after": 1,
+        "pins": [
+          "C70.1",
+          "R100.2",
+          "U13.4"
+        ]
+      },
+      {
+        "net": "G2_SENSE",
+        "wire_groups_before": 2,
+        "wire_groups_after": 1,
+        "pins": [
+          "C71.1",
+          "R103.2",
+          "U14.4"
+        ]
+      },
+      {
+        "net": "RB_SENSE",
+        "wire_groups_before": 2,
+        "wire_groups_after": 1,
+        "pins": [
+          "C72.1",
+          "R106.2",
+          "U15.4"
+        ]
+      }
+    ],
+    "io-expander": [],
+    "motor-tb6600": []
+  },
+  "source_sheet_sha256": {
+    "schematic": "860d5956a30ec953f1764ee28f5f10c9e982409854d66e1a78dea52e7b46e7cc",
+    "optical-digital": "d27165f5a6fe5bf4311e27e785cee9ca2546117c794f18197d4e47d0aa3c9e38",
+    "io-expander": "feb51ef901aaa3dd8619697200e3590dc7e2acf10dca2aa93617508a70e5eb8b",
+    "motor-tb6600": "5b0f16adcdc211e3438b46a63303a187715837eeb1115e46c9691d397d621a5d"
+  },
+  "number_of_assigned_component_pins": 821,
+  "netlist_changes": [
+    {
+      "ref": "JDC1",
+      "pin": "3",
+      "before": "unconnected-(JDC1-S-Pad3)",
+      "after": "unconnected-(JDC1-SW-Pad3)"
+    },
+    {
+      "ref": "U2",
+      "pin": "11",
+      "before": "unconnected-(U2-T1IN-Pad11)",
+      "after": "GND"
+    }
+  ],
+  "native_erc_violations": 0
+}

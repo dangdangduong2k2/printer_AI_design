@@ -1,0 +1,131 @@
+{
+ "native_sha256": "334195c81583a48ac7a7eb776cfb8b78cd8b51b3d781bd674129821599dc26a5",
+ "measurements": [
+  {
+   "net": "/W5500_IRQ",
+   "layer": "In2.Cu",
+   "from_to": [
+    [
+     62.3419464151829,
+     38.9080535848171
+    ],
+    [
+     62.38114579457658,
+     38.86885420542341
+    ]
+   ],
+   "length_mm": 0.05544,
+   "ground_zone_covered_mm": {
+    "F.Cu": 0.0,
+    "In1.Cu": 0.05544,
+    "In2.Cu": 0.0,
+    "B.Cu": 0.0
+   },
+   "ground_through_vias": [
+    {
+     "xy": [
+      62.8,
+      39.35
+     ],
+     "distance_to_signal_center_mm": 0.6364,
+     "direct_pour_contact": [
+      "In1.Cu",
+      "In2.Cu",
+      "B.Cu"
+     ]
+    },
+    {
+     "xy": [
+      58.4,
+      39.7
+     ],
+     "distance_to_signal_center_mm": 4.0207,
+     "direct_pour_contact": [
+      "In1.Cu",
+      "B.Cu"
+     ]
+    },
+    {
+     "xy": [
+      67.375,
+      39.75
+     ],
+     "distance_to_signal_center_mm": 5.071,
+     "direct_pour_contact": [
+      "In1.Cu",
+      "In2.Cu",
+      "B.Cu"
+     ]
+    },
+    {
+     "xy": [
+      62.375,
+      33.25
+     ],
+     "distance_to_signal_center_mm": 5.6189,
+     "direct_pour_contact": [
+      "In1.Cu",
+      "B.Cu"
+     ]
+    }
+   ],
+   "coplanar": [
+    {
+     "fraction": 0,
+     "xy": [
+      62.3419,
+      38.9081
+     ],
+     "edge_to_coplanar_gnd_mm": [
+      2.6463,
+      0.4005
+     ]
+    },
+    {
+     "fraction": 0.25,
+     "xy": [
+      62.3517,
+      38.8983
+     ],
+     "edge_to_coplanar_gnd_mm": [
+      2.6602,
+      0.4034
+     ]
+    },
+    {
+     "fraction": 0.5,
+     "xy": [
+      62.3615,
+      38.8885
+     ],
+     "edge_to_coplanar_gnd_mm": [
+      2.6551,
+      0.4064
+     ]
+    },
+    {
+     "fraction": 0.75,
+     "xy": [
+      62.3713,
+      38.8787
+     ],
+     "edge_to_coplanar_gnd_mm": [
+      2.6498,
+      0.4093
+     ]
+    },
+    {
+     "fraction": 1,
+     "xy": [
+      62.3811,
+      38.8689
+     ],
+     "edge_to_coplanar_gnd_mm": [
+      2.6445,
+      0.4149
+     ]
+    }
+   ]
+  }
+ ]
+}

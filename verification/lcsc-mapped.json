@@ -1,0 +1,149 @@
+{
+  "matches": {
+    "C598974": [
+      "J3"
+    ],
+    "C4943312": [
+      "J2"
+    ],
+    "C15846": [
+      "U2"
+    ],
+    "C96113": [
+      "D1"
+    ],
+    "C2906001": [
+      "H1"
+    ],
+    "C48260": [
+      "D9",
+      "D12",
+      "D13",
+      "D14",
+      "D15",
+      "D16"
+    ],
+    "C844401": [
+      "R1",
+      "R101",
+      "R104",
+      "R107"
+    ],
+    "C3035748": [
+      "U4"
+    ],
+    "C3096093": [
+      "JDC1"
+    ]
+  },
+  "metadata_updated": {
+    "J3": {
+      "LCSC": "C598974",
+      "MPN": "73725-0110BLF",
+      "Manufacturer": "Amphenol",
+      "SupplierURL": "https://www.lcsc.com/product-detail/C598974.html"
+    },
+    "J2": {
+      "LCSC": "C4943312",
+      "MPN": "KH-DR9-F5.08",
+      "Manufacturer": "kinghelm",
+      "SupplierURL": "https://www.lcsc.com/product-detail/C4943312.html"
+    },
+    "U2": {
+      "LCSC": "C15846",
+      "MPN": "MAX3232ESE+T",
+      "Manufacturer": "MAXIM",
+      "SupplierURL": "https://www.lcsc.com/product-detail/C15846.html"
+    },
+    "D1": {
+      "LCSC": "C96113",
+      "MPN": "PDS760-13",
+      "Manufacturer": "DIODES",
+      "SupplierURL": "https://www.lcsc.com/product-detail/C96113.html"
+    },
+    "H1": {
+      "LCSC": "C2906001",
+      "MPN": "PZ200-2-15-Z",
+      "Manufacturer": "HCTL",
+      "SupplierURL": "https://www.lcsc.com/product-detail/C2906001.html"
+    },
+    "D9": {
+      "LCSC": "C48260",
+      "MPN": "TPD1E10B06DPYR",
+      "Manufacturer": "TI",
+      "SupplierURL": "https://www.lcsc.com/product-detail/C48260.html"
+    },
+    "D12": {
+      "LCSC": "C48260",
+      "MPN": "TPD1E10B06DPYR",
+      "Manufacturer": "TI",
+      "SupplierURL": "https://www.lcsc.com/product-detail/C48260.html"
+    },
+    "D13": {
+      "LCSC": "C48260",
+      "MPN": "TPD1E10B06DPYR",
+      "Manufacturer": "TI",
+      "SupplierURL": "https://www.lcsc.com/product-detail/C48260.html"
+    },
+    "D14": {
+      "LCSC": "C48260",
+      "MPN": "TPD1E10B06DPYR",
+      "Manufacturer": "TI",
+      "SupplierURL": "https://www.lcsc.com/product-detail/C48260.html"
+    },
+    "D15": {
+      "LCSC": "C48260",
+      "MPN": "TPD1E10B06DPYR",
+      "Manufacturer": "TI",
+      "SupplierURL": "https://www.lcsc.com/product-detail/C48260.html"
+    },
+    "D16": {
+      "LCSC": "C48260",
+      "MPN": "TPD1E10B06DPYR",
+      "Manufacturer": "TI",
+      "SupplierURL": "https://www.lcsc.com/product-detail/C48260.html"
+    },
+    "R1": {
+      "LCSC": "C844401",
+      "MPN": "CRCW080522K0FKEAC",
+      "Manufacturer": "VISHAY",
+      "SupplierURL": "https://www.lcsc.com/product-detail/C844401.html"
+    },
+    "R101": {
+      "LCSC": "C844401",
+      "MPN": "CRCW080522K0FKEAC",
+      "Manufacturer": "VISHAY",
+      "SupplierURL": "https://www.lcsc.com/product-detail/C844401.html"
+    },
+    "R104": {
+      "LCSC": "C844401",
+      "MPN": "CRCW080522K0FKEAC",
+      "Manufacturer": "VISHAY",
+      "SupplierURL": "https://www.lcsc.com/product-detail/C844401.html"
+    },
+    "R107": {
+      "LCSC": "C844401",
+      "MPN": "CRCW080522K0FKEAC",
+      "Manufacturer": "VISHAY",
+      "SupplierURL": "https://www.lcsc.com/product-detail/C844401.html"
+    },
+    "U4": {
+      "LCSC": "C3035748",
+      "MPN": "CH340X",
+      "Manufacturer": "WCH",
+      "SupplierURL": "https://www.lcsc.com/product-detail/C3035748.html"
+    },
+    "JDC1": {
+      "LCSC": "C3096093",
+      "MPN": "PJ-102AH",
+      "Manufacturer": "Same Sky/CUI",
+      "SupplierURL": "https://www.lcsc.com/product-detail/C3096093.html",
+      "Footprint": "Connector_BarrelJack:BarrelJack_CUI_PJ-102AH_Horizontal",
+      "Value": "PJ-102AH",
+      "Datasheet": "https://jp.sameskydevices.com/product/resource/pj-102ah.pdf",
+      "Footprint_Status": "MANUFACTURER_DRAWING_MATCHED",
+      "PinMapping": "1=center positive; 2=outer GND; 3=switched contact NC",
+      "Rating": "5A / 24VDC; mating plug OD5.5; insertion9.5mm; centrepin2.0mm"
+    }
+  }
+}

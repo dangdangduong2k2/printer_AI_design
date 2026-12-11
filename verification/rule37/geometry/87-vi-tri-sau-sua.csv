@@ -1,0 +1,88 @@
+﻿Mã,Rule,Vị trí,Net,Lớp,X (mm),Y (mm),Trạng thái,Góc lõm nhỏ nhất gần phần sửa (°),Bề rộng cổ trước (mm),Bề rộng cổ sau (mm),Số góc rẽ trước,Số góc rẽ sau,Ảnh cặp Trước / Sau
+G01,E08b,U1.8,Net-(D1-BOT),F.Cu,95.7,20.655,đã sửa,135.0,,,,,images/G01-G04.png
+G02,E08b,Q1 / R42.2,+24,F.Cu,103.1,99.0,đã sửa,135.0,,,,,images/G01-G04.png
+G03,E08b,J4.12,3.3VA,In2.Cu,46.15,3.36,đã sửa,135.0,,,,,images/G01-G04.png
+G04,E08b,C18.2,3.3VA,In2.Cu,60.0,23.29,đã sửa,135.0,,,,,images/G01-G04.png
+G05,E08b,IC2.1,GND,In2.Cu,49.625,47.65,đã sửa,135.0,,,,,images/G05-G08.png
+G06,E08b,IC2.1,GND,In2.Cu,53.875,47.650001,đã sửa,180,,,,,images/G05-G08.png
+G07,E08b,F1.2,/MOTOR TB6600HG/VMOTOR,In2.Cu,113.3,53.9,đã sửa,135.0,,,,,images/G05-G08.png
+G08,E08b,C9.2,+24,B.Cu,97.8,29.3,đã sửa,135.0,,,,,images/G05-G08.png
+G09,E08c,R62.2,Net-(C37-Pad2),F.Cu,48.825,19.219877,đã sửa,135.0,0.31925,0.59928,,,images/G09-G12.png
+G10,E08c,U4.4,Net-(U4-RTS#),F.Cu,73.6,21.541813,đã sửa,135.0,,,,,images/G09-G12.png
+G11,E08c,R68.1,Net-(C39-Pad2),F.Cu,43.623877,22.9125,đã sửa,135.0,0.30126,0.59928,,,images/G09-G12.png
+G12,E08c,R81.2,/W5500_IRQ,F.Cu,62.809374,38.016874,đã sửa,180,,,,,images/G09-G12.png
+G13,E08c,M1.22,/W5500_CS,F.Cu,39.628425,42.195,đã sửa,135.0,,,,,images/G13-G16.png
+G14,E08c,R63.2,/W5500_RST,F.Cu,59.791813,44.9,đã sửa,135.0,,,,,images/G13-G16.png
+G15,E08c,M1.10,/SCL,F.Cu,30.899376,51.684376,đã sửa,135.0,,,,,images/G13-G16.png
+G16,E08c,R95.1,+3.3,F.Cu,44.5,58.643955,đã sửa,135.0,0.45643,0.59928,,,images/G13-G16.png
+G17,E08c,R96.1,+3.3,F.Cu,48.5,58.793955,đã sửa,135.0,0.45643,0.59928,,,images/G17-G20.png
+G18,E08c,S2.1,/EN,F.Cu,30.958187,60.1,đã sửa,135.0,,,,,images/G17-G20.png
+G19,E08c,C24.2,GND,F.Cu,103.904441,61.1,đã sửa,135.0,0.36026,0.59928,,,images/G17-G20.png
+G20,E08c,R123.1,/MOTOR_TQ,F.Cu,92.041813,61.15,đã sửa,135.0,,,,,images/G17-G20.png
+G21,E08c,C68.2,GND,F.Cu,53.25,62.760376,đã sửa,135.0,0.2385,0.59928,,,images/G21-G24.png
+G22,E08c,C69.2,GND,F.Cu,53.25,67.427854,đã sửa,135.0,0.20225,0.59928,,,images/G21-G24.png
+G23,E08c,R92.2,/M0,F.Cu,55.998124,69.5875,đã sửa,135.0,0.2575,0.59928,,,images/G21-G24.png
+G24,E08c,R123.1,/MOTOR_TQ,F.Cu,95.998123,71.9125,đã sửa,135.0,0.2575,0.59928,,,images/G21-G24.png
+G25,E08c,R132.1,+3.3,F.Cu,63.85,74.243955,đã sửa,135.0,0.45643,0.59928,,,images/G25-G28.png
+G26,E08c,R133.1,+3.3,F.Cu,66.45,74.243955,đã sửa,135.0,0.45643,0.59928,,,images/G25-G28.png
+G27,E08c,U8.6,/IO8,F.Cu,89.873756,80.365,đã sửa,180,0.21225,0.59928,,,images/G25-G28.png
+G28,E08c,U8.4,/IO6,F.Cu,87.426243,82.905,đã sửa,180,0.21225,0.59928,,,images/G25-G28.png
+G29,E08c,U12.32,/W5500_CS,In2.Cu,53.708187,32.1,đã sửa,135.0,,,,,images/G29-G32.png
+G30,E08c,U12.32,/W5500_CS,B.Cu,54.444711,31.946711,đã sửa,180,,,,,images/G29-G32.png
+G31,E08c,M1.24,/W5500_RST,B.Cu,40.708187,39.35,đã sửa,135.0,,,,,images/G29-G32.png
+G32,E08d,C73.1,/ETH_CHASSIS,F.Cu,45.34569,13.77469,đã sửa,135.0,,,,,images/G29-G32.png
+G33,E08d,D9.2,+5,F.Cu,78.0,16.0,đã sửa,135.0,,,,,images/G33-G36.png
+G34,E08d,D14.2,+5,F.Cu,10.7,19.5,đã sửa,135.0,,,,,images/G33-G36.png
+G35,E08d,C1.2,Net-(D1-BOT),F.Cu,93.25,19.5,đã sửa,135.0,,,,,images/G33-G36.png
+G36,E08d,C1.1,Net-(U1-BOOT),F.Cu,90.85,20.225,đã sửa,135.0,,,,,images/G33-G36.png
+G37,E08d,D3.2,+5,F.Cu,4.5,20.4,đã sửa,135.0,,,,,images/G37-G40.png
+G38,E08d,U1.1,Net-(U1-BOOT),F.Cu,90.3,21.795,đã sửa,135.0,,,,,images/G37-G40.png
+G39,E08d,U1.8,Net-(D1-BOT),F.Cu,95.1,21.795,đã sửa,135.0,,,,,images/G37-G40.png
+G40,E08d,C30.2,/RX-,F.Cu,55.982264,22.559764,đã sửa,135.0,,,,,images/G37-G40.png
+G41,E08d,C45.2,+3.3,F.Cu,21.75,24.05,đã sửa,135.0,,,,,images/G41-G44.png
+G42,E08d,C19.2,3.3VA,F.Cu,48.95,26.5,đã sửa,135.0,,,,,images/G41-G44.png
+G43,E08d,C56.2,+3.3,F.Cu,71.384988,27.043566,đã sửa,135.0,,,,,images/G41-G44.png
+G44,E08d,C11.2,+3.3,F.Cu,29.0,28.55,đã sửa,135.0,,,,,images/G41-G44.png
+G45,E08d,R82.2,+24,F.Cu,88.425,29.0,đã sửa,135.0,,,,,images/G45-G48.png
+G46,E08d,L4.1,3.3VA,F.Cu,44.0,37.0,đã sửa,135.0,,,,,images/G45-G48.png
+G47,E08d,R17.1,+3.3,F.Cu,14.0,37.425,đã sửa,135.0,,,,,images/G45-G48.png
+G48,E08d,L4.1,3.3VA,F.Cu,44.763954,37.639296,đã sửa,135.0,,,,,images/G45-G48.png
+G49,E08d,C74.2,3.3VA,F.Cu,45.376796,37.686453,đã sửa,135.0,,,,,images/G49-G52.png
+G50,E08d,L4.2,+3.3_MCU_Ex,F.Cu,44.0,40.0,đã sửa,135.0,,,,,images/G49-G52.png
+G51,E08d,IC1.3,+5,F.Cu,77.85,41.3,đã sửa,135.0,,,,,images/G49-G52.png
+G52,E08d,D11.2,+5,F.Cu,102.0,46.9,đã sửa,135.0,,,,,images/G49-G52.png
+G53,E08d,IC2.4,+3.3_MCU_Ex,F.Cu,56.15,47.0,đã sửa,135.0,,,,,images/G53-G56.png
+G54,E08d,C43.2,+3.3_MCU_Ex,F.Cu,48.45,47.4,đã sửa,135.0,,,,,images/G53-G56.png
+G55,E08d,IC2.3,+5,F.Cu,49.851156,49.7,đã sửa,135.0,,,,,images/G53-G56.png
+G56,E08d,M1.2,+3.3,F.Cu,20.635,53.5,đã sửa,135.0,,,,,images/G53-G56.png
+G57,E08d,R8.1,+3.3,F.Cu,80.5,56.925,đã sửa,135.0,,,,,images/G57-G60.png
+G58,E08d,R5.2,/MOTOR TB6600HG/VREG_5V,F.Cu,105.425,57.0,đã sửa,135.0,,,,,images/G57-G60.png
+G59,E08d,P1.1,+5,F.Cu,8.76,58.6,đã sửa,135.0,,,,,images/G57-G60.png
+G60,E08d,D4.1,+5,F.Cu,30.9,64.0,đã sửa,135.0,,,,,images/G57-G60.png
+G61,E08d,U9.4,/M2,F.Cu,62.034211,64.732211,đã sửa,135.0,,,,,images/G61-G64.png
+G62,E08d,C69.1,+3.3,F.Cu,55.15,65.85,đã sửa,135.0,,,,,images/G61-G64.png
+G63,E08d,TP1.1,/MOTOR TB6600HG/VREF,F.Cu,92.274112,66.125888,đã sửa,135.0,,,,,images/G61-G64.png
+G64,E08d,R6.1,/MOTOR TB6600HG/VREF,F.Cu,93.375888,66.874112,đã sửa,135.0,,,,,images/G61-G64.png
+G65,E08d,R12.1,Net-(U3-NFB),F.Cu,105.253518,68.850036,đã sửa,135.0,,,,,images/G65-G68.png
+G66,E08d,R76.1,+5,F.Cu,74.575,71.3,đã sửa,135.0,,,,,images/G65-G68.png
+G67,E08d,R92.1,+3.3,F.Cu,55.0,71.925,đã sửa,135.0,,,,,images/G65-G68.png
+G68,E08d,R93.1,+3.3,F.Cu,58.0,71.925,đã sửa,135.0,,,,,images/G65-G68.png
+G69,E08d,R94.1,+3.3,F.Cu,61.0,71.925,đã sửa,135.0,,,,,images/G69-G72.png
+G70,E08d,R24.1,+3.3,F.Cu,16.0,75.425,đã sửa,135.0,,,,,images/G69-G72.png
+G71,E08d,C67.1,+3.3,F.Cu,25.478934,79.641066,đã sửa,135.0,,,,,images/G69-G72.png
+G72,E08d,C66.1,+3.3,F.Cu,47.478934,79.641066,đã sửa,135.0,,,,,images/G69-G72.png
+G73,E08d,C65.1,+3.3,F.Cu,69.478934,79.641066,đã sửa,135.0,,,,,images/G73-G76.png
+G74,E08d,Q2.2,+3.3,F.Cu,13.0625,81.25,đã sửa,135.0,,,,,images/G73-G76.png
+G75,E08d,C51.1,/MOTOR TB6600HG/VREG_5V,F.Cu,117.275,82.2,đã sửa,135.0,,,,,images/G73-G76.png
+G76,E08d,Q4.2,+3.3,F.Cu,13.0625,86.25,đã sửa,135.0,,,,,images/G73-G76.png
+G77,E08d,C61.1,+5,F.Cu,76.75,86.95,đã sửa,135.0,,,,,images/G77-G80.png
+G78,E08d,R7.2,/MOTOR TB6600HG/VREG_5V,F.Cu,105.425,87.0,đã sửa,135.0,,,,,images/G77-G80.png
+G79,E08d,U8.1,+5,F.Cu,88.65,87.015,đã sửa,135.0,,,,,images/G77-G80.png
+G80,E08d,TP3.1,Net-(U3-MO),F.Cu,105.199112,90.125888,đã sửa,135.0,,,,,images/G77-G80.png
+G81,E08d,D2.1,+24,F.Cu,98.6,96.0,đã sửa,135.0,,,,,images/G81-G84.png
+G82,E08d,R42.2,+24,F.Cu,102.425,99.0,đã sửa,135.0,,,,,images/G81-G84.png
+G83,E08d,C2.1,Net-(D10-A),In2.Cu,105.25,34.7,đã sửa,135.0,,,,,images/G81-G84.png
+G84,E08d,RV7.2,/MOTOR TB6600HG/VREF,In2.Cu,86.680888,64.004112,đã sửa,135.0,,,,,images/G81-G84.png
+G85,E08d,U3.8,/M1,B.Cu,113.214112,65.894466,đã sửa,135.0,,,,,images/G85-G87.png
+G86,E08e,D2.2,Net-(D2-A),F.Cu,102.75,96.0,đã sửa,,,,3,1,images/G85-G87.png
+G87,E08e,P2.1,/MOTOR TB6600HG/B2,In2.Cu,110.0,108.0,đã sửa,,,,3,1,images/G85-G87.png

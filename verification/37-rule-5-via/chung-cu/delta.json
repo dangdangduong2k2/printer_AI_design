@@ -1,0 +1,241 @@
+{
+  "old_sha": "334195c81583a48ac7a7eb776cfb8b78cd8b51b3d781bd674129821599dc26a5",
+  "new_sha": "b452abffe853e21781b0dabdac310e53e7f9c4268a4293d64b010bd1b807ceea",
+  "same_components": true,
+  "same_native_connectivity": true,
+  "added": {
+    "segment /DIR": 3,
+    "via +5": 4,
+    "zone GND": 1,
+    "via GND": 2,
+    "zone +5": 1
+  },
+  "removed": {
+    "segment +5": 2,
+    "drawing /DIR": 2,
+    "segment /DIR": 9,
+    "via +5": 2,
+    "segment GND": 2,
+    "drawing +5": 2
+  },
+  "changed": {
+    "zone +3.3": 1,
+    "zone GND": 3,
+    "zone +5": 1
+  },
+  "files_unchanged": {
+    "io-expander.kicad_sch": true,
+    "motor-tb6600.kicad_sch": true,
+    "optical-digital.kicad_sch": true,
+    "schematic.kicad_sch": true,
+    "bom-current.csv": true,
+    "schematic.kicad_pro": true
+  },
+  "local_copper_symmetric_difference_mm2": {
+    "C9,C10,D1,U1 +24": {
+      "F.Cu": 0.0,
+      "In1.Cu": 0.0,
+      "In2.Cu": 0.0,
+      "B.Cu": 0.0
+    },
+    "C9,C10,D1,U1 GND": {
+      "F.Cu": 0.0,
+      "In1.Cu": 0.0,
+      "In2.Cu": 0.0,
+      "B.Cu": 0.0
+    },
+    "C26,C50,U3 /MOTOR TB6600HG/VMOTOR": {
+      "F.Cu": 0.0,
+      "In1.Cu": 0.0,
+      "In2.Cu": 0.0,
+      "B.Cu": 0.0
+    },
+    "C26,C50,U3 GND": {
+      "F.Cu": 0.0,
+      "In1.Cu": 0.0,
+      "In2.Cu": 1e-07,
+      "B.Cu": 0.0
+    },
+    "C40,C41,U12,L4,C74,J4,C73 3.3VA": {
+      "F.Cu": 0.0,
+      "In1.Cu": 0.0,
+      "In2.Cu": 0.0,
+      "B.Cu": 0.0
+    },
+    "C40,C41,U12,L4,C74,J4,C73 GND": {
+      "F.Cu": 0.0,
+      "In1.Cu": 0.0,
+      "In2.Cu": 0.0,
+      "B.Cu": 0.0
+    },
+    "C40,C41,U12,L4,C74,J4,C73 /ETH_CHASSIS": {
+      "F.Cu": 0.0,
+      "In1.Cu": 0.0,
+      "In2.Cu": 0.0,
+      "B.Cu": 0.0
+    },
+    "Q1 +24": {
+      "F.Cu": 0.0,
+      "In1.Cu": 0.0,
+      "In2.Cu": 0.0,
+      "B.Cu": 0.0
+    },
+    "Q1 /VH": {
+      "F.Cu": 0.0,
+      "In1.Cu": 0.0,
+      "In2.Cu": 0.0,
+      "B.Cu": 0.0
+    }
+  },
+  "P1_actual_pad_polygon": {
+    "+5": {
+      "concave_contacts_xy_angle": [
+        [
+          9.61,
+          59.6,
+          135.0
+        ],
+        [
+          9.78,
+          59.43,
+          135.0
+        ],
+        [
+          9.78,
+          59.37,
+          135.0
+        ],
+        [
+          9.61,
+          59.2,
+          135.0
+        ],
+        [
+          9.54,
+          58.6,
+          135.0
+        ],
+        [
+          9.76,
+          58.38,
+          135.0
+        ]
+      ],
+      "minimum_deg": 135.0
+    },
+    "GND": {
+      "concave_contacts_xy_angle": [
+        [
+          9.68,
+          60.6,
+          135.0
+        ],
+        [
+          12.0495,
+          60.940685,
+          165.0
+        ],
+        [
+          12.0495,
+          61.059312,
+          165.0
+        ],
+        [
+          11.39,
+          61.67,
+          135.0
+        ],
+        [
+          10.88,
+          61.67,
+          135.001
+        ],
+        [
+          10.692688,
+          61.849498,
+          165.008
+        ],
+        [
+          10.692678,
+          61.849506,
+          168.691
+        ],
+        [
+          10.642815,
+          61.89281,
+          167.136
+        ],
+        [
+          9.61,
+          61.6,
+          135.0
+        ],
+        [
+          9.78,
+          61.43,
+          135.0
+        ],
+        [
+          9.78,
+          61.37,
+          135.0
+        ],
+        [
+          9.61,
+          61.2,
+          135.0
+        ]
+      ],
+      "minimum_deg": 135.0
+    }
+  },
+  "net_examples": {
+    "/MOTOR TB6600HG/VREG_5V": [
+      "C51.1",
+      "R5.2",
+      "R7.2",
+      "U3.24"
+    ],
+    "Net-(U12-TOCAP)": [
+      "C41.2",
+      "U12.20"
+    ],
+    "Net-(U12-1V2O)": [
+      "C40.2",
+      "U12.22"
+    ],
+    "3.3VA": [
+      "C17.2",
+      "C18.2",
+      "C19.2",
+      "C20.2",
+      "C21.2",
+      "C22.2",
+      "C74.2",
+      "J4.12",
+      "J4.9",
+      "L4.1",
+      "R67.1",
+      "R68.2",
+      "R71.2",
+      "U12.11",
+      "U12.15",
+      "U12.17",
+      "U12.21",
+      "U12.4",
+      "U12.8"
+    ]
+  },
+  "mdi_at_magnetics": {
+    "Net-(J4-RD+)": {
+      "residual_mm": 0.68858,
+      "line_inside_keepout_mm": 0.0,
+      "closest_to_keepout_mm": 0.0
+    },
+    "Net-(J4-RD-)": {
+      "residual_mm": 0.18529,
+      "line_inside_keepout_mm": 0.0,
+      "closest_to_keepout_mm": 0.0
+    }
+  }
+}

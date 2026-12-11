@@ -1,0 +1,1922 @@
+{
+  "board_sha256": "334195c81583a48ac7a7eb776cfb8b78cd8b51b3d781bd674129821599dc26a5",
+  "resolved_model_links": 260,
+  "broken_links": 0,
+  "categories": {
+    "library": 220,
+    "supplier_model": 13,
+    "bare_board_feature": 6,
+    "dimensioned_simplified": 17,
+    "supplier_family_model": 7,
+    "illustrative": 3
+  },
+  "components": {
+    "B1": {
+      "models": [
+        "(model \"${KIPRJMOD}/libraries/3dmodels/simplified/B1.wrl\"\n\t(offset\n\t\t(xyz 0 0 0)\n\t)\n\t(scale\n\t\t(xyz 1 1 1)\n\t)\n\t(rotate\n\t\t(xyz 0 0 0)\n\t)\n)\n"
+      ],
+      "status": "dimensioned_simplified",
+      "notes": "HYDZ HY09-5TCE D9/H5.5/P4; sound hole decorative."
+    },
+    "C1": {
+      "models": [
+        "(model \"${KIPRJMOD}/libraries/3dmodels/kicad/Capacitor_SMD.3dshapes/C_0805_2012Metric.step\"\n\t(offset\n\t\t(xyz 0 0 0)\n\t)\n\t(scale\n\t\t(xyz 1 1 1)\n\t)\n\t(rotate\n\t\t(xyz 0 0 0)\n\t)\n)\n"
+      ],
+      "status": "library",
+      "notes": ""
+    },
+    "C10": {
+      "models": [
+        "(model \"${KIPRJMOD}/libraries/3dmodels/kicad/Capacitor_SMD.3dshapes/C_0805_2012Metric.step\"\n\t(offset\n\t\t(xyz 0 0 0)\n\t)\n\t(scale\n\t\t(xyz 1 1 1)\n\t)\n\t(rotate\n\t\t(xyz 0 0 0)\n\t)\n)\n"
+      ],
+      "status": "library",
+      "notes": ""
+    },
+    "C11": {
+      "models": [
+        "(model \"${KIPRJMOD}/libraries/3dmodels/kicad/Capacitor_SMD.3dshapes/C_0805_2012Metric.step\"\n\t(offset\n\t\t(xyz 0 0 0)\n\t)\n\t(scale\n\t\t(xyz 1 1 1)\n\t)\n\t(rotate\n\t\t(xyz 0 0 0)\n\t)\n)\n"
+      ],
+      "status": "library",
+      "notes": ""
+    },
+    "C12": {
+      "models": [
+        "(model \"${KIPRJMOD}/libraries/3dmodels/kicad/Capacitor_SMD.3dshapes/C_0805_2012Metric.step\"\n\t(offset\n\t\t(xyz 0 0 0)\n\t)\n\t(scale\n\t\t(xyz 1 1 1)\n\t)\n\t(rotate\n\t\t(xyz 0 0 0)\n\t)\n)\n"
+      ],
+      "status": "library",
+      "notes": ""
+    },
+    "C13": {
+      "models": [
+        "(model \"${KIPRJMOD}/libraries/3dmodels/kicad/Capacitor_SMD.3dshapes/C_0805_2012Metric.step\"\n\t(offset\n\t\t(xyz 0 0 0)\n\t)\n\t(scale\n\t\t(xyz 1 1 1)\n\t)\n\t(rotate\n\t\t(xyz 0 0 0)\n\t)\n)\n"
+      ],
+      "status": "library",
+      "notes": ""
+    },
+    "C14": {
+      "models": [
+        "(model \"${KIPRJMOD}/libraries/3dmodels/kicad/Capacitor_SMD.3dshapes/C_0805_2012Metric.step\"\n\t(offset\n\t\t(xyz 0 0 0)\n\t)\n\t(scale\n\t\t(xyz 1 1 1)\n\t)\n\t(rotate\n\t\t(xyz 0 0 0)\n\t)\n)\n"
+      ],
+      "status": "library",
+      "notes": ""
+    },
+    "C15": {
+      "models": [
+        "(model \"${KIPRJMOD}/libraries/3dmodels/kicad/Capacitor_SMD.3dshapes/C_0805_2012Metric.step\"\n\t(offset\n\t\t(xyz 0 0 0)\n\t)\n\t(scale\n\t\t(xyz 1 1 1)\n\t)\n\t(rotate\n\t\t(xyz 0 0 0)\n\t)\n)\n"
+      ],
+      "status": "library",
+      "notes": ""
+    },
+    "C16": {
+      "models": [
+        "(model \"${KIPRJMOD}/libraries/3dmodels/kicad/Capacitor_SMD.3dshapes/C_0805_2012Metric.step\"\n\t(offset\n\t\t(xyz 0 0 0)\n\t)\n\t(scale\n\t\t(xyz 1 1 1)\n\t)\n\t(rotate\n\t\t(xyz 0 0 0)\n\t)\n)\n"
+      ],
+      "status": "library",
+      "notes": ""
+    },
+    "C17": {
+      "models": [
+        "(model \"${KIPRJMOD}/libraries/3dmodels/kicad/Capacitor_SMD.3dshapes/C_0805_2012Metric.step\"\n\t(offset\n\t\t(xyz 0 0 0)\n\t)\n\t(scale\n\t\t(xyz 1 1 1)\n\t)\n\t(rotate\n\t\t(xyz 0 0 0)\n\t)\n)\n"
+      ],
+      "status": "library",
+      "notes": ""
+    },
+    "C18": {
+      "models": [
+        "(model \"${KIPRJMOD}/libraries/3dmodels/kicad/Capacitor_SMD.3dshapes/C_0805_2012Metric.step\"\n\t(offset\n\t\t(xyz 0 0 0)\n\t)\n\t(scale\n\t\t(xyz 1 1 1)\n\t)\n\t(rotate\n\t\t(xyz 0 0 0)\n\t)\n)\n"
+      ],
+      "status": "library",
+      "notes": ""
+    },
+    "C19": {
+      "models": [
+        "(model \"${KIPRJMOD}/libraries/3dmodels/kicad/Capacitor_SMD.3dshapes/C_0805_2012Metric.step\"\n\t(offset\n\t\t(xyz 0 0 0)\n\t)\n\t(scale\n\t\t(xyz 1 1 1)\n\t)\n\t(rotate\n\t\t(xyz 0 0 0)\n\t)\n)\n"
+      ],
+      "status": "library",
+      "notes": ""
+    },
+    "C2": {
+      "models": [
+        "(model \"${KIPRJMOD}/libraries/3dmodels/simplified/C2.wrl\"\n\t(offset\n\t\t(xyz 0 0 0)\n\t)\n\t(scale\n\t\t(xyz 1 1 1)\n\t)\n\t(rotate\n\t\t(xyz 0 0 0)\n\t)\n)\n"
+      ],
+      "status": "dimensioned_simplified",
+      "notes": "TGIC bodyD6.3, height7, leadpitch2.5. C28 uses20mm conservative height."
+    },
+    "C20": {
+      "models": [
+        "(model \"${KIPRJMOD}/libraries/3dmodels/kicad/Capacitor_SMD.3dshapes/C_0805_2012Metric.step\"\n\t(offset\n\t\t(xyz 0 0 0)\n\t)\n\t(scale\n\t\t(xyz 1 1 1)\n\t)\n\t(rotate\n\t\t(xyz 0 0 0)\n\t)\n)\n"
+      ],
+      "status": "library",
+      "notes": ""
+    },
+    "C21": {
+      "models": [
+        "(model \"${KIPRJMOD}/libraries/3dmodels/kicad/Capacitor_SMD.3dshapes/C_0805_2012Metric.step\"\n\t(offset\n\t\t(xyz 0 0 0)\n\t)\n\t(scale\n\t\t(xyz 1 1 1)\n\t)\n\t(rotate\n\t\t(xyz 0 0 0)\n\t)\n)\n"
+      ],
+      "status": "library",
+      "notes": ""
+    },
+    "C22": {
+      "models": [
+        "(model \"${KIPRJMOD}/libraries/3dmodels/kicad/Capacitor_SMD.3dshapes/C_0805_2012Metric.step\"\n\t(offset\n\t\t(xyz 0 0 0)\n\t)\n\t(scale\n\t\t(xyz 1 1 1)\n\t)\n\t(rotate\n\t\t(xyz 0 0 0)\n\t)\n)\n"
+      ],
+      "status": "library",
+      "notes": ""
+    },
+    "C24": {
+      "models": [
+        "(model \"${KIPRJMOD}/libraries/3dmodels/kicad/Capacitor_SMD.3dshapes/C_0805_2012Metric.step\"\n\t(offset\n\t\t(xyz 0 0 0)\n\t)\n\t(scale\n\t\t(xyz 1 1 1)\n\t)\n\t(rotate\n\t\t(xyz 0 0 0)\n\t)\n)\n"
+      ],
+      "status": "library",
+      "notes": ""
+    },
+    "C25": {
+      "models": [
+        "(model \"${KIPRJMOD}/libraries/3dmodels/kicad/Capacitor_THT.3dshapes/CP_Radial_D8.0mm_P3.50mm.step\"\n\t(offset\n\t\t(xyz 0 0 0)\n\t)\n\t(scale\n\t\t(xyz 1 1 1)\n\t)\n\t(rotate\n\t\t(xyz 0 0 0)\n\t)\n)\n"
+      ],
+      "status": "library",
+      "notes": ""
+    },
+    "C26": {
+      "models": [
+        "(model \"${KIPRJMOD}/libraries/3dmodels/kicad/Capacitor_SMD.3dshapes/C_0805_2012Metric.step\"\n\t(offset\n\t\t(xyz 0 0 0)\n\t)\n\t(scale\n\t\t(xyz 1 1 1)\n\t)\n\t(rotate\n\t\t(xyz 0 0 0)\n\t)\n)\n"
+      ],
+      "status": "library",
+      "notes": ""
+    },
+    "C28": {
+      "models": [
+        "(model \"${KIPRJMOD}/libraries/3dmodels/simplified/C28.wrl\"\n\t(offset\n\t\t(xyz 0 0 0)\n\t)\n\t(scale\n\t\t(xyz 1 1 1)\n\t)\n\t(rotate\n\t\t(xyz 0 0 0)\n\t)\n)\n"
+      ],
+      "status": "dimensioned_simplified",
+      "notes": "TGIC bodyD10, height20, leadpitch5. C28 uses20mm conservative height."
+    },
+    "C29": {
+      "models": [
+        "(model \"${KIPRJMOD}/libraries/3dmodels/kicad/Capacitor_SMD.3dshapes/C_0805_2012Metric.step\"\n\t(offset\n\t\t(xyz 0 0 0)\n\t)\n\t(scale\n\t\t(xyz 1 1 1)\n\t)\n\t(rotate\n\t\t(xyz 0 0 0)\n\t)\n)\n"
+      ],
+      "status": "library",
+      "notes": ""
+    },
+    "C3": {
+      "models": [
+        "(model \"${KIPRJMOD}/libraries/3dmodels/kicad/Capacitor_SMD.3dshapes/C_0805_2012Metric.step\"\n\t(offset\n\t\t(xyz 0 0 0)\n\t)\n\t(scale\n\t\t(xyz 1 1 1)\n\t)\n\t(rotate\n\t\t(xyz 0 0 0)\n\t)\n)\n"
+      ],
+      "status": "library",
+      "notes": ""
+    },
+    "C30": {
+      "models": [
+        "(model \"${KIPRJMOD}/libraries/3dmodels/kicad/Capacitor_SMD.3dshapes/C_0805_2012Metric.step\"\n\t(offset\n\t\t(xyz 0 0 0)\n\t)\n\t(scale\n\t\t(xyz 1 1 1)\n\t)\n\t(rotate\n\t\t(xyz 0 0 0)\n\t)\n)\n"
+      ],
+      "status": "library",
+      "notes": ""
+    },
+    "C31": {
+      "models": [
+        "(model \"${KIPRJMOD}/libraries/3dmodels/kicad/Capacitor_SMD.3dshapes/C_0805_2012Metric.step\"\n\t(offset\n\t\t(xyz 0 0 0)\n\t)\n\t(scale\n\t\t(xyz 1 1 1)\n\t)\n\t(rotate\n\t\t(xyz 0 0 0)\n\t)\n)\n"
+      ],
+      "status": "library",
+      "notes": ""
+    },
+    "C32": {
+      "models": [
+        "(model \"${KIPRJMOD}/libraries/3dmodels/kicad/Capacitor_SMD.3dshapes/C_0805_2012Metric.step\"\n\t(offset\n\t\t(xyz 0 0 0)\n\t)\n\t(scale\n\t\t(xyz 1 1 1)\n\t)\n\t(rotate\n\t\t(xyz 0 0 0)\n\t)\n)\n"
+      ],
+      "status": "library",
+      "notes": ""
+    },
+    "C35": {
+      "models": [
+        "(model \"${KIPRJMOD}/libraries/3dmodels/kicad/Capacitor_SMD.3dshapes/C_0805_2012Metric.step\"\n\t(offset\n\t\t(xyz 0 0 0)\n\t)\n\t(scale\n\t\t(xyz 1 1 1)\n\t)\n\t(rotate\n\t\t(xyz 0 0 0)\n\t)\n)\n"
+      ],
+      "status": "library",
+      "notes": ""
+    },
+    "C36": {
+      "models": [
+        "(model \"${KIPRJMOD}/libraries/3dmodels/kicad/Capacitor_SMD.3dshapes/C_0805_2012Metric.step\"\n\t(offset\n\t\t(xyz 0 0 0)\n\t)\n\t(scale\n\t\t(xyz 1 1 1)\n\t)\n\t(rotate\n\t\t(xyz 0 0 0)\n\t)\n)\n"
+      ],
+      "status": "library",
+      "notes": ""
+    },
+    "C37": {
+      "models": [
+        "(model \"${KIPRJMOD}/libraries/3dmodels/kicad/Capacitor_SMD.3dshapes/C_0805_2012Metric.step\"\n\t(offset\n\t\t(xyz 0 0 0)\n\t)\n\t(scale\n\t\t(xyz 1 1 1)\n\t)\n\t(rotate\n\t\t(xyz 0 0 0)\n\t)\n)\n"
+      ],
+      "status": "library",
+      "notes": ""
+    },
+    "C38": {
+      "models": [
+        "(model \"${KIPRJMOD}/libraries/3dmodels/kicad/Capacitor_SMD.3dshapes/C_0805_2012Metric.step\"\n\t(offset\n\t\t(xyz 0 0 0)\n\t)\n\t(scale\n\t\t(xyz 1 1 1)\n\t)\n\t(rotate\n\t\t(xyz 0 0 0)\n\t)\n)\n"
+      ],
+      "status": "library",
+      "notes": ""
+    },
+    "C39": {
+      "models": [
+        "(model \"${KIPRJMOD}/libraries/3dmodels/kicad/Capacitor_SMD.3dshapes/C_0805_2012Metric.step\"\n\t(offset\n\t\t(xyz 0 0 0)\n\t)\n\t(scale\n\t\t(xyz 1 1 1)\n\t)\n\t(rotate\n\t\t(xyz 0 0 0)\n\t)\n)\n"
+      ],
+      "status": "library",
+      "notes": ""
+    },
+    "C4": {
+      "models": [
+        "(model \"${KIPRJMOD}/libraries/3dmodels/kicad/Capacitor_SMD.3dshapes/C_0805_2012Metric.step\"\n\t(offset\n\t\t(xyz 0 0 0)\n\t)\n\t(scale\n\t\t(xyz 1 1 1)\n\t)\n\t(rotate\n\t\t(xyz 0 0 0)\n\t)\n)\n"
+      ],
+      "status": "library",
+      "notes": ""
+    },
+    "C40": {
+      "models": [
+        "(model \"${KIPRJMOD}/libraries/3dmodels/kicad/Capacitor_SMD.3dshapes/C_0805_2012Metric.step\"\n\t(offset\n\t\t(xyz 0 0 0)\n\t)\n\t(scale\n\t\t(xyz 1 1 1)\n\t)\n\t(rotate\n\t\t(xyz 0 0 0)\n\t)\n)\n"
+      ],
+      "status": "library",
+      "notes": ""
+    },
+    "C41": {
+      "models": [
+        "(model \"${KIPRJMOD}/libraries/3dmodels/kicad/Capacitor_SMD.3dshapes/C_0805_2012Metric.step\"\n\t(offset\n\t\t(xyz 0 0 0)\n\t)\n\t(scale\n\t\t(xyz 1 1 1)\n\t)\n\t(rotate\n\t\t(xyz 0 0 0)\n\t)\n)\n"
+      ],
+      "status": "library",
+      "notes": ""
+    },
+    "C42": {
+      "models": [
+        "(model \"${KIPRJMOD}/libraries/3dmodels/kicad/Capacitor_SMD.3dshapes/C_0805_2012Metric.step\"\n\t(offset\n\t\t(xyz 0 0 0)\n\t)\n\t(scale\n\t\t(xyz 1 1 1)\n\t)\n\t(rotate\n\t\t(xyz 0 0 0)\n\t)\n)\n"
+      ],
+      "status": "library",
+      "notes": ""
+    },
+    "C43": {
+      "models": [
+        "(model \"${KIPRJMOD}/libraries/3dmodels/kicad/Capacitor_SMD.3dshapes/C_0805_2012Metric.step\"\n\t(offset\n\t\t(xyz 0 0 0)\n\t)\n\t(scale\n\t\t(xyz 1 1 1)\n\t)\n\t(rotate\n\t\t(xyz 0 0 0)\n\t)\n)\n"
+      ],
+      "status": "library",
+      "notes": ""
+    },
+    "C44": {
+      "models": [
+        "(model \"${KIPRJMOD}/libraries/3dmodels/kicad/Capacitor_SMD.3dshapes/C_0805_2012Metric.step\"\n\t(offset\n\t\t(xyz 0 0 0)\n\t)\n\t(scale\n\t\t(xyz 1 1 1)\n\t)\n\t(rotate\n\t\t(xyz 0 0 0)\n\t)\n)\n"
+      ],
+      "status": "library",
+      "notes": ""
+    },
+    "C45": {
+      "models": [
+        "(model \"${KIPRJMOD}/libraries/3dmodels/kicad/Capacitor_SMD.3dshapes/C_0805_2012Metric.step\"\n\t(offset\n\t\t(xyz 0 0 0)\n\t)\n\t(scale\n\t\t(xyz 1 1 1)\n\t)\n\t(rotate\n\t\t(xyz 0 0 0)\n\t)\n)\n"
+      ],
+      "status": "library",
+      "notes": ""
+    },
+    "C46": {
+      "models": [
+        "(model \"${KIPRJMOD}/libraries/3dmodels/kicad/Capacitor_SMD.3dshapes/C_0805_2012Metric.step\"\n\t(offset\n\t\t(xyz 0 0 0)\n\t)\n\t(scale\n\t\t(xyz 1 1 1)\n\t)\n\t(rotate\n\t\t(xyz 0 0 0)\n\t)\n)\n"
+      ],
+      "status": "library",
+      "notes": ""
+    },
+    "C47": {
+      "models": [
+        "(model \"${KIPRJMOD}/libraries/3dmodels/kicad/Capacitor_SMD.3dshapes/C_0805_2012Metric.step\"\n\t(offset\n\t\t(xyz 0 0 0)\n\t)\n\t(scale\n\t\t(xyz 1 1 1)\n\t)\n\t(rotate\n\t\t(xyz 0 0 0)\n\t)\n)\n"
+      ],
+      "status": "library",
+      "notes": ""
+    },
+    "C48": {
+      "models": [
+        "(model \"${KIPRJMOD}/libraries/3dmodels/kicad/Capacitor_SMD.3dshapes/C_0805_2012Metric.step\"\n\t(offset\n\t\t(xyz 0 0 0)\n\t)\n\t(scale\n\t\t(xyz 1 1 1)\n\t)\n\t(rotate\n\t\t(xyz 0 0 0)\n\t)\n)\n"
+      ],
+      "status": "library",
+      "notes": ""
+    },
+    "C49": {
+      "models": [
+        "(model \"${KIPRJMOD}/libraries/3dmodels/kicad/Capacitor_SMD.3dshapes/C_0805_2012Metric.step\"\n\t(offset\n\t\t(xyz 0 0 0)\n\t)\n\t(scale\n\t\t(xyz 1 1 1)\n\t)\n\t(rotate\n\t\t(xyz 0 0 0)\n\t)\n)\n"
+      ],
+      "status": "library",
+      "notes": ""
+    },
+    "C5": {
+      "models": [
+        "(model \"${KIPRJMOD}/libraries/3dmodels/kicad/Capacitor_SMD.3dshapes/C_0805_2012Metric.step\"\n\t(offset\n\t\t(xyz 0 0 0)\n\t)\n\t(scale\n\t\t(xyz 1 1 1)\n\t)\n\t(rotate\n\t\t(xyz 0 0 0)\n\t)\n)\n"
+      ],
+      "status": "library",
+      "notes": ""
+    },
+    "C50": {
+      "models": [
+        "(model \"${KIPRJMOD}/libraries/3dmodels/kicad/Capacitor_SMD.3dshapes/C_0805_2012Metric.step\"\n\t(offset\n\t\t(xyz 0 0 0)\n\t)\n\t(scale\n\t\t(xyz 1 1 1)\n\t)\n\t(rotate\n\t\t(xyz 0 0 0)\n\t)\n)\n"
+      ],
+      "status": "library",
+      "notes": ""
+    },
+    "C51": {
+      "models": [
+        "(model \"${KIPRJMOD}/libraries/3dmodels/kicad/Capacitor_SMD.3dshapes/C_0805_2012Metric.step\"\n\t(offset\n\t\t(xyz 0 0 0)\n\t)\n\t(scale\n\t\t(xyz 1 1 1)\n\t)\n\t(rotate\n\t\t(xyz 0 0 0)\n\t)\n)\n"
+      ],
+      "status": "library",
+      "notes": ""
+    },
+    "C52": {
+      "models": [
+        "(model \"${KIPRJMOD}/libraries/3dmodels/kicad/Capacitor_SMD.3dshapes/C_0805_2012Metric.step\"\n\t(offset\n\t\t(xyz 0 0 0)\n\t)\n\t(scale\n\t\t(xyz 1 1 1)\n\t)\n\t(rotate\n\t\t(xyz 0 0 0)\n\t)\n)\n"
+      ],
+      "status": "library",
+      "notes": ""
+    },
+    "C53": {
+      "models": [
+        "(model \"${KIPRJMOD}/libraries/3dmodels/kicad/Capacitor_SMD.3dshapes/C_0805_2012Metric.step\"\n\t(offset\n\t\t(xyz 0 0 0)\n\t)\n\t(scale\n\t\t(xyz 1 1 1)\n\t)\n\t(rotate\n\t\t(xyz 0 0 0)\n\t)\n)\n"
+      ],
+      "status": "library",
+      "notes": ""
+    },
+    "C54": {
+      "models": [
+        "(model \"${KIPRJMOD}/libraries/3dmodels/kicad/Capacitor_SMD.3dshapes/C_0805_2012Metric.step\"\n\t(offset\n\t\t(xyz 0 0 0)\n\t)\n\t(scale\n\t\t(xyz 1 1 1)\n\t)\n\t(rotate\n\t\t(xyz 0 0 0)\n\t)\n)\n"
+      ],
+      "status": "library",
+      "notes": ""
+    },
+    "C55": {
+      "models": [
+        "(model \"${KIPRJMOD}/libraries/3dmodels/kicad/Capacitor_SMD.3dshapes/C_0805_2012Metric.step\"\n\t(offset\n\t\t(xyz 0 0 0)\n\t)\n\t(scale\n\t\t(xyz 1 1 1)\n\t)\n\t(rotate\n\t\t(xyz 0 0 0)\n\t)\n)\n"
+      ],
+      "status": "library",
+      "notes": ""
+    },
+    "C56": {
+      "models": [
+        "(model \"${KIPRJMOD}/libraries/3dmodels/kicad/Capacitor_SMD.3dshapes/C_0805_2012Metric.step\"\n\t(offset\n\t\t(xyz 0 0 0)\n\t)\n\t(scale\n\t\t(xyz 1 1 1)\n\t)\n\t(rotate\n\t\t(xyz 0 0 0)\n\t)\n)\n"
+      ],
+      "status": "library",
+      "notes": ""
+    },
+    "C57": {
+      "models": [
+        "(model \"${KIPRJMOD}/libraries/3dmodels/kicad/Capacitor_SMD.3dshapes/C_0805_2012Metric.step\"\n\t(offset\n\t\t(xyz 0 0 0)\n\t)\n\t(scale\n\t\t(xyz 1 1 1)\n\t)\n\t(rotate\n\t\t(xyz 0 0 0)\n\t)\n)\n"
+      ],
+      "status": "library",
+      "notes": ""
+    },
+    "C58": {
+      "models": [
+        "(model \"${KIPRJMOD}/libraries/3dmodels/kicad/Capacitor_SMD.3dshapes/C_0805_2012Metric.step\"\n\t(offset\n\t\t(xyz 0 0 0)\n\t)\n\t(scale\n\t\t(xyz 1 1 1)\n\t)\n\t(rotate\n\t\t(xyz 0 0 0)\n\t)\n)\n"
+      ],
+      "status": "library",
+      "notes": ""
+    },
+    "C59": {
+      "models": [
+        "(model \"${KIPRJMOD}/libraries/3dmodels/kicad/Capacitor_SMD.3dshapes/C_0805_2012Metric.step\"\n\t(offset\n\t\t(xyz 0 0 0)\n\t)\n\t(scale\n\t\t(xyz 1 1 1)\n\t)\n\t(rotate\n\t\t(xyz 0 0 0)\n\t)\n)\n"
+      ],
+      "status": "library",
+      "notes": ""
+    },
+    "C6": {
+      "models": [
+        "(model \"${KIPRJMOD}/libraries/3dmodels/simplified/C6.wrl\"\n\t(offset\n\t\t(xyz 0 0 0)\n\t)\n\t(scale\n\t\t(xyz 1 1 1)\n\t)\n\t(rotate\n\t\t(xyz 0 0 0)\n\t)\n)\n"
+      ],
+      "status": "dimensioned_simplified",
+      "notes": "TGIC bodyD8, height12, leadpitch3.5. C28 uses20mm conservative height."
+    },
+    "C60": {
+      "models": [
+        "(model \"${KIPRJMOD}/libraries/3dmodels/kicad/Capacitor_SMD.3dshapes/C_0805_2012Metric.step\"\n\t(offset\n\t\t(xyz 0 0 0)\n\t)\n\t(scale\n\t\t(xyz 1 1 1)\n\t)\n\t(rotate\n\t\t(xyz 0 0 0)\n\t)\n)\n"
+      ],
+      "status": "library",
+      "notes": ""
+    },
+    "C61": {
+      "models": [
+        "(model \"${KIPRJMOD}/libraries/3dmodels/kicad/Capacitor_SMD.3dshapes/C_0805_2012Metric.step\"\n\t(offset\n\t\t(xyz 0 0 0)\n\t)\n\t(scale\n\t\t(xyz 1 1 1)\n\t)\n\t(rotate\n\t\t(xyz 0 0 0)\n\t)\n)\n"
+      ],
+      "status": "library",
+      "notes": ""
+    },
+    "C62": {
+      "models": [
+        "(model \"${KIPRJMOD}/libraries/3dmodels/kicad/Capacitor_SMD.3dshapes/C_0805_2012Metric.step\"\n\t(offset\n\t\t(xyz 0 0 0)\n\t)\n\t(scale\n\t\t(xyz 1 1 1)\n\t)\n\t(rotate\n\t\t(xyz 0 0 0)\n\t)\n)\n"
+      ],
+      "status": "library",
+      "notes": ""
+    },
+    "C63": {
+      "models": [
+        "(model \"${KIPRJMOD}/libraries/3dmodels/kicad/Capacitor_SMD.3dshapes/C_0805_2012Metric.step\"\n\t(offset\n\t\t(xyz 0 0 0)\n\t)\n\t(scale\n\t\t(xyz 1 1 1)\n\t)\n\t(rotate\n\t\t(xyz 0 0 0)\n\t)\n)\n"
+      ],
+      "status": "library",
+      "notes": ""
+    },
+    "C64": {
+      "models": [
+        "(model \"${KIPRJMOD}/libraries/3dmodels/kicad/Capacitor_SMD.3dshapes/C_0805_2012Metric.step\"\n\t(offset\n\t\t(xyz 0 0 0)\n\t)\n\t(scale\n\t\t(xyz 1 1 1)\n\t)\n\t(rotate\n\t\t(xyz 0 0 0)\n\t)\n)\n"
+      ],
+      "status": "library",
+      "notes": ""
+    },
+    "C65": {
+      "models": [
+        "(model \"${KIPRJMOD}/libraries/3dmodels/kicad/Capacitor_SMD.3dshapes/C_0805_2012Metric.step\"\n\t(offset\n\t\t(xyz 0 0 0)\n\t)\n\t(scale\n\t\t(xyz 1 1 1)\n\t)\n\t(rotate\n\t\t(xyz 0 0 0)\n\t)\n)\n"
+      ],
+      "status": "library",
+      "notes": ""
+    },
+    "C66": {
+      "models": [
+        "(model \"${KIPRJMOD}/libraries/3dmodels/kicad/Capacitor_SMD.3dshapes/C_0805_2012Metric.step\"\n\t(offset\n\t\t(xyz 0 0 0)\n\t)\n\t(scale\n\t\t(xyz 1 1 1)\n\t)\n\t(rotate\n\t\t(xyz 0 0 0)\n\t)\n)\n"
+      ],
+      "status": "library",
+      "notes": ""
+    },
+    "C67": {
+      "models": [
+        "(model \"${KIPRJMOD}/libraries/3dmodels/kicad/Capacitor_SMD.3dshapes/C_0805_2012Metric.step\"\n\t(offset\n\t\t(xyz 0 0 0)\n\t)\n\t(scale\n\t\t(xyz 1 1 1)\n\t)\n\t(rotate\n\t\t(xyz 0 0 0)\n\t)\n)\n"
+      ],
+      "status": "library",
+      "notes": ""
+    },
+    "C68": {
+      "models": [
+        "(model \"${KIPRJMOD}/libraries/3dmodels/kicad/Capacitor_SMD.3dshapes/C_0805_2012Metric.step\"\n\t(offset\n\t\t(xyz 0 0 0)\n\t)\n\t(scale\n\t\t(xyz 1 1 1)\n\t)\n\t(rotate\n\t\t(xyz 0 0 0)\n\t)\n)\n"
+      ],
+      "status": "library",
+      "notes": ""
+    },
+    "C69": {
+      "models": [
+        "(model \"${KIPRJMOD}/libraries/3dmodels/kicad/Capacitor_SMD.3dshapes/C_0805_2012Metric.step\"\n\t(offset\n\t\t(xyz 0 0 0)\n\t)\n\t(scale\n\t\t(xyz 1 1 1)\n\t)\n\t(rotate\n\t\t(xyz 0 0 0)\n\t)\n)\n"
+      ],
+      "status": "library",
+      "notes": ""
+    },
+    "C70": {
+      "models": [
+        "(model \"${KIPRJMOD}/libraries/3dmodels/kicad/Capacitor_SMD.3dshapes/C_0805_2012Metric.step\"\n\t(offset\n\t\t(xyz 0 0 0)\n\t)\n\t(scale\n\t\t(xyz 1 1 1)\n\t)\n\t(rotate\n\t\t(xyz 0 0 0)\n\t)\n)\n"
+      ],
+      "status": "library",
+      "notes": ""
+    },
+    "C71": {
+      "models": [
+        "(model \"${KIPRJMOD}/libraries/3dmodels/kicad/Capacitor_SMD.3dshapes/C_0805_2012Metric.step\"\n\t(offset\n\t\t(xyz 0 0 0)\n\t)\n\t(scale\n\t\t(xyz 1 1 1)\n\t)\n\t(rotate\n\t\t(xyz 0 0 0)\n\t)\n)\n"
+      ],
+      "status": "library",
+      "notes": ""
+    },
+    "C72": {
+      "models": [
+        "(model \"${KIPRJMOD}/libraries/3dmodels/kicad/Capacitor_SMD.3dshapes/C_0805_2012Metric.step\"\n\t(offset\n\t\t(xyz 0 0 0)\n\t)\n\t(scale\n\t\t(xyz 1 1 1)\n\t)\n\t(rotate\n\t\t(xyz 0 0 0)\n\t)\n)\n"
+      ],
+      "status": "library",
+      "notes": ""
+    },
+    "C73": {
+      "models": [
+        "(model \"${KIPRJMOD}/libraries/3dmodels/kicad/Capacitor_SMD.3dshapes/C_1812_4532Metric.step\"\n\t(offset\n\t\t(xyz 0 0 0)\n\t)\n\t(scale\n\t\t(xyz 1 1 1)\n\t)\n\t(rotate\n\t\t(xyz 0 0 0)\n\t)\n)\n"
+      ],
+      "status": "library",
+      "notes": ""
+    },
+    "C74": {
+      "models": [
+        "(model \"${KIPRJMOD}/libraries/3dmodels/kicad/Capacitor_SMD.3dshapes/C_0805_2012Metric.step\"\n\t(offset\n\t\t(xyz 0 0 0)\n\t)\n\t(scale\n\t\t(xyz 1 1 1)\n\t)\n\t(rotate\n\t\t(xyz 0 0 0)\n\t)\n)\n"
+      ],
+      "status": "library",
+      "notes": ""
+    },
+    "C8": {
+      "models": [
+        "(model \"${KIPRJMOD}/libraries/3dmodels/simplified/C8.wrl\"\n\t(offset\n\t\t(xyz 0 0 0)\n\t)\n\t(scale\n\t\t(xyz 1 1 1)\n\t)\n\t(rotate\n\t\t(xyz 0 0 0)\n\t)\n)\n"
+      ],
+      "status": "dimensioned_simplified",
+      "notes": "TGIC bodyD6.3, height7, leadpitch2.5. C28 uses20mm conservative height."
+    },
+    "C9": {
+      "models": [
+        "(model \"${KIPRJMOD}/libraries/3dmodels/kicad/Capacitor_SMD.3dshapes/C_0805_2012Metric.step\"\n\t(offset\n\t\t(xyz 0 0 0)\n\t)\n\t(scale\n\t\t(xyz 1 1 1)\n\t)\n\t(rotate\n\t\t(xyz 0 0 0)\n\t)\n)\n"
+      ],
+      "status": "library",
+      "notes": ""
+    },
+    "D1": {
+      "models": [
+        "(model \"${KIPRJMOD}/libraries/3dmodels/supplier/POWERDI-5_L5.4-W4.0-H1.0-LS6.5.wrl\"\n\t(offset\n\t\t(xyz 0.9 0 0)\n\t)\n\t(scale\n\t\t(xyz 1 1 1)\n\t)\n\t(rotate\n\t\t(xyz 0 0 0)\n\t)\n)\n"
+      ],
+      "status": "supplier_model",
+      "notes": "Supplier CAD bodycentre shifted+0.9mm to stock footprint body origin. Anodes1/2 equipotential; footprint retained."
+    },
+    "D10": {
+      "models": [
+        "(model \"${KIPRJMOD}/libraries/3dmodels/kicad/Diode_SMD.3dshapes/D_SMA.step\"\n\t(offset\n\t\t(xyz 0 0 0)\n\t)\n\t(scale\n\t\t(xyz 1 1 1)\n\t)\n\t(rotate\n\t\t(xyz 0 0 0)\n\t)\n)\n"
+      ],
+      "status": "library",
+      "notes": ""
+    },
+    "D11": {
+      "models": [
+        "(model \"${KIPRJMOD}/libraries/3dmodels/kicad/Diode_SMD.3dshapes/D_SMA.step\"\n\t(offset\n\t\t(xyz 0 0 0)\n\t)\n\t(scale\n\t\t(xyz 1 1 1)\n\t)\n\t(rotate\n\t\t(xyz 0 0 0)\n\t)\n)\n"
+      ],
+      "status": "library",
+      "notes": ""
+    },
+    "D12": {
+      "models": [
+        "(model \"${KIPRJMOD}/libraries/3dmodels/supplier/X1SON-2_L1.0-W0.6-P0.65-BI-1.wrl\"\n\t(offset\n\t\t(xyz 0 0 0)\n\t)\n\t(scale\n\t\t(xyz 1 1 1)\n\t)\n\t(rotate\n\t\t(xyz 0 0 0)\n\t)\n)\n"
+      ],
+      "status": "supplier_model",
+      "notes": "Supplier CAD body1.0x0.6; official KiCad land pattern retained, not supplier footprint."
+    },
+    "D13": {
+      "models": [
+        "(model \"${KIPRJMOD}/libraries/3dmodels/supplier/X1SON-2_L1.0-W0.6-P0.65-BI-1.wrl\"\n\t(offset\n\t\t(xyz 0 0 0)\n\t)\n\t(scale\n\t\t(xyz 1 1 1)\n\t)\n\t(rotate\n\t\t(xyz 0 0 0)\n\t)\n)\n"
+      ],
+      "status": "supplier_model",
+      "notes": "Supplier CAD body1.0x0.6; official KiCad land pattern retained, not supplier footprint."
+    },
+    "D14": {
+      "models": [
+        "(model \"${KIPRJMOD}/libraries/3dmodels/supplier/X1SON-2_L1.0-W0.6-P0.65-BI-1.wrl\"\n\t(offset\n\t\t(xyz 0 0 0)\n\t)\n\t(scale\n\t\t(xyz 1 1 1)\n\t)\n\t(rotate\n\t\t(xyz 0 0 0)\n\t)\n)\n"
+      ],
+      "status": "supplier_model",
+      "notes": "Supplier CAD body1.0x0.6; official KiCad land pattern retained, not supplier footprint."
+    },
+    "D15": {
+      "models": [
+        "(model \"${KIPRJMOD}/libraries/3dmodels/supplier/X1SON-2_L1.0-W0.6-P0.65-BI-1.wrl\"\n\t(offset\n\t\t(xyz 0 0 0)\n\t)\n\t(scale\n\t\t(xyz 1 1 1)\n\t)\n\t(rotate\n\t\t(xyz 0 0 0)\n\t)\n)\n"
+      ],
+      "status": "supplier_model",
+      "notes": "Supplier CAD body1.0x0.6; official KiCad land pattern retained, not supplier footprint."
+    },
+    "D16": {
+      "models": [
+        "(model \"${KIPRJMOD}/libraries/3dmodels/supplier/X1SON-2_L1.0-W0.6-P0.65-BI-1.wrl\"\n\t(offset\n\t\t(xyz 0 0 0)\n\t)\n\t(scale\n\t\t(xyz 1 1 1)\n\t)\n\t(rotate\n\t\t(xyz 0 0 0)\n\t)\n)\n"
+      ],
+      "status": "supplier_model",
+      "notes": "Supplier CAD body1.0x0.6; official KiCad land pattern retained, not supplier footprint."
+    },
+    "D2": {
+      "models": [
+        "(model \"${KIPRJMOD}/libraries/3dmodels/kicad/Diode_SMD.3dshapes/D_MiniMELF.step\"\n\t(offset\n\t\t(xyz 0 0 0)\n\t)\n\t(scale\n\t\t(xyz 1 1 1)\n\t)\n\t(rotate\n\t\t(xyz 0 0 0)\n\t)\n)\n"
+      ],
+      "status": "library",
+      "notes": ""
+    },
+    "D3": {
+      "models": [
+        "(model \"${KIPRJMOD}/libraries/3dmodels/kicad/Diode_SMD.3dshapes/D_SMA.step\"\n\t(offset\n\t\t(xyz 0 0 0)\n\t)\n\t(scale\n\t\t(xyz 1 1 1)\n\t)\n\t(rotate\n\t\t(xyz 0 0 0)\n\t)\n)\n"
+      ],
+      "status": "library",
+      "notes": ""
+    },
+    "D4": {
+      "models": [
+        "(model \"${KIPRJMOD}/libraries/3dmodels/kicad/Diode_SMD.3dshapes/D_MiniMELF.step\"\n\t(offset\n\t\t(xyz 0 0 0)\n\t)\n\t(scale\n\t\t(xyz 1 1 1)\n\t)\n\t(rotate\n\t\t(xyz 0 0 0)\n\t)\n)\n"
+      ],
+      "status": "library",
+      "notes": ""
+    },
+    "D5": {
+      "models": [
+        "(model \"${KIPRJMOD}/libraries/3dmodels/kicad/Diode_SMD.3dshapes/D_SMA.step\"\n\t(offset\n\t\t(xyz 0 0 0)\n\t)\n\t(scale\n\t\t(xyz 1 1 1)\n\t)\n\t(rotate\n\t\t(xyz 0 0 0)\n\t)\n)\n"
+      ],
+      "status": "library",
+      "notes": ""
+    },
+    "D6": {
+      "models": [
+        "(model \"${KIPRJMOD}/libraries/3dmodels/kicad/Diode_SMD.3dshapes/D_SOD-323.step\"\n\t(offset\n\t\t(xyz 0 0 0)\n\t)\n\t(scale\n\t\t(xyz 1 1 1)\n\t)\n\t(rotate\n\t\t(xyz 0 0 0)\n\t)\n)\n"
+      ],
+      "status": "library",
+      "notes": ""
+    },
+    "D7": {
+      "models": [
+        "(model \"${KIPRJMOD}/libraries/3dmodels/kicad/Diode_SMD.3dshapes/D_SMB.step\"\n\t(offset\n\t\t(xyz 0 0 0)\n\t)\n\t(scale\n\t\t(xyz 1 1 1)\n\t)\n\t(rotate\n\t\t(xyz 0 0 0)\n\t)\n)\n"
+      ],
+      "status": "library",
+      "notes": ""
+    },
+    "D8": {
+      "models": [
+        "(model \"${KIPRJMOD}/libraries/3dmodels/kicad/Diode_SMD.3dshapes/D_SMB.step\"\n\t(offset\n\t\t(xyz 0 0 0)\n\t)\n\t(scale\n\t\t(xyz 1 1 1)\n\t)\n\t(rotate\n\t\t(xyz 0 0 0)\n\t)\n)\n"
+      ],
+      "status": "library",
+      "notes": ""
+    },
+    "D9": {
+      "models": [
+        "(model \"${KIPRJMOD}/libraries/3dmodels/supplier/X1SON-2_L1.0-W0.6-P0.65-BI-1.wrl\"\n\t(offset\n\t\t(xyz 0 0 0)\n\t)\n\t(scale\n\t\t(xyz 1 1 1)\n\t)\n\t(rotate\n\t\t(xyz 0 0 0)\n\t)\n)\n"
+      ],
+      "status": "supplier_model",
+      "notes": "Supplier CAD body1.0x0.6; official KiCad land pattern retained, not supplier footprint."
+    },
+    "F1": {
+      "models": [
+        "(model \"${KIPRJMOD}/libraries/3dmodels/simplified/F1.wrl\"\n\t(offset\n\t\t(xyz 0 0 0)\n\t)\n\t(scale\n\t\t(xyz 1 1 1)\n\t)\n\t(rotate\n\t\t(xyz 0 0 0)\n\t)\n)\n"
+      ],
+      "status": "illustrative",
+      "notes": "NANO2 bodyXY from footprint; height illustrative."
+    },
+    "H1": {
+      "models": [
+        "(model \"${KIPRJMOD}/libraries/3dmodels/supplier/HDR-TH_30P-P2.00-M-LI-2X15P.wrl\"\n\t(offset\n\t\t(xyz 0 0 0.5)\n\t)\n\t(scale\n\t\t(xyz 1 1 1)\n\t)\n\t(rotate\n\t\t(xyz 0 0 0)\n\t)\n)\n"
+      ],
+      "status": "supplier_model",
+      "notes": "Supplier CAD; all30 pin XY match; Z raised0.5 to place housing underside at board surface."
+    },
+    "IC1": {
+      "models": [
+        "(model \"${KIPRJMOD}/libraries/3dmodels/kicad/Package_TO_SOT_SMD.3dshapes/SOT-223.step\"\n\t(offset\n\t\t(xyz 0 0 0)\n\t)\n\t(scale\n\t\t(xyz 1 1 1)\n\t)\n\t(rotate\n\t\t(xyz 0 0 0)\n\t)\n)\n"
+      ],
+      "status": "library",
+      "notes": ""
+    },
+    "IC2": {
+      "models": [
+        "(model \"${KIPRJMOD}/libraries/3dmodels/kicad/Package_TO_SOT_SMD.3dshapes/SOT-223.step\"\n\t(offset\n\t\t(xyz 0 0 0)\n\t)\n\t(scale\n\t\t(xyz 1 1 1)\n\t)\n\t(rotate\n\t\t(xyz 0 0 0)\n\t)\n)\n"
+      ],
+      "status": "library",
+      "notes": ""
+    },
+    "J2": {
+      "models": [
+        "(model \"${KIPRJMOD}/libraries/3dmodels/supplier/DB9-TH_KH-DR9-F5.08.wrl\"\n\t(offset\n\t\t(xyz 0 0 0)\n\t)\n\t(scale\n\t\t(xyz 1 1 1)\n\t)\n\t(rotate\n\t\t(xyz 0 0 0)\n\t)\n)\n"
+      ],
+      "status": "supplier_model",
+      "notes": "Exact supplier part model, original footprint datum."
+    },
+    "J3": {
+      "models": [
+        "(model \"${KIPRJMOD}/libraries/3dmodels/supplier/USB-TH_73725-0110BLF.wrl\"\n\t(offset\n\t\t(xyz 0 2.77 0)\n\t)\n\t(scale\n\t\t(xyz 1 1 1)\n\t)\n\t(rotate\n\t\t(xyz 0 0 0)\n\t)\n)\n"
+      ],
+      "status": "supplier_model",
+      "notes": "EasyEDA component CAD; J3 aligned by all8 pin positions; shell/bodyY differs0.52mm from original footprint outline."
+    },
+    "J4": {
+      "models": [
+        "(model \"${KIPRJMOD}/libraries/3dmodels/supplier/RJ45-TH_HR911105A.wrl\"\n\t(offset\n\t\t(xyz 0 0 0)\n\t)\n\t(scale\n\t\t(xyz 1 1 1)\n\t)\n\t(rotate\n\t\t(xyz 0 0 0)\n\t)\n)\n"
+      ],
+      "status": "supplier_model",
+      "notes": "Exact supplier part model, original footprint datum."
+    },
+    "JDC1": {
+      "models": [
+        "(model \"${KIPRJMOD}/libraries/3dmodels/supplier/DC-IN-TH_PJ-102AH.wrl\"\n\t(offset\n\t\t(xyz 2.35 -3 0)\n\t)\n\t(scale\n\t\t(xyz 1 1 1)\n\t)\n\t(rotate\n\t\t(xyz 0 0 180)\n\t)\n)\n"
+      ],
+      "status": "supplier_model",
+      "notes": "PJ-102AH supplier model transformed to KiCad datum by all3 pins. Pinout and mechanics checked against Same Sky2024 drawing."
+    },
+    "L1": {
+      "models": [
+        "(model \"${KIPRJMOD}/libraries/3dmodels/simplified/L1_CDRH104R.wrl\"\n\t(offset\n\t\t(xyz 0 0 0)\n\t)\n\t(scale\n\t\t(xyz 1 1 1)\n\t)\n\t(rotate\n\t\t(xyz 0 0 0)\n\t)\n)\n"
+      ],
+      "status": "dimensioned_simplified",
+      "notes": "TGIC attached CDRH104R drawing, lands1.7x3.6 at9mm centres; body10.4x10.3x4 simplified. Shop/PDF current discrepancy remains."
+    },
+    "L4": {
+      "models": [
+        "(model \"${KIPRJMOD}/libraries/3dmodels/kicad/Inductor_SMD.3dshapes/L_0805_2012Metric.step\"\n\t(offset\n\t\t(xyz 0 0 0)\n\t)\n\t(scale\n\t\t(xyz 1 1 1)\n\t)\n\t(rotate\n\t\t(xyz 0 0 0)\n\t)\n)\n"
+      ],
+      "status": "library",
+      "notes": ""
+    },
+    "LED1": {
+      "models": [
+        "(model \"${KIPRJMOD}/libraries/3dmodels/kicad/LED_SMD.3dshapes/LED_0805_2012Metric.step\"\n\t(offset\n\t\t(xyz 0 0 0)\n\t)\n\t(scale\n\t\t(xyz 1 1 1)\n\t)\n\t(rotate\n\t\t(xyz 0 0 0)\n\t)\n)\n"
+      ],
+      "status": "library",
+      "notes": ""
+    },
+    "M1": {
+      "models": [
+        "(model \"${KIPRJMOD}/libraries/3dmodels/simplified/M1.wrl\"\n\t(offset\n\t\t(xyz 0 0 0)\n\t)\n\t(scale\n\t\t(xyz 1 1 1)\n\t)\n\t(rotate\n\t\t(xyz 0 0 0)\n\t)\n)\n"
+      ],
+      "status": "illustrative",
+      "notes": "ESP32-S3-WROOM-1U external-antenna outline18x19.2 from footprint; shield shape/height illustrative."
+    },
+    "MH1": {
+      "models": [],
+      "status": "bare_board_feature",
+      "notes": "Mounting hole modeled in the board."
+    },
+    "MH2": {
+      "models": [],
+      "status": "bare_board_feature",
+      "notes": "Mounting hole modeled in the board."
+    },
+    "P1": {
+      "models": [
+        "(model \"${KIPRJMOD}/libraries/3dmodels/supplier/CKMTW_F-FPC1M12P-B310_C2895039.wrl\"\n\t(offset\n\t\t(xyz 0 0 0)\n\t)\n\t(scale\n\t\t(xyz 1 1 1)\n\t)\n\t(rotate\n\t\t(xyz 0 0 0)\n\t)\n)\n"
+      ],
+      "status": "supplier_model",
+      "notes": "Exact MPN C2895039 CAD, pin row/pitch and solder lands checked against CKMTW drawing. Supplier model nominalH2.5mm. Cable end-to-end mapping and current rating not yet verified."
+    },
+    "P2": {
+      "models": [
+        "(model \"${KIPRJMOD}/libraries/3dmodels/supplier/HY_Vertical_4P_C146064.wrl\"\n\t(offset\n\t\t(xyz 0.00265 0.85 -0)\n\t)\n\t(scale\n\t\t(xyz 1 1 1)\n\t)\n\t(rotate\n\t\t(xyz 0 0 180)\n\t)\n)\n"
+      ],
+      "status": "supplier_family_model",
+      "notes": "BOOMELE HY-4A C146064 supplier CAD used as visual HY family equivalent for TGIC OEM. Width10/depth5.1/H8.1; TGIC drawingH8.0. Pin-row aligned within0.002mm. Housing offset/mating latch not certified identical to TGIC; conservative courtyard retained."
+    },
+    "P3": {
+      "models": [
+        "(model \"${KIPRJMOD}/libraries/3dmodels/supplier/HY_Vertical_5P_C146065.wrl\"\n\t(offset\n\t\t(xyz 0.00265 0.851 -0)\n\t)\n\t(scale\n\t\t(xyz 1 1 1)\n\t)\n\t(rotate\n\t\t(xyz 0 0 180)\n\t)\n)\n"
+      ],
+      "status": "supplier_family_model",
+      "notes": "BOOMELE HY-5A C146065 supplier CAD used as visual HY family equivalent for TGIC OEM. Width12/depth5.1/H8.1; TGIC drawingH8.0. Pin-row aligned within0.002mm. Housing offset/mating latch not certified identical to TGIC; conservative courtyard retained."
+    },
+    "P4": {
+      "models": [
+        "(model \"${KIPRJMOD}/libraries/3dmodels/supplier/HY_Vertical_2P_C146062.wrl\"\n\t(offset\n\t\t(xyz 0.00265 0.85 -0)\n\t)\n\t(scale\n\t\t(xyz 1 1 1)\n\t)\n\t(rotate\n\t\t(xyz 0 0 180)\n\t)\n)\n"
+      ],
+      "status": "supplier_family_model",
+      "notes": "BOOMELE HY-2A C146062 supplier CAD used as visual HY family equivalent for TGIC OEM. Width6/depth5.1/H8.1; TGIC drawingH8.0. Pin-row aligned within0.002mm. Housing offset/mating latch not certified identical to TGIC; conservative courtyard retained."
+    },
+    "P5": {
+      "models": [
+        "(model \"${KIPRJMOD}/libraries/3dmodels/supplier/HY_Vertical_4P_C146064.wrl\"\n\t(offset\n\t\t(xyz 0.00265 0.85 -0)\n\t)\n\t(scale\n\t\t(xyz 1 1 1)\n\t)\n\t(rotate\n\t\t(xyz 0 0 180)\n\t)\n)\n"
+      ],
+      "status": "supplier_family_model",
+      "notes": "BOOMELE HY-4A C146064 supplier CAD used as visual HY family equivalent for TGIC OEM. Width10/depth5.1/H8.1; TGIC drawingH8.0. Pin-row aligned within0.002mm. Housing offset/mating latch not certified identical to TGIC; conservative courtyard retained."
+    },
+    "P6": {
+      "models": [
+        "(model \"${KIPRJMOD}/libraries/3dmodels/supplier/HY_Vertical_3P_C146063.wrl\"\n\t(offset\n\t\t(xyz 0.00265 0.85 -0.1999)\n\t)\n\t(scale\n\t\t(xyz 1 1 1)\n\t)\n\t(rotate\n\t\t(xyz 0 0 180)\n\t)\n)\n"
+      ],
+      "status": "supplier_family_model",
+      "notes": "BOOMELE HY-3A C146063 supplier CAD used as visual HY family equivalent for TGIC OEM. Width8/depth5.1/H8.1; TGIC drawingH8.0. Pin-row aligned within0.002mm. Housing offset/mating latch not certified identical to TGIC; conservative courtyard retained."
+    },
+    "P7": {
+      "models": [
+        "(model \"${KIPRJMOD}/libraries/3dmodels/supplier/HY_Vertical_2P_C146062.wrl\"\n\t(offset\n\t\t(xyz 0.00265 0.85 -0)\n\t)\n\t(scale\n\t\t(xyz 1 1 1)\n\t)\n\t(rotate\n\t\t(xyz 0 0 180)\n\t)\n)\n"
+      ],
+      "status": "supplier_family_model",
+      "notes": "BOOMELE HY-2A C146062 supplier CAD used as visual HY family equivalent for TGIC OEM. Width6/depth5.1/H8.1; TGIC drawingH8.0. Pin-row aligned within0.002mm. Housing offset/mating latch not certified identical to TGIC; conservative courtyard retained."
+    },
+    "P8": {
+      "models": [
+        "(model \"${KIPRJMOD}/libraries/3dmodels/supplier/HY_Vertical_2P_C146062.wrl\"\n\t(offset\n\t\t(xyz 0.00265 0.85 -0)\n\t)\n\t(scale\n\t\t(xyz 1 1 1)\n\t)\n\t(rotate\n\t\t(xyz 0 0 180)\n\t)\n)\n"
+      ],
+      "status": "supplier_family_model",
+      "notes": "BOOMELE HY-2A C146062 supplier CAD used as visual HY family equivalent for TGIC OEM. Width6/depth5.1/H8.1; TGIC drawingH8.0. Pin-row aligned within0.002mm. Housing offset/mating latch not certified identical to TGIC; conservative courtyard retained."
+    },
+    "PUSB1": {
+      "models": [
+        "(model \"${KIPRJMOD}/libraries/3dmodels/simplified/PUSB1.wrl\"\n\t(offset\n\t\t(xyz 0 0 0)\n\t)\n\t(scale\n\t\t(xyz 1 1 1)\n\t)\n\t(rotate\n\t\t(xyz 0 0 0)\n\t)\n)\n"
+      ],
+      "status": "dimensioned_simplified",
+      "notes": "TGIC BF90 body12.1x16.5x10.6. Shell chamfers and retention springs omitted."
+    },
+    "Q1": {
+      "models": [
+        "(model \"${KIPRJMOD}/libraries/3dmodels/kicad/Package_TO_SOT_SMD.3dshapes/TO-252-2.step\"\n\t(offset\n\t\t(xyz 0 0 0)\n\t)\n\t(scale\n\t\t(xyz 1 1 1)\n\t)\n\t(rotate\n\t\t(xyz 0 0 0)\n\t)\n)\n"
+      ],
+      "status": "library",
+      "notes": "Corrected to TO-252-2: two full leads, shortened drain stub. G1/D2-tab/S3 verified against AOS AOD407."
+    },
+    "Q2": {
+      "models": [
+        "(model \"${KIPRJMOD}/libraries/3dmodels/kicad/Package_TO_SOT_SMD.3dshapes/SOT-23.step\"\n\t(offset\n\t\t(xyz 0 0 0)\n\t)\n\t(scale\n\t\t(xyz 1 1 1)\n\t)\n\t(rotate\n\t\t(xyz 0 0 0)\n\t)\n)\n"
+      ],
+      "status": "library",
+      "notes": ""
+    },
+    "Q3": {
+      "models": [
+        "(model \"${KIPRJMOD}/libraries/3dmodels/kicad/Package_TO_SOT_SMD.3dshapes/SOT-23.step\"\n\t(offset\n\t\t(xyz 0 0 0)\n\t)\n\t(scale\n\t\t(xyz 1 1 1)\n\t)\n\t(rotate\n\t\t(xyz 0 0 0)\n\t)\n)\n"
+      ],
+      "status": "library",
+      "notes": ""
+    },
+    "Q4": {
+      "models": [
+        "(model \"${KIPRJMOD}/libraries/3dmodels/kicad/Package_TO_SOT_SMD.3dshapes/SOT-23.step\"\n\t(offset\n\t\t(xyz 0 0 0)\n\t)\n\t(scale\n\t\t(xyz 1 1 1)\n\t)\n\t(rotate\n\t\t(xyz 0 0 0)\n\t)\n)\n"
+      ],
+      "status": "library",
+      "notes": ""
+    },
+    "Q5": {
+      "models": [
+        "(model \"${KIPRJMOD}/libraries/3dmodels/kicad/Package_TO_SOT_SMD.3dshapes/SOT-23.step\"\n\t(offset\n\t\t(xyz 0 0 0)\n\t)\n\t(scale\n\t\t(xyz 1 1 1)\n\t)\n\t(rotate\n\t\t(xyz 0 0 0)\n\t)\n)\n"
+      ],
+      "status": "library",
+      "notes": ""
+    },
+    "Q6": {
+      "models": [
+        "(model \"${KIPRJMOD}/libraries/3dmodels/kicad/Package_TO_SOT_SMD.3dshapes/SOT-23.step\"\n\t(offset\n\t\t(xyz 0 0 0)\n\t)\n\t(scale\n\t\t(xyz 1 1 1)\n\t)\n\t(rotate\n\t\t(xyz 0 0 0)\n\t)\n)\n"
+      ],
+      "status": "library",
+      "notes": ""
+    },
+    "R1": {
+      "models": [
+        "(model \"${KIPRJMOD}/libraries/3dmodels/kicad/Resistor_SMD.3dshapes/R_0805_2012Metric.step\"\n\t(offset\n\t\t(xyz 0 0 0)\n\t)\n\t(scale\n\t\t(xyz 1 1 1)\n\t)\n\t(rotate\n\t\t(xyz 0 0 0)\n\t)\n)\n"
+      ],
+      "status": "library",
+      "notes": ""
+    },
+    "R10": {
+      "models": [
+        "(model \"${KIPRJMOD}/libraries/3dmodels/kicad/Resistor_SMD.3dshapes/R_0805_2012Metric.step\"\n\t(offset\n\t\t(xyz 0 0 0)\n\t)\n\t(scale\n\t\t(xyz 1 1 1)\n\t)\n\t(rotate\n\t\t(xyz 0 0 0)\n\t)\n)\n"
+      ],
+      "status": "library",
+      "notes": ""
+    },
+    "R100": {
+      "models": [
+        "(model \"${KIPRJMOD}/libraries/3dmodels/kicad/Resistor_SMD.3dshapes/R_0805_2012Metric.step\"\n\t(offset\n\t\t(xyz 0 0 0)\n\t)\n\t(scale\n\t\t(xyz 1 1 1)\n\t)\n\t(rotate\n\t\t(xyz 0 0 0)\n\t)\n)\n"
+      ],
+      "status": "library",
+      "notes": ""
+    },
+    "R101": {
+      "models": [
+        "(model \"${KIPRJMOD}/libraries/3dmodels/kicad/Resistor_SMD.3dshapes/R_0805_2012Metric.step\"\n\t(offset\n\t\t(xyz 0 0 0)\n\t)\n\t(scale\n\t\t(xyz 1 1 1)\n\t)\n\t(rotate\n\t\t(xyz 0 0 0)\n\t)\n)\n"
+      ],
+      "status": "library",
+      "notes": ""
+    },
+    "R102": {
+      "models": [
+        "(model \"${KIPRJMOD}/libraries/3dmodels/kicad/Resistor_SMD.3dshapes/R_0805_2012Metric.step\"\n\t(offset\n\t\t(xyz 0 0 0)\n\t)\n\t(scale\n\t\t(xyz 1 1 1)\n\t)\n\t(rotate\n\t\t(xyz 0 0 0)\n\t)\n)\n"
+      ],
+      "status": "library",
+      "notes": ""
+    },
+    "R103": {
+      "models": [
+        "(model \"${KIPRJMOD}/libraries/3dmodels/kicad/Resistor_SMD.3dshapes/R_0805_2012Metric.step\"\n\t(offset\n\t\t(xyz 0 0 0)\n\t)\n\t(scale\n\t\t(xyz 1 1 1)\n\t)\n\t(rotate\n\t\t(xyz 0 0 0)\n\t)\n)\n"
+      ],
+      "status": "library",
+      "notes": ""
+    },
+    "R104": {
+      "models": [
+        "(model \"${KIPRJMOD}/libraries/3dmodels/kicad/Resistor_SMD.3dshapes/R_0805_2012Metric.step\"\n\t(offset\n\t\t(xyz 0 0 0)\n\t)\n\t(scale\n\t\t(xyz 1 1 1)\n\t)\n\t(rotate\n\t\t(xyz 0 0 0)\n\t)\n)\n"
+      ],
+      "status": "library",
+      "notes": ""
+    },
+    "R105": {
+      "models": [
+        "(model \"${KIPRJMOD}/libraries/3dmodels/kicad/Resistor_SMD.3dshapes/R_0805_2012Metric.step\"\n\t(offset\n\t\t(xyz 0 0 0)\n\t)\n\t(scale\n\t\t(xyz 1 1 1)\n\t)\n\t(rotate\n\t\t(xyz 0 0 0)\n\t)\n)\n"
+      ],
+      "status": "library",
+      "notes": ""
+    },
+    "R106": {
+      "models": [
+        "(model \"${KIPRJMOD}/libraries/3dmodels/kicad/Resistor_SMD.3dshapes/R_0805_2012Metric.step\"\n\t(offset\n\t\t(xyz 0 0 0)\n\t)\n\t(scale\n\t\t(xyz 1 1 1)\n\t)\n\t(rotate\n\t\t(xyz 0 0 0)\n\t)\n)\n"
+      ],
+      "status": "library",
+      "notes": ""
+    },
+    "R107": {
+      "models": [
+        "(model \"${KIPRJMOD}/libraries/3dmodels/kicad/Resistor_SMD.3dshapes/R_0805_2012Metric.step\"\n\t(offset\n\t\t(xyz 0 0 0)\n\t)\n\t(scale\n\t\t(xyz 1 1 1)\n\t)\n\t(rotate\n\t\t(xyz 0 0 0)\n\t)\n)\n"
+      ],
+      "status": "library",
+      "notes": ""
+    },
+    "R108": {
+      "models": [
+        "(model \"${KIPRJMOD}/libraries/3dmodels/kicad/Resistor_SMD.3dshapes/R_0805_2012Metric.step\"\n\t(offset\n\t\t(xyz 0 0 0)\n\t)\n\t(scale\n\t\t(xyz 1 1 1)\n\t)\n\t(rotate\n\t\t(xyz 0 0 0)\n\t)\n)\n"
+      ],
+      "status": "library",
+      "notes": ""
+    },
+    "R109": {
+      "models": [
+        "(model \"${KIPRJMOD}/libraries/3dmodels/kicad/Resistor_SMD.3dshapes/R_0805_2012Metric.step\"\n\t(offset\n\t\t(xyz 0 0 0)\n\t)\n\t(scale\n\t\t(xyz 1 1 1)\n\t)\n\t(rotate\n\t\t(xyz 0 0 0)\n\t)\n)\n"
+      ],
+      "status": "library",
+      "notes": ""
+    },
+    "R11": {
+      "models": [
+        "(model \"${KIPRJMOD}/libraries/3dmodels/kicad/Resistor_SMD.3dshapes/R_2512_6332Metric.step\"\n\t(offset\n\t\t(xyz 0 0 0)\n\t)\n\t(scale\n\t\t(xyz 1 1 1)\n\t)\n\t(rotate\n\t\t(xyz 0 0 0)\n\t)\n)\n"
+      ],
+      "status": "library",
+      "notes": ""
+    },
+    "R110": {
+      "models": [
+        "(model \"${KIPRJMOD}/libraries/3dmodels/kicad/Resistor_SMD.3dshapes/R_0805_2012Metric.step\"\n\t(offset\n\t\t(xyz 0 0 0)\n\t)\n\t(scale\n\t\t(xyz 1 1 1)\n\t)\n\t(rotate\n\t\t(xyz 0 0 0)\n\t)\n)\n"
+      ],
+      "status": "library",
+      "notes": ""
+    },
+    "R111": {
+      "models": [
+        "(model \"${KIPRJMOD}/libraries/3dmodels/kicad/Resistor_SMD.3dshapes/R_0805_2012Metric.step\"\n\t(offset\n\t\t(xyz 0 0 0)\n\t)\n\t(scale\n\t\t(xyz 1 1 1)\n\t)\n\t(rotate\n\t\t(xyz 0 0 0)\n\t)\n)\n"
+      ],
+      "status": "library",
+      "notes": ""
+    },
+    "R112": {
+      "models": [
+        "(model \"${KIPRJMOD}/libraries/3dmodels/kicad/Resistor_SMD.3dshapes/R_0805_2012Metric.step\"\n\t(offset\n\t\t(xyz 0 0 0)\n\t)\n\t(scale\n\t\t(xyz 1 1 1)\n\t)\n\t(rotate\n\t\t(xyz 0 0 0)\n\t)\n)\n"
+      ],
+      "status": "library",
+      "notes": ""
+    },
+    "R113": {
+      "models": [
+        "(model \"${KIPRJMOD}/libraries/3dmodels/kicad/Resistor_SMD.3dshapes/R_0805_2012Metric.step\"\n\t(offset\n\t\t(xyz 0 0 0)\n\t)\n\t(scale\n\t\t(xyz 1 1 1)\n\t)\n\t(rotate\n\t\t(xyz 0 0 0)\n\t)\n)\n"
+      ],
+      "status": "library",
+      "notes": ""
+    },
+    "R114": {
+      "models": [
+        "(model \"${KIPRJMOD}/libraries/3dmodels/kicad/Resistor_SMD.3dshapes/R_0805_2012Metric.step\"\n\t(offset\n\t\t(xyz 0 0 0)\n\t)\n\t(scale\n\t\t(xyz 1 1 1)\n\t)\n\t(rotate\n\t\t(xyz 0 0 0)\n\t)\n)\n"
+      ],
+      "status": "library",
+      "notes": ""
+    },
+    "R115": {
+      "models": [
+        "(model \"${KIPRJMOD}/libraries/3dmodels/kicad/Resistor_SMD.3dshapes/R_0805_2012Metric.step\"\n\t(offset\n\t\t(xyz 0 0 0)\n\t)\n\t(scale\n\t\t(xyz 1 1 1)\n\t)\n\t(rotate\n\t\t(xyz 0 0 0)\n\t)\n)\n"
+      ],
+      "status": "library",
+      "notes": ""
+    },
+    "R116": {
+      "models": [
+        "(model \"${KIPRJMOD}/libraries/3dmodels/kicad/Resistor_SMD.3dshapes/R_0805_2012Metric.step\"\n\t(offset\n\t\t(xyz 0 0 0)\n\t)\n\t(scale\n\t\t(xyz 1 1 1)\n\t)\n\t(rotate\n\t\t(xyz 0 0 0)\n\t)\n)\n"
+      ],
+      "status": "library",
+      "notes": ""
+    },
+    "R117": {
+      "models": [
+        "(model \"${KIPRJMOD}/libraries/3dmodels/kicad/Resistor_SMD.3dshapes/R_0805_2012Metric.step\"\n\t(offset\n\t\t(xyz 0 0 0)\n\t)\n\t(scale\n\t\t(xyz 1 1 1)\n\t)\n\t(rotate\n\t\t(xyz 0 0 0)\n\t)\n)\n"
+      ],
+      "status": "library",
+      "notes": ""
+    },
+    "R118": {
+      "models": [
+        "(model \"${KIPRJMOD}/libraries/3dmodels/kicad/Resistor_SMD.3dshapes/R_0805_2012Metric.step\"\n\t(offset\n\t\t(xyz 0 0 0)\n\t)\n\t(scale\n\t\t(xyz 1 1 1)\n\t)\n\t(rotate\n\t\t(xyz 0 0 0)\n\t)\n)\n"
+      ],
+      "status": "library",
+      "notes": ""
+    },
+    "R119": {
+      "models": [
+        "(model \"${KIPRJMOD}/libraries/3dmodels/kicad/Resistor_SMD.3dshapes/R_0805_2012Metric.step\"\n\t(offset\n\t\t(xyz 0 0 0)\n\t)\n\t(scale\n\t\t(xyz 1 1 1)\n\t)\n\t(rotate\n\t\t(xyz 0 0 0)\n\t)\n)\n"
+      ],
+      "status": "library",
+      "notes": ""
+    },
+    "R12": {
+      "models": [
+        "(model \"${KIPRJMOD}/libraries/3dmodels/kicad/Resistor_SMD.3dshapes/R_2512_6332Metric.step\"\n\t(offset\n\t\t(xyz 0 0 0)\n\t)\n\t(scale\n\t\t(xyz 1 1 1)\n\t)\n\t(rotate\n\t\t(xyz 0 0 0)\n\t)\n)\n"
+      ],
+      "status": "library",
+      "notes": ""
+    },
+    "R120": {
+      "models": [
+        "(model \"${KIPRJMOD}/libraries/3dmodels/kicad/Resistor_SMD.3dshapes/R_0805_2012Metric.step\"\n\t(offset\n\t\t(xyz 0 0 0)\n\t)\n\t(scale\n\t\t(xyz 1 1 1)\n\t)\n\t(rotate\n\t\t(xyz 0 0 0)\n\t)\n)\n"
+      ],
+      "status": "library",
+      "notes": ""
+    },
+    "R121": {
+      "models": [
+        "(model \"${KIPRJMOD}/libraries/3dmodels/kicad/Resistor_SMD.3dshapes/R_0805_2012Metric.step\"\n\t(offset\n\t\t(xyz 0 0 0)\n\t)\n\t(scale\n\t\t(xyz 1 1 1)\n\t)\n\t(rotate\n\t\t(xyz 0 0 0)\n\t)\n)\n"
+      ],
+      "status": "library",
+      "notes": ""
+    },
+    "R122": {
+      "models": [
+        "(model \"${KIPRJMOD}/libraries/3dmodels/kicad/Resistor_SMD.3dshapes/R_0805_2012Metric.step\"\n\t(offset\n\t\t(xyz 0 0 0)\n\t)\n\t(scale\n\t\t(xyz 1 1 1)\n\t)\n\t(rotate\n\t\t(xyz 0 0 0)\n\t)\n)\n"
+      ],
+      "status": "library",
+      "notes": ""
+    },
+    "R123": {
+      "models": [
+        "(model \"${KIPRJMOD}/libraries/3dmodels/kicad/Resistor_SMD.3dshapes/R_0805_2012Metric.step\"\n\t(offset\n\t\t(xyz 0 0 0)\n\t)\n\t(scale\n\t\t(xyz 1 1 1)\n\t)\n\t(rotate\n\t\t(xyz 0 0 0)\n\t)\n)\n"
+      ],
+      "status": "library",
+      "notes": ""
+    },
+    "R124": {
+      "models": [
+        "(model \"${KIPRJMOD}/libraries/3dmodels/kicad/Resistor_SMD.3dshapes/R_0805_2012Metric.step\"\n\t(offset\n\t\t(xyz 0 0 0)\n\t)\n\t(scale\n\t\t(xyz 1 1 1)\n\t)\n\t(rotate\n\t\t(xyz 0 0 0)\n\t)\n)\n"
+      ],
+      "status": "library",
+      "notes": ""
+    },
+    "R125": {
+      "models": [
+        "(model \"${KIPRJMOD}/libraries/3dmodels/kicad/Resistor_SMD.3dshapes/R_0805_2012Metric.step\"\n\t(offset\n\t\t(xyz 0 0 0)\n\t)\n\t(scale\n\t\t(xyz 1 1 1)\n\t)\n\t(rotate\n\t\t(xyz 0 0 0)\n\t)\n)\n"
+      ],
+      "status": "library",
+      "notes": ""
+    },
+    "R126": {
+      "models": [
+        "(model \"${KIPRJMOD}/libraries/3dmodels/kicad/Resistor_SMD.3dshapes/R_0805_2012Metric.step\"\n\t(offset\n\t\t(xyz 0 0 0)\n\t)\n\t(scale\n\t\t(xyz 1 1 1)\n\t)\n\t(rotate\n\t\t(xyz 0 0 0)\n\t)\n)\n"
+      ],
+      "status": "library",
+      "notes": ""
+    },
+    "R127": {
+      "models": [
+        "(model \"${KIPRJMOD}/libraries/3dmodels/kicad/Resistor_SMD.3dshapes/R_0805_2012Metric.step\"\n\t(offset\n\t\t(xyz 0 0 0)\n\t)\n\t(scale\n\t\t(xyz 1 1 1)\n\t)\n\t(rotate\n\t\t(xyz 0 0 0)\n\t)\n)\n"
+      ],
+      "status": "library",
+      "notes": ""
+    },
+    "R128": {
+      "models": [
+        "(model \"${KIPRJMOD}/libraries/3dmodels/kicad/Resistor_SMD.3dshapes/R_0805_2012Metric.step\"\n\t(offset\n\t\t(xyz 0 0 0)\n\t)\n\t(scale\n\t\t(xyz 1 1 1)\n\t)\n\t(rotate\n\t\t(xyz 0 0 0)\n\t)\n)\n"
+      ],
+      "status": "library",
+      "notes": ""
+    },
+    "R129": {
+      "models": [
+        "(model \"${KIPRJMOD}/libraries/3dmodels/kicad/Resistor_SMD.3dshapes/R_0805_2012Metric.step\"\n\t(offset\n\t\t(xyz 0 0 0)\n\t)\n\t(scale\n\t\t(xyz 1 1 1)\n\t)\n\t(rotate\n\t\t(xyz 0 0 0)\n\t)\n)\n"
+      ],
+      "status": "library",
+      "notes": ""
+    },
+    "R13": {
+      "models": [
+        "(model \"${KIPRJMOD}/libraries/3dmodels/kicad/Resistor_SMD.3dshapes/R_0805_2012Metric.step\"\n\t(offset\n\t\t(xyz 0 0 0)\n\t)\n\t(scale\n\t\t(xyz 1 1 1)\n\t)\n\t(rotate\n\t\t(xyz 0 0 0)\n\t)\n)\n"
+      ],
+      "status": "library",
+      "notes": ""
+    },
+    "R130": {
+      "models": [
+        "(model \"${KIPRJMOD}/libraries/3dmodels/kicad/Resistor_SMD.3dshapes/R_0805_2012Metric.step\"\n\t(offset\n\t\t(xyz 0 0 0)\n\t)\n\t(scale\n\t\t(xyz 1 1 1)\n\t)\n\t(rotate\n\t\t(xyz 0 0 0)\n\t)\n)\n"
+      ],
+      "status": "library",
+      "notes": ""
+    },
+    "R131": {
+      "models": [
+        "(model \"${KIPRJMOD}/libraries/3dmodels/kicad/Resistor_SMD.3dshapes/R_0805_2012Metric.step\"\n\t(offset\n\t\t(xyz 0 0 0)\n\t)\n\t(scale\n\t\t(xyz 1 1 1)\n\t)\n\t(rotate\n\t\t(xyz 0 0 0)\n\t)\n)\n"
+      ],
+      "status": "library",
+      "notes": ""
+    },
+    "R132": {
+      "models": [
+        "(model \"${KIPRJMOD}/libraries/3dmodels/kicad/Resistor_SMD.3dshapes/R_0805_2012Metric.step\"\n\t(offset\n\t\t(xyz 0 0 0)\n\t)\n\t(scale\n\t\t(xyz 1 1 1)\n\t)\n\t(rotate\n\t\t(xyz 0 0 0)\n\t)\n)\n"
+      ],
+      "status": "library",
+      "notes": ""
+    },
+    "R133": {
+      "models": [
+        "(model \"${KIPRJMOD}/libraries/3dmodels/kicad/Resistor_SMD.3dshapes/R_0805_2012Metric.step\"\n\t(offset\n\t\t(xyz 0 0 0)\n\t)\n\t(scale\n\t\t(xyz 1 1 1)\n\t)\n\t(rotate\n\t\t(xyz 0 0 0)\n\t)\n)\n"
+      ],
+      "status": "library",
+      "notes": ""
+    },
+    "R134": {
+      "models": [
+        "(model \"${KIPRJMOD}/libraries/3dmodels/kicad/Resistor_SMD.3dshapes/R_0805_2012Metric.step\"\n\t(offset\n\t\t(xyz 0 0 0)\n\t)\n\t(scale\n\t\t(xyz 1 1 1)\n\t)\n\t(rotate\n\t\t(xyz 0 0 0)\n\t)\n)\n"
+      ],
+      "status": "library",
+      "notes": "Same 0805 resistor package used by R28."
+    },
+    "R14": {
+      "models": [
+        "(model \"${KIPRJMOD}/libraries/3dmodels/kicad/Resistor_SMD.3dshapes/R_0805_2012Metric.step\"\n\t(offset\n\t\t(xyz 0 0 0)\n\t)\n\t(scale\n\t\t(xyz 1 1 1)\n\t)\n\t(rotate\n\t\t(xyz 0 0 0)\n\t)\n)\n"
+      ],
+      "status": "library",
+      "notes": ""
+    },
+    "R15": {
+      "models": [
+        "(model \"${KIPRJMOD}/libraries/3dmodels/kicad/Resistor_SMD.3dshapes/R_0805_2012Metric.step\"\n\t(offset\n\t\t(xyz 0 0 0)\n\t)\n\t(scale\n\t\t(xyz 1 1 1)\n\t)\n\t(rotate\n\t\t(xyz 0 0 0)\n\t)\n)\n"
+      ],
+      "status": "library",
+      "notes": ""
+    },
+    "R16": {
+      "models": [
+        "(model \"${KIPRJMOD}/libraries/3dmodels/kicad/Resistor_SMD.3dshapes/R_0805_2012Metric.step\"\n\t(offset\n\t\t(xyz 0 0 0)\n\t)\n\t(scale\n\t\t(xyz 1 1 1)\n\t)\n\t(rotate\n\t\t(xyz 0 0 0)\n\t)\n)\n"
+      ],
+      "status": "library",
+      "notes": ""
+    },
+    "R17": {
+      "models": [
+        "(model \"${KIPRJMOD}/libraries/3dmodels/kicad/Resistor_SMD.3dshapes/R_0805_2012Metric.step\"\n\t(offset\n\t\t(xyz 0 0 0)\n\t)\n\t(scale\n\t\t(xyz 1 1 1)\n\t)\n\t(rotate\n\t\t(xyz 0 0 0)\n\t)\n)\n"
+      ],
+      "status": "library",
+      "notes": ""
+    },
+    "R18": {
+      "models": [
+        "(model \"${KIPRJMOD}/libraries/3dmodels/kicad/Resistor_SMD.3dshapes/R_0805_2012Metric.step\"\n\t(offset\n\t\t(xyz 0 0 0)\n\t)\n\t(scale\n\t\t(xyz 1 1 1)\n\t)\n\t(rotate\n\t\t(xyz 0 0 0)\n\t)\n)\n"
+      ],
+      "status": "library",
+      "notes": ""
+    },
+    "R19": {
+      "models": [
+        "(model \"${KIPRJMOD}/libraries/3dmodels/kicad/Resistor_SMD.3dshapes/R_0805_2012Metric.step\"\n\t(offset\n\t\t(xyz 0 0 0)\n\t)\n\t(scale\n\t\t(xyz 1 1 1)\n\t)\n\t(rotate\n\t\t(xyz 0 0 0)\n\t)\n)\n"
+      ],
+      "status": "library",
+      "notes": ""
+    },
+    "R2": {
+      "models": [
+        "(model \"${KIPRJMOD}/libraries/3dmodels/kicad/Resistor_SMD.3dshapes/R_0805_2012Metric.step\"\n\t(offset\n\t\t(xyz 0 0 0)\n\t)\n\t(scale\n\t\t(xyz 1 1 1)\n\t)\n\t(rotate\n\t\t(xyz 0 0 0)\n\t)\n)\n"
+      ],
+      "status": "library",
+      "notes": ""
+    },
+    "R20": {
+      "models": [
+        "(model \"${KIPRJMOD}/libraries/3dmodels/kicad/Resistor_SMD.3dshapes/R_0805_2012Metric.step\"\n\t(offset\n\t\t(xyz 0 0 0)\n\t)\n\t(scale\n\t\t(xyz 1 1 1)\n\t)\n\t(rotate\n\t\t(xyz 0 0 0)\n\t)\n)\n"
+      ],
+      "status": "library",
+      "notes": ""
+    },
+    "R21": {
+      "models": [
+        "(model \"${KIPRJMOD}/libraries/3dmodels/kicad/Resistor_SMD.3dshapes/R_0805_2012Metric.step\"\n\t(offset\n\t\t(xyz 0 0 0)\n\t)\n\t(scale\n\t\t(xyz 1 1 1)\n\t)\n\t(rotate\n\t\t(xyz 0 0 0)\n\t)\n)\n"
+      ],
+      "status": "library",
+      "notes": ""
+    },
+    "R22": {
+      "models": [
+        "(model \"${KIPRJMOD}/libraries/3dmodels/kicad/Resistor_SMD.3dshapes/R_0805_2012Metric.step\"\n\t(offset\n\t\t(xyz 0 0 0)\n\t)\n\t(scale\n\t\t(xyz 1 1 1)\n\t)\n\t(rotate\n\t\t(xyz 0 0 0)\n\t)\n)\n"
+      ],
+      "status": "library",
+      "notes": ""
+    },
+    "R23": {
+      "models": [
+        "(model \"${KIPRJMOD}/libraries/3dmodels/kicad/Resistor_SMD.3dshapes/R_0805_2012Metric.step\"\n\t(offset\n\t\t(xyz 0 0 0)\n\t)\n\t(scale\n\t\t(xyz 1 1 1)\n\t)\n\t(rotate\n\t\t(xyz 0 0 0)\n\t)\n)\n"
+      ],
+      "status": "library",
+      "notes": ""
+    },
+    "R24": {
+      "models": [
+        "(model \"${KIPRJMOD}/libraries/3dmodels/kicad/Resistor_SMD.3dshapes/R_0805_2012Metric.step\"\n\t(offset\n\t\t(xyz 0 0 0)\n\t)\n\t(scale\n\t\t(xyz 1 1 1)\n\t)\n\t(rotate\n\t\t(xyz 0 0 0)\n\t)\n)\n"
+      ],
+      "status": "library",
+      "notes": ""
+    },
+    "R28": {
+      "models": [
+        "(model \"${KIPRJMOD}/libraries/3dmodels/kicad/Resistor_SMD.3dshapes/R_0805_2012Metric.step\"\n\t(offset\n\t\t(xyz 0 0 0)\n\t)\n\t(scale\n\t\t(xyz 1 1 1)\n\t)\n\t(rotate\n\t\t(xyz 0 0 0)\n\t)\n)\n"
+      ],
+      "status": "library",
+      "notes": ""
+    },
+    "R3": {
+      "models": [
+        "(model \"${KIPRJMOD}/libraries/3dmodels/kicad/Resistor_SMD.3dshapes/R_0805_2012Metric.step\"\n\t(offset\n\t\t(xyz 0 0 0)\n\t)\n\t(scale\n\t\t(xyz 1 1 1)\n\t)\n\t(rotate\n\t\t(xyz 0 0 0)\n\t)\n)\n"
+      ],
+      "status": "library",
+      "notes": ""
+    },
+    "R31": {
+      "models": [
+        "(model \"${KIPRJMOD}/libraries/3dmodels/kicad/Resistor_SMD.3dshapes/R_0805_2012Metric.step\"\n\t(offset\n\t\t(xyz 0 0 0)\n\t)\n\t(scale\n\t\t(xyz 1 1 1)\n\t)\n\t(rotate\n\t\t(xyz 0 0 0)\n\t)\n)\n"
+      ],
+      "status": "library",
+      "notes": ""
+    },
+    "R32": {
+      "models": [
+        "(model \"${KIPRJMOD}/libraries/3dmodels/kicad/Resistor_SMD.3dshapes/R_0805_2012Metric.step\"\n\t(offset\n\t\t(xyz 0 0 0)\n\t)\n\t(scale\n\t\t(xyz 1 1 1)\n\t)\n\t(rotate\n\t\t(xyz 0 0 0)\n\t)\n)\n"
+      ],
+      "status": "library",
+      "notes": ""
+    },
+    "R33": {
+      "models": [
+        "(model \"${KIPRJMOD}/libraries/3dmodels/kicad/Resistor_SMD.3dshapes/R_0805_2012Metric.step\"\n\t(offset\n\t\t(xyz 0 0 0)\n\t)\n\t(scale\n\t\t(xyz 1 1 1)\n\t)\n\t(rotate\n\t\t(xyz 0 0 0)\n\t)\n)\n"
+      ],
+      "status": "library",
+      "notes": ""
+    },
+    "R34": {
+      "models": [
+        "(model \"${KIPRJMOD}/libraries/3dmodels/kicad/Resistor_SMD.3dshapes/R_0805_2012Metric.step\"\n\t(offset\n\t\t(xyz 0 0 0)\n\t)\n\t(scale\n\t\t(xyz 1 1 1)\n\t)\n\t(rotate\n\t\t(xyz 0 0 0)\n\t)\n)\n"
+      ],
+      "status": "library",
+      "notes": ""
+    },
+    "R35": {
+      "models": [
+        "(model \"${KIPRJMOD}/libraries/3dmodels/kicad/Resistor_SMD.3dshapes/R_0805_2012Metric.step\"\n\t(offset\n\t\t(xyz 0 0 0)\n\t)\n\t(scale\n\t\t(xyz 1 1 1)\n\t)\n\t(rotate\n\t\t(xyz 0 0 0)\n\t)\n)\n"
+      ],
+      "status": "library",
+      "notes": ""
+    },
+    "R36": {
+      "models": [
+        "(model \"${KIPRJMOD}/libraries/3dmodels/kicad/Resistor_SMD.3dshapes/R_0805_2012Metric.step\"\n\t(offset\n\t\t(xyz 0 0 0)\n\t)\n\t(scale\n\t\t(xyz 1 1 1)\n\t)\n\t(rotate\n\t\t(xyz 0 0 0)\n\t)\n)\n"
+      ],
+      "status": "library",
+      "notes": ""
+    },
+    "R37": {
+      "models": [
+        "(model \"${KIPRJMOD}/libraries/3dmodels/kicad/Resistor_SMD.3dshapes/R_0805_2012Metric.step\"\n\t(offset\n\t\t(xyz 0 0 0)\n\t)\n\t(scale\n\t\t(xyz 1 1 1)\n\t)\n\t(rotate\n\t\t(xyz 0 0 0)\n\t)\n)\n"
+      ],
+      "status": "library",
+      "notes": ""
+    },
+    "R38": {
+      "models": [
+        "(model \"${KIPRJMOD}/libraries/3dmodels/kicad/Resistor_SMD.3dshapes/R_0805_2012Metric.step\"\n\t(offset\n\t\t(xyz 0 0 0)\n\t)\n\t(scale\n\t\t(xyz 1 1 1)\n\t)\n\t(rotate\n\t\t(xyz 0 0 0)\n\t)\n)\n"
+      ],
+      "status": "library",
+      "notes": ""
+    },
+    "R39": {
+      "models": [
+        "(model \"${KIPRJMOD}/libraries/3dmodels/kicad/Resistor_SMD.3dshapes/R_0805_2012Metric.step\"\n\t(offset\n\t\t(xyz 0 0 0)\n\t)\n\t(scale\n\t\t(xyz 1 1 1)\n\t)\n\t(rotate\n\t\t(xyz 0 0 0)\n\t)\n)\n"
+      ],
+      "status": "library",
+      "notes": ""
+    },
+    "R4": {
+      "models": [
+        "(model \"${KIPRJMOD}/libraries/3dmodels/kicad/Resistor_SMD.3dshapes/R_0805_2012Metric.step\"\n\t(offset\n\t\t(xyz 0 0 0)\n\t)\n\t(scale\n\t\t(xyz 1 1 1)\n\t)\n\t(rotate\n\t\t(xyz 0 0 0)\n\t)\n)\n"
+      ],
+      "status": "library",
+      "notes": ""
+    },
+    "R40": {
+      "models": [
+        "(model \"${KIPRJMOD}/libraries/3dmodels/kicad/Resistor_SMD.3dshapes/R_0805_2012Metric.step\"\n\t(offset\n\t\t(xyz 0 0 0)\n\t)\n\t(scale\n\t\t(xyz 1 1 1)\n\t)\n\t(rotate\n\t\t(xyz 0 0 0)\n\t)\n)\n"
+      ],
+      "status": "library",
+      "notes": ""
+    },
+    "R41": {
+      "models": [
+        "(model \"${KIPRJMOD}/libraries/3dmodels/kicad/Resistor_SMD.3dshapes/R_0805_2012Metric.step\"\n\t(offset\n\t\t(xyz 0 0 0)\n\t)\n\t(scale\n\t\t(xyz 1 1 1)\n\t)\n\t(rotate\n\t\t(xyz 0 0 0)\n\t)\n)\n"
+      ],
+      "status": "library",
+      "notes": ""
+    },
+    "R42": {
+      "models": [
+        "(model \"${KIPRJMOD}/libraries/3dmodels/kicad/Resistor_SMD.3dshapes/R_0805_2012Metric.step\"\n\t(offset\n\t\t(xyz 0 0 0)\n\t)\n\t(scale\n\t\t(xyz 1 1 1)\n\t)\n\t(rotate\n\t\t(xyz 0 0 0)\n\t)\n)\n"
+      ],
+      "status": "library",
+      "notes": ""
+    },
+    "R43": {
+      "models": [
+        "(model \"${KIPRJMOD}/libraries/3dmodels/kicad/Resistor_SMD.3dshapes/R_0805_2012Metric.step\"\n\t(offset\n\t\t(xyz 0 0 0)\n\t)\n\t(scale\n\t\t(xyz 1 1 1)\n\t)\n\t(rotate\n\t\t(xyz 0 0 0)\n\t)\n)\n"
+      ],
+      "status": "library",
+      "notes": ""
+    },
+    "R44": {
+      "models": [
+        "(model \"${KIPRJMOD}/libraries/3dmodels/kicad/Resistor_SMD.3dshapes/R_0805_2012Metric.step\"\n\t(offset\n\t\t(xyz 0 0 0)\n\t)\n\t(scale\n\t\t(xyz 1 1 1)\n\t)\n\t(rotate\n\t\t(xyz 0 0 0)\n\t)\n)\n"
+      ],
+      "status": "library",
+      "notes": ""
+    },
+    "R45": {
+      "models": [
+        "(model \"${KIPRJMOD}/libraries/3dmodels/kicad/Resistor_SMD.3dshapes/R_0805_2012Metric.step\"\n\t(offset\n\t\t(xyz 0 0 0)\n\t)\n\t(scale\n\t\t(xyz 1 1 1)\n\t)\n\t(rotate\n\t\t(xyz 0 0 0)\n\t)\n)\n"
+      ],
+      "status": "library",
+      "notes": ""
+    },
+    "R46": {
+      "models": [
+        "(model \"${KIPRJMOD}/libraries/3dmodels/kicad/Resistor_SMD.3dshapes/R_0805_2012Metric.step\"\n\t(offset\n\t\t(xyz 0 0 0)\n\t)\n\t(scale\n\t\t(xyz 1 1 1)\n\t)\n\t(rotate\n\t\t(xyz 0 0 0)\n\t)\n)\n"
+      ],
+      "status": "library",
+      "notes": ""
+    },
+    "R47": {
+      "models": [
+        "(model \"${KIPRJMOD}/libraries/3dmodels/kicad/Resistor_SMD.3dshapes/R_0805_2012Metric.step\"\n\t(offset\n\t\t(xyz 0 0 0)\n\t)\n\t(scale\n\t\t(xyz 1 1 1)\n\t)\n\t(rotate\n\t\t(xyz 0 0 0)\n\t)\n)\n"
+      ],
+      "status": "library",
+      "notes": ""
+    },
+    "R48": {
+      "models": [
+        "(model \"${KIPRJMOD}/libraries/3dmodels/kicad/Resistor_SMD.3dshapes/R_0805_2012Metric.step\"\n\t(offset\n\t\t(xyz 0 0 0)\n\t)\n\t(scale\n\t\t(xyz 1 1 1)\n\t)\n\t(rotate\n\t\t(xyz 0 0 0)\n\t)\n)\n"
+      ],
+      "status": "library",
+      "notes": ""
+    },
+    "R49": {
+      "models": [
+        "(model \"${KIPRJMOD}/libraries/3dmodels/kicad/Resistor_SMD.3dshapes/R_0805_2012Metric.step\"\n\t(offset\n\t\t(xyz 0 0 0)\n\t)\n\t(scale\n\t\t(xyz 1 1 1)\n\t)\n\t(rotate\n\t\t(xyz 0 0 0)\n\t)\n)\n"
+      ],
+      "status": "library",
+      "notes": ""
+    },
+    "R5": {
+      "models": [
+        "(model \"${KIPRJMOD}/libraries/3dmodels/kicad/Resistor_SMD.3dshapes/R_0805_2012Metric.step\"\n\t(offset\n\t\t(xyz 0 0 0)\n\t)\n\t(scale\n\t\t(xyz 1 1 1)\n\t)\n\t(rotate\n\t\t(xyz 0 0 0)\n\t)\n)\n"
+      ],
+      "status": "library",
+      "notes": ""
+    },
+    "R50": {
+      "models": [
+        "(model \"${KIPRJMOD}/libraries/3dmodels/kicad/Resistor_SMD.3dshapes/R_0805_2012Metric.step\"\n\t(offset\n\t\t(xyz 0 0 0)\n\t)\n\t(scale\n\t\t(xyz 1 1 1)\n\t)\n\t(rotate\n\t\t(xyz 0 0 0)\n\t)\n)\n"
+      ],
+      "status": "library",
+      "notes": ""
+    },
+    "R51": {
+      "models": [
+        "(model \"${KIPRJMOD}/libraries/3dmodels/kicad/Resistor_SMD.3dshapes/R_0805_2012Metric.step\"\n\t(offset\n\t\t(xyz 0 0 0)\n\t)\n\t(scale\n\t\t(xyz 1 1 1)\n\t)\n\t(rotate\n\t\t(xyz 0 0 0)\n\t)\n)\n"
+      ],
+      "status": "library",
+      "notes": ""
+    },
+    "R52": {
+      "models": [
+        "(model \"${KIPRJMOD}/libraries/3dmodels/kicad/Resistor_SMD.3dshapes/R_0805_2012Metric.step\"\n\t(offset\n\t\t(xyz 0 0 0)\n\t)\n\t(scale\n\t\t(xyz 1 1 1)\n\t)\n\t(rotate\n\t\t(xyz 0 0 0)\n\t)\n)\n"
+      ],
+      "status": "library",
+      "notes": ""
+    },
+    "R53": {
+      "models": [
+        "(model \"${KIPRJMOD}/libraries/3dmodels/kicad/Resistor_SMD.3dshapes/R_0805_2012Metric.step\"\n\t(offset\n\t\t(xyz 0 0 0)\n\t)\n\t(scale\n\t\t(xyz 1 1 1)\n\t)\n\t(rotate\n\t\t(xyz 0 0 0)\n\t)\n)\n"
+      ],
+      "status": "library",
+      "notes": ""
+    },
+    "R54": {
+      "models": [
+        "(model \"${KIPRJMOD}/libraries/3dmodels/kicad/Resistor_SMD.3dshapes/R_0805_2012Metric.step\"\n\t(offset\n\t\t(xyz 0 0 0)\n\t)\n\t(scale\n\t\t(xyz 1 1 1)\n\t)\n\t(rotate\n\t\t(xyz 0 0 0)\n\t)\n)\n"
+      ],
+      "status": "library",
+      "notes": ""
+    },
+    "R55": {
+      "models": [
+        "(model \"${KIPRJMOD}/libraries/3dmodels/kicad/Resistor_SMD.3dshapes/R_0805_2012Metric.step\"\n\t(offset\n\t\t(xyz 0 0 0)\n\t)\n\t(scale\n\t\t(xyz 1 1 1)\n\t)\n\t(rotate\n\t\t(xyz 0 0 0)\n\t)\n)\n"
+      ],
+      "status": "library",
+      "notes": ""
+    },
+    "R56": {
+      "models": [
+        "(model \"${KIPRJMOD}/libraries/3dmodels/kicad/Resistor_SMD.3dshapes/R_0805_2012Metric.step\"\n\t(offset\n\t\t(xyz 0 0 0)\n\t)\n\t(scale\n\t\t(xyz 1 1 1)\n\t)\n\t(rotate\n\t\t(xyz 0 0 0)\n\t)\n)\n"
+      ],
+      "status": "library",
+      "notes": ""
+    },
+    "R57": {
+      "models": [
+        "(model \"${KIPRJMOD}/libraries/3dmodels/kicad/Resistor_SMD.3dshapes/R_0805_2012Metric.step\"\n\t(offset\n\t\t(xyz 0 0 0)\n\t)\n\t(scale\n\t\t(xyz 1 1 1)\n\t)\n\t(rotate\n\t\t(xyz 0 0 0)\n\t)\n)\n"
+      ],
+      "status": "library",
+      "notes": ""
+    },
+    "R58": {
+      "models": [
+        "(model \"${KIPRJMOD}/libraries/3dmodels/kicad/Resistor_SMD.3dshapes/R_0805_2012Metric.step\"\n\t(offset\n\t\t(xyz 0 0 0)\n\t)\n\t(scale\n\t\t(xyz 1 1 1)\n\t)\n\t(rotate\n\t\t(xyz 0 0 0)\n\t)\n)\n"
+      ],
+      "status": "library",
+      "notes": ""
+    },
+    "R59": {
+      "models": [
+        "(model \"${KIPRJMOD}/libraries/3dmodels/kicad/Resistor_SMD.3dshapes/R_0805_2012Metric.step\"\n\t(offset\n\t\t(xyz 0 0 0)\n\t)\n\t(scale\n\t\t(xyz 1 1 1)\n\t)\n\t(rotate\n\t\t(xyz 0 0 0)\n\t)\n)\n"
+      ],
+      "status": "library",
+      "notes": ""
+    },
+    "R6": {
+      "models": [
+        "(model \"${KIPRJMOD}/libraries/3dmodels/kicad/Resistor_SMD.3dshapes/R_0805_2012Metric.step\"\n\t(offset\n\t\t(xyz 0 0 0)\n\t)\n\t(scale\n\t\t(xyz 1 1 1)\n\t)\n\t(rotate\n\t\t(xyz 0 0 0)\n\t)\n)\n"
+      ],
+      "status": "library",
+      "notes": ""
+    },
+    "R60": {
+      "models": [
+        "(model \"${KIPRJMOD}/libraries/3dmodels/kicad/Resistor_SMD.3dshapes/R_0805_2012Metric.step\"\n\t(offset\n\t\t(xyz 0 0 0)\n\t)\n\t(scale\n\t\t(xyz 1 1 1)\n\t)\n\t(rotate\n\t\t(xyz 0 0 0)\n\t)\n)\n"
+      ],
+      "status": "library",
+      "notes": ""
+    },
+    "R61": {
+      "models": [
+        "(model \"${KIPRJMOD}/libraries/3dmodels/kicad/Resistor_SMD.3dshapes/R_0805_2012Metric.step\"\n\t(offset\n\t\t(xyz 0 0 0)\n\t)\n\t(scale\n\t\t(xyz 1 1 1)\n\t)\n\t(rotate\n\t\t(xyz 0 0 0)\n\t)\n)\n"
+      ],
+      "status": "library",
+      "notes": ""
+    },
+    "R62": {
+      "models": [
+        "(model \"${KIPRJMOD}/libraries/3dmodels/kicad/Resistor_SMD.3dshapes/R_0805_2012Metric.step\"\n\t(offset\n\t\t(xyz 0 0 0)\n\t)\n\t(scale\n\t\t(xyz 1 1 1)\n\t)\n\t(rotate\n\t\t(xyz 0 0 0)\n\t)\n)\n"
+      ],
+      "status": "library",
+      "notes": ""
+    },
+    "R63": {
+      "models": [
+        "(model \"${KIPRJMOD}/libraries/3dmodels/kicad/Resistor_SMD.3dshapes/R_0805_2012Metric.step\"\n\t(offset\n\t\t(xyz 0 0 0)\n\t)\n\t(scale\n\t\t(xyz 1 1 1)\n\t)\n\t(rotate\n\t\t(xyz 0 0 0)\n\t)\n)\n"
+      ],
+      "status": "library",
+      "notes": ""
+    },
+    "R64": {
+      "models": [
+        "(model \"${KIPRJMOD}/libraries/3dmodels/kicad/Resistor_SMD.3dshapes/R_0805_2012Metric.step\"\n\t(offset\n\t\t(xyz 0 0 0)\n\t)\n\t(scale\n\t\t(xyz 1 1 1)\n\t)\n\t(rotate\n\t\t(xyz 0 0 0)\n\t)\n)\n"
+      ],
+      "status": "library",
+      "notes": ""
+    },
+    "R65": {
+      "models": [
+        "(model \"${KIPRJMOD}/libraries/3dmodels/kicad/Resistor_SMD.3dshapes/R_0805_2012Metric.step\"\n\t(offset\n\t\t(xyz 0 0 0)\n\t)\n\t(scale\n\t\t(xyz 1 1 1)\n\t)\n\t(rotate\n\t\t(xyz 0 0 0)\n\t)\n)\n"
+      ],
+      "status": "library",
+      "notes": ""
+    },
+    "R66": {
+      "models": [
+        "(model \"${KIPRJMOD}/libraries/3dmodels/kicad/Resistor_SMD.3dshapes/R_0805_2012Metric.step\"\n\t(offset\n\t\t(xyz 0 0 0)\n\t)\n\t(scale\n\t\t(xyz 1 1 1)\n\t)\n\t(rotate\n\t\t(xyz 0 0 0)\n\t)\n)\n"
+      ],
+      "status": "library",
+      "notes": ""
+    },
+    "R67": {
+      "models": [
+        "(model \"${KIPRJMOD}/libraries/3dmodels/kicad/Resistor_SMD.3dshapes/R_0805_2012Metric.step\"\n\t(offset\n\t\t(xyz 0 0 0)\n\t)\n\t(scale\n\t\t(xyz 1 1 1)\n\t)\n\t(rotate\n\t\t(xyz 0 0 0)\n\t)\n)\n"
+      ],
+      "status": "library",
+      "notes": ""
+    },
+    "R68": {
+      "models": [
+        "(model \"${KIPRJMOD}/libraries/3dmodels/kicad/Resistor_SMD.3dshapes/R_0805_2012Metric.step\"\n\t(offset\n\t\t(xyz 0 0 0)\n\t)\n\t(scale\n\t\t(xyz 1 1 1)\n\t)\n\t(rotate\n\t\t(xyz 0 0 0)\n\t)\n)\n"
+      ],
+      "status": "library",
+      "notes": ""
+    },
+    "R69": {
+      "models": [
+        "(model \"${KIPRJMOD}/libraries/3dmodels/kicad/Resistor_SMD.3dshapes/R_0805_2012Metric.step\"\n\t(offset\n\t\t(xyz 0 0 0)\n\t)\n\t(scale\n\t\t(xyz 1 1 1)\n\t)\n\t(rotate\n\t\t(xyz 0 0 0)\n\t)\n)\n"
+      ],
+      "status": "library",
+      "notes": ""
+    },
+    "R7": {
+      "models": [
+        "(model \"${KIPRJMOD}/libraries/3dmodels/kicad/Resistor_SMD.3dshapes/R_0805_2012Metric.step\"\n\t(offset\n\t\t(xyz 0 0 0)\n\t)\n\t(scale\n\t\t(xyz 1 1 1)\n\t)\n\t(rotate\n\t\t(xyz 0 0 0)\n\t)\n)\n"
+      ],
+      "status": "library",
+      "notes": ""
+    },
+    "R70": {
+      "models": [
+        "(model \"${KIPRJMOD}/libraries/3dmodels/kicad/Resistor_SMD.3dshapes/R_0805_2012Metric.step\"\n\t(offset\n\t\t(xyz 0 0 0)\n\t)\n\t(scale\n\t\t(xyz 1 1 1)\n\t)\n\t(rotate\n\t\t(xyz 0 0 0)\n\t)\n)\n"
+      ],
+      "status": "library",
+      "notes": ""
+    },
+    "R71": {
+      "models": [
+        "(model \"${KIPRJMOD}/libraries/3dmodels/kicad/Resistor_SMD.3dshapes/R_0805_2012Metric.step\"\n\t(offset\n\t\t(xyz 0 0 0)\n\t)\n\t(scale\n\t\t(xyz 1 1 1)\n\t)\n\t(rotate\n\t\t(xyz 0 0 0)\n\t)\n)\n"
+      ],
+      "status": "library",
+      "notes": ""
+    },
+    "R72": {
+      "models": [
+        "(model \"${KIPRJMOD}/libraries/3dmodels/kicad/Resistor_SMD.3dshapes/R_0805_2012Metric.step\"\n\t(offset\n\t\t(xyz 0 0 0)\n\t)\n\t(scale\n\t\t(xyz 1 1 1)\n\t)\n\t(rotate\n\t\t(xyz 0 0 0)\n\t)\n)\n"
+      ],
+      "status": "library",
+      "notes": ""
+    },
+    "R73": {
+      "models": [
+        "(model \"${KIPRJMOD}/libraries/3dmodels/kicad/Resistor_SMD.3dshapes/R_0805_2012Metric.step\"\n\t(offset\n\t\t(xyz 0 0 0)\n\t)\n\t(scale\n\t\t(xyz 1 1 1)\n\t)\n\t(rotate\n\t\t(xyz 0 0 0)\n\t)\n)\n"
+      ],
+      "status": "library",
+      "notes": ""
+    },
+    "R74": {
+      "models": [
+        "(model \"${KIPRJMOD}/libraries/3dmodels/kicad/Resistor_SMD.3dshapes/R_0805_2012Metric.step\"\n\t(offset\n\t\t(xyz 0 0 0)\n\t)\n\t(scale\n\t\t(xyz 1 1 1)\n\t)\n\t(rotate\n\t\t(xyz 0 0 0)\n\t)\n)\n"
+      ],
+      "status": "library",
+      "notes": ""
+    },
+    "R75": {
+      "models": [
+        "(model \"${KIPRJMOD}/libraries/3dmodels/kicad/Resistor_SMD.3dshapes/R_0805_2012Metric.step\"\n\t(offset\n\t\t(xyz 0 0 0)\n\t)\n\t(scale\n\t\t(xyz 1 1 1)\n\t)\n\t(rotate\n\t\t(xyz 0 0 0)\n\t)\n)\n"
+      ],
+      "status": "library",
+      "notes": ""
+    },
+    "R76": {
+      "models": [
+        "(model \"${KIPRJMOD}/libraries/3dmodels/kicad/Resistor_SMD.3dshapes/R_0805_2012Metric.step\"\n\t(offset\n\t\t(xyz 0 0 0)\n\t)\n\t(scale\n\t\t(xyz 1 1 1)\n\t)\n\t(rotate\n\t\t(xyz 0 0 0)\n\t)\n)\n"
+      ],
+      "status": "library",
+      "notes": ""
+    },
+    "R77": {
+      "models": [
+        "(model \"${KIPRJMOD}/libraries/3dmodels/kicad/Resistor_SMD.3dshapes/R_0805_2012Metric.step\"\n\t(offset\n\t\t(xyz 0 0 0)\n\t)\n\t(scale\n\t\t(xyz 1 1 1)\n\t)\n\t(rotate\n\t\t(xyz 0 0 0)\n\t)\n)\n"
+      ],
+      "status": "library",
+      "notes": ""
+    },
+    "R78": {
+      "models": [
+        "(model \"${KIPRJMOD}/libraries/3dmodels/kicad/Resistor_SMD.3dshapes/R_0805_2012Metric.step\"\n\t(offset\n\t\t(xyz 0 0 0)\n\t)\n\t(scale\n\t\t(xyz 1 1 1)\n\t)\n\t(rotate\n\t\t(xyz 0 0 0)\n\t)\n)\n"
+      ],
+      "status": "library",
+      "notes": ""
+    },
+    "R79": {
+      "models": [
+        "(model \"${KIPRJMOD}/libraries/3dmodels/kicad/Resistor_SMD.3dshapes/R_0805_2012Metric.step\"\n\t(offset\n\t\t(xyz 0 0 0)\n\t)\n\t(scale\n\t\t(xyz 1 1 1)\n\t)\n\t(rotate\n\t\t(xyz 0 0 0)\n\t)\n)\n"
+      ],
+      "status": "library",
+      "notes": ""
+    },
+    "R8": {
+      "models": [
+        "(model \"${KIPRJMOD}/libraries/3dmodels/kicad/Resistor_SMD.3dshapes/R_0805_2012Metric.step\"\n\t(offset\n\t\t(xyz 0 0 0)\n\t)\n\t(scale\n\t\t(xyz 1 1 1)\n\t)\n\t(rotate\n\t\t(xyz 0 0 0)\n\t)\n)\n"
+      ],
+      "status": "library",
+      "notes": ""
+    },
+    "R81": {
+      "models": [
+        "(model \"${KIPRJMOD}/libraries/3dmodels/kicad/Resistor_SMD.3dshapes/R_0805_2012Metric.step\"\n\t(offset\n\t\t(xyz 0 0 0)\n\t)\n\t(scale\n\t\t(xyz 1 1 1)\n\t)\n\t(rotate\n\t\t(xyz 0 0 0)\n\t)\n)\n"
+      ],
+      "status": "library",
+      "notes": ""
+    },
+    "R82": {
+      "models": [
+        "(model \"${KIPRJMOD}/libraries/3dmodels/kicad/Resistor_SMD.3dshapes/R_0805_2012Metric.step\"\n\t(offset\n\t\t(xyz 0 0 0)\n\t)\n\t(scale\n\t\t(xyz 1 1 1)\n\t)\n\t(rotate\n\t\t(xyz 0 0 0)\n\t)\n)\n"
+      ],
+      "status": "library",
+      "notes": ""
+    },
+    "R83": {
+      "models": [
+        "(model \"${KIPRJMOD}/libraries/3dmodels/kicad/Resistor_SMD.3dshapes/R_0805_2012Metric.step\"\n\t(offset\n\t\t(xyz 0 0 0)\n\t)\n\t(scale\n\t\t(xyz 1 1 1)\n\t)\n\t(rotate\n\t\t(xyz 0 0 0)\n\t)\n)\n"
+      ],
+      "status": "library",
+      "notes": ""
+    },
+    "R84": {
+      "models": [
+        "(model \"${KIPRJMOD}/libraries/3dmodels/kicad/Resistor_SMD.3dshapes/R_0805_2012Metric.step\"\n\t(offset\n\t\t(xyz 0 0 0)\n\t)\n\t(scale\n\t\t(xyz 1 1 1)\n\t)\n\t(rotate\n\t\t(xyz 0 0 0)\n\t)\n)\n"
+      ],
+      "status": "library",
+      "notes": ""
+    },
+    "R85": {
+      "models": [
+        "(model \"${KIPRJMOD}/libraries/3dmodels/kicad/Resistor_SMD.3dshapes/R_0805_2012Metric.step\"\n\t(offset\n\t\t(xyz 0 0 0)\n\t)\n\t(scale\n\t\t(xyz 1 1 1)\n\t)\n\t(rotate\n\t\t(xyz 0 0 0)\n\t)\n)\n"
+      ],
+      "status": "library",
+      "notes": ""
+    },
+    "R86": {
+      "models": [
+        "(model \"${KIPRJMOD}/libraries/3dmodels/kicad/Resistor_SMD.3dshapes/R_0805_2012Metric.step\"\n\t(offset\n\t\t(xyz 0 0 0)\n\t)\n\t(scale\n\t\t(xyz 1 1 1)\n\t)\n\t(rotate\n\t\t(xyz 0 0 0)\n\t)\n)\n"
+      ],
+      "status": "library",
+      "notes": ""
+    },
+    "R87": {
+      "models": [
+        "(model \"${KIPRJMOD}/libraries/3dmodels/kicad/Resistor_SMD.3dshapes/R_0805_2012Metric.step\"\n\t(offset\n\t\t(xyz 0 0 0)\n\t)\n\t(scale\n\t\t(xyz 1 1 1)\n\t)\n\t(rotate\n\t\t(xyz 0 0 0)\n\t)\n)\n"
+      ],
+      "status": "library",
+      "notes": ""
+    },
+    "R88": {
+      "models": [
+        "(model \"${KIPRJMOD}/libraries/3dmodels/kicad/Resistor_SMD.3dshapes/R_0805_2012Metric.step\"\n\t(offset\n\t\t(xyz 0 0 0)\n\t)\n\t(scale\n\t\t(xyz 1 1 1)\n\t)\n\t(rotate\n\t\t(xyz 0 0 0)\n\t)\n)\n"
+      ],
+      "status": "library",
+      "notes": ""
+    },
+    "R89": {
+      "models": [
+        "(model \"${KIPRJMOD}/libraries/3dmodels/kicad/Resistor_SMD.3dshapes/R_0805_2012Metric.step\"\n\t(offset\n\t\t(xyz 0 0 0)\n\t)\n\t(scale\n\t\t(xyz 1 1 1)\n\t)\n\t(rotate\n\t\t(xyz 0 0 0)\n\t)\n)\n"
+      ],
+      "status": "library",
+      "notes": ""
+    },
+    "R9": {
+      "models": [
+        "(model \"${KIPRJMOD}/libraries/3dmodels/kicad/Resistor_SMD.3dshapes/R_0805_2012Metric.step\"\n\t(offset\n\t\t(xyz 0 0 0)\n\t)\n\t(scale\n\t\t(xyz 1 1 1)\n\t)\n\t(rotate\n\t\t(xyz 0 0 0)\n\t)\n)\n"
+      ],
+      "status": "library",
+      "notes": ""
+    },
+    "R90": {
+      "models": [
+        "(model \"${KIPRJMOD}/libraries/3dmodels/kicad/Resistor_SMD.3dshapes/R_0805_2012Metric.step\"\n\t(offset\n\t\t(xyz 0 0 0)\n\t)\n\t(scale\n\t\t(xyz 1 1 1)\n\t)\n\t(rotate\n\t\t(xyz 0 0 0)\n\t)\n)\n"
+      ],
+      "status": "library",
+      "notes": ""
+    },
+    "R91": {
+      "models": [
+        "(model \"${KIPRJMOD}/libraries/3dmodels/kicad/Resistor_SMD.3dshapes/R_0805_2012Metric.step\"\n\t(offset\n\t\t(xyz 0 0 0)\n\t)\n\t(scale\n\t\t(xyz 1 1 1)\n\t)\n\t(rotate\n\t\t(xyz 0 0 0)\n\t)\n)\n"
+      ],
+      "status": "library",
+      "notes": ""
+    },
+    "R92": {
+      "models": [
+        "(model \"${KIPRJMOD}/libraries/3dmodels/kicad/Resistor_SMD.3dshapes/R_0805_2012Metric.step\"\n\t(offset\n\t\t(xyz 0 0 0)\n\t)\n\t(scale\n\t\t(xyz 1 1 1)\n\t)\n\t(rotate\n\t\t(xyz 0 0 0)\n\t)\n)\n"
+      ],
+      "status": "library",
+      "notes": ""
+    },
+    "R93": {
+      "models": [
+        "(model \"${KIPRJMOD}/libraries/3dmodels/kicad/Resistor_SMD.3dshapes/R_0805_2012Metric.step\"\n\t(offset\n\t\t(xyz 0 0 0)\n\t)\n\t(scale\n\t\t(xyz 1 1 1)\n\t)\n\t(rotate\n\t\t(xyz 0 0 0)\n\t)\n)\n"
+      ],
+      "status": "library",
+      "notes": ""
+    },
+    "R94": {
+      "models": [
+        "(model \"${KIPRJMOD}/libraries/3dmodels/kicad/Resistor_SMD.3dshapes/R_0805_2012Metric.step\"\n\t(offset\n\t\t(xyz 0 0 0)\n\t)\n\t(scale\n\t\t(xyz 1 1 1)\n\t)\n\t(rotate\n\t\t(xyz 0 0 0)\n\t)\n)\n"
+      ],
+      "status": "library",
+      "notes": ""
+    },
+    "R95": {
+      "models": [
+        "(model \"${KIPRJMOD}/libraries/3dmodels/kicad/Resistor_SMD.3dshapes/R_0805_2012Metric.step\"\n\t(offset\n\t\t(xyz 0 0 0)\n\t)\n\t(scale\n\t\t(xyz 1 1 1)\n\t)\n\t(rotate\n\t\t(xyz 0 0 0)\n\t)\n)\n"
+      ],
+      "status": "library",
+      "notes": ""
+    },
+    "R96": {
+      "models": [
+        "(model \"${KIPRJMOD}/libraries/3dmodels/kicad/Resistor_SMD.3dshapes/R_0805_2012Metric.step\"\n\t(offset\n\t\t(xyz 0 0 0)\n\t)\n\t(scale\n\t\t(xyz 1 1 1)\n\t)\n\t(rotate\n\t\t(xyz 0 0 0)\n\t)\n)\n"
+      ],
+      "status": "library",
+      "notes": ""
+    },
+    "R99": {
+      "models": [
+        "(model \"${KIPRJMOD}/libraries/3dmodels/kicad/Resistor_SMD.3dshapes/R_0805_2012Metric.step\"\n\t(offset\n\t\t(xyz 0 0 0)\n\t)\n\t(scale\n\t\t(xyz 1 1 1)\n\t)\n\t(rotate\n\t\t(xyz 0 0 0)\n\t)\n)\n"
+      ],
+      "status": "library",
+      "notes": ""
+    },
+    "RV1": {
+      "models": [
+        "(model \"${KIPRJMOD}/libraries/3dmodels/simplified/RV1.wrl\"\n\t(offset\n\t\t(xyz 0 0 0)\n\t)\n\t(scale\n\t\t(xyz 1 1 1)\n\t)\n\t(rotate\n\t\t(xyz 0 0 0)\n\t)\n)\n"
+      ],
+      "status": "dimensioned_simplified",
+      "notes": "Bourns3386P drawing: body9.53x9.53x4.83, wiper2. Mechanical fillets omitted."
+    },
+    "RV2": {
+      "models": [
+        "(model \"${KIPRJMOD}/libraries/3dmodels/simplified/RV2.wrl\"\n\t(offset\n\t\t(xyz 0 0 0)\n\t)\n\t(scale\n\t\t(xyz 1 1 1)\n\t)\n\t(rotate\n\t\t(xyz 0 0 0)\n\t)\n)\n"
+      ],
+      "status": "dimensioned_simplified",
+      "notes": "Bourns3386P drawing: body9.53x9.53x4.83, wiper2. Mechanical fillets omitted."
+    },
+    "RV3": {
+      "models": [
+        "(model \"${KIPRJMOD}/libraries/3dmodels/simplified/RV3.wrl\"\n\t(offset\n\t\t(xyz 0 0 0)\n\t)\n\t(scale\n\t\t(xyz 1 1 1)\n\t)\n\t(rotate\n\t\t(xyz 0 0 0)\n\t)\n)\n"
+      ],
+      "status": "dimensioned_simplified",
+      "notes": "Bourns3386P drawing: body9.53x9.53x4.83, wiper2. Mechanical fillets omitted."
+    },
+    "RV4": {
+      "models": [
+        "(model \"${KIPRJMOD}/libraries/3dmodels/simplified/RV4.wrl\"\n\t(offset\n\t\t(xyz 0 0 0)\n\t)\n\t(scale\n\t\t(xyz 1 1 1)\n\t)\n\t(rotate\n\t\t(xyz 0 0 0)\n\t)\n)\n"
+      ],
+      "status": "dimensioned_simplified",
+      "notes": "Bourns3386P drawing: body9.53x9.53x4.83, wiper2. Mechanical fillets omitted."
+    },
+    "RV5": {
+      "models": [
+        "(model \"${KIPRJMOD}/libraries/3dmodels/simplified/RV5.wrl\"\n\t(offset\n\t\t(xyz 0 0 0)\n\t)\n\t(scale\n\t\t(xyz 1 1 1)\n\t)\n\t(rotate\n\t\t(xyz 0 0 0)\n\t)\n)\n"
+      ],
+      "status": "dimensioned_simplified",
+      "notes": "Bourns3386P drawing: body9.53x9.53x4.83, wiper2. Mechanical fillets omitted."
+    },
+    "RV6": {
+      "models": [
+        "(model \"${KIPRJMOD}/libraries/3dmodels/simplified/RV6.wrl\"\n\t(offset\n\t\t(xyz 0 0 0)\n\t)\n\t(scale\n\t\t(xyz 1 1 1)\n\t)\n\t(rotate\n\t\t(xyz 0 0 0)\n\t)\n)\n"
+      ],
+      "status": "dimensioned_simplified",
+      "notes": "Bourns3386P drawing: body9.53x9.53x4.83, wiper2. Mechanical fillets omitted."
+    },
+    "RV7": {
+      "models": [
+        "(model \"${KIPRJMOD}/libraries/3dmodels/simplified/RV7.wrl\"\n\t(offset\n\t\t(xyz 0 0 0)\n\t)\n\t(scale\n\t\t(xyz 1 1 1)\n\t)\n\t(rotate\n\t\t(xyz 0 0 0)\n\t)\n)\n"
+      ],
+      "status": "dimensioned_simplified",
+      "notes": "Bourns3386P drawing: body9.53x9.53x4.83, wiper2. Mechanical fillets omitted."
+    },
+    "S1": {
+      "models": [
+        "(model \"${KIPRJMOD}/libraries/3dmodels/simplified/S1.wrl\"\n\t(offset\n\t\t(xyz 0 0 0)\n\t)\n\t(scale\n\t\t(xyz 1 1 1)\n\t)\n\t(rotate\n\t\t(xyz 0 0 0)\n\t)\n)\n"
+      ],
+      "status": "dimensioned_simplified",
+      "notes": "TGIC IC985 drawing; actuator/pad lengths represented schematically."
+    },
+    "S2": {
+      "models": [
+        "(model \"${KIPRJMOD}/libraries/3dmodels/simplified/S2.wrl\"\n\t(offset\n\t\t(xyz 0 0 0)\n\t)\n\t(scale\n\t\t(xyz 1 1 1)\n\t)\n\t(rotate\n\t\t(xyz 0 0 0)\n\t)\n)\n"
+      ],
+      "status": "dimensioned_simplified",
+      "notes": "TGIC IC985 drawing; actuator/pad lengths represented schematically."
+    },
+    "SW1": {
+      "models": [
+        "(model \"${KIPRJMOD}/libraries/3dmodels/simplified/SW1.wrl\"\n\t(offset\n\t\t(xyz 0 0 0)\n\t)\n\t(scale\n\t\t(xyz 1 1 1)\n\t)\n\t(rotate\n\t\t(xyz 0 0 0)\n\t)\n)\n"
+      ],
+      "status": "illustrative",
+      "notes": "Right-angle illustrative C61030: rocker faces -Y/outward, bent terminal feet match x=-7.2/0/+7.2,y=0. XY profile from supplier footprint; 15mm overall height and inner housing/lead bends assumed, NOT certified enclosure CAD. EasyEDA C61030 download supplied no 3D model."
+    },
+    "TP1": {
+      "models": [],
+      "status": "bare_board_feature",
+      "notes": "Copper test pad; no component body expected."
+    },
+    "TP2": {
+      "models": [],
+      "status": "bare_board_feature",
+      "notes": "Copper test pad; no component body expected."
+    },
+    "TP3": {
+      "models": [],
+      "status": "bare_board_feature",
+      "notes": "Copper test pad; no component body expected."
+    },
+    "TP4": {
+      "models": [],
+      "status": "bare_board_feature",
+      "notes": "Copper test pad; no component body expected."
+    },
+    "U1": {
+      "models": [
+        "(model \"${KIPRJMOD}/libraries/3dmodels/kicad/Package_SO.3dshapes/HTSOP-8-1EP_3.9x4.9mm_Pitch1.27mm.step\"\n\t(offset\n\t\t(xyz 0 0 0)\n\t)\n\t(scale\n\t\t(xyz 1 1 1)\n\t)\n\t(rotate\n\t\t(xyz 0 0 0)\n\t)\n)\n"
+      ],
+      "status": "library",
+      "notes": ""
+    },
+    "U12": {
+      "models": [
+        "(model \"${KIPRJMOD}/libraries/3dmodels/kicad/Package_QFP.3dshapes/LQFP-48_7x7mm_P0.5mm.step\"\n\t(offset\n\t\t(xyz 0 0 0)\n\t)\n\t(scale\n\t\t(xyz 1 1 1)\n\t)\n\t(rotate\n\t\t(xyz 0 0 0)\n\t)\n)\n"
+      ],
+      "status": "library",
+      "notes": ""
+    },
+    "U13": {
+      "models": [
+        "(model \"${KIPRJMOD}/libraries/3dmodels/kicad/Package_TO_SOT_SMD.3dshapes/SOT-23-5.step\"\n\t(offset\n\t\t(xyz 0 0 0)\n\t)\n\t(scale\n\t\t(xyz 1 1 1)\n\t)\n\t(rotate\n\t\t(xyz 0 0 0)\n\t)\n)\n"
+      ],
+      "status": "library",
+      "notes": ""
+    },
+    "U14": {
+      "models": [
+        "(model \"${KIPRJMOD}/libraries/3dmodels/kicad/Package_TO_SOT_SMD.3dshapes/SOT-23-5.step\"\n\t(offset\n\t\t(xyz 0 0 0)\n\t)\n\t(scale\n\t\t(xyz 1 1 1)\n\t)\n\t(rotate\n\t\t(xyz 0 0 0)\n\t)\n)\n"
+      ],
+      "status": "library",
+      "notes": ""
+    },
+    "U15": {
+      "models": [
+        "(model \"${KIPRJMOD}/libraries/3dmodels/kicad/Package_TO_SOT_SMD.3dshapes/SOT-23-5.step\"\n\t(offset\n\t\t(xyz 0 0 0)\n\t)\n\t(scale\n\t\t(xyz 1 1 1)\n\t)\n\t(rotate\n\t\t(xyz 0 0 0)\n\t)\n)\n"
+      ],
+      "status": "library",
+      "notes": ""
+    },
+    "U2": {
+      "models": [
+        "(model \"${KIPRJMOD}/libraries/3dmodels/kicad/Package_SO.3dshapes/SOIC-16_3.9x9.9mm_P1.27mm.step\"\n\t(offset\n\t\t(xyz 0 0 0)\n\t)\n\t(scale\n\t\t(xyz 1 1 1)\n\t)\n\t(rotate\n\t\t(xyz 0 0 0)\n\t)\n)\n"
+      ],
+      "status": "library",
+      "notes": ""
+    },
+    "U3": {
+      "models": [
+        "(model \"${KIPRJMOD}/libraries/3dmodels/simplified/U3.wrl\"\n\t(offset\n\t\t(xyz 0 0 0)\n\t)\n\t(scale\n\t\t(xyz 1 1 1)\n\t)\n\t(rotate\n\t\t(xyz 0 0 0)\n\t)\n)\n"
+      ],
+      "status": "dimensioned_simplified",
+      "notes": "Toshiba HZIP25: body28.8x4.5x16; top18.97mm abovePCB. Leads simplified; mounting holes/notches and heatsink not modelled."
+    },
+    "U4": {
+      "models": [
+        "(model \"${KIPRJMOD}/libraries/3dmodels/kicad/Package_SO.3dshapes/MSOP-10_3x3mm_P0.5mm.step\"\n\t(offset\n\t\t(xyz 0 0 0)\n\t)\n\t(scale\n\t\t(xyz 1 1 1)\n\t)\n\t(rotate\n\t\t(xyz 0 0 0)\n\t)\n)\n"
+      ],
+      "status": "library",
+      "notes": ""
+    },
+    "U5": {
+      "models": [
+        "(model \"${KIPRJMOD}/libraries/3dmodels/kicad/Crystal.3dshapes/Crystal_SMD_3225-4Pin_3.2x2.5mm.step\"\n\t(offset\n\t\t(xyz 0 0 0)\n\t)\n\t(scale\n\t\t(xyz 1 1 1)\n\t)\n\t(rotate\n\t\t(xyz 0 0 0)\n\t)\n)\n"
+      ],
+      "status": "library",
+      "notes": ""
+    },
+    "U8": {
+      "models": [
+        "(model \"${KIPRJMOD}/libraries/3dmodels/kicad/Package_SO.3dshapes/SOIC-20W_7.5x12.8mm_P1.27mm.step\"\n\t(offset\n\t\t(xyz 0 0 0)\n\t)\n\t(scale\n\t\t(xyz 1 1 1)\n\t)\n\t(rotate\n\t\t(xyz 0 0 0)\n\t)\n)\n"
+      ],
+      "status": "library",
+      "notes": ""
+    },
+    "U9": {
+      "models": [
+        "(model \"${KIPRJMOD}/libraries/3dmodels/kicad/Package_SO.3dshapes/TSSOP-24_4.4x7.8mm_P0.65mm.step\"\n\t(offset\n\t\t(xyz 0 0 0)\n\t)\n\t(scale\n\t\t(xyz 1 1 1)\n\t)\n\t(rotate\n\t\t(xyz 0 0 0)\n\t)\n)\n"
+      ],
+      "status": "library",
+      "notes": ""
+    }
+  },
+  "asset_sha256": {
+    "${KIPRJMOD}/libraries/3dmodels/kicad/Capacitor_SMD.3dshapes/C_0805_2012Metric.step": "9a669c1a2f1ea25b88b401acef6efeaa80a067bd7da9db6993de719a7fbe155c",
+    "${KIPRJMOD}/libraries/3dmodels/kicad/Capacitor_SMD.3dshapes/C_1812_4532Metric.step": "be9e130425233dd580e42f23cf98ed84335b8e1671ef374a8d185999ab4c2d93",
+    "${KIPRJMOD}/libraries/3dmodels/kicad/Capacitor_THT.3dshapes/CP_Radial_D8.0mm_P3.50mm.step": "abedfe603cd28231e16fb158d7b3f8875be74514f602e356364f48f073d0ef8e",
+    "${KIPRJMOD}/libraries/3dmodels/kicad/Crystal.3dshapes/Crystal_SMD_3225-4Pin_3.2x2.5mm.step": "d2a89df82ee5f0f56ef23ee59c8161b8d4e92af2b21959d72778316dde3f9f22",
+    "${KIPRJMOD}/libraries/3dmodels/kicad/Diode_SMD.3dshapes/D_MiniMELF.step": "bab3a3356a14efb0438caca9adf53472dea34425715606e933f092f87f73f650",
+    "${KIPRJMOD}/libraries/3dmodels/kicad/Diode_SMD.3dshapes/D_SMA.step": "1cfddd4e3b1bf22b8fc6ee3258c2aade882ed7b85b528e23b9db42437775a1db",
+    "${KIPRJMOD}/libraries/3dmodels/kicad/Diode_SMD.3dshapes/D_SMB.step": "029466277d91e9f5492556be93e46611049e07115c7913880c547afa96058ed4",
+    "${KIPRJMOD}/libraries/3dmodels/kicad/Diode_SMD.3dshapes/D_SOD-323.step": "cd8619b2119cd95683a2c5e660ab4f2d4db674f696cd6f9e9756f221171a214d",
+    "${KIPRJMOD}/libraries/3dmodels/kicad/Inductor_SMD.3dshapes/L_0805_2012Metric.step": "751a8ae26d20698bfe8303aa2fc7ec986a8b9a7154699b94bf2a13d4ad401425",
+    "${KIPRJMOD}/libraries/3dmodels/kicad/LED_SMD.3dshapes/LED_0805_2012Metric.step": "0aa8b791804f5d72a2fc7d1bf231dd9959207d83df8ad801176fbc459f575b98",
+    "${KIPRJMOD}/libraries/3dmodels/kicad/Package_QFP.3dshapes/LQFP-48_7x7mm_P0.5mm.step": "9dea352d93177c2904afd7d7b68ea8855ce1ab691f69f8b3e13655600514b6bf",
+    "${KIPRJMOD}/libraries/3dmodels/kicad/Package_SO.3dshapes/HTSOP-8-1EP_3.9x4.9mm_Pitch1.27mm.step": "801dd3a2b815a7eb830be234b2f0a2c87fadd58bb8db7b1f2d50f17e9dcaf732",
+    "${KIPRJMOD}/libraries/3dmodels/kicad/Package_SO.3dshapes/MSOP-10_3x3mm_P0.5mm.step": "b8f88eac3ce221c2ccb0b5048f9ad49c2ef4af148f8ae50c4e232e357683f547",
+    "${KIPRJMOD}/libraries/3dmodels/kicad/Package_SO.3dshapes/SOIC-16_3.9x9.9mm_P1.27mm.step": "d5eeddb4c0b304dc61950919b126fc61d7586abd5f16ab71a2a79759ec6498bf",
+    "${KIPRJMOD}/libraries/3dmodels/kicad/Package_SO.3dshapes/SOIC-20W_7.5x12.8mm_P1.27mm.step": "59a10b341e6972b31d81802a048060326da627d8b92dcf4263064f4f62ec808e",
+    "${KIPRJMOD}/libraries/3dmodels/kicad/Package_SO.3dshapes/TSSOP-24_4.4x7.8mm_P0.65mm.step": "706322f42d9793ebf28d5b80100a68bfa8769998a00b78acadf7af937fc1454f",
+    "${KIPRJMOD}/libraries/3dmodels/kicad/Package_TO_SOT_SMD.3dshapes/SOT-223.step": "77ad6dbacc493cb619c728f26d2ddcf461eb0feb6b977b47d01d51e67016f654",
+    "${KIPRJMOD}/libraries/3dmodels/kicad/Package_TO_SOT_SMD.3dshapes/SOT-23-5.step": "720a6eab0024069bbee68e7cb4c3ff1149468a34611225cdc852662c5d0ec2b7",
+    "${KIPRJMOD}/libraries/3dmodels/kicad/Package_TO_SOT_SMD.3dshapes/SOT-23.step": "dd5d1711204e1d8d26cd11490923bd84340820baa69538c385a4300ec2539bc0",
+    "${KIPRJMOD}/libraries/3dmodels/kicad/Package_TO_SOT_SMD.3dshapes/TO-252-2.step": "3eb4c99603a4fe837c2fe9308bc174769ded87a785a0df48d2dc441432ee8b4c",
+    "${KIPRJMOD}/libraries/3dmodels/kicad/Resistor_SMD.3dshapes/R_0805_2012Metric.step": "ded342cdb394fb45395227beaaa75cc390613cf2581b29cd6d22c12abd6103b2",
+    "${KIPRJMOD}/libraries/3dmodels/kicad/Resistor_SMD.3dshapes/R_2512_6332Metric.step": "76b2052a3c120193de7cdc0af99157b6f375e9a4af7721e3e3d012968c877f27",
+    "${KIPRJMOD}/libraries/3dmodels/simplified/B1.wrl": "1eabdb27f650968bea86661aacf7d43c56de834e9c8f42cb4ba9891e81d2ec6a",
+    "${KIPRJMOD}/libraries/3dmodels/simplified/C2.wrl": "4fb861668ba7817fa19ff9738913166251770413fd1ffe178e7f2fa43832baeb",
+    "${KIPRJMOD}/libraries/3dmodels/simplified/C28.wrl": "535346a229c0e7a96ccc2c712670c32c7bbf26674c7d066fcf4606d0fd547c86",
+    "${KIPRJMOD}/libraries/3dmodels/simplified/C6.wrl": "4a4cd010008ed40e6ff8ee3fefc0888870765c2452bd1469396ec39b2da095b3",
+    "${KIPRJMOD}/libraries/3dmodels/simplified/C8.wrl": "4fb861668ba7817fa19ff9738913166251770413fd1ffe178e7f2fa43832baeb",
+    "${KIPRJMOD}/libraries/3dmodels/simplified/F1.wrl": "499474febd38905181d029891aff616056418e3c05b2831989b1929455956c65",
+    "${KIPRJMOD}/libraries/3dmodels/simplified/L1_CDRH104R.wrl": "6ef594402a6a53b4d8d3eb784670e82e587f7c636386e33f1f24b8fb3c38d390",
+    "${KIPRJMOD}/libraries/3dmodels/simplified/M1.wrl": "98253fa007c82ca88ded6b88c354119553da5cf09cceadaa1599e514b1dc375e",
+    "${KIPRJMOD}/libraries/3dmodels/simplified/PUSB1.wrl": "4acff876444871b53b2035a7d89d0f6007a624eaaaf76e2aeb883c47dc2ca073",
+    "${KIPRJMOD}/libraries/3dmodels/simplified/RV1.wrl": "fed446dff9a6e8680d8878925b332d6dc638de3e2fb1c41d6269335f0eb5b94d",
+    "${KIPRJMOD}/libraries/3dmodels/simplified/RV2.wrl": "fed446dff9a6e8680d8878925b332d6dc638de3e2fb1c41d6269335f0eb5b94d",
+    "${KIPRJMOD}/libraries/3dmodels/simplified/RV3.wrl": "fed446dff9a6e8680d8878925b332d6dc638de3e2fb1c41d6269335f0eb5b94d",
+    "${KIPRJMOD}/libraries/3dmodels/simplified/RV4.wrl": "fed446dff9a6e8680d8878925b332d6dc638de3e2fb1c41d6269335f0eb5b94d",
+    "${KIPRJMOD}/libraries/3dmodels/simplified/RV5.wrl": "fed446dff9a6e8680d8878925b332d6dc638de3e2fb1c41d6269335f0eb5b94d",
+    "${KIPRJMOD}/libraries/3dmodels/simplified/RV6.wrl": "fed446dff9a6e8680d8878925b332d6dc638de3e2fb1c41d6269335f0eb5b94d",
+    "${KIPRJMOD}/libraries/3dmodels/simplified/RV7.wrl": "fed446dff9a6e8680d8878925b332d6dc638de3e2fb1c41d6269335f0eb5b94d",
+    "${KIPRJMOD}/libraries/3dmodels/simplified/S1.wrl": "ab0eb8f4e111b3da058a99030ae53b1b2a460d83b95d2ad858926166294e801f",
+    "${KIPRJMOD}/libraries/3dmodels/simplified/S2.wrl": "ab0eb8f4e111b3da058a99030ae53b1b2a460d83b95d2ad858926166294e801f",
+    "${KIPRJMOD}/libraries/3dmodels/simplified/SW1.wrl": "19797993db8da71fd8b0364683b58d858031b64b6e00aab3e0462301d22fa695",
+    "${KIPRJMOD}/libraries/3dmodels/simplified/U3.wrl": "3b9aa9fed65880481c31ee8d81913855c82ea1b5d9ca7cd4df26891e7cfcf904",
+    "${KIPRJMOD}/libraries/3dmodels/supplier/CKMTW_F-FPC1M12P-B310_C2895039.wrl": "693f1675930eefaeab4b4fdb82fc6cb9a59f199e1707c0795d54e8d6d217a65b",
+    "${KIPRJMOD}/libraries/3dmodels/supplier/DB9-TH_KH-DR9-F5.08.wrl": "9234a9dc883c5f0797ad132108b84cea8f3b8bad8e09ed5a2eedda8b413b2bc6",
+    "${KIPRJMOD}/libraries/3dmodels/supplier/DC-IN-TH_PJ-102AH.wrl": "d9afa90ed35905136c7490f408b9a6bef38b1d7aa11bfadd84769437f53a598a",
+    "${KIPRJMOD}/libraries/3dmodels/supplier/HDR-TH_30P-P2.00-M-LI-2X15P.wrl": "afc42816f10e495ab8764556eaaacb7184eeb37ab4bd509e8fcd3873920e9fd2",
+    "${KIPRJMOD}/libraries/3dmodels/supplier/HY_Vertical_2P_C146062.wrl": "50d1f8a8699311938793defab6b24c6f40ff4e4051cd16e93081da24e306e45c",
+    "${KIPRJMOD}/libraries/3dmodels/supplier/HY_Vertical_3P_C146063.wrl": "8019810a28d1b2666b3f7390cc3ec0322e12f2e480c8ebb151d9a77d559d4811",
+    "${KIPRJMOD}/libraries/3dmodels/supplier/HY_Vertical_4P_C146064.wrl": "7930391404cb2ac964996fee0631351b2087d76e8589c2c76161ea643b4de793",
+    "${KIPRJMOD}/libraries/3dmodels/supplier/HY_Vertical_5P_C146065.wrl": "909b6e47e4bad0f8b8a549675f9324292a0738caf65a064720e58beda26ef66c",
+    "${KIPRJMOD}/libraries/3dmodels/supplier/POWERDI-5_L5.4-W4.0-H1.0-LS6.5.wrl": "b7488970a7d808347673c45285ded653e5ae27f22f991babd5eda221495bfa16",
+    "${KIPRJMOD}/libraries/3dmodels/supplier/RJ45-TH_HR911105A.wrl": "095c4b7fd0b6bd787364298daa85061c10f06aa3598135213d19ea8b0ad10d7e",
+    "${KIPRJMOD}/libraries/3dmodels/supplier/USB-TH_73725-0110BLF.wrl": "d4a4952c357917f65e1cf4ac6bab284b291065747c9c64fd635d4779cde65c02",
+    "${KIPRJMOD}/libraries/3dmodels/supplier/X1SON-2_L1.0-W0.6-P0.65-BI-1.wrl": "bcb4b0491608815578c6805aed88e297068eec814824fe5ad0211561c086576a"
+  },
+  "validated_by_footprint_equivalence_to": "11574c6dc1389f0780f0de33fb9c5bc8ed36a9be4d440cb30c8677d8740ab47c"
+}

@@ -1,0 +1,75 @@
+{
+  "source": "C:\\Users\\Duong\\Documents\\Codex\\2026-12-08\\https-github-com-aklofas-kicad-happy\\outputs\\schematic-kicad",
+  "output": "C:\\Users\\Duong\\Documents\\Codex\\2026-12-08\\https-github-com-aklofas-kicad-happy\\outputs\\schematic-kicad-zk7180m",
+  "pinout_source": "https://www.zk-rfid.com/en/product_show.php?id=84&lm=46",
+  "removed_objects": [
+    {
+      "type": "wire",
+      "uuid": "0aba59ef-92f3-445d-8a62-daac8b454e43"
+    },
+    {
+      "type": "wire",
+      "uuid": "15d170b0-caab-4438-a00b-5995f370e7d9"
+    },
+    {
+      "type": "wire",
+      "uuid": "645e9631-0f38-466b-908f-684262620233"
+    },
+    {
+      "type": "wire",
+      "uuid": "9de3805c-021d-4d8b-8721-ba47841b5b58"
+    },
+    {
+      "type": "wire",
+      "uuid": "bbd1bfef-693d-4ac1-86cc-2f7d1cb44c8d"
+    },
+    {
+      "type": "wire",
+      "uuid": "e7d1d9ca-1619-4d3c-a307-11eab0d38b4c"
+    },
+    {
+      "type": "label",
+      "uuid": "a7ac3238-c748-4398-8960-9bbafdbc9b84"
+    },
+    {
+      "type": "label",
+      "uuid": "df398ebb-6668-4c70-9390-1a6d1d879f85"
+    },
+    {
+      "type": "symbol",
+      "uuid": "28378a1f-35dc-48ba-bc64-c6463a4ce9d7"
+    },
+    {
+      "type": "symbol",
+      "uuid": "347de67c-f06b-4c3a-b7fc-11c16b96a6a2"
+    },
+    {
+      "type": "symbol",
+      "uuid": "919b91bc-f9ea-46a4-a31e-419cea5236d7"
+    },
+    {
+      "type": "symbol",
+      "uuid": "c20b37fb-880c-409e-93e8-3b6c1395c74f"
+    },
+    {
+      "type": "symbol",
+      "uuid": "cae09c98-390a-4bc6-8b1d-d058042347a9"
+    }
+  ],
+  "added_ref": "R99",
+  "P1_pin_names": {
+    "1": "VCC",
+    "2": "VCC",
+    "3": "GND",
+    "4": "GND",
+    "5": "EN",
+    "6": "RESERVED",
+    "7": "RESERVED",
+    "8": "RESERVED",
+    "9": "RXD",
+    "10": "TXD",
+    "11": "RESERVED",
+    "12": "RESERVED"
+  },
+  "unchanged_objects_textually_preserved": 1561
+}

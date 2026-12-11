@@ -1,0 +1,536 @@
+{
+ "sha": "d9e67cb2939c9e0dfa2257b710ecffb029e551fc5edef436eb04489b9847ff0b",
+ "counts": {
+  "PASS": 26,
+  "PENDING": 11
+ },
+ "rule_count": 37,
+ "rules": {
+  "E01": {
+   "status": "PASS",
+   "evidence": "0 net tách cụm. Đã đối chiếu VSENSE, ENA, GND của U1 và 3 đầu ra cảm biến với nhóm pad. 0 sai khác schematic–PCB.",
+   "sources": [
+    "whole-opt-evidence/mesures.json",
+    "whole-opt-evidence/drc.json"
+   ]
+  },
+  "E02": {
+   "status": "PASS",
+   "evidence": "Kiểm lại 7 rail của cây nguồn và 6 hành lang đã duyệt. Thứ tự nguồn và các khối theo POWER-REVIEW.md của máy in.",
+   "sources": [
+    "whole-opt-evidence/mesures.json",
+    "whole-opt-evidence/rails.json"
+   ]
+  },
+  "E03": {
+   "status": "PENDING",
+   "evidence": "Trong 131 net tín hiệu/điều khiển/analog, hình học đã chứng minh đường hồi cho 75, còn 56 net chưa đủ bằng chứng. 153/233 lần chuyển lớp được chứng minh. 177/177 pad GND cùng cụm.",
+   "sources": [
+    "whole-opt-evidence/e03/effective.json",
+    "whole-opt-evidence/e03/result.json",
+    "whole-opt-evidence/motor.json",
+    "whole-opt-evidence/e03/miso-extended.json",
+    "whole-opt-evidence/e03/dir-handoff.json",
+    "whole-opt-evidence/e03/io0-handoff.json",
+    "whole-opt-evidence/e03/dir-native-copper.json",
+    "whole-opt-evidence/e03/io0-center.json",
+    "whole-opt-evidence/e03/io0-width.json",
+    "whole-opt-evidence/final-three-pads.json"
+   ]
+  },
+  "E04": {
+   "status": "PASS",
+   "evidence": "Đo bằng hình đồng đã đổ. 6/6 hành lang đủ bề rộng đã chốt. Đo riêng bốn pad của P1.",
+   "sources": [
+    "whole-opt-evidence/rails.json",
+    "whole-opt-evidence/p1.json"
+   ]
+  },
+  "E04b": {
+   "status": "PASS",
+   "evidence": "98 via của chín cụm công suất. Vành đồng tiếp xúc đặc bé nhất 98.53% ở hai lớp đã chọn. P1 được đo riêng.",
+   "sources": [
+    "whole-opt-evidence/mesures.json",
+    "whole-opt-evidence/via-cong-suat.csv",
+    "whole-opt-evidence/p1.json"
+   ]
+  },
+  "E04c": {
+   "status": "PASS",
+   "evidence": "Đối chiếu biên đồng quanh Q1 với bản duyệt. Vai lõm tại giao pad P1 và polygon đạt tối thiểu 135.0°.",
+   "sources": [
+    "whole-opt-evidence/delta.json",
+    "whole-opt-evidence/p1.json"
+   ]
+  },
+  "E05": {
+   "status": "PASS",
+   "evidence": "63/63 pad GND tụ vào mặt phẳng chung. Đã kiểm hành lang GND cục bộ từ 9 tụ tới chân GND của U1/U3/U12/U4, gồm các tiếp xúc vành via thực. Chênh diện tích đồng nguồn mặt trên ở các cụm U1/U3/W5500 so với mẫu tối đa 0.000000 mm².",
+   "sources": [
+    "whole-opt-evidence/delta.json",
+    "whole-opt-evidence/mesures.json",
+    "whole-opt-evidence/bypass.json"
+   ]
+  },
+  "E05a": {
+   "status": "PASS",
+   "evidence": "Cắt thử riêng từng pad nguồn của C13/C14 trên mặt trên và kiểm đường vật lý tới ESP32. So hình đồng cụm via, tụ và chân VIN/VMOTOR với bản duyệt.",
+   "sources": [
+    "whole-opt-evidence/mesures.json",
+    "whole-opt-evidence/delta.json"
+   ]
+  },
+  "E07": {
+   "status": "PASS",
+   "evidence": "Đối chiếu toàn bộ nhóm pad theo net với thiết kế duyệt có L4 phân tách nguồn analog và F1 phân tách nguồn motor.",
+   "sources": [
+    "whole-opt-evidence/delta.json"
+   ]
+  },
+  "E08a": {
+   "status": "PASS",
+   "evidence": "Quét bốn lớp và so 87 vị trí hình học từng đánh dấu. Bộ phân loại hiện báo 0 nhóm vai/nhánh và 0 tiếp giáp nhọn. Đo lại cả điểm đánh dấu cũ lẫn chân hàn đang nối tại G10, G12, G14, G18, G31. Kiểm riêng giao pad–polygon P1 tại G59.",
+   "sources": [
+    "whole-opt-evidence/rescan.json",
+    "whole-opt-evidence/acute/audit.json",
+    "whole-opt-evidence/sites87/verified.json",
+    "whole-opt-evidence/legacy-active-pads.json",
+    "whole-opt-evidence/p1.json",
+    "whole-opt-evidence/delta.json",
+    "whole-opt-evidence/final-three-pads.json"
+   ]
+  },
+  "E08b": {
+   "status": "PASS",
+   "evidence": "Quét bốn lớp và so 87 vị trí hình học từng đánh dấu. Bộ phân loại hiện báo 0 nhóm vai/nhánh và 0 tiếp giáp nhọn. Đo lại cả điểm đánh dấu cũ lẫn chân hàn đang nối tại G10, G12, G14, G18, G31. Kiểm riêng giao pad–polygon P1 tại G59.",
+   "sources": [
+    "whole-opt-evidence/rescan.json",
+    "whole-opt-evidence/acute/audit.json",
+    "whole-opt-evidence/sites87/verified.json",
+    "whole-opt-evidence/legacy-active-pads.json",
+    "whole-opt-evidence/p1.json",
+    "whole-opt-evidence/delta.json",
+    "whole-opt-evidence/final-three-pads.json"
+   ]
+  },
+  "E08c": {
+   "status": "PASS",
+   "evidence": "Quét bốn lớp và so 87 vị trí hình học từng đánh dấu. Bộ phân loại hiện báo 0 nhóm vai/nhánh và 0 tiếp giáp nhọn. Đo lại cả điểm đánh dấu cũ lẫn chân hàn đang nối tại G10, G12, G14, G18, G31. Kiểm riêng giao pad–polygon P1 tại G59.",
+   "sources": [
+    "whole-opt-evidence/rescan.json",
+    "whole-opt-evidence/acute/audit.json",
+    "whole-opt-evidence/sites87/verified.json",
+    "whole-opt-evidence/legacy-active-pads.json",
+    "whole-opt-evidence/p1.json",
+    "whole-opt-evidence/delta.json",
+    "whole-opt-evidence/final-three-pads.json"
+   ]
+  },
+  "E08d": {
+   "status": "PASS",
+   "evidence": "Quét bốn lớp và so 87 vị trí hình học từng đánh dấu. Bộ phân loại hiện báo 0 nhóm vai/nhánh và 0 tiếp giáp nhọn. Đo lại cả điểm đánh dấu cũ lẫn chân hàn đang nối tại G10, G12, G14, G18, G31. Kiểm riêng giao pad–polygon P1 tại G59.",
+   "sources": [
+    "whole-opt-evidence/rescan.json",
+    "whole-opt-evidence/acute/audit.json",
+    "whole-opt-evidence/sites87/verified.json",
+    "whole-opt-evidence/legacy-active-pads.json",
+    "whole-opt-evidence/p1.json",
+    "whole-opt-evidence/delta.json",
+    "whole-opt-evidence/final-three-pads.json"
+   ]
+  },
+  "E08e": {
+   "status": "PASS",
+   "evidence": "Kiểm 105 đường chức năng áp dụng và 120 nhánh phụ theo cặp chân. 0 đường chức năng và 0 nhánh phụ vượt 5 via. Các ứng viên rút ngắn phải kiểm cả các tuyến lân cận và GND.",
+   "sources": [
+    "whole-opt-evidence/functional.json",
+    "whole-opt-evidence/rescan.json",
+    "whole-opt-evidence/e03/result.json"
+   ]
+  },
+  "E09": {
+   "status": "PASS",
+   "evidence": "Nhóm pad VREG_5V của U3 và TOCAP/1V2O của U12 khớp bản đã duyệt, từng net liền mạch.",
+   "sources": [
+    "whole-opt-evidence/delta.json",
+    "whole-opt-evidence/mesures.json"
+   ]
+  },
+  "E10": {
+   "status": "PENDING",
+   "evidence": "Dòng nguồn vào xấp xỉ 24 V/2 A. Chờ dòng pha motor, tải đầu in theo chế độ in, số liệu sụt áp/nhiệt, và định mức thực của đầu nối cùng cáp RFID.",
+   "sources": [
+    "whole-opt-evidence/rails.json",
+    "whole-opt-evidence/p1.json"
+   ]
+  },
+  "E11": {
+   "status": "PASS",
+   "evidence": "So khớp bốn schematic và BOM hiện hành với bản đã duyệt các dây nội khối.",
+   "sources": [
+    "whole-opt-evidence/delta.json"
+   ]
+  },
+  "E12": {
+   "status": "PENDING",
+   "evidence": "Đo các phân đoạn cặp USB/W5500. Tổng via trên các net cặp là 0, khoảng hở RX+/EXRES1 0.542 mm. Cần bằng chứng đường hồi quanh magnetics và xác nhận trở kháng chế tạo.",
+   "sources": [
+    "whole-opt-evidence/mesures.json",
+    "whole-opt-evidence/e03/result.json"
+   ]
+  },
+  "E13": {
+   "status": "PENDING",
+   "evidence": "Diện tích plane xâm nhập vùng cách ly J4 lớn nhất 0.000000 mm². Cần khép bằng chứng GND cho toàn khối PHY và các đuôi RX sát biến áp.",
+   "sources": [
+    "whole-opt-evidence/mesures.json",
+    "whole-opt-evidence/delta.json",
+    "whole-opt-evidence/e03/result.json"
+   ]
+  },
+  "M01": {
+   "status": "PASS",
+   "evidence": "Bo 120 × 115 mm, 4 lớp, 266 footprint mặt trên và 2 lỗ M3. So với bản tham chiếu 334195c8, cả 266 footprint cùng đường bao, bảng lớp và stackup đều trùng.",
+   "sources": [
+    "whole-opt-evidence/mechanical.json",
+    "whole-opt-evidence/drc.json",
+    "whole-opt-evidence/mesures.json"
+   ]
+  },
+  "M02": {
+   "status": "PENDING",
+   "evidence": "Các mốc USB Host, DB9, RJ45, USB-B, DC, SW1 và hướng P1 trùng bản đã đối chiếu CAD. Cần thử cắm, rút và kiểm tra chiều cao công tắc SW1 với vỏ thật.",
+   "sources": [
+    "whole-opt-evidence/mechanical.json",
+    "whole-opt-evidence/drc.json",
+    "whole-opt-evidence/mesures.json"
+   ]
+  },
+  "M03": {
+   "status": "PENDING",
+   "evidence": "MH1 và MH2 có lỗ Ø3,2 mm ở (17,0; 20,0) và (115,5; 29,7) mm. Khoảng cách ngang hai tâm 98,5 mm. Cần đo Y = 20 mm của trụ trái trên cụm lắp thật.",
+   "sources": [
+    "whole-opt-evidence/mechanical.json",
+    "whole-opt-evidence/drc.json",
+    "whole-opt-evidence/mesures.json"
+   ]
+  },
+  "M05": {
+   "status": "PENDING",
+   "evidence": "260 thân linh kiện, 33.670 cặp hộp bao 3D, 0 cặp giao danh định. R57 tại (55; 36,6) ở trước U5 tại (55; 39,5) mm theo hướng đã chốt. Cần thử thao tác và khoảng hở thực tế khi lắp vỏ, cáp và phụ kiện.",
+   "sources": [
+    "whole-opt-evidence/mechanical.json",
+    "whole-opt-evidence/drc.json",
+    "whole-opt-evidence/mesures.json"
+   ]
+  },
+  "M07": {
+   "status": "PASS",
+   "evidence": "Cả 50 đối tượng chữ và 266 footprint giữ đúng hình học bản đã kiểm. Bốn sheet schematic giữ nguyên. DRC chuẩn trên bản hiện tại có 0 lỗi/cảnh báo chữ in.",
+   "sources": [
+    "whole-opt-evidence/mechanical.json",
+    "whole-opt-evidence/drc.json",
+    "whole-opt-evidence/mesures.json"
+   ]
+  },
+  "M08": {
+   "status": "PASS",
+   "evidence": "260 liên kết model phân giải, 54 tệp model trùng SHA-256. Bốn test point và hai lỗ là đặc tính của PCB. Có 3 model minh họa, 17 model giản lược theo kích thước và 7 model theo họ linh kiện. Kích thước lắp ráp thực của các model đại diện thuộc M02/M05.",
+   "sources": [
+    "whole-opt-evidence/mechanical.json",
+    "whole-opt-evidence/drc.json",
+    "whole-opt-evidence/mesures.json"
+   ]
+  },
+  "C01": {
+   "status": "PENDING",
+   "evidence": "Đủ 266 footprint cùng số pad/chức năng như bản đã so. AOD407 chân 1 G, 2 D, 3 S và tab D. KiCad báo 0 sai khác schematic–PCB. Cần mã đặt hàng cụ thể của Q2, Q3 và Q4 để xác nhận package và chân từng biến thể.",
+   "sources": [
+    "whole-opt-evidence/mechanical.json",
+    "whole-opt-evidence/drc.json",
+    "whole-opt-evidence/mesures.json"
+   ]
+  },
+  "C02": {
+   "status": "PENDING",
+   "evidence": "BOM hiện tại, thư viện, footprint và schematic trùng với bản đã kiểm. RV1–RV7 ghi 3386P, IC1/IC2 ghi AMS1117-3.3. L1 bán dưới tên OEM. Cần mã hãng của lô 22 µH, dòng đỉnh và RMS của ứng dụng để chốt mức tải. Cáp và đầu ghép P1 cũng chưa có bằng chứng dòng tải thực.",
+   "sources": [
+    "whole-opt-evidence/mechanical.json",
+    "whole-opt-evidence/drc.json",
+    "whole-opt-evidence/mesures.json"
+   ]
+  },
+  "C03": {
+   "status": "PENDING",
+   "evidence": "P1 là F-FPC1M12P-B310 12 chân, pad 1–2 nối +5 V, pad 3–4 nối GND. P2–P8 dùng HY2.0 đứng, xuyên lỗ. Pinout và footprint giữ đúng bản đã kiểm. Cần đối chiếu mặt tiếp xúc FFC và đầu cáp hai phía trên mẫu thật. Dòng định mức cáp và đầu nối tại P1 chưa được xác nhận.",
+   "sources": [
+    "whole-opt-evidence/mechanical.json",
+    "whole-opt-evidence/drc.json",
+    "whole-opt-evidence/mesures.json"
+   ]
+  },
+  "C05": {
+   "status": "PENDING",
+   "evidence": "18 net xác định theo sheet cảm biến và tên đầu ra đều có một cụm pad. GAP1/GAP2/RB lần lượt đến M1.17/.18/.4. GAP1 thu–phát riêng, GAP2 và ribbon dùng cảm biến tích hợp bên ngoài bo. Cần thử ngưỡng và phân biệt vật liệu thật khi kéo 60 mm/s.",
+   "sources": [
+    "whole-opt-evidence/mechanical.json",
+    "whole-opt-evidence/drc.json",
+    "whole-opt-evidence/mesures.json"
+   ]
+  },
+  "C06": {
+   "status": "PASS",
+   "evidence": "11/11 điện trở thay biến trở (R109–R119) thông đúng hai đầu tương ứng RV1–RV7 trên PCB. Bốn cầu chia có hai điện trở, ba biến trở nối hai cực có một điện trở. BOM phương án tinh chỉnh đánh dấu cả 11 vị trí DNP.",
+   "sources": [
+    "whole-opt-evidence/mechanical.json",
+    "whole-opt-evidence/drc.json",
+    "whole-opt-evidence/mesures.json"
+   ]
+  },
+  "C07": {
+   "status": "PASS",
+   "evidence": "U9 dùng TCA9535. R131 kéo A0 xuống GND, R132/R133 kéo riêng A1/A2 lên 3,3 V, địa chỉ 7-bit 0x26. SCL/SDA ở U9.22/.23. PULSE từ M1.32 đến U3.21, DIR từ M1.33 đến U3.22.",
+   "sources": [
+    "whole-opt-evidence/mechanical.json",
+    "whole-opt-evidence/drc.json",
+    "whole-opt-evidence/mesures.json"
+   ]
+  },
+  "V01": {
+   "status": "PASS",
+   "evidence": "Đối chiếu KiCad native sau refill, schematic, kiểu bo 4 lớp, các hồ sơ máy in và kiểm tra cơ khí theo phiên bản.",
+   "sources": [
+    "whole-opt-evidence/mechanical.json",
+    "whole-opt-evidence/drc.json",
+    "whole-opt-evidence/mesures.json"
+   ]
+  },
+  "V02": {
+   "status": "PASS",
+   "evidence": "KiCad có 0 vi phạm DRC theo cấu hình dự án, 0 hở, 0 khác schematic–PCB, 0 ERC. Bật thêm năm phép kiểm tùy chọn ghi 1 mục (footprint_type_mismatch).",
+   "sources": [
+    "whole-opt-evidence/drc.json",
+    "whole-opt-evidence/erc.json",
+    "whole-opt-evidence/optional-drc.json"
+   ]
+  },
+  "V03": {
+   "status": "PASS",
+   "evidence": "Footprint, ngăn xếp lớp, cấu hình và schematic so trùng nguồn. Các điểm còn vi phạm và thiếu bằng chứng được tách riêng trong bảng này.",
+   "sources": [
+    "whole-opt-evidence/mechanical.json",
+    "whole-opt-evidence/delta.json"
+   ]
+  },
+  "V04": {
+   "status": "PASS",
+   "evidence": "Lưu bản trước khi cập nhật. Kiểm SHA-256 của PCB chính, PCB giải nén từ XZ và ZIP. Đối chiếu các ảnh với bản trong ZIP và mã PCB trên ảnh khi xuất bản.",
+   "sources": [
+    "delivery-hashes.json",
+    "whole-opt-verified.json"
+   ]
+  },
+  "V05": {
+   "status": "PASS",
+   "evidence": "Các kết quả điện và hình học đi kèm SHA-256 cùng hồ sơ thử. Hạng mục còn phụ thuộc linh kiện thực, tín hiệu, dòng tải hoặc vỏ được ghi riêng.",
+   "sources": [
+    "whole-opt-evidence/mesures.json",
+    "whole-opt-evidence/mechanical.json",
+    "whole-opt-evidence/e03/result.json"
+   ]
+  },
+  "V06": {
+   "status": "PASS",
+   "evidence": "Quét các vị trí tương tự trên toàn bo. Tách dữ liệu máy in khỏi bộ quy tắc thiết kế chung.",
+   "sources": [
+    "whole-opt-evidence/rescan.json",
+    "whole-opt-evidence/acute/audit.json",
+    "whole-opt-evidence/e03/result.json"
+   ]
+  }
+ },
+ "local_return_certificates": {
+  "/W5500_MISO": "e03/miso-extended.json",
+  "/DIR": "e03/dir-handoff.json",
+  "/IO0": "e03/io0-handoff.json"
+ },
+ "pending_legacy_sites": {
+  "G10": {
+   "id": "G10",
+   "rule": "E08c",
+   "net": "Net-(U4-RTS#)",
+   "layer": "F.Cu",
+   "ref": "U4.4",
+   "xy": [
+    73.6,
+    21.541813
+   ],
+   "original_points": [
+    [
+     73.6,
+     21.541813
+    ]
+   ],
+   "depth_mm": [
+    0.6087
+   ],
+   "min_measured_angle_deg": 180,
+   "remaining_turns": [],
+   "inside": false,
+   "change_mm2": 0.0,
+   "status": "kiểm lại"
+  },
+  "G12": {
+   "id": "G12",
+   "rule": "E08c",
+   "net": "/W5500_IRQ",
+   "layer": "F.Cu",
+   "ref": "R81.2",
+   "xy": [
+    62.809374,
+    38.016874
+   ],
+   "original_points": [
+    [
+     62.809374,
+     38.016874
+    ]
+   ],
+   "depth_mm": [
+    0.00313
+   ],
+   "min_measured_angle_deg": 135.0,
+   "remaining_turns": [],
+   "inside": false,
+   "change_mm2": 0.0,
+   "status": "kiểm lại"
+  },
+  "G14": {
+   "id": "G14",
+   "rule": "E08c",
+   "net": "/W5500_RST",
+   "layer": "F.Cu",
+   "ref": "R63.2",
+   "xy": [
+    59.791813,
+    44.9
+   ],
+   "original_points": [
+    [
+     59.791813,
+     44.9
+    ]
+   ],
+   "depth_mm": [
+    1.675
+   ],
+   "min_measured_angle_deg": 180,
+   "remaining_turns": [],
+   "inside": false,
+   "change_mm2": 0.93768,
+   "status": "kiểm lại"
+  },
+  "G18": {
+   "id": "G18",
+   "rule": "E08c",
+   "net": "/EN",
+   "layer": "F.Cu",
+   "ref": "S2.1",
+   "xy": [
+    30.958187,
+    60.1
+   ],
+   "original_points": [
+    [
+     30.958187,
+     60.1
+    ]
+   ],
+   "depth_mm": [
+    0.2947
+   ],
+   "min_measured_angle_deg": 180,
+   "remaining_turns": [],
+   "inside": false,
+   "change_mm2": 0.51352,
+   "status": "kiểm lại"
+  },
+  "G31": {
+   "id": "G31",
+   "rule": "E08c",
+   "net": "/W5500_RST",
+   "layer": "B.Cu",
+   "ref": "M1.24",
+   "xy": [
+    40.708187,
+    39.35
+   ],
+   "original_points": [
+    [
+     40.708187,
+     39.35
+    ]
+   ],
+   "depth_mm": [
+    9.73936
+   ],
+   "min_measured_angle_deg": 180,
+   "remaining_turns": [],
+   "inside": false,
+   "change_mm2": 0.0,
+   "status": "kiểm lại"
+  },
+  "G59": {
+   "id": "G59",
+   "rule": "E08d",
+   "net": "+5",
+   "layer": "F.Cu",
+   "ref": "P1.1",
+   "xy": [
+    8.76,
+    58.6
+   ],
+   "original_points": [
+    [
+     8.985,
+     58.6
+    ],
+    [
+     8.535,
+     58.6
+    ]
+   ],
+   "depth_mm": [
+    0.0,
+    0.0
+   ],
+   "min_measured_angle_deg": 180,
+   "remaining_turns": [],
+   "inside": true,
+   "change_mm2": 2.41779,
+   "status": "kiểm lại"
+  }
+ },
+ "over_limit_functional": {},
+ "over_limit_secondary": [],
+ "drc": {
+  "drc": 0,
+  "opens": 0,
+  "parity": 0,
+  "erc": 0
+ },
+ "ground": {
+  "center_pending_nets": 42,
+  "strip_pending_nets": 49,
+  "transfer_pending_nets": 38,
+  "pending_nets": 56,
+  "pending_transfers": 80,
+  "supported_nets": 75,
+  "supported_transfers": 153,
+  "fixed_layer_reference_pending_nets": 27
+ },
+ "geometry": {
+  "sharp": 0,
+  "shoulder_groups": 0
+ }
+}

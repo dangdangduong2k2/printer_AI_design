@@ -1,0 +1,192 @@
+{
+  "board_sha256": "f5616a0e82f6d0147a79e39625c46e47eeb31a48bbc975903f0ae5251c5d0a73",
+  "status": "NOT_READY_FOR_ROUTING",
+  "review_scope": "Placement and net connectivity inspection. Not signal integrity, power integrity, thermal or EMC signoff. No routing performed.",
+  "tracks": 0,
+  "vias": 0,
+  "zones": 0,
+  "measurements": [
+    {
+      "from": "U1.7",
+      "to": "C9.2",
+      "net": "+24",
+      "straight_pad_center_mm": 8.643
+    },
+    {
+      "from": "U1.7",
+      "to": "C10.2",
+      "net": "+24",
+      "straight_pad_center_mm": 9.0
+    },
+    {
+      "from": "U1.1",
+      "to": "C1.1",
+      "net": "Net-(U1-BOOT)",
+      "straight_pad_center_mm": 7.184
+    },
+    {
+      "from": "U1.8",
+      "to": "C1.2",
+      "net": "Net-(D1-BOT)",
+      "straight_pad_center_mm": 11.413
+    },
+    {
+      "from": "U1.8",
+      "to": "L1.1",
+      "net": "Net-(D1-BOT)",
+      "straight_pad_center_mm": 10.317
+    },
+    {
+      "from": "U1.8",
+      "to": "D1.3",
+      "net": "Net-(D1-BOT)",
+      "straight_pad_center_mm": 5.436
+    },
+    {
+      "from": "M1.13",
+      "to": "R84.1",
+      "net": "/D_N",
+      "straight_pad_center_mm": 38.567
+    },
+    {
+      "from": "M1.14",
+      "to": "R86.1",
+      "net": "/D_P",
+      "straight_pad_center_mm": 37.635
+    },
+    {
+      "from": "M1.2",
+      "to": "C14.2",
+      "net": "+3.3",
+      "straight_pad_center_mm": 4.598
+    },
+    {
+      "from": "U3.6",
+      "to": "C26.1",
+      "net": "/MOTOR TB6600HG/VMOTOR",
+      "straight_pad_center_mm": 7.05
+    },
+    {
+      "from": "U3.20",
+      "to": "C50.1",
+      "net": "/MOTOR TB6600HG/VMOTOR",
+      "straight_pad_center_mm": 7.05
+    },
+    {
+      "from": "U3.15",
+      "to": "R11.1",
+      "net": "Net-(U3-NFA)",
+      "straight_pad_center_mm": 4.037
+    },
+    {
+      "from": "U3.11",
+      "to": "R12.1",
+      "net": "Net-(U3-NFB)",
+      "straight_pad_center_mm": 4.159
+    },
+    {
+      "from": "U9.24",
+      "to": "C69.1",
+      "net": "+3.3",
+      "straight_pad_center_mm": 2.664
+    },
+    {
+      "from": "U13.5",
+      "to": "C67.1",
+      "net": "+3.3",
+      "straight_pad_center_mm": 2.135
+    },
+    {
+      "from": "U12.30",
+      "to": "U5.1",
+      "net": "/XI",
+      "straight_pad_center_mm": 5.949
+    },
+    {
+      "from": "U12.31",
+      "to": "U5.3",
+      "net": "/XO",
+      "straight_pad_center_mm": 4.273
+    }
+  ],
+  "w5500_nearest_same_net_pin": [
+    {
+      "from": "U12.11",
+      "to": "C17.2",
+      "net": "3.3VA",
+      "straight_pad_center_mm": 2.471
+    },
+    {
+      "from": "U12.4",
+      "to": "C18.2",
+      "net": "3.3VA",
+      "straight_pad_center_mm": 2.357
+    },
+    {
+      "from": "U12.4",
+      "to": "C19.2",
+      "net": "3.3VA",
+      "straight_pad_center_mm": 4.939
+    },
+    {
+      "from": "U12.4",
+      "to": "C20.2",
+      "net": "3.3VA",
+      "straight_pad_center_mm": 6.161
+    },
+    {
+      "from": "U12.4",
+      "to": "C21.2",
+      "net": "3.3VA",
+      "straight_pad_center_mm": 8.131
+    },
+    {
+      "from": "U12.4",
+      "to": "C22.2",
+      "net": "3.3VA",
+      "straight_pad_center_mm": 10.432
+    },
+    {
+      "from": "U12.5",
+      "to": "C30.2",
+      "net": "/RX-",
+      "straight_pad_center_mm": 6.209
+    },
+    {
+      "from": "U12.6",
+      "to": "C36.2",
+      "net": "/RX+",
+      "straight_pad_center_mm": 7.814
+    },
+    {
+      "from": "U12.22",
+      "to": "C40.2",
+      "net": "Net-(U12-1V2O)",
+      "straight_pad_center_mm": 13.583
+    },
+    {
+      "from": "U12.20",
+      "to": "C41.2",
+      "net": "Net-(U12-TOCAP)",
+      "straight_pad_center_mm": 13.338
+    },
+    {
+      "from": "U12.30",
+      "to": "C29.1",
+      "net": "/XI",
+      "straight_pad_center_mm": 6.055
+    },
+    {
+      "from": "U12.31",
+      "to": "C32.1",
+      "net": "/XO",
+      "straight_pad_center_mm": 6.055
+    }
+  ],
+  "measurement_note": "Straight pad-centre distances are lower bounds, not routed trace lengths or pass/fail limits. Common power-net nearest-pad distance does not prove correct capacitor-to-pin association.",
+  "sources": [
+    "https://www.ti.com/lit/ds/symlink/tps5430.pdf",
+    "https://docs.wiznet.io/Design-Guide/hardware_design_guide",
+    "https://docs.espressif.com/projects/esp-hardware-design-guidelines/en/latest/esp32s3/pcb-layout-design.html"
+  ]
+}

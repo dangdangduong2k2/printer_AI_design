@@ -1,0 +1,246 @@
+{
+  "before_sha256": "d9e67cb2939c9e0dfa2257b710ecffb029e551fc5edef436eb04489b9847ff0b",
+  "after_sha256": "b016449cdbf503a1590ee0baeac725588c5dd092c9c9b0a497c8236d503211de",
+  "method": "Single-layer unbranched direct F.Cu chains between two pad crossings, including tracks terminating inside off-center pad copper. F.Cu vertical/horizontal center-axis offset <=0.15mm, span <=12mm, >=2 bends, >=0.25mm trace saved. Clearance to nearest foreign F.Cu feature, GND full width In1.Cu. Preliminary candidates only (shoulders, native DRC for any edit).",
+  "criteria": {
+    "layers": [
+      "F.Cu"
+    ],
+    "max_axis_offset_mm": 0.15,
+    "max_span_mm": 12,
+    "min_bends": 2,
+    "min_saved_mm": 0.25,
+    "min_foreign_clearance_mm": 0.2,
+    "reference": "In1.Cu GND, full proposed trace width, using refilled copper"
+  },
+  "before": {
+    "pad_to_pad_chains_checked": 169,
+    "chains_with_detour_matching_criteria": 17,
+    "straight_paths_clear_and_with_gnd": 3,
+    "direct_paths_touching_foreign_copper": 14
+  },
+  "after": {
+    "pad_to_pad_chains_checked": 169,
+    "chains_with_detour_matching_criteria": 14,
+    "straight_paths_clear_and_with_gnd": 0,
+    "direct_paths_touching_foreign_copper": 14
+  },
+  "corrected": [
+    {
+      "net": "/OPTICAL DIGITAL SENSORS/G1_SET",
+      "pads": [
+        "R109.2",
+        "R101.1"
+      ],
+      "old_trace_mm": 4.986701,
+      "new_trace_mm": 2.5875,
+      "bends_before": 6,
+      "bends_after": 0
+    },
+    {
+      "net": "/OPTICAL DIGITAL SENSORS/G2_SET",
+      "pads": [
+        "R112.2",
+        "R104.1"
+      ],
+      "old_trace_mm": 4.986701,
+      "new_trace_mm": 2.5875,
+      "bends_before": 6,
+      "bends_after": 0
+    },
+    {
+      "net": "/OPTICAL DIGITAL SENSORS/RB_SET",
+      "pads": [
+        "R115.2",
+        "R107.1"
+      ],
+      "old_trace_mm": 4.914214,
+      "new_trace_mm": 2.5875,
+      "bends_before": 6,
+      "bends_after": 0
+    }
+  ],
+  "remaining_screened_cases": [
+    {
+      "net": "Net-(U15-OUT)",
+      "pads": [
+        "R108.2",
+        "U15.1"
+      ],
+      "nearest_foreign_net": "GND",
+      "nearest_foreign_kind": "pad",
+      "nearest_foreign_feature": "U15.2",
+      "direct_clearance_mm": 0.0
+    },
+    {
+      "net": "Net-(U13-OUT)",
+      "pads": [
+        "U13.1",
+        "R102.2"
+      ],
+      "nearest_foreign_net": "GND",
+      "nearest_foreign_kind": "pad",
+      "nearest_foreign_feature": "U13.2",
+      "direct_clearance_mm": 0.0
+    },
+    {
+      "net": "Net-(U14-OUT)",
+      "pads": [
+        "U14.1",
+        "R105.2"
+      ],
+      "nearest_foreign_net": "GND",
+      "nearest_foreign_kind": "pad",
+      "nearest_foreign_feature": "U14.2",
+      "direct_clearance_mm": 0.0
+    },
+    {
+      "net": "Net-(LED1-Pad2)",
+      "pads": [
+        "R3.1",
+        "LED1.2"
+      ],
+      "nearest_foreign_net": "GND",
+      "nearest_foreign_kind": "pad",
+      "nearest_foreign_feature": "R3.2",
+      "direct_clearance_mm": 0.0
+    },
+    {
+      "net": "Net-(Q5-B)",
+      "pads": [
+        "R48.1",
+        "R50.1"
+      ],
+      "nearest_foreign_net": "GND",
+      "nearest_foreign_kind": "pad",
+      "nearest_foreign_feature": "R50.2",
+      "direct_clearance_mm": 0.0
+    },
+    {
+      "net": "/DI1",
+      "pads": [
+        "R59.1",
+        "R73.1"
+      ],
+      "nearest_foreign_net": "GND",
+      "nearest_foreign_kind": "pad",
+      "nearest_foreign_feature": "R73.2",
+      "direct_clearance_mm": 0.0
+    },
+    {
+      "net": "/CLK",
+      "pads": [
+        "R70.1",
+        "R77.1"
+      ],
+      "nearest_foreign_net": "GND",
+      "nearest_foreign_kind": "pad",
+      "nearest_foreign_feature": "R77.2",
+      "direct_clearance_mm": 0.0
+    },
+    {
+      "net": "/LAT",
+      "pads": [
+        "R74.1",
+        "R79.1"
+      ],
+      "nearest_foreign_net": "+5",
+      "nearest_foreign_kind": "pad",
+      "nearest_foreign_feature": "R79.2",
+      "direct_clearance_mm": 0.0
+    },
+    {
+      "net": "/DI2",
+      "pads": [
+        "R75.1",
+        "R64.1"
+      ],
+      "nearest_foreign_net": "GND",
+      "nearest_foreign_kind": "drawing",
+      "nearest_foreign_feature": "b5f6556e-8f1f-520d-8eca-bbe6bda380c0",
+      "direct_clearance_mm": 0.0
+    },
+    {
+      "net": "/STB1",
+      "pads": [
+        "R10.1",
+        "R4.1"
+      ],
+      "nearest_foreign_net": "GND",
+      "nearest_foreign_kind": "drawing",
+      "nearest_foreign_feature": "afed0252-9691-50f2-879e-65892418f660",
+      "direct_clearance_mm": 0.0
+    },
+    {
+      "net": "/STB2",
+      "pads": [
+        "R44.1",
+        "R47.1"
+      ],
+      "nearest_foreign_net": "GND",
+      "nearest_foreign_kind": "drawing",
+      "nearest_foreign_feature": "fc9c1967-7c20-56d0-b33d-98c670dc5e77",
+      "direct_clearance_mm": 0.0
+    },
+    {
+      "net": "/STB3",
+      "pads": [
+        "R51.1",
+        "R49.1"
+      ],
+      "nearest_foreign_net": "GND",
+      "nearest_foreign_kind": "drawing",
+      "nearest_foreign_feature": "9938082d-9018-5b77-bcf7-16f7b90558bc",
+      "direct_clearance_mm": 0.0
+    },
+    {
+      "net": "/STB4",
+      "pads": [
+        "R52.1",
+        "R53.1"
+      ],
+      "nearest_foreign_net": "GND",
+      "nearest_foreign_kind": "drawing",
+      "nearest_foreign_feature": "295ff12a-45eb-5d35-a372-2fd6a7718fa2",
+      "direct_clearance_mm": 0.0
+    },
+    {
+      "net": "Net-(Q5-B)",
+      "pads": [
+        "Q5.1",
+        "R50.1"
+      ],
+      "nearest_foreign_net": "GND",
+      "nearest_foreign_kind": "drawing",
+      "nearest_foreign_feature": "7042a631-38e6-5b0f-b50e-6cc984a0bc7b",
+      "direct_clearance_mm": 0.0
+    }
+  ],
+  "earlier_audit": {
+    "examined_json_excerpts": [
+      [
+        "/OPTICAL DIGITAL SENSORS/G1_SET",
+        "F.Cu",
+        7,
+        "sensor block or corresponding digital output; separately evaluated",
+        []
+      ],
+      [
+        "/OPTICAL DIGITAL SENSORS/RB_SET",
+        "F.Cu",
+        7,
+        "sensor block or corresponding digital output; separately evaluated",
+        []
+      ],
+      [
+        "/OPTICAL DIGITAL SENSORS/G2_SET",
+        "F.Cu",
+        7,
+        "sensor block or corresponding digital output; separately evaluated",
+        []
+      ]
+    ],
+    "survey_classification": "80 sensor or associated output chains were recorded as separately evaluated in the broad sweep. The three seven-segment branches above were assigned that reason.",
+    "rule_check": "In work/whole-opt/verify/matrix.py, E08e was assigned PASS if the main and secondary routes had no violation of the five-via cap. Local bend reductions did not enter the boolean."
+  }
+}

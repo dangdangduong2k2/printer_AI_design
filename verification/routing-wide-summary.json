@@ -1,0 +1,78 @@
+{
+  "board_sha256": "081176408fdf22dfdd27cac2c416fb05290f81ff603661fd60b804bc8b09e95c",
+  "baseline_sha256": "5c79f9c7ba8d80d709d7fd74bfd5b2839fbdbab99e2a16ac766de3946506a620",
+  "layers": [
+    "F.Cu",
+    "In1.Cu",
+    "In2.Cu",
+    "B.Cu"
+  ],
+  "routed_net_count": 104,
+  "net_names_with_changed_primitives": [
+    "+3.3",
+    "+3.3_MCU_Ex",
+    "+5",
+    "/CH340_DTR",
+    "/DI2",
+    "/DIR",
+    "/DO2",
+    "/EN",
+    "/ETH_CHASSIS",
+    "/IO0",
+    "/M1",
+    "/MOTOR TB6600HG/VMOTOR",
+    "/MOTOR TB6600HG/VREF",
+    "/MOTOR_EN",
+    "/MOTOR_RESET",
+    "/MOTOR_TQ",
+    "/PULSE",
+    "/STB1",
+    "/STB2",
+    "/W5500_CS",
+    "/W5500_IRQ",
+    "3.3VA",
+    "GND",
+    "Net-(C37-Pad2)",
+    "Net-(D1-BOT)",
+    "Net-(R118-Pad1)",
+    "Net-(U1-BOOT)",
+    "Net-(U12-EXRES1)",
+    "Net-(U3-MO)",
+    "Net-(U9-A0)",
+    "Net-(U9-A2)"
+  ],
+  "segments_before": 1366,
+  "segments_after": 1326,
+  "via_count": 451,
+  "moved_vias": 19,
+  "winding_capacitor_banks": [
+    {
+      "cap": "C26",
+      "vias": 12,
+      "min_annulus_edge_gap_mm": 0.1589,
+      "minimum_copper_contact_fraction": {
+        "F.Cu": 1.0,
+        "In2.Cu": 1.0
+      }
+    },
+    {
+      "cap": "C50",
+      "vias": 12,
+      "min_annulus_edge_gap_mm": 0.1589,
+      "minimum_copper_contact_fraction": {
+        "F.Cu": 1.0,
+        "In2.Cu": 1.0
+      }
+    }
+  ],
+  "pad_groups_unchanged": true,
+  "footprints_unchanged": true,
+  "contour_samples_before": 167,
+  "contour_samples_after": 73,
+  "remaining_sample_classification": {
+    "boundary_between_touching_pours": 7,
+    "obtuse_or_smooth_on_physical_boundary": 8,
+    "component_thermal_relief": 58
+  },
+  "method": "Per net and layer, native filled copper union and track connectivity graph. Boundary turn checked at 0.045 mm and 0.115 mm along each side, candidate threshold 94 and 93 degrees of direction change; raw readings are candidates, not DRC errors. Copper is in the board coordinate system."
+}

@@ -1,0 +1,42 @@
+copper graphic shapes: 1759 e.g. [(('GND', 'F.Cu'), 283), (('+3.3', 'F.Cu'), 115), (('3.3VA', 'F.Cu'), 56), (('+5', 'F.Cu'), 52), (('GND', 'In2.Cu'), 25), (('+3.3_MCU_Ex', 'F.Cu'), 21), (('/W5500_IRQ', 'F.Cu'), 18), (('/MOTOR TB6600HG/VREF', 'F.Cu'), 18)]
+
+A. T/Y junctions outside pad/via: 22 | with a concave corner <=90deg not filled: 1
+   OPEN {'net': 'Net-(D1-BOT)', 'layer': 'F.Cu', 'x': 95.7, 'y': 20.655, 'dirs': [45, 90, 180, 270], 'open': [(90, [False, False]), (90, [False, False])]}
+   2-segment bends <=90deg outside pad/via with unfilled inner corner: 0
+
+B. concave outline corners with empty-side angle <132deg (merged copper, all nets/layers): 543
+   by angle bucket: [(0, 37), (15, 5), (30, 1), (45, 20), (60, 16), (75, 8), (90, 232), (105, 106), (120, 118)]
+
+C. track entries into wider SMD pads; "sharp" = concave corner <132deg on merged outline within 0.30 mm of the entry
+    pad short side <= track width 20
+    ('power', 'ok') 238
+    ('power', 'sharp') 8
+    ('signal', 'ok') 414
+    ('signal', 'sharp') 7
+    SHARP ('D13.1', 'GND', 'F.Cu', 77.22, 15.35, 0.22, 0.3, 0.5, [(112.5, 0.316, 0.034), (112.5, 0.034, 0.316)])
+    SHARP ('R16.2', '/IO2', 'F.Cu', 13.1, 65.0875, 0.2, 1.025, 1.4, [(131.2, 0.492, 0.133)])
+    SHARP ('U12.4', '3.3VA', 'F.Cu', 56.25, 26.575, 0.2, 1.475, 0.3, [(112.5, 0.058, 0.045), (112.5, 0.045, 0.058)])
+    SHARP ('U12.11', '3.3VA', 'F.Cu', 52.75, 26.575, 0.2, 1.475, 0.3, [(112.5, 0.058, 0.045), (112.5, 0.045, 0.058)])
+    SHARP ('U12.15', '3.3VA', 'F.Cu', 51.575, 28.25, 0.2, 0.3, 1.475, [(112.5, 0.045, 0.058), (112.5, 0.058, 0.045)])
+    SHARP ('U12.21', '3.3VA', 'F.Cu', 51.575, 31.25, 0.2, 0.3, 1.475, [(112.5, 0.045, 0.058), (112.5, 0.058, 0.045)])
+    SHARP ('U12.17', '3.3VA', 'F.Cu', 51.575, 29.25, 0.2, 0.3, 1.475, [(112.5, 0.045, 0.058), (112.5, 0.058, 0.045)])
+    SHARP ('U12.8', '3.3VA', 'F.Cu', 54.25, 26.575, 0.2, 1.475, 0.3, [(112.5, 0.058, 0.045), (112.5, 0.045, 0.058)])
+    SHARP ('C21.2', '3.3VA', 'F.Cu', 48.45, 36.425, 0.6, 1.0, 1.45, [(90.0, 0.887, 0.141)])
+    SHARP ('U2.6', 'Net-(U2-V-)', 'F.Cu', 30.905, 25.5, 0.2, 1.95, 0.6, [(131.3, 0.63, 0.258)])
+    SHARP ('R102.2', 'Net-(U13-OUT)', 'F.Cu', 22.7, 82.5875, 0.2, 1.025, 1.4, [(90.0, 0.238, 0.047)])
+    SHARP ('R105.2', 'Net-(U14-OUT)', 'F.Cu', 44.7, 82.5875, 0.2, 1.025, 1.4, [(90.0, 0.238, 0.047)])
+    SHARP ('R15.1', 'Net-(P1-RXD)', 'F.Cu', 13.1, 62.9125, 0.2, 1.025, 1.4, [(131.2, 0.133, 0.492)])
+    SHARP ('M1.12', '/IO8', 'F.Cu', 33.335, 52.0, 0.2, 1.5, 0.9, [(90.0, 0.299, 0.443)])
+    SHARP ('M1.35', '/IO42', 'F.Cu', 25.715, 34.5, 0.2, 1.5, 0.9, [(131.7, 0.436, 0.177)])
+
+D. vias centred in / overlapping same-net SMD pads: [('EDGE', '3.3VA', 'R71.2', 58.625, 21.7, 0.0)]
+   vias touched by a track on a layer where no track passes through the via centre: 0
+   via /EN (40.95, 58.25) present: True layers with same-net copper at centre: ['F.Cu', 'In1.Cu', 'In2.Cu', 'B.Cu']
+   via +5 (100.05, 40.4) present: True layers with same-net copper at centre: ['F.Cu', 'In1.Cu', 'In2.Cu', 'B.Cu']
+   via +5 (100.05, 41.6) present: True layers with same-net copper at centre: ['F.Cu', 'In1.Cu', 'In2.Cu', 'B.Cu']
+   via 3.3VA (60.95, 22.85) present: True layers with same-net copper at centre: ['F.Cu', 'In1.Cu', 'In2.Cu', 'B.Cu']
+   old vias still present? []
+   pad C74.1 GND tracks ending in pad: 1 in F.Cu zone fill: False nearest vias (dist,x,y): [(1.1, 45.175, 39.7875), (1.6989, 44.875, 40.75)]
+   pad R50.2 GND tracks ending in pad: 1 in F.Cu zone fill: False nearest vias (dist,x,y): [(1.6207, 95.5625, 98.4175), (2.7189, 94.0625, 98.0075)]
+   pad C16.2 /EN tracks ending in pad: 3 in F.Cu zone fill: False nearest vias (dist,x,y): [(1.4327, 40.95, 58.25), (5.6354, 34.625, 60.0)]
+   pad D10.2 +5 tracks ending in pad: 0 in F.Cu zone fill: False nearest vias (dist,x,y): [(2.0402, 100.05, 40.4), (2.0402, 100.05, 41.6)]

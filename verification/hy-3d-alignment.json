@@ -1,0 +1,95 @@
+{
+  "board_sha256": "625bf45ac27efd0f46a3d7cdf9806b7ae20bfa03ab86c898db969813a3181b76",
+  "changed_refs": [
+    "P2",
+    "P3",
+    "P4",
+    "P5",
+    "P6",
+    "P7",
+    "P8"
+  ],
+  "pads_nets_placements_and_nonvisual_data_unchanged": true,
+  "model_sources": {
+    "2": {
+      "model_source": "https://www.lcsc.com/product-detail/C146062.html",
+      "offset_xyz_mm": [
+        0.00265,
+        0.85,
+        -0.0
+      ],
+      "rotate_z": 180,
+      "pin_row_max_alignment_error_mm": 0.0,
+      "body_dimensions_mm": [
+        6.0,
+        5.1001,
+        8.1001
+      ],
+      "refs": [
+        "P4",
+        "P7",
+        "P8"
+      ],
+      "physical_identity_to_TGIC": "family equivalent for visualization, not manufacturer certified"
+    },
+    "3": {
+      "model_source": "https://www.lcsc.com/product-detail/C146063.html",
+      "offset_xyz_mm": [
+        0.00265,
+        0.85,
+        -0.1999
+      ],
+      "rotate_z": 180,
+      "pin_row_max_alignment_error_mm": 1.431146867680866e-17,
+      "body_dimensions_mm": [
+        8.0,
+        5.1001,
+        8.100100000000001
+      ],
+      "refs": [
+        "P6"
+      ],
+      "physical_identity_to_TGIC": "family equivalent for visualization, not manufacturer certified"
+    },
+    "4": {
+      "model_source": "https://www.lcsc.com/product-detail/C146064.html",
+      "offset_xyz_mm": [
+        0.00265,
+        0.85,
+        -0.0
+      ],
+      "rotate_z": 180,
+      "pin_row_max_alignment_error_mm": 0.0,
+      "body_dimensions_mm": [
+        10.0,
+        5.1001,
+        8.1001
+      ],
+      "refs": [
+        "P2",
+        "P5"
+      ],
+      "physical_identity_to_TGIC": "family equivalent for visualization, not manufacturer certified"
+    },
+    "5": {
+      "model_source": "https://www.lcsc.com/product-detail/C146065.html",
+      "offset_xyz_mm": [
+        0.00265,
+        0.851,
+        -0.0
+      ],
+      "rotate_z": 180,
+      "pin_row_max_alignment_error_mm": 1.431146867680866e-17,
+      "body_dimensions_mm": [
+        12.0,
+        5.100099999999999,
+        8.1001
+      ],
+      "refs": [
+        "P3"
+      ],
+      "physical_identity_to_TGIC": "family equivalent for visualization, not manufacturer certified"
+    }
+  },
+  "P1": "Unchanged reservation: no published connector pitch/MPN from ZK."
+}

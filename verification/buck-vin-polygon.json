@@ -1,0 +1,108 @@
+{
+  "board_sha256": "1c736fee2771e13dbfbab61308368a14bf50ce2dd5f1d79209652caca6a90da9",
+  "net": "+24",
+  "layer": "F.Cu",
+  "solid_connections": [
+    "C9.2",
+    "C10.2",
+    "U1.7"
+  ],
+  "distribution_layer": "B.Cu",
+  "via_centers_mm": [
+    [
+      99.4,
+      31.3
+    ],
+    [
+      99.4,
+      30.3
+    ],
+    [
+      100.4,
+      28.65
+    ],
+    [
+      100.4,
+      29.65
+    ],
+    [
+      100.4,
+      30.65
+    ],
+    [
+      101.4,
+      28.65
+    ],
+    [
+      101.4,
+      29.65
+    ],
+    [
+      101.4,
+      30.65
+    ],
+    [
+      99.4,
+      28.3
+    ],
+    [
+      99.4,
+      29.3
+    ]
+  ],
+  "existing_vias": 2,
+  "new_vias": 8,
+  "top_filled_area_mm2": 20.84799,
+  "via_land_mm": 0.8,
+  "drill_mm": 0.4,
+  "source_pad": "SW1.2",
+  "bottom_source_annulus_contact_mm2": 0.7731,
+  "all_via_lands_connected_to_source_in_same_bottom_filled_polygon": true,
+  "continuous_top_corridor_mm": 1.2,
+  "top_corridor_centerline_endpoints_mm": [
+    [
+      99.53875,
+      28.1
+    ],
+    [
+      97.2,
+      23.515
+    ]
+  ],
+  "prior_FCu_track_width_mm": 0.6,
+  "main_spine_width_y26_05_mm": 1.2075,
+  "approach_width_x96_95_mm": 1.21,
+  "VIN_pin_land_width_mm": 0.6,
+  "nearby_unchanged_switch_track_width_mm": 1.2,
+  "pad_clearance_mm": {
+    "U1.6": 0.367696,
+    "U1.5": 1.34877,
+    "C10.1": 0.21,
+    "C9.1": 0.21,
+    "L1.1": 0.2075
+  },
+  "retained_ground_stub_clearance_mm": {
+    "C9": 0.635,
+    "C10": 0.33711
+  },
+  "new_antipads_in_other_existing_power_zones": 0,
+  "ground_routing_stage": "reserved; no GND copper added",
+  "reported_widths": "native filled copper sections, not current or thermal simulation",
+  "native_after_refill": {
+    "new_violations": 0,
+    "existing_violations": 36,
+    "parity": 4,
+    "unconnected_other": 436,
+    "unconnected_power": 0
+  },
+  "footprint_pin_mapping_unchanged": true,
+  "other_27_zone_definitions_unchanged": true,
+  "native_refill_roundoff": [
+    {
+      "name": "5V distribution1",
+      "area_mm2": 2.8474452725945996e-07,
+      "boundary_shift_mm": 1.4904221036626252e-06
+    }
+  ],
+  "reference": "https://www.ti.com/lit/ds/symlink/tps5430.pdf#page=23"
+}

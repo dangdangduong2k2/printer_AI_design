@@ -1,0 +1,58 @@
+{
+ "before": "5f9e6a3dabad9113e76a197b0ceef9bcb876f6459fb1f4c57bbae4e763b9d30f",
+ "after": "d9e67cb2939c9e0dfa2257b710ecffb029e551fc5edef436eb04489b9847ff0b",
+ "physical_before": {
+  "vias": 763,
+  "gnd": 257,
+  "track_mm": 6201.01
+ },
+ "physical_after": {
+  "vias": 708,
+  "gnd": 271,
+  "track_mm": 5952.2
+ },
+ "main_count": 105,
+ "main_before_over": 18,
+ "main_after_over": 0,
+ "secondary_count": 120,
+ "secondary_before_over": 12,
+ "secondary_after_over": 0,
+ "pad_pairs_measured": 431,
+ "rules": {
+  "PASS": 26,
+  "PENDING": 11
+ },
+ "ground_before": {
+  "center_pending_nets": 42,
+  "strip_pending_nets": 54,
+  "transfer_pending_nets": 43,
+  "pending_nets": 62,
+  "pending_transfers": 99,
+  "supported_nets": 69,
+  "supported_transfers": 197,
+  "fixed_layer_reference_pending_nets": 28
+ },
+ "ground_after": {
+  "center_pending_nets": 42,
+  "strip_pending_nets": 49,
+  "transfer_pending_nets": 38,
+  "pending_nets": 56,
+  "pending_transfers": 80,
+  "supported_nets": 75,
+  "supported_transfers": 153,
+  "fixed_layer_reference_pending_nets": 27
+ },
+ "drc": {
+  "violations": 0,
+  "unconnected_items": 0,
+  "schematic_parity": 0
+ },
+ "power_continuous": 6,
+ "power_corridors": 6,
+ "layers": [
+  "F.Cu",
+  "In1.Cu",
+  "In2.Cu",
+  "B.Cu"
+ ]
+}

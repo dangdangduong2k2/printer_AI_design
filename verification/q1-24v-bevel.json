@@ -1,0 +1,62 @@
+{
+  "board_sha256": "892cf1acbe08bc189cffe26fcd5eddddcb1226ac20fc81972cd11ea235aebd30",
+  "baseline_sha256": "ecf97931b70a8942cbf280c654b3d28612f20335260b4ff78662230cd32d8d64",
+  "net": "+24",
+  "layer": "B.Cu",
+  "recovered_copper_mm2": 3.23729011,
+  "removed_metal_mm2": 0.0,
+  "native_added_copper_bounds_mm": [
+    102.5,
+    93.2,
+    104.171872,
+    97.727273
+  ],
+  "nominal_slot_until_original_bottom_mm2": 3.235,
+  "remaining_unfilled_area_in_nominal_slot_mm2": 0.0,
+  "three_native_boundary_segments_mm": [
+    [
+      [
+        102.5,
+        58.0
+      ],
+      [
+        102.5,
+        93.2
+      ]
+    ],
+    [
+      [
+        102.5,
+        93.2
+      ],
+      [
+        104.1,
+        94.8
+      ]
+    ],
+    [
+      [
+        104.1,
+        94.8
+      ],
+      [
+        106.668666,
+        94.8
+      ]
+    ]
+  ],
+  "actual_edge_directions_deg": [
+    90.0,
+    45.0,
+    0.0
+  ],
+  "outside_opening_angles_deg": [
+    135.0,
+    135.0
+  ],
+  "bevel_length_mm": 2.2627417,
+  "preview_sha256": {
+    "q1-24v-bevel.pdf": "2fc2755015790fafa30342cf94a36dcdbc2689969575320defef59039b874d54",
+    "q1-24v-bevel.png": "428b8d0fff47fc8650497d6f1b5334b8c932eb846f2b69fd1f1d7467f3ff1401"
+  }
+}

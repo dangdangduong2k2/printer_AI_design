@@ -1,0 +1,494 @@
+{
+  "board_sha256": "081176408fdf22dfdd27cac2c416fb05290f81ff603661fd60b804bc8b09e95c",
+  "baseline_sha256": "5c79f9c7ba8d80d709d7fd74bfd5b2839fbdbab99e2a16ac766de3946506a620",
+  "all_pad_groups_preserved": true,
+  "footprint_positions_verified": 266,
+  "changed_routed_nets": {
+    "+3.3": {
+      "changed_native_features": {
+        "segment": 12,
+        "drawing": 3
+      },
+      "before": {
+        "tracks": 62,
+        "vias": 44,
+        "length_mm": 89.393982
+      },
+      "after": {
+        "tracks": 62,
+        "vias": 44,
+        "length_mm": 89.393982
+      }
+    },
+    "+3.3_MCU_Ex": {
+      "changed_native_features": {
+        "drawing": 1
+      },
+      "before": {
+        "tracks": 16,
+        "vias": 9,
+        "length_mm": 25.393305
+      },
+      "after": {
+        "tracks": 16,
+        "vias": 9,
+        "length_mm": 25.393305
+      }
+    },
+    "+5": {
+      "changed_native_features": {
+        "segment": 5,
+        "drawing": 1
+      },
+      "before": {
+        "tracks": 38,
+        "vias": 27,
+        "length_mm": 46.03324
+      },
+      "after": {
+        "tracks": 33,
+        "vias": 27,
+        "length_mm": 41.536184
+      }
+    },
+    "/CH340_DTR": {
+      "changed_native_features": {
+        "drawing": 1
+      },
+      "before": {
+        "tracks": 11,
+        "vias": 2,
+        "length_mm": 27.280067
+      },
+      "after": {
+        "tracks": 11,
+        "vias": 2,
+        "length_mm": 27.280067
+      }
+    },
+    "/DI2": {
+      "changed_native_features": {
+        "segment": 8
+      },
+      "before": {
+        "tracks": 22,
+        "vias": 0,
+        "length_mm": 45.069985
+      },
+      "after": {
+        "tracks": 20,
+        "vias": 0,
+        "length_mm": 43.915986
+      }
+    },
+    "/DIR": {
+      "changed_native_features": {
+        "segment": 7
+      },
+      "before": {
+        "tracks": 33,
+        "vias": 5,
+        "length_mm": 114.571675
+      },
+      "after": {
+        "tracks": 32,
+        "vias": 5,
+        "length_mm": 114.425229
+      }
+    },
+    "/DO2": {
+      "changed_native_features": {
+        "segment": 8
+      },
+      "before": {
+        "tracks": 14,
+        "vias": 1,
+        "length_mm": 41.946281
+      },
+      "after": {
+        "tracks": 12,
+        "vias": 1,
+        "length_mm": 41.946281
+      }
+    },
+    "/EN": {
+      "changed_native_features": {
+        "segment": 6
+      },
+      "before": {
+        "tracks": 27,
+        "vias": 6,
+        "length_mm": 111.661111
+      },
+      "after": {
+        "tracks": 25,
+        "vias": 6,
+        "length_mm": 111.532705
+      }
+    },
+    "/ETH_CHASSIS": {
+      "changed_native_features": {
+        "drawing": 3
+      },
+      "before": {
+        "tracks": 13,
+        "vias": 0,
+        "length_mm": 48.278877
+      },
+      "after": {
+        "tracks": 13,
+        "vias": 0,
+        "length_mm": 48.278877
+      }
+    },
+    "/IO0": {
+      "changed_native_features": {
+        "segment": 15,
+        "drawing": 8
+      },
+      "before": {
+        "tracks": 41,
+        "vias": 8,
+        "length_mm": 139.658507
+      },
+      "after": {
+        "tracks": 40,
+        "vias": 8,
+        "length_mm": 138.037187
+      }
+    },
+    "/M1": {
+      "changed_native_features": {
+        "segment": 5
+      },
+      "before": {
+        "tracks": 20,
+        "vias": 4,
+        "length_mm": 103.742996
+      },
+      "after": {
+        "tracks": 19,
+        "vias": 4,
+        "length_mm": 103.596549
+      }
+    },
+    "/MOTOR TB6600HG/VMOTOR": {
+      "changed_native_features": {
+        "via": 17
+      },
+      "before": {
+        "tracks": 0,
+        "vias": 34,
+        "length_mm": 0
+      },
+      "after": {
+        "tracks": 0,
+        "vias": 34,
+        "length_mm": 0
+      }
+    },
+    "/MOTOR TB6600HG/VREF": {
+      "changed_native_features": {
+        "segment": 3,
+        "drawing": 2
+      },
+      "before": {
+        "tracks": 18,
+        "vias": 5,
+        "length_mm": 50.022413
+      },
+      "after": {
+        "tracks": 17,
+        "vias": 5,
+        "length_mm": 49.93957
+      }
+    },
+    "/MOTOR_EN": {
+      "changed_native_features": {
+        "segment": 5
+      },
+      "before": {
+        "tracks": 31,
+        "vias": 7,
+        "length_mm": 95.707599
+      },
+      "after": {
+        "tracks": 30,
+        "vias": 7,
+        "length_mm": 95.634376
+      }
+    },
+    "/MOTOR_RESET": {
+      "changed_native_features": {
+        "segment": 9,
+        "drawing": 4
+      },
+      "before": {
+        "tracks": 25,
+        "vias": 5,
+        "length_mm": 100.370193
+      },
+      "after": {
+        "tracks": 24,
+        "vias": 5,
+        "length_mm": 99.153036
+      }
+    },
+    "/MOTOR_TQ": {
+      "changed_native_features": {
+        "segment": 14,
+        "drawing": 5
+      },
+      "before": {
+        "tracks": 23,
+        "vias": 6,
+        "length_mm": 74.12257
+      },
+      "after": {
+        "tracks": 23,
+        "vias": 6,
+        "length_mm": 73.458357
+      }
+    },
+    "/PULSE": {
+      "changed_native_features": {
+        "segment": 19
+      },
+      "before": {
+        "tracks": 36,
+        "vias": 3,
+        "length_mm": 110.010878
+      },
+      "after": {
+        "tracks": 31,
+        "vias": 3,
+        "length_mm": 109.520498
+      }
+    },
+    "/STB1": {
+      "changed_native_features": {
+        "segment": 8
+      },
+      "before": {
+        "tracks": 21,
+        "vias": 2,
+        "length_mm": 41.634718
+      },
+      "after": {
+        "tracks": 19,
+        "vias": 2,
+        "length_mm": 41.634718
+      }
+    },
+    "/STB2": {
+      "changed_native_features": {
+        "segment": 8
+      },
+      "before": {
+        "tracks": 16,
+        "vias": 1,
+        "length_mm": 32.530385
+      },
+      "after": {
+        "tracks": 14,
+        "vias": 1,
+        "length_mm": 32.459317
+      }
+    },
+    "/W5500_CS": {
+      "changed_native_features": {
+        "segment": 6
+      },
+      "before": {
+        "tracks": 16,
+        "vias": 4,
+        "length_mm": 25.772144
+      },
+      "after": {
+        "tracks": 14,
+        "vias": 4,
+        "length_mm": 25.486337
+      }
+    },
+    "/W5500_IRQ": {
+      "changed_native_features": {
+        "drawing": 1
+      },
+      "before": {
+        "tracks": 19,
+        "vias": 3,
+        "length_mm": 43.000841
+      },
+      "after": {
+        "tracks": 19,
+        "vias": 3,
+        "length_mm": 43.000841
+      }
+    },
+    "3.3VA": {
+      "changed_native_features": {
+        "segment": 6,
+        "drawing": 4
+      },
+      "before": {
+        "tracks": 37,
+        "vias": 16,
+        "length_mm": 72.774061
+      },
+      "after": {
+        "tracks": 31,
+        "vias": 16,
+        "length_mm": 63.346428
+      }
+    },
+    "GND": {
+      "changed_native_features": {
+        "drawing": 49,
+        "via": 2
+      },
+      "before": {
+        "tracks": 65,
+        "vias": 114,
+        "length_mm": 71.430166
+      },
+      "after": {
+        "tracks": 65,
+        "vias": 114,
+        "length_mm": 71.430166
+      }
+    },
+    "Net-(C37-Pad2)": {
+      "changed_native_features": {
+        "drawing": 1
+      },
+      "before": {
+        "tracks": 11,
+        "vias": 3,
+        "length_mm": 26.705271
+      },
+      "after": {
+        "tracks": 11,
+        "vias": 3,
+        "length_mm": 26.705271
+      }
+    },
+    "Net-(D1-BOT)": {
+      "changed_native_features": {
+        "segment": 5
+      },
+      "before": {
+        "tracks": 9,
+        "vias": 0,
+        "length_mm": 18.325845
+      },
+      "after": {
+        "tracks": 10,
+        "vias": 0,
+        "length_mm": 18.555733
+      }
+    },
+    "Net-(R118-Pad1)": {
+      "changed_native_features": {
+        "segment": 3,
+        "drawing": 2
+      },
+      "before": {
+        "tracks": 11,
+        "vias": 2,
+        "length_mm": 22.086096
+      },
+      "after": {
+        "tracks": 10,
+        "vias": 2,
+        "length_mm": 22.003253
+      }
+    },
+    "Net-(U1-BOOT)": {
+      "changed_native_features": {
+        "segment": 5
+      },
+      "before": {
+        "tracks": 2,
+        "vias": 0,
+        "length_mm": 2.822817
+      },
+      "after": {
+        "tracks": 3,
+        "vias": 0,
+        "length_mm": 2.822817
+      }
+    },
+    "Net-(U12-EXRES1)": {
+      "changed_native_features": {
+        "segment": 6
+      },
+      "before": {
+        "tracks": 5,
+        "vias": 0,
+        "length_mm": 6.053234
+      },
+      "after": {
+        "tracks": 3,
+        "vias": 0,
+        "length_mm": 6.053234
+      }
+    },
+    "Net-(U3-MO)": {
+      "changed_native_features": {
+        "segment": 3,
+        "drawing": 2
+      },
+      "before": {
+        "tracks": 9,
+        "vias": 2,
+        "length_mm": 19.258442
+      },
+      "after": {
+        "tracks": 8,
+        "vias": 2,
+        "length_mm": 19.175599
+      }
+    },
+    "Net-(U9-A0)": {
+      "changed_native_features": {
+        "segment": 5
+      },
+      "before": {
+        "tracks": 11,
+        "vias": 0,
+        "length_mm": 15.805293
+      },
+      "after": {
+        "tracks": 10,
+        "vias": 0,
+        "length_mm": 15.658846
+      }
+    },
+    "Net-(U9-A2)": {
+      "changed_native_features": {
+        "segment": 9
+      },
+      "before": {
+        "tracks": 9,
+        "vias": 0,
+        "length_mm": 8.918808
+      },
+      "after": {
+        "tracks": 6,
+        "vias": 0,
+        "length_mm": 8.625914
+      }
+    }
+  },
+  "drc": {
+    "error": 34,
+    "warning": 2
+  },
+  "schematic_parity": 4,
+  "unconnected": 217,
+  "erc": {
+    "error": 33,
+    "warning": 906
+  },
+  "baseline_violations_preserved": true
+}

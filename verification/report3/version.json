@@ -1,0 +1,20 @@
+{
+  "before": "879756590aaf41600477cb85eabeb8892dd1d4822640b328c46d89fd639e061c",
+  "after": "3e64d1fb9767f57eb6a73a2b17bc8e02c81540a6d7cb69895dd912617002d094",
+  "supported_signal_nets": 77,
+  "pending_signal_nets": 54,
+  "supported_transfers": 168,
+  "pending_transfers": 66,
+  "additional_witnesses": {
+    "/DIR": "dir-handoff.json",
+    "/IO0": "io0-handoff.json",
+    "/W5500_MISO": "miso-extended.json",
+    "/OPTICAL DIGITAL SENSORS/RB_SENSE": "local.json",
+    "Net-(U2-R2IN)": "local.json"
+  },
+  "external_corners_by_class": {
+    "zone boundary near same-net land": 388,
+    "zone clearance or keepout boundary": 37,
+    "zone boundary away from trace or polygon junction": 278
+  }
+}

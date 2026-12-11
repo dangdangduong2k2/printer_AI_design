@@ -1,0 +1,430 @@
+{
+  "board_sha256": "c4a819f3ae01bde8b56a645f1dcd81f83c68a773ecdacb9df1947d58aa8cb38b",
+  "revision": "USB-01",
+  "base_revision": "ETH-02",
+  "baseline_sha256": "ac049ce8a2bb2d0a10054bfa90fd028b0239f6ec2a9ac1975875b40af6ca9d0d",
+  "schematic_delta": {
+    "R134.1": [
+      null,
+      "/CH340_DTR"
+    ],
+    "R134.2": [
+      null,
+      "/IO0"
+    ],
+    "R28.1": [
+      "/IO0",
+      "/CH340_DTR"
+    ],
+    "U4.6": [
+      "/IO0",
+      "/CH340_DTR"
+    ]
+  },
+  "parts_moved_or_added": {
+    "R134": [
+      null,
+      [
+        78.9,
+        32.125
+      ]
+    ],
+    "C56": [
+      [
+        70.0,
+        23.0
+      ],
+      [
+        71.15,
+        25.25
+      ]
+    ],
+    "D12": [
+      [
+        71.0,
+        20.0
+      ],
+      [
+        75.67,
+        16.24
+      ]
+    ],
+    "C57": [
+      [
+        77.7,
+        21.0
+      ],
+      [
+        75.95,
+        29.7
+      ]
+    ],
+    "D5": [
+      [
+        74.0,
+        16.5
+      ],
+      [
+        71.0,
+        16.5
+      ]
+    ],
+    "D13": [
+      [
+        73.5,
+        20.0
+      ],
+      [
+        76.87,
+        15.1
+      ]
+    ]
+  },
+  "checks": {
+    "violations": {
+      "before": 36,
+      "after": 36,
+      "added": 0,
+      "severity": {
+        "error": 34,
+        "warning": 2
+      }
+    },
+    "schematic_parity": {
+      "before": 4,
+      "after": 4,
+      "added": 0,
+      "severity": {
+        "warning": 4
+      }
+    },
+    "open": {
+      "before": 317,
+      "after": 282
+    },
+    "erc": {
+      "before": {
+        "error": 33,
+        "warning": 935
+      },
+      "after": {
+        "error": 33,
+        "warning": 906
+      },
+      "added": 0
+    }
+  },
+  "signal_nets": {
+    "/RX": {
+      "pads": [
+        "U4.8",
+        "M1.36"
+      ],
+      "vias": 2,
+      "length_by_layer_mm": {
+        "B.Cu": 67.3362,
+        "F.Cu": 3.295
+      },
+      "length_mm": 70.6312,
+      "reference": {
+        "B.Cu": {
+          "reference_layer": "In2.Cu",
+          "length_projected_on_gnd_mm": 64.8352,
+          "length_projected_on_5v_mm": 0.889
+        },
+        "F.Cu": {
+          "reference_layer": "In1.Cu",
+          "length_projected_on_gnd_mm": 2.294,
+          "length_projected_on_5v_mm": 0.0
+        }
+      }
+    },
+    "/TX": {
+      "pads": [
+        "M1.37",
+        "U4.9"
+      ],
+      "vias": 2,
+      "length_by_layer_mm": {
+        "B.Cu": 74.1967,
+        "F.Cu": 3.525
+      },
+      "length_mm": 77.7217,
+      "reference": {
+        "B.Cu": {
+          "reference_layer": "In2.Cu",
+          "length_projected_on_gnd_mm": 71.6957,
+          "length_projected_on_5v_mm": 0.889
+        },
+        "F.Cu": {
+          "reference_layer": "In1.Cu",
+          "length_projected_on_gnd_mm": 2.524,
+          "length_projected_on_5v_mm": 0.0
+        }
+      }
+    },
+    "Net-(D5-A)": {
+      "pads": [
+        "PUSB1.1",
+        "D5.1"
+      ],
+      "vias": 0,
+      "length_by_layer_mm": {
+        "F.Cu": 4.3936
+      },
+      "length_mm": 4.3936,
+      "reference": {
+        "F.Cu": {
+          "reference_layer": "In1.Cu",
+          "length_projected_on_gnd_mm": 3.3681,
+          "length_projected_on_5v_mm": 0.0
+        }
+      }
+    },
+    "/CH340_D+": {
+      "pads": [
+        "PUSB1.3",
+        "D13.2",
+        "U4.1"
+      ],
+      "vias": 0,
+      "length_by_layer_mm": {
+        "F.Cu": 15.4939
+      },
+      "length_mm": 15.4939,
+      "reference": {
+        "F.Cu": {
+          "reference_layer": "In1.Cu",
+          "length_projected_on_gnd_mm": 14.4684,
+          "length_projected_on_5v_mm": 0.0,
+          "missing_reference_outside_drill_clearances_mm": 0.0
+        }
+      }
+    },
+    "/CH340_D-": {
+      "pads": [
+        "PUSB1.2",
+        "D12.2",
+        "U4.2"
+      ],
+      "vias": 0,
+      "length_by_layer_mm": {
+        "F.Cu": 14.0442
+      },
+      "length_mm": 14.0442,
+      "reference": {
+        "F.Cu": {
+          "reference_layer": "In1.Cu",
+          "length_projected_on_gnd_mm": 13.0187,
+          "length_projected_on_5v_mm": 0.0,
+          "missing_reference_outside_drill_clearances_mm": 0.0
+        }
+      }
+    },
+    "/CH340_DTR": {
+      "pads": [
+        "U4.6",
+        "R28.1",
+        "R134.1"
+      ],
+      "vias": 2,
+      "length_by_layer_mm": {
+        "B.Cu": 11.6924,
+        "F.Cu": 15.5877
+      },
+      "length_mm": 27.2801,
+      "reference": {
+        "B.Cu": {
+          "reference_layer": "In2.Cu",
+          "length_projected_on_gnd_mm": 0.0,
+          "length_projected_on_5v_mm": 8.1856
+        },
+        "F.Cu": {
+          "reference_layer": "In1.Cu",
+          "length_projected_on_gnd_mm": 14.5867,
+          "length_projected_on_5v_mm": 0.0
+        }
+      }
+    },
+    "Net-(U4-CTS#)": {
+      "pads": [
+        "U4.5",
+        "R28.2"
+      ],
+      "vias": 2,
+      "length_by_layer_mm": {
+        "F.Cu": 12.8431,
+        "In2.Cu": 3.75
+      },
+      "length_mm": 16.5931,
+      "reference": {
+        "F.Cu": {
+          "reference_layer": "In1.Cu",
+          "length_projected_on_gnd_mm": 11.8421,
+          "length_projected_on_5v_mm": 0.0
+        },
+        "In2.Cu": {
+          "reference_layer": "B.Cu",
+          "length_projected_on_gnd_mm": 0.0,
+          "length_projected_on_5v_mm": 0.0
+        }
+      }
+    },
+    "Net-(U4-RTS#)": {
+      "pads": [
+        "U4.4",
+        "D6.2"
+      ],
+      "vias": 2,
+      "length_by_layer_mm": {
+        "F.Cu": 7.1497,
+        "In2.Cu": 2.3107
+      },
+      "length_mm": 9.4604,
+      "reference": {
+        "F.Cu": {
+          "reference_layer": "In1.Cu",
+          "length_projected_on_gnd_mm": 6.1121,
+          "length_projected_on_5v_mm": 0.0
+        },
+        "In2.Cu": {
+          "reference_layer": "B.Cu",
+          "length_projected_on_gnd_mm": 0.0,
+          "length_projected_on_5v_mm": 0.0
+        }
+      }
+    },
+    "/IO0": {
+      "pads": [
+        "M1.27",
+        "R134.2",
+        "S1.1",
+        "C15.2",
+        "R39.2"
+      ],
+      "vias": 8,
+      "length_by_layer_mm": {
+        "B.Cu": 43.2886,
+        "F.Cu": 62.8032,
+        "In2.Cu": 33.5668
+      },
+      "length_mm": 139.6586,
+      "reference": {
+        "B.Cu": {
+          "reference_layer": "In2.Cu",
+          "length_projected_on_gnd_mm": 4.6018,
+          "length_projected_on_5v_mm": 11.0147
+        },
+        "F.Cu": {
+          "reference_layer": "In1.Cu",
+          "length_projected_on_gnd_mm": 58.2987,
+          "length_projected_on_5v_mm": 0.0
+        },
+        "In2.Cu": {
+          "reference_layer": "B.Cu",
+          "length_projected_on_gnd_mm": 0.0,
+          "length_projected_on_5v_mm": 0.0
+        }
+      }
+    },
+    "/EN": {
+      "pads": [
+        "D6.1",
+        "M1.3",
+        "R40.2",
+        "S2.1",
+        "C16.2"
+      ],
+      "vias": 6,
+      "length_by_layer_mm": {
+        "B.Cu": 81.364,
+        "F.Cu": 27.6329,
+        "In2.Cu": 2.6642
+      },
+      "length_mm": 111.6611,
+      "reference": {
+        "B.Cu": {
+          "reference_layer": "In2.Cu",
+          "length_projected_on_gnd_mm": 0.0,
+          "length_projected_on_5v_mm": 43.6066
+        },
+        "F.Cu": {
+          "reference_layer": "In1.Cu",
+          "length_projected_on_gnd_mm": 24.5933,
+          "length_projected_on_5v_mm": 0.0
+        },
+        "In2.Cu": {
+          "reference_layer": "B.Cu",
+          "length_projected_on_gnd_mm": 0.0,
+          "length_projected_on_5v_mm": 0.0
+        }
+      }
+    }
+  },
+  "power_and_return_verified": {
+    "local_ground_pads": [
+      "C13.1",
+      "C14.1",
+      "C15.1",
+      "C16.1",
+      "C56.1",
+      "C57.1",
+      "D12.1",
+      "D13.1",
+      "D9.1",
+      "M1.1",
+      "M1.40",
+      "M1.41",
+      "PUSB1.4",
+      "PUSB1.SH1",
+      "PUSB1.SH2",
+      "S1.2",
+      "S2.2",
+      "U4.3"
+    ],
+    "before_pad_groups_preserved": true,
+    "approved_supply_corridors": 6,
+    "ethernet_mdi_geometry_identical": true,
+    "m1_supply_surface_identical_to_verified_ethernet_revision": true,
+    "bridge_supply_enters_each_bypass_cap_pad_before_ic": [
+      {
+        "capacitor": "C56.2",
+        "ic_pin": "U4.7",
+        "feed_vias": [
+          [
+            69.87,
+            26.2
+          ]
+        ],
+        "cap_to_pin_pad_center_distance_mm": 2.5164
+      },
+      {
+        "capacitor": "C57.2",
+        "ic_pin": "U4.10",
+        "feed_vias": [
+          [
+            75.0,
+            31.07
+          ]
+        ],
+        "cap_to_pin_pad_center_distance_mm": 2.6
+      }
+    ]
+  },
+  "usb_pair_length_skew_mm": 1.4497,
+  "u4_orientation_change": {
+    "degrees": 180,
+    "center_mm": [
+      74.0,
+      25.0
+    ],
+    "pin_1_before_mm": [
+      73.0,
+      27.1
+    ],
+    "pin_1_after_mm": [
+      75.0,
+      22.9
+    ]
+  }
+}

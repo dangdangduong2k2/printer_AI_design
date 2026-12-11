@@ -1,0 +1,9 @@
+{
+ "source_sha256": "d9e67cb2939c9e0dfa2257b710ecffb029e551fc5edef436eb04489b9847ff0b",
+ "zone_count": 286,
+ "zone_and_rule_areas": 289,
+ "successive_refills": 2,
+ "changed_filled_zones": 0,
+ "max_symmetric_difference_mm2": 0,
+ "refill_convergence_warnings": 0
+}

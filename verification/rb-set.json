@@ -1,0 +1,1119 @@
+{
+  "before": "d9e67cb2939c9e0dfa2257b710ecffb029e551fc5edef436eb04489b9847ff0b",
+  "after": "b016449cdbf503a1590ee0baeac725588c5dd092c9c9b0a497c8236d503211de",
+  "channels": {
+    "G1_SET": {
+      "source": "R101.1",
+      "target": "R109.2",
+      "length_mm": [
+        4.986700935788387,
+        2.5875
+      ],
+      "bends": [
+        6,
+        0
+      ],
+      "via_count": [
+        0,
+        0
+      ],
+      "width_mm": 0.2,
+      "width_without_underlying_ground_mm2": 0.0,
+      "track_to_foreign_copper_mm": 1.1125
+    },
+    "G2_SET": {
+      "source": "R104.1",
+      "target": "R112.2",
+      "length_mm": [
+        4.986700935788387,
+        2.5875
+      ],
+      "bends": [
+        6,
+        0
+      ],
+      "via_count": [
+        0,
+        0
+      ],
+      "width_mm": 0.2,
+      "width_without_underlying_ground_mm2": 0.0,
+      "track_to_foreign_copper_mm": 0.7125
+    },
+    "RB_SET": {
+      "source": "R107.1",
+      "target": "R115.2",
+      "length_mm": [
+        4.914213562373095,
+        2.5875
+      ],
+      "bends": [
+        6,
+        0
+      ],
+      "via_count": [
+        0,
+        0
+      ],
+      "width_mm": 0.2,
+      "width_without_underlying_ground_mm2": 0.0,
+      "track_to_foreign_copper_mm": 1.2125
+    }
+  },
+  "copper_changes": [
+    {
+      "kind": "drawing",
+      "name": "0af1f8ec-9bc8-5f0f-9efd-8c24c0cc7a2a",
+      "net": "/OPTICAL DIGITAL SENSORS/G1_SET",
+      "layer": "F.Cu",
+      "area_mm2": 0.02111058,
+      "bounds": [
+        18.620455,
+        86.109638,
+        18.8275,
+        86.316683
+      ]
+    },
+    {
+      "kind": "drawing",
+      "name": "16028015-d0df-5285-b16a-161fbeba6c63",
+      "net": "/OPTICAL DIGITAL SENSORS/G1_SET",
+      "layer": "F.Cu",
+      "area_mm2": 0.02111058,
+      "bounds": [
+        19.683317,
+        84.120455,
+        19.890362,
+        84.3275
+      ]
+    },
+    {
+      "kind": "drawing",
+      "name": "37aada77-01b3-5f45-8a5d-bc160a65fe47",
+      "net": "/OPTICAL DIGITAL SENSORS/G2_SET",
+      "layer": "F.Cu",
+      "area_mm2": 0.02111058,
+      "bounds": [
+        41.683317,
+        84.120455,
+        41.890362,
+        84.3275
+      ]
+    },
+    {
+      "kind": "drawing",
+      "name": "5982f6b1-1b44-539d-8be9-8f9b5186e81a",
+      "net": "/OPTICAL DIGITAL SENSORS/RB_SET",
+      "layer": "F.Cu",
+      "area_mm2": 0.02111058,
+      "bounds": [
+        62.109638,
+        84.120455,
+        62.316683,
+        84.3275
+      ]
+    },
+    {
+      "kind": "drawing",
+      "name": "718408a0-a730-5012-bb8b-c383c4de5758",
+      "net": "/OPTICAL DIGITAL SENSORS/RB_SET",
+      "layer": "F.Cu",
+      "area_mm2": 0.02111058,
+      "bounds": [
+        62.109638,
+        84.4975,
+        62.316683,
+        84.704545
+      ]
+    },
+    {
+      "kind": "drawing",
+      "name": "7f882e42-b7c3-55b1-97dc-5a1ce332cf63",
+      "net": "/OPTICAL DIGITAL SENSORS/G1_SET",
+      "layer": "F.Cu",
+      "area_mm2": 0.0556,
+      "bounds": [
+        18.6725,
+        86.14,
+        19.1525,
+        86.32
+      ]
+    },
+    {
+      "kind": "drawing",
+      "name": "96f89037-71c7-5184-b473-127999fabad8",
+      "net": "/OPTICAL DIGITAL SENSORS/G1_SET",
+      "layer": "F.Cu",
+      "area_mm2": 0.02111058,
+      "bounds": [
+        19.683317,
+        84.4975,
+        19.890362,
+        84.704545
+      ]
+    },
+    {
+      "kind": "drawing",
+      "name": "9d58f092-2c8a-5013-b542-cd76ca58d4b9",
+      "net": "/OPTICAL DIGITAL SENSORS/RB_SET",
+      "layer": "F.Cu",
+      "area_mm2": 0.02111058,
+      "bounds": [
+        62.620455,
+        86.109638,
+        62.8275,
+        86.316683
+      ]
+    },
+    {
+      "kind": "drawing",
+      "name": "a1676145-2265-5644-84fa-ccf988b2b9d4",
+      "net": "/OPTICAL DIGITAL SENSORS/G2_SET",
+      "layer": "F.Cu",
+      "area_mm2": 0.0556,
+      "bounds": [
+        40.6725,
+        86.14,
+        41.1525,
+        86.32
+      ]
+    },
+    {
+      "kind": "drawing",
+      "name": "ad362821-a2f4-55bb-acfc-cdabd7aeac47",
+      "net": "/OPTICAL DIGITAL SENSORS/RB_SET",
+      "layer": "F.Cu",
+      "area_mm2": 0.0556,
+      "bounds": [
+        62.6725,
+        84.905,
+        63.1525,
+        85.085
+      ]
+    },
+    {
+      "kind": "drawing",
+      "name": "bae22fca-2457-5125-b317-50d321fe3f75",
+      "net": "/OPTICAL DIGITAL SENSORS/RB_SET",
+      "layer": "F.Cu",
+      "area_mm2": 0.0556,
+      "bounds": [
+        62.6725,
+        86.14,
+        63.1525,
+        86.32
+      ]
+    },
+    {
+      "kind": "drawing",
+      "name": "cab6927c-eafb-5adb-aea6-234c19c62a0c",
+      "net": "/OPTICAL DIGITAL SENSORS/G2_SET",
+      "layer": "F.Cu",
+      "area_mm2": 0.0556,
+      "bounds": [
+        40.6725,
+        84.905,
+        41.1525,
+        85.085
+      ]
+    },
+    {
+      "kind": "drawing",
+      "name": "de5654e0-dac0-5c7e-a531-d8faea0618cc",
+      "net": "/OPTICAL DIGITAL SENSORS/RB_SET",
+      "layer": "F.Cu",
+      "area_mm2": 0.02111058,
+      "bounds": [
+        62.9975,
+        86.109638,
+        63.204545,
+        86.316683
+      ]
+    },
+    {
+      "kind": "drawing",
+      "name": "e3a01531-61cf-5d04-8053-9573c55cad49",
+      "net": "/OPTICAL DIGITAL SENSORS/G1_SET",
+      "layer": "F.Cu",
+      "area_mm2": 0.0556,
+      "bounds": [
+        18.6725,
+        84.905,
+        19.1525,
+        85.085
+      ]
+    },
+    {
+      "kind": "drawing",
+      "name": "ed00729d-13d7-5e9a-817b-4c9cd09eaeef",
+      "net": "/OPTICAL DIGITAL SENSORS/G1_SET",
+      "layer": "F.Cu",
+      "area_mm2": 0.02111058,
+      "bounds": [
+        18.9975,
+        86.109638,
+        19.204545,
+        86.316683
+      ]
+    },
+    {
+      "kind": "drawing",
+      "name": "edd2f80b-e916-52a5-ab06-604c5c6c8b1c",
+      "net": "/OPTICAL DIGITAL SENSORS/G2_SET",
+      "layer": "F.Cu",
+      "area_mm2": 0.02111058,
+      "bounds": [
+        40.9975,
+        86.109638,
+        41.204545,
+        86.316683
+      ]
+    },
+    {
+      "kind": "drawing",
+      "name": "f22904f6-ee19-5b73-a87f-4ecbf49cef66",
+      "net": "/OPTICAL DIGITAL SENSORS/G2_SET",
+      "layer": "F.Cu",
+      "area_mm2": 0.02111058,
+      "bounds": [
+        41.683317,
+        84.4975,
+        41.890362,
+        84.704545
+      ]
+    },
+    {
+      "kind": "drawing",
+      "name": "fbfb8a63-61f7-59b2-b134-3370df74ce4d",
+      "net": "/OPTICAL DIGITAL SENSORS/G2_SET",
+      "layer": "F.Cu",
+      "area_mm2": 0.02111058,
+      "bounds": [
+        40.620455,
+        86.109638,
+        40.8275,
+        86.316683
+      ]
+    },
+    {
+      "kind": "segment",
+      "name": "019be1a8-c448-5511-846f-41f11983f2c0",
+      "net": "/OPTICAL DIGITAL SENSORS/RB_SET",
+      "layer": "F.Cu",
+      "area_mm2": 0.17271388,
+      "bounds": [
+        61.400308,
+        84.900308,
+        62.099692,
+        85.599692
+      ]
+    },
+    {
+      "kind": "segment",
+      "name": "05380e18-dadd-5b36-ab79-ceaafc909452",
+      "net": "/OPTICAL DIGITAL SENSORS/RB_SET",
+      "layer": "F.Cu",
+      "area_mm2": 0.07725386,
+      "bounds": [
+        62.650308,
+        85.400308,
+        63.012192,
+        85.762192
+      ]
+    },
+    {
+      "kind": "segment",
+      "name": "16554c5d-0f04-53bb-a674-ff93ac34760f",
+      "net": "/OPTICAL DIGITAL SENSORS/G1_SET",
+      "layer": "F.Cu",
+      "area_mm2": 0.26379183,
+      "bounds": [
+        18.8125,
+        85.737808,
+        19.0125,
+        87.099692
+      ]
+    },
+    {
+      "kind": "segment",
+      "name": "18b16b63-d927-5d32-bd70-e88a61150778",
+      "net": "/OPTICAL DIGITAL SENSORS/G1_SET",
+      "layer": "F.Cu",
+      "area_mm2": 0.08129183,
+      "bounds": [
+        20.4,
+        84.650308,
+        20.6,
+        85.099692
+      ]
+    },
+    {
+      "kind": "segment",
+      "name": "1b8d41d4-051c-551f-9daa-01743303205e",
+      "net": "/OPTICAL DIGITAL SENSORS/G1_SET",
+      "layer": "F.Cu",
+      "area_mm2": 0.18129183,
+      "bounds": [
+        19.150308,
+        85.4,
+        20.099692,
+        85.6
+      ]
+    },
+    {
+      "kind": "segment",
+      "name": "2811f83b-6554-521e-a9e7-9793f2fd722d",
+      "net": "/OPTICAL DIGITAL SENSORS/RB_SET",
+      "layer": "F.Cu",
+      "area_mm2": 0.08129183,
+      "bounds": [
+        61.4,
+        84.650308,
+        61.6,
+        85.099692
+      ]
+    },
+    {
+      "kind": "segment",
+      "name": "2c4f508d-754e-50e2-877c-950738a247ee",
+      "net": "/OPTICAL DIGITAL SENSORS/RB_SET",
+      "layer": "F.Cu",
+      "area_mm2": 0.18129183,
+      "bounds": [
+        61.900308,
+        85.4,
+        62.849692,
+        85.6
+      ]
+    },
+    {
+      "kind": "segment",
+      "name": "30c96a72-f4cd-5919-a32e-726a9b4c9288",
+      "net": "/OPTICAL DIGITAL SENSORS/G2_SET",
+      "layer": "F.Cu",
+      "area_mm2": 0.54879183,
+      "bounds": [
+        40.8125,
+        84.312808,
+        41.0125,
+        87.099692
+      ]
+    },
+    {
+      "kind": "segment",
+      "name": "53cad1c3-0d99-54b5-ad69-f8a32124a637",
+      "net": "/OPTICAL DIGITAL SENSORS/G2_SET",
+      "layer": "F.Cu",
+      "area_mm2": 0.26379183,
+      "bounds": [
+        40.8125,
+        85.737808,
+        41.0125,
+        87.099692
+      ]
+    },
+    {
+      "kind": "segment",
+      "name": "5ec9458f-b129-57f5-96f6-5fc44ec029c8",
+      "net": "/OPTICAL DIGITAL SENSORS/G1_SET",
+      "layer": "F.Cu",
+      "area_mm2": 0.54879183,
+      "bounds": [
+        18.8125,
+        84.312808,
+        19.0125,
+        87.099692
+      ]
+    },
+    {
+      "kind": "segment",
+      "name": "66645da1-4b34-5370-ae78-ee235803365e",
+      "net": "/OPTICAL DIGITAL SENSORS/RB_SET",
+      "layer": "F.Cu",
+      "area_mm2": 0.26379183,
+      "bounds": [
+        61.737808,
+        84.3125,
+        63.099692,
+        84.5125
+      ]
+    },
+    {
+      "kind": "segment",
+      "name": "699478b0-f188-5616-a194-e6b0f604c1fd",
+      "net": "/OPTICAL DIGITAL SENSORS/G1_SET",
+      "layer": "F.Cu",
+      "area_mm2": 0.26379183,
+      "bounds": [
+        18.900308,
+        84.3125,
+        20.262192,
+        84.5125
+      ]
+    },
+    {
+      "kind": "segment",
+      "name": "6dd6e3ba-494f-5aa9-8a94-c62e2e5db128",
+      "net": "/OPTICAL DIGITAL SENSORS/G1_SET",
+      "layer": "F.Cu",
+      "area_mm2": 0.12675168,
+      "bounds": [
+        18.812808,
+        85.400308,
+        19.349692,
+        85.937192
+      ]
+    },
+    {
+      "kind": "segment",
+      "name": "a34156f0-af1b-58f4-ab49-ca7d79fd616a",
+      "net": "/OPTICAL DIGITAL SENSORS/G2_SET",
+      "layer": "F.Cu",
+      "area_mm2": 0.12675168,
+      "bounds": [
+        40.812808,
+        85.400308,
+        41.349692,
+        85.937192
+      ]
+    },
+    {
+      "kind": "segment",
+      "name": "aa5e47b7-6c8a-5216-9411-64be6a5e5786",
+      "net": "/OPTICAL DIGITAL SENSORS/G1_SET",
+      "layer": "F.Cu",
+      "area_mm2": 0.17271388,
+      "bounds": [
+        19.900308,
+        84.900308,
+        20.599692,
+        85.599692
+      ]
+    },
+    {
+      "kind": "segment",
+      "name": "b0f90c13-7e71-55e4-97b7-ca27f0106515",
+      "net": "/OPTICAL DIGITAL SENSORS/G2_SET",
+      "layer": "F.Cu",
+      "area_mm2": 0.18129183,
+      "bounds": [
+        41.150308,
+        85.4,
+        42.099692,
+        85.6
+      ]
+    },
+    {
+      "kind": "segment",
+      "name": "b549706c-1d17-579d-a7de-ee3f96c56e32",
+      "net": "/OPTICAL DIGITAL SENSORS/G2_SET",
+      "layer": "F.Cu",
+      "area_mm2": 0.17271388,
+      "bounds": [
+        41.900308,
+        84.900308,
+        42.599692,
+        85.599692
+      ]
+    },
+    {
+      "kind": "segment",
+      "name": "bc3270fa-bc6f-5e31-9827-fcb919df9613",
+      "net": "/OPTICAL DIGITAL SENSORS/RB_SET",
+      "layer": "F.Cu",
+      "area_mm2": 0.29879183,
+      "bounds": [
+        62.8125,
+        85.562808,
+        63.0125,
+        87.099692
+      ]
+    },
+    {
+      "kind": "segment",
+      "name": "e24e7f4c-76d9-50c0-a9f4-f80f3cb11e9e",
+      "net": "/OPTICAL DIGITAL SENSORS/RB_SET",
+      "layer": "F.Cu",
+      "area_mm2": 0.54879183,
+      "bounds": [
+        62.8125,
+        84.312808,
+        63.0125,
+        87.099692
+      ]
+    },
+    {
+      "kind": "segment",
+      "name": "e333d838-1237-561e-b01c-fd20ecf48a4f",
+      "net": "/OPTICAL DIGITAL SENSORS/G1_SET",
+      "layer": "F.Cu",
+      "area_mm2": 0.12675168,
+      "bounds": [
+        20.062808,
+        84.312808,
+        20.599692,
+        84.849692
+      ]
+    },
+    {
+      "kind": "segment",
+      "name": "edf1fc7c-9861-5d47-9872-964964d50185",
+      "net": "/OPTICAL DIGITAL SENSORS/G2_SET",
+      "layer": "F.Cu",
+      "area_mm2": 0.12675168,
+      "bounds": [
+        42.062808,
+        84.312808,
+        42.599692,
+        84.849692
+      ]
+    },
+    {
+      "kind": "segment",
+      "name": "f57323eb-bda8-5da4-9120-dd7b04913ef2",
+      "net": "/OPTICAL DIGITAL SENSORS/G2_SET",
+      "layer": "F.Cu",
+      "area_mm2": 0.26379183,
+      "bounds": [
+        40.900308,
+        84.3125,
+        42.262192,
+        84.5125
+      ]
+    },
+    {
+      "kind": "segment",
+      "name": "f6cd39dc-e696-5abf-996a-8c4ed17bbb0e",
+      "net": "/OPTICAL DIGITAL SENSORS/RB_SET",
+      "layer": "F.Cu",
+      "area_mm2": 0.12675168,
+      "bounds": [
+        61.400308,
+        84.312808,
+        61.937192,
+        84.849692
+      ]
+    },
+    {
+      "kind": "segment",
+      "name": "faca4036-edcc-5866-b55a-be35cc451e1d",
+      "net": "/OPTICAL DIGITAL SENSORS/G2_SET",
+      "layer": "F.Cu",
+      "area_mm2": 0.08129183,
+      "bounds": [
+        42.4,
+        84.650308,
+        42.6,
+        85.099692
+      ]
+    }
+  ],
+  "geometry": [
+    {
+      "net": "/OPTICAL DIGITAL SENSORS/G1_SET",
+      "top": "R101.1",
+      "bottom": "R109.2",
+      "pad_centers": [
+        [
+          19.0,
+          84.4125
+        ],
+        [
+          18.9125,
+          87.0
+        ]
+      ],
+      "pad_edges_y": [
+        84.925,
+        86.3
+      ],
+      "before_points": [
+        [
+          19.0,
+          84.4125
+        ],
+        [
+          20.1625,
+          84.4125
+        ],
+        [
+          20.5,
+          84.75
+        ],
+        [
+          20.5,
+          85.0
+        ],
+        [
+          20.0,
+          85.5
+        ],
+        [
+          19.25,
+          85.5
+        ],
+        [
+          18.9125,
+          85.8375
+        ],
+        [
+          18.9125,
+          87.0
+        ]
+      ],
+      "after_points": [
+        [
+          18.9125,
+          84.4125
+        ],
+        [
+          18.9125,
+          87.0
+        ]
+      ],
+      "before_segment_count": 7,
+      "after_segment_count": 1,
+      "before_bends": 6,
+      "after_bends": 0,
+      "before_length_mm": 4.986700935788387,
+      "after_length_mm": 2.5875000000000057,
+      "visible_after_mm": 1.375,
+      "width_mm": 0.2,
+      "top_pad_lateral_offset_mm": 0.0875,
+      "via_count_before": 0,
+      "via_count_after": 0,
+      "removed_track_ids": [
+        "16554c5d-0f04-53bb-a674-ff93ac34760f",
+        "18b16b63-d927-5d32-bd70-e88a61150778",
+        "1b8d41d4-051c-551f-9daa-01743303205e",
+        "699478b0-f188-5616-a194-e6b0f604c1fd",
+        "6dd6e3ba-494f-5aa9-8a94-c62e2e5db128",
+        "aa5e47b7-6c8a-5216-9411-64be6a5e5786",
+        "e333d838-1237-561e-b01c-fd20ecf48a4f"
+      ],
+      "removed_old_shoulders": [
+        "0af1f8ec-9bc8-5f0f-9efd-8c24c0cc7a2a",
+        "ed00729d-13d7-5e9a-817b-4c9cd09eaeef",
+        "16028015-d0df-5285-b16a-161fbeba6c63",
+        "96f89037-71c7-5184-b473-127999fabad8"
+      ],
+      "new_shoulders": [
+        [
+          [
+            18.6725,
+            84.905
+          ],
+          [
+            19.1525,
+            84.905
+          ],
+          [
+            19.0125,
+            85.045
+          ],
+          [
+            19.0125,
+            85.085
+          ],
+          [
+            18.8125,
+            85.085
+          ],
+          [
+            18.8125,
+            85.045
+          ]
+        ],
+        [
+          [
+            18.6725,
+            86.32
+          ],
+          [
+            19.1525,
+            86.32
+          ],
+          [
+            19.0125,
+            86.18
+          ],
+          [
+            19.0125,
+            86.14
+          ],
+          [
+            18.8125,
+            86.14
+          ],
+          [
+            18.8125,
+            86.18
+          ]
+        ]
+      ],
+      "shoulder_angles_deg": [
+        135.0,
+        135.0,
+        135.0,
+        135.0,
+        135.0,
+        135.0,
+        135.0,
+        135.0
+      ],
+      "closest_foreign_copper_mm": 0.9725000000000001,
+      "closest_foreign_net": "Net-(P3-Pad3)",
+      "closest_fixed_foreign_copper_mm": 0.9725000000000001,
+      "in1_return_uncovered_new_copper_mm2": 0.0,
+      "connected_pads": [
+        "R101.1",
+        "R109.2",
+        "R110.1",
+        "RV1.2"
+      ]
+    },
+    {
+      "net": "/OPTICAL DIGITAL SENSORS/G2_SET",
+      "top": "R104.1",
+      "bottom": "R112.2",
+      "pad_centers": [
+        [
+          41.0,
+          84.4125
+        ],
+        [
+          40.9125,
+          87.0
+        ]
+      ],
+      "pad_edges_y": [
+        84.925,
+        86.3
+      ],
+      "before_points": [
+        [
+          41.0,
+          84.4125
+        ],
+        [
+          42.1625,
+          84.4125
+        ],
+        [
+          42.5,
+          84.75
+        ],
+        [
+          42.5,
+          85.0
+        ],
+        [
+          42.0,
+          85.5
+        ],
+        [
+          41.25,
+          85.5
+        ],
+        [
+          40.9125,
+          85.8375
+        ],
+        [
+          40.9125,
+          87.0
+        ]
+      ],
+      "after_points": [
+        [
+          40.9125,
+          84.4125
+        ],
+        [
+          40.9125,
+          87.0
+        ]
+      ],
+      "before_segment_count": 7,
+      "after_segment_count": 1,
+      "before_bends": 6,
+      "after_bends": 0,
+      "before_length_mm": 4.986700935788387,
+      "after_length_mm": 2.5875000000000057,
+      "visible_after_mm": 1.375,
+      "width_mm": 0.2,
+      "top_pad_lateral_offset_mm": 0.0875,
+      "via_count_before": 0,
+      "via_count_after": 0,
+      "removed_track_ids": [
+        "53cad1c3-0d99-54b5-ad69-f8a32124a637",
+        "a34156f0-af1b-58f4-ab49-ca7d79fd616a",
+        "b0f90c13-7e71-55e4-97b7-ca27f0106515",
+        "b549706c-1d17-579d-a7de-ee3f96c56e32",
+        "edf1fc7c-9861-5d47-9872-964964d50185",
+        "f57323eb-bda8-5da4-9120-dd7b04913ef2",
+        "faca4036-edcc-5866-b55a-be35cc451e1d"
+      ],
+      "removed_old_shoulders": [
+        "fbfb8a63-61f7-59b2-b134-3370df74ce4d",
+        "edd2f80b-e916-52a5-ab06-604c5c6c8b1c",
+        "37aada77-01b3-5f45-8a5d-bc160a65fe47",
+        "f22904f6-ee19-5b73-a87f-4ecbf49cef66"
+      ],
+      "new_shoulders": [
+        [
+          [
+            40.6725,
+            84.905
+          ],
+          [
+            41.1525,
+            84.905
+          ],
+          [
+            41.0125,
+            85.045
+          ],
+          [
+            41.0125,
+            85.085
+          ],
+          [
+            40.8125,
+            85.085
+          ],
+          [
+            40.8125,
+            85.045
+          ]
+        ],
+        [
+          [
+            40.6725,
+            86.32
+          ],
+          [
+            41.1525,
+            86.32
+          ],
+          [
+            41.0125,
+            86.18
+          ],
+          [
+            41.0125,
+            86.14
+          ],
+          [
+            40.8125,
+            86.14
+          ],
+          [
+            40.8125,
+            86.18
+          ]
+        ]
+      ],
+      "shoulder_angles_deg": [
+        135.0,
+        135.0,
+        135.0,
+        135.0,
+        135.0,
+        135.0,
+        135.0,
+        135.0
+      ],
+      "closest_foreign_copper_mm": 0.572499999999998,
+      "closest_foreign_net": "/IO5",
+      "closest_fixed_foreign_copper_mm": 0.572499999999998,
+      "in1_return_uncovered_new_copper_mm2": 0.0,
+      "connected_pads": [
+        "R104.1",
+        "R112.2",
+        "R113.1",
+        "RV2.2"
+      ]
+    },
+    {
+      "net": "/OPTICAL DIGITAL SENSORS/RB_SET",
+      "top": "R107.1",
+      "bottom": "R115.2",
+      "pad_centers": [
+        [
+          63.0,
+          84.4125
+        ],
+        [
+          62.9125,
+          87.0
+        ]
+      ],
+      "pad_edges_y": [
+        84.925,
+        86.3
+      ],
+      "before_points": [
+        [
+          63.0,
+          84.4125
+        ],
+        [
+          61.8375,
+          84.4125
+        ],
+        [
+          61.5,
+          84.75
+        ],
+        [
+          61.5,
+          85.0
+        ],
+        [
+          62.0,
+          85.5
+        ],
+        [
+          62.75,
+          85.5
+        ],
+        [
+          62.9125,
+          85.6625
+        ],
+        [
+          62.9125,
+          87.0
+        ]
+      ],
+      "after_points": [
+        [
+          62.9125,
+          84.4125
+        ],
+        [
+          62.9125,
+          87.0
+        ]
+      ],
+      "before_segment_count": 7,
+      "after_segment_count": 1,
+      "before_bends": 6,
+      "after_bends": 0,
+      "before_length_mm": 4.914213562373095,
+      "after_length_mm": 2.5875000000000057,
+      "visible_after_mm": 1.375,
+      "width_mm": 0.2,
+      "top_pad_lateral_offset_mm": 0.0875,
+      "via_count_before": 0,
+      "via_count_after": 0,
+      "removed_track_ids": [
+        "019be1a8-c448-5511-846f-41f11983f2c0",
+        "05380e18-dadd-5b36-ab79-ceaafc909452",
+        "2811f83b-6554-521e-a9e7-9793f2fd722d",
+        "2c4f508d-754e-50e2-877c-950738a247ee",
+        "66645da1-4b34-5370-ae78-ee235803365e",
+        "bc3270fa-bc6f-5e31-9827-fcb919df9613",
+        "f6cd39dc-e696-5abf-996a-8c4ed17bbb0e"
+      ],
+      "removed_old_shoulders": [
+        "5982f6b1-1b44-539d-8be9-8f9b5186e81a",
+        "718408a0-a730-5012-bb8b-c383c4de5758",
+        "9d58f092-2c8a-5013-b542-cd76ca58d4b9",
+        "de5654e0-dac0-5c7e-a531-d8faea0618cc"
+      ],
+      "new_shoulders": [
+        [
+          [
+            62.6725,
+            84.905
+          ],
+          [
+            63.1525,
+            84.905
+          ],
+          [
+            63.0125,
+            85.045
+          ],
+          [
+            63.0125,
+            85.085
+          ],
+          [
+            62.8125,
+            85.085
+          ],
+          [
+            62.8125,
+            85.045
+          ]
+        ],
+        [
+          [
+            62.6725,
+            86.32
+          ],
+          [
+            63.1525,
+            86.32
+          ],
+          [
+            63.0125,
+            86.18
+          ],
+          [
+            63.0125,
+            86.14
+          ],
+          [
+            62.8125,
+            86.14
+          ],
+          [
+            62.8125,
+            86.18
+          ]
+        ]
+      ],
+      "shoulder_angles_deg": [
+        135.0,
+        135.0,
+        135.0,
+        135.0,
+        135.0,
+        135.0,
+        135.0,
+        135.0
+      ],
+      "closest_foreign_copper_mm": 1.0927341840628186,
+      "closest_foreign_net": "+3.3",
+      "closest_fixed_foreign_copper_mm": 1.0927341840628186,
+      "in1_return_uncovered_new_copper_mm2": 0.0,
+      "connected_pads": [
+        "R107.1",
+        "R115.2",
+        "R116.1",
+        "RV3.2"
+      ]
+    }
+  ],
+  "all_native_pad_groups_preserved": true,
+  "same_component_positions": true,
+  "drc": {
+    "unconnected_items": 0,
+    "violations": 0,
+    "schematic_parity": 0
+  },
+  "erc": 0,
+  "filled_geometry_changes": [],
+  "e08e_local": "PASS",
+  "e08e_board": "PENDING",
+  "similar_sites": {
+    "pad_to_pad_chains_checked": 169,
+    "chains_with_detour_matching_criteria": 14,
+    "straight_paths_clear_and_with_gnd": 0,
+    "direct_paths_touching_foreign_copper": 14
+  }
+}

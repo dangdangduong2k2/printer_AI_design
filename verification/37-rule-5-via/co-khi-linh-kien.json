@@ -1,0 +1,68 @@
+{
+  "board_sha256": "b452abffe853e21781b0dabdac310e53e7f9c4268a4293d64b010bd1b807ceea",
+  "baseline_sha256": "334195c81583a48ac7a7eb776cfb8b78cd8b51b3d781bd674129821599dc26a5",
+  "identical_objects": {
+    "footprint": 266,
+    "gr_text": 50,
+    "gr_line": 4,
+    "gr_rect": 1,
+    "layers": 1,
+    "setup": 1
+  },
+  "identical_source_library_files": 362,
+  "model_assets_sha256_verified": 54,
+  "model_pairs": 33670,
+  "intersections": [],
+  "holes": {
+    "MH2.": [
+      [
+        115.5,
+        29.7
+      ],
+      [
+        3.2,
+        3.2
+      ]
+    ],
+    "MH1.": [
+      [
+        17.0,
+        20.0
+      ],
+      [
+        3.2,
+        3.2
+      ]
+    ]
+  },
+  "restore_sha256": "b452abffe853e21781b0dabdac310e53e7f9c4268a4293d64b010bd1b807ceea",
+  "connected_tested_footprint_pad_names": 809,
+  "sensor_net_names": [
+    "/Gap1",
+    "/Gap2",
+    "/OPTICAL DIGITAL SENSORS/G1_LED_A",
+    "/OPTICAL DIGITAL SENSORS/G1_LED_ADJ",
+    "/OPTICAL DIGITAL SENSORS/G1_RAW",
+    "/OPTICAL DIGITAL SENSORS/G1_SENSE",
+    "/OPTICAL DIGITAL SENSORS/G1_SET",
+    "/OPTICAL DIGITAL SENSORS/G2_LED_A",
+    "/OPTICAL DIGITAL SENSORS/G2_LED_ADJ",
+    "/OPTICAL DIGITAL SENSORS/G2_RAW",
+    "/OPTICAL DIGITAL SENSORS/G2_SENSE",
+    "/OPTICAL DIGITAL SENSORS/G2_SET",
+    "/OPTICAL DIGITAL SENSORS/RB_LED_A",
+    "/OPTICAL DIGITAL SENSORS/RB_LED_ADJ",
+    "/OPTICAL DIGITAL SENSORS/RB_RAW",
+    "/OPTICAL DIGITAL SENSORS/RB_SENSE",
+    "/OPTICAL DIGITAL SENSORS/RB_SET",
+    "/RB"
+  ],
+  "fixed_resistor_placements_validated": 11,
+  "drc_optional_observations": [
+    [
+      "footprint_type_mismatch",
+      "warning",
+      "Footprint component type doesn't match footprint pads (expected 'Through hole'; actual 'SMD')"
+    ]
+  ]
+}

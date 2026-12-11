@@ -1,0 +1,40 @@
+{
+ "sha": "5a3c3224321f1bf6e69c495bffa2cb1a286af222a8e15f3cd6d60c326950789f",
+ "routes": [
+  {
+   "cap": "C6.2",
+   "target": "H1.15",
+   "net": "GND",
+   "radius_mm": 7,
+   "distance_mm": 21.582689823096658,
+   "barrels": [
+    "C6.2",
+    "H1.15"
+   ]
+  },
+  {
+   "cap": "C28.1",
+   "target": "U1.7",
+   "net": "+24",
+   "radius_mm": 16,
+   "distance_mm": 17.95976684147097,
+   "barrels": [
+    "C28.1",
+    "10fdfc19-06c1-5a38-895b-64c99e65ec2d"
+   ]
+  },
+  {
+   "cap": "C59.1",
+   "target": "U9.24",
+   "net": "+3.3",
+   "radius_mm": 8,
+   "distance_mm": 16.479935717411042,
+   "barrels": [
+    "7b385580-459b-5b1d-909a-9e56c187f1e9",
+    "3b6e9f7e-bfd8-5415-8e50-9e968d7f4dc9",
+    "5ad87cba-9539-5d7d-8788-81b7d0fcc3e2",
+    "c43b7a2f-7b74-5d18-a91a-bc5495c90580"
+   ]
+  }
+ ]
+}

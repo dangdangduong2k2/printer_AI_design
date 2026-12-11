@@ -1,0 +1,43 @@
+[
+  {
+    "id": "OSHW",
+    "url": "https://oshwhub.com/article/layout-skills-learned-in-lichuang-eda-training-camp",
+    "section": "Bài thực hành của tác giả trên OSHWHub, mục nguồn và đường hồi",
+    "sha256": "98df841dff73d1727c20def31aa3ddd565453f9a8062ee35fd80b923fc8fc1e6",
+    "bytes": 134438
+  },
+  {
+    "id": "TI-U1",
+    "url": "https://www.ti.com/lit/ds/symlink/tps5430.pdf",
+    "section": "TPS5430/TPS5431, Layout Guidelines và Design Layout",
+    "sha256": "7b79bdb7b425c81987920c102d2c115647e510f4c4591fd1c5f9c54b2998b434",
+    "bytes": 2200691
+  },
+  {
+    "id": "TI-ESD",
+    "url": "https://www.ti.com/lit/ds/symlink/tpd1e10b06.pdf",
+    "section": "TPD1E10B06, Layout",
+    "sha256": "62f83175c720f1b81789501a5b895f9ea5817647bf5bd639ee39bfbfebb43db3",
+    "bytes": 2368946
+  },
+  {
+    "id": "REN",
+    "url": "https://www.renesas.com/en/document/apn/rza-series-hardware-design-guide-1",
+    "section": "RZ/A Series Hardware Design Guide, mục 9.1 EMI Countermeasures",
+    "sha256": "38352f1fc8a4330100de8649abcc0873c915edcd517bc9611fcbcb7ca0b71d15",
+    "bytes": 1246534
+  },
+  {
+    "id": "WIZ",
+    "url": "https://docs.wiznet.io/Design-Guide/hardware_design_guide",
+    "section": "WIZnet Hardware Design Guide, MDI routing và board layout",
+    "sha256": "edbec9eaa10ecd71e77d374fadceeb2c085045dc9d46275bb239309baa36d236",
+    "bytes": 32572
+  },
+  {
+    "id": "TOSH",
+    "url": "https://toshiba.semicon-storage.com/info/TB6600HG_application_note_en_20170713_AKX00353.pdf?did=59497&prodName=TB6600HG",
+    "section": "TB6600HG Application Note, application circuit notes",
+    "snapshotError": "HTTP Error 403: Forbidden"
+  }
+]

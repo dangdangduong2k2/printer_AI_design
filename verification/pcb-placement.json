@@ -1,0 +1,65 @@
+{
+  "scope": "Power polygon review; not fabrication-ready",
+  "size_mm": [
+    120,
+    115
+  ],
+  "main_body_size_mm": [
+    120,
+    115
+  ],
+  "outline_points_mm": [
+    [
+      0,
+      0
+    ],
+    [
+      120,
+      0
+    ],
+    [
+      120,
+      115
+    ],
+    [
+      0,
+      115
+    ]
+  ],
+  "extension_side": null,
+  "copper_layers": [
+    "F.Cu",
+    "In1.Cu",
+    "In2.Cu",
+    "B.Cu"
+  ],
+  "real_footprints": 261,
+  "reserved_unresolved": [],
+  "total_footprints_with_mounts": 263,
+  "main_holes_M3": 2,
+  "module_holes_M2_5": 0,
+  "mapped_physical_pads_checked": 825,
+  "pad_net_mismatches": 0,
+  "schematic_netlist_unchanged": true,
+  "panel_and_original_mount_positions_unchanged": true,
+  "courtyard_overlaps": [],
+  "screw_head_access_collisions": 0,
+  "non_panel_edge_collisions": 0,
+  "dnp_resistor_locations": 11,
+  "off_board_sensors": 4,
+  "models_resolved": 257,
+  "broken_model_paths": 0,
+  "left_hole_y": "20mm proposed, unconfirmed",
+  "tracks": 209,
+  "vias": 112,
+  "copper_pours": 27,
+  "module_underside_rule_areas": 0,
+  "board_sha256": "da7f79594765716be4acc65102cc543ac2188e7f147c61bb70c7b5a4669dc6ee",
+  "native_drc": {
+    "errors": 34,
+    "warnings": 14,
+    "unconnected": 499
+  },
+  "connector_revision": "J2 flange at nominal Y=0; SW1 illustrative right-angle body",
+  "all_components_top": true
+}

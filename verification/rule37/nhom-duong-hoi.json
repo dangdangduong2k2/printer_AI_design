@@ -1,0 +1,90 @@
+{
+  "board_sha256": "334195c81583a48ac7a7eb776cfb8b78cd8b51b3d781bd674129821599dc26a5",
+  "selection": "Longest geometric residual on the adjacent plane (over 0.05 mm), excluding a coplanar alternative when verified by two ground contacts and a <=2-mm envelope. Includes data USB and six W5500 SPI/control nets; intentional transformer isolation is outside this evaluation.",
+  "panels": [
+    {
+      "family": "Đầu in và điều khiển đầu in",
+      "selected_net": "/STB1",
+      "signal_layer": "In2.Cu",
+      "closest_reference": "B.Cu",
+      "longest_selected_mm": 14.8426,
+      "start_xy": [
+        97.05,
+        84.2706
+      ],
+      "end_xy": [
+        99.0,
+        98.3055
+      ],
+      "nets_checked": [
+        "/IO5",
+        "/DI2",
+        "/DO2",
+        "/STB4",
+        "/CLK",
+        "/STB1",
+        "/STB2",
+        "/STB3",
+        "/STB_5V",
+        "/DI1",
+        "/IO6",
+        "/IO7",
+        "/IO8",
+        "/IO38"
+      ]
+    },
+    {
+      "family": "Motor TB6600",
+      "selected_net": "/DIR",
+      "signal_layer": "F.Cu",
+      "closest_reference": "In1.Cu",
+      "longest_selected_mm": 0,
+      "start_xy": null,
+      "end_xy": null,
+      "nets_checked": [
+        "/PULSE",
+        "/DIR"
+      ]
+    },
+    {
+      "family": "Ethernet W5500 · SPI",
+      "selected_net": "/W5500_IRQ",
+      "signal_layer": "In2.Cu",
+      "closest_reference": "B.Cu",
+      "longest_selected_mm": 0.0564,
+      "start_xy": [
+        62.3419464151829,
+        38.9080535848171
+      ],
+      "end_xy": [
+        62.381852901357774,
+        38.868147098642226
+      ],
+      "nets_checked": [
+        "/W5500_IRQ",
+        "/W5500_RST",
+        "/W5500_MOSI",
+        "/W5500_MISO",
+        "/W5500_CLK",
+        "/W5500_CS"
+      ]
+    },
+    {
+      "family": "USB Host và USB-B",
+      "selected_net": "/CH340_D+",
+      "signal_layer": "F.Cu",
+      "closest_reference": "In1.Cu",
+      "longest_selected_mm": 0,
+      "start_xy": null,
+      "end_xy": null,
+      "nets_checked": [
+        "/D_P",
+        "/D_N",
+        "Net-(J3-D+)",
+        "Net-(J3-D-)",
+        "/CH340_D+",
+        "/CH340_D-"
+      ]
+    }
+  ]
+}

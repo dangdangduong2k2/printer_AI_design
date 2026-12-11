@@ -1,0 +1,17 @@
+{
+  "pcb": "ec028ba2b981a7673b226c6cffef1bd4ae45eb4a0c3a82855bc1a57cce50c272",
+  "pad": "U3.13",
+  "zone_contact_mm2_before": {
+    "F.Cu": 0.608529,
+    "In1.Cu": 1.594534,
+    "In2.Cu": 1.194248,
+    "B.Cu": 1.594534
+  },
+  "zone_contact_mm2_after": {
+    "F.Cu": 0.0,
+    "In1.Cu": 1.594534,
+    "In2.Cu": 1.194248,
+    "B.Cu": 1.594534
+  },
+  "ground_pads_in_one_group": 177
+}

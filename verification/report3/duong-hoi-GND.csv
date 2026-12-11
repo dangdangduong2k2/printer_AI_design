@@ -1,0 +1,132 @@
+﻿Net,Kết quả,Bằng chứng bổ sung,Chuyển lớp thiếu bằng chứng trong phép quét cơ sở,Chiều dài chưa được phủ theo phép quét cơ sở (mm),Diện tích chưa được phủ theo phép quét cơ sở (mm²)
+/ACT,Thiếu bằng chứng,,0,0,0.01347
+/BZ,Đã kiểm chứng,,0,0,0
+/CH340_D+,Đã kiểm chứng,,0,0,0
+/CH340_D-,Thiếu bằng chứng,,0,0,0.015113
+/CH340_DTR,Đã kiểm chứng,,0,0,0
+/CL,Thiếu bằng chứng,,3,56.082142,11.20197
+/CLK,Đã kiểm chứng,,0,0,0
+/DI1,Thiếu bằng chứng,,2,6.004757,1.201877
+/DI2,Đã kiểm chứng,,0,0,0
+/DIR,Đã kiểm chứng,dir-handoff.json,0,0,0
+/DO2,Đã kiểm chứng,,0,0,0
+/D_N,Đã kiểm chứng,,0,0,0
+/D_P,Đã kiểm chứng,,0,0,0
+/EN,Thiếu bằng chứng,,1,56.506208,11.330629
+/Gap1,Thiếu bằng chứng,,3,14.886899,2.529621
+/Gap2,Thiếu bằng chứng,,2,7.443996,1.496132
+/Green,Đã kiểm chứng,,0,0,1e-06
+/IO0,Đã kiểm chứng,io0-handoff.json,0,2.556987,0.849282
+/IO1,Thiếu bằng chứng,,1,15.063986,3.013469
+/IO15,Thiếu bằng chứng,,2,1.502899,0.301505
+/IO2,Đã kiểm chứng,,0,0,0
+/IO38,Thiếu bằng chứng,,0,1.01265,0.21036
+/IO41,Đã kiểm chứng,,0,0,0
+/IO42,Thiếu bằng chứng,,0,17.942761,3.592307
+/IO5,Thiếu bằng chứng,,2,2.771095,0.555577
+/IO6,Thiếu bằng chứng,,3,24.053525,4.817367
+/IO7,Đã kiểm chứng,,0,0,0
+/IO8,Thiếu bằng chứng,,2,9.304381,1.86296
+/KEY,Thiếu bằng chứng,,2,11.833171,2.380662
+/LAT,Đã kiểm chứng,,0,0,0
+/LINK,Đã kiểm chứng,,0,0,8e-06
+/M0,Thiếu bằng chứng,,4,9.239215,1.850357
+/M1,Thiếu bằng chứng,,2,26.353788,5.273948
+/M2,Thiếu bằng chứng,,2,12.747297,2.550698
+/MOTOR TB6600HG/VREF,Thiếu bằng chứng,,0,0,0
+/MOTOR_EN,Thiếu bằng chứng,,1,11.588248,2.31854
+/MOTOR_RESET,Đã kiểm chứng,,0,0,0
+/MOTOR_TQ,Thiếu bằng chứng,,3,5.797668,1.162794
+/ONE16-BIT IO EXPANDER/SPARE3,Thiếu bằng chứng,,3,3.669721,0.735812
+/ONE16-BIT IO EXPANDER/SPARE4,Đã kiểm chứng,,0,0,0
+/ONE16-BIT IO EXPANDER/SPARE5,Thiếu bằng chứng,,3,7.394265,1.528615
+/ONE16-BIT IO EXPANDER/SPARE6,Thiếu bằng chứng,,2,2.639146,0.537309
+/ONE16-BIT IO EXPANDER/SPARE7,Đã kiểm chứng,,0,0,0.0
+/OPTICAL DIGITAL SENSORS/G1_RAW,Thiếu bằng chứng,,0,1.60751,0.322115
+/OPTICAL DIGITAL SENSORS/G1_SENSE,Đã kiểm chứng,,0,0,0
+/OPTICAL DIGITAL SENSORS/G1_SET,Đã kiểm chứng,,0,0,0
+/OPTICAL DIGITAL SENSORS/G2_RAW,Thiếu bằng chứng,,0,0.899808,0.179502
+/OPTICAL DIGITAL SENSORS/G2_SENSE,Đã kiểm chứng,,0,0,0
+/OPTICAL DIGITAL SENSORS/G2_SET,Thiếu bằng chứng,,0,0,0
+/OPTICAL DIGITAL SENSORS/RB_RAW,Thiếu bằng chứng,,1,10.866369,2.187874
+/OPTICAL DIGITAL SENSORS/RB_SENSE,Đã kiểm chứng,local.json,1,0,0
+/OPTICAL DIGITAL SENSORS/RB_SET,Đã kiểm chứng,,0,0,0
+/PULSE,Đã kiểm chứng,,0,0,0
+/RB,Thiếu bằng chứng,,2,8.767537,1.755817
+/RX,Thiếu bằng chứng,,0,20.546124,3.189002
+/RX+,Đã kiểm chứng,,0,0,0
+/RX-,Đã kiểm chứng,,0,0,0
+/RX2,Thiếu bằng chứng,,2,14.078278,2.816568
+/Red,Đã kiểm chứng,,0,0,0
+/SCL,Đã kiểm chứng,,0,0,0
+/SDA,Thiếu bằng chứng,,1,35.38261,7.075078
+/STB1,Thiếu bằng chứng,,0,3.56578,0.713858
+/STB2,Thiếu bằng chứng,,0,0,0
+/STB3,Đã kiểm chứng,,0,0,0
+/STB4,Đã kiểm chứng,,0,0,0
+/STB_5V,Đã kiểm chứng,,0,0,0
+/TM1,Thiếu bằng chứng,,0,0,0.006226
+/TX,Thiếu bằng chứng,,0,23.079961,4.615783
+/TX+,Đã kiểm chứng,,0,0,0
+/TX-,Đã kiểm chứng,,0,0,0
+/TX2,Thiếu bằng chứng,,2,7.137617,1.42968
+/W5500_CLK,Thiếu bằng chứng,,0,5.269303,1.056845
+/W5500_CS,Đã kiểm chứng,,0,0,0
+/W5500_IRQ,Thiếu bằng chứng,,1,2.671025,0.535432
+/W5500_MISO,Đã kiểm chứng,miso-extended.json,0,0,0.002157
+/W5500_MOSI,Thiếu bằng chứng,,0,0,0.002155
+/W5500_RST,Đã kiểm chứng,,0,0,0
+/XI,Đã kiểm chứng,,0,0,0
+/XO,Đã kiểm chứng,,0,0,0
+Net-(C37-Pad2),Thiếu bằng chứng,,2,14.97486,4.521911
+Net-(C39-Pad2),Thiếu bằng chứng,,1,10.0593,3.021918
+Net-(D2-A),Đã kiểm chứng,,0,0,0
+Net-(D7-Pad1),Đã kiểm chứng,,0,0,0
+Net-(D8-Pad2),Đã kiểm chứng,,0,0,0
+Net-(J3-D+),Đã kiểm chứng,,0,0,0
+Net-(J3-D-),Thiếu bằng chứng,,0,0,0.002027
+Net-(J4-Pad10),Thiếu bằng chứng,,0,10.852636,2.171547
+Net-(J4-Pad11),Thiếu bằng chứng,,0,5.23859,1.048209
+Net-(J4-RD+),Thiếu bằng chứng,,0,0.688577,0.147781
+Net-(J4-RD-),Thiếu bằng chứng,,0,0,0.012563
+Net-(P1-EN),Đã kiểm chứng,,0,0,1e-05
+Net-(P1-RXD),Thiếu bằng chứng,,2,0,0
+Net-(P1-TXD),Đã kiểm chứng,,0,0,0
+Net-(P3-Pad2),Thiếu bằng chứng,,0,0,0
+Net-(P4-Pad2),Đã kiểm chứng,,0,0,0
+Net-(Q3-B),Đã kiểm chứng,,0,0,0
+Net-(Q5-B),Đã kiểm chứng,,0,0,0
+Net-(Q5-C),Đã kiểm chứng,,0,0,0
+Net-(Q6-B),Đã kiểm chứng,,0,0,0
+Net-(Q6-C),Đã kiểm chứng,,0,0,0
+Net-(R118-Pad1),Thiếu bằng chứng,,2,11.733241,2.946525
+Net-(R119-Pad2),Thiếu bằng chứng,,2,0,0
+Net-(R72-Pad1),Đã kiểm chứng,,0,0,0
+Net-(U1-ENA),Đã kiểm chứng,,0,0,0
+Net-(U1-VSENSE),Đã kiểm chứng,,0,0,0
+Net-(U12-EXRES1),Đã kiểm chứng,,0,0,0
+Net-(U12-PMODE0),Đã kiểm chứng,,0,0,0
+Net-(U12-PMODE1),Đã kiểm chứng,,0,0,0
+Net-(U12-PMODE2),Đã kiểm chứng,,0,0,0
+Net-(U13-IN+),Đã kiểm chứng,,0,0,0
+Net-(U13-OUT),Đã kiểm chứng,,0,0,0
+Net-(U14-IN+),Đã kiểm chứng,,0,0,0
+Net-(U14-OUT),Đã kiểm chứng,,0,0,0
+Net-(U15-IN+),Đã kiểm chứng,,0,0,0
+Net-(U15-OUT),Đã kiểm chứng,,0,0,0
+Net-(U2-R2IN),Đã kiểm chứng,local.json,1,0,0.006888
+Net-(U2-T2OUT),Đã kiểm chứng,,0,0,0
+Net-(U3-ALERT),Đã kiểm chứng,,0,0,0
+Net-(U3-MO),Thiếu bằng chứng,,0,0,0.009243
+Net-(U3-OSC),Đã kiểm chứng,,0,0,0
+Net-(U4-CTS#),Đã kiểm chứng,,0,0,0
+Net-(U4-RTS#),Đã kiểm chứng,,0,0,0
+Net-(U8-B0),Đã kiểm chứng,,0,0,0
+Net-(U8-B1),Đã kiểm chứng,,0,0,0
+Net-(U8-B2),Đã kiểm chứng,,0,0,0
+Net-(U8-B3),Đã kiểm chứng,,0,0,0
+Net-(U9-A0),Đã kiểm chứng,,0,0,0
+Net-(U9-A1),Đã kiểm chứng,,0,0,0
+Net-(U9-A2),Đã kiểm chứng,,0,0,0
+Net-(U9-P03),Thiếu bằng chứng,,2,6.452108,1.293731
+Net-(U9-P04),Thiếu bằng chứng,,1,9.559587,1.923151

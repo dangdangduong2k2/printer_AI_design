@@ -1,0 +1,43 @@
+{
+  "board_sha256": "f5616a0e82f6d0147a79e39625c46e47eeb31a48bbc975903f0ae5251c5d0a73",
+  "references_on_top": 263,
+  "reference_font_mm": 1.0,
+  "stroke_mm": 0.15,
+  "top_pin1_markers": 14,
+  "back_pinout_lines": 18,
+  "native_silkscreen_violations": 0,
+  "native_min_silk_clearance_mm": 0.15,
+  "net_pad_model_changes": 0,
+  "moves": {
+    "R57": {
+      "from": [
+        55.0,
+        41.5
+      ],
+      "to": [
+        55.0,
+        36.3
+      ]
+    },
+    "U5": {
+      "from": [
+        55.0,
+        38.5
+      ],
+      "to": [
+        55.0,
+        39.2
+      ]
+    }
+  },
+  "courtyard_overlaps": 0,
+  "remaining_drc": {
+    "annular_width": 2,
+    "clearance": 20,
+    "drill_out_of_range": 12,
+    "padstack": 2
+  },
+  "unrouted": 499,
+  "scope": "Overlay and R57/U5 placement only; board remains unrouted.",
+  "connector_revision": "J2 flange at nominal Y=0; SW1 illustrative right-angle body"
+}

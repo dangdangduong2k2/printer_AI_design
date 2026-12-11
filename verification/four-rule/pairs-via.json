@@ -1,0 +1,2613 @@
+{
+ "sha": "5a3c3224321f1bf6e69c495bffa2cb1a286af222a8e15f3cd6d60c326950789f",
+ "rows": [
+  {
+   "net": "/ONE16-BIT IO EXPANDER/SPARE4",
+   "via_a": [
+    69.5,
+    61.75
+   ],
+   "via_b": [
+    58.4,
+    62.2
+   ],
+   "home": "F.Cu",
+   "excursion": "In2.Cu",
+   "points": 14,
+   "reasons": [
+    {
+     "blocking": [
+      "/CL",
+      "/M0",
+      "/MOTOR_TQ",
+      "/ONE16-BIT IO EXPANDER/SPARE7",
+      "GND",
+      "Net-(U9-P03)",
+      "Net-(U9-P04)"
+     ]
+    },
+    {
+     "blocking": [
+      "/BZ",
+      "/CL",
+      "/MOTOR_TQ",
+      "GND",
+      "Net-(U9-P04)"
+     ]
+    }
+   ]
+  },
+  {
+   "net": "Net-(P1-TXD)",
+   "via_a": [
+    10.75,
+    68.5
+   ],
+   "via_b": [
+    12.5,
+    66.75
+   ],
+   "home": "F.Cu",
+   "excursion": "In2.Cu",
+   "points": 2,
+   "reasons": [
+    "acute at retained junction",
+    "acute at retained junction"
+   ]
+  },
+  {
+   "net": "/IO2",
+   "via_a": [
+    18.25,
+    42.5
+   ],
+   "via_b": [
+    12.5,
+    65.25
+   ],
+   "home": "F.Cu",
+   "excursion": "In2.Cu",
+   "points": 5,
+   "reasons": [
+    {
+     "blocking": [
+      "/IO1",
+      "/IO6",
+      "/TX2",
+      "Net-(J3-D+)",
+      "Net-(J3-D-)",
+      "Net-(P1-EN)",
+      "Net-(P1-RXD)"
+     ]
+    },
+    {
+     "blocking": [
+      "+3.3",
+      "/IO0",
+      "/IO6",
+      "/TX2",
+      "GND",
+      "Net-(J3-D+)",
+      "Net-(J3-D-)",
+      "Net-(P1-RXD)"
+     ]
+    }
+   ]
+  },
+  {
+   "net": "/Green",
+   "via_a": [
+    53.39,
+    68.56
+   ],
+   "via_b": [
+    47.5,
+    62.0
+   ],
+   "home": "F.Cu",
+   "excursion": "In2.Cu",
+   "points": 5,
+   "reasons": [
+    {
+     "blocking": [
+      "/BZ",
+      "/ONE16-BIT IO EXPANDER/SPARE6",
+      "/Red",
+      "GND"
+     ]
+    },
+    {
+     "blocking": [
+      "/BZ",
+      "/ONE16-BIT IO EXPANDER/SPARE6",
+      "/Red",
+      "GND"
+     ]
+    }
+   ]
+  },
+  {
+   "net": "/Green",
+   "via_a": [
+    18.25,
+    78.125
+   ],
+   "via_b": [
+    37.625,
+    64.75
+   ],
+   "home": "F.Cu",
+   "excursion": "In2.Cu",
+   "points": 4,
+   "reasons": [
+    {
+     "blocking": [
+      "+5",
+      "/Gap1",
+      "/IO15",
+      "/IO5",
+      "/KEY",
+      "/RB",
+      "Net-(Q3-C)",
+      "Net-(U13-OUT)"
+     ]
+    },
+    {
+     "blocking": [
+      "/Gap1",
+      "/IO15",
+      "/IO5",
+      "/KEY",
+      "GND",
+      "Net-(Q3-B)",
+      "Net-(U13-OUT)"
+     ]
+    }
+   ]
+  },
+  {
+   "net": "/OPTICAL DIGITAL SENSORS/G1_LED_ADJ",
+   "via_a": [
+    24.0,
+    87.25
+   ],
+   "via_b": [
+    27.25,
+    78.75
+   ],
+   "home": "F.Cu",
+   "excursion": "In2.Cu",
+   "points": 3,
+   "reasons": [
+    {
+     "blocking": [
+      "/OPTICAL DIGITAL SENSORS/G1_LED_A",
+      "/OPTICAL DIGITAL SENSORS/G1_SENSE",
+      "GND"
+     ]
+    },
+    {
+     "blocking": [
+      "+3.3",
+      "/OPTICAL DIGITAL SENSORS/G1_SENSE"
+     ]
+    }
+   ]
+  },
+  {
+   "net": "Net-(U4-CTS#)",
+   "via_a": [
+    73.0,
+    20.5
+   ],
+   "via_b": [
+    76.75,
+    20.5
+   ],
+   "home": "F.Cu",
+   "excursion": "In2.Cu",
+   "points": 2,
+   "reasons": [
+    {
+     "blocking": [
+      "/CH340_D+",
+      "/CH340_D-"
+     ]
+    },
+    {
+     "blocking": [
+      "/CH340_D+",
+      "/CH340_D-"
+     ]
+    }
+   ]
+  },
+  {
+   "net": "/RX",
+   "via_a": [
+    24.445,
+    37.145
+   ],
+   "via_b": [
+    74.0,
+    28.5
+   ],
+   "home": "F.Cu",
+   "excursion": "B.Cu",
+   "points": 6,
+   "reasons": [
+    {
+     "blocking": [
+      "+3.3",
+      "+3.3_MCU_Ex",
+      "/CH340_DTR",
+      "/IO38",
+      "/IO41",
+      "/IO42",
+      "/LINK",
+      "/W5500_CS",
+      "3.3VA",
+      "GND",
+      "Net-(U12-PMODE0)",
+      "Net-(U12-PMODE1)",
+      "unconnected-(U12-NC-Pad46)"
+     ]
+    },
+    {
+     "blocking": [
+      "+3.3_MCU_Ex",
+      "/CH340_DTR",
+      "/DIR",
+      "/IO0",
+      "/IO38",
+      "/IO41",
+      "/PULSE",
+      "/W5500_CS",
+      "/W5500_IRQ",
+      "/W5500_MOSI",
+      "/W5500_RST",
+      "/XI",
+      "/XO",
+      "3.3VA",
+      "GND",
+      "unconnected-(M1-IO45-Pad26)"
+     ]
+    }
+   ]
+  },
+  {
+   "net": "/TX",
+   "via_a": [
+    74.5,
+    25.5
+   ],
+   "via_b": [
+    23.175,
+    37.175
+   ],
+   "home": "F.Cu",
+   "excursion": "B.Cu",
+   "points": 6,
+   "reasons": [
+    {
+     "blocking": [
+      "+3.3",
+      "+3.3_MCU_Ex",
+      "/CH340_DTR",
+      "/DIR",
+      "/IO0",
+      "/IO38",
+      "/IO41",
+      "/PULSE",
+      "/RX",
+      "/W5500_CS",
+      "/W5500_IRQ",
+      "/W5500_MISO",
+      "/W5500_MOSI",
+      "/W5500_RST",
+      "/XI",
+      "/XO",
+      "3.3VA",
+      "GND",
+      "unconnected-(M1-IO45-Pad26)"
+     ]
+    },
+    {
+     "blocking": [
+      "+3.3",
+      "/CH340_DTR",
+      "/IO38",
+      "/IO42",
+      "/LINK",
+      "/RX",
+      "/RX+",
+      "/RX-",
+      "/TX+",
+      "/TX-",
+      "3.3VA",
+      "GND",
+      "Net-(D8-Pad2)",
+      "Net-(U12-EXRES1)",
+      "Net-(U2-R2IN)",
+      "Net-(U2-T2OUT)",
+      "Net-(U2-V+)",
+      "unconnected-(U12-DNC-Pad7)",
+      "unconnected-(U12-NC-Pad12)"
+     ]
+    }
+   ]
+  },
+  {
+   "net": "/ONE16-BIT IO EXPANDER/SPARE7",
+   "via_a": [
+    67.5,
+    62.375
+   ],
+   "via_b": [
+    67.875,
+    57.625
+   ],
+   "home": "F.Cu",
+   "excursion": "In2.Cu",
+   "points": 3,
+   "reasons": [
+    {
+     "blocking": [
+      "/MOTOR_EN",
+      "/ONE16-BIT IO EXPANDER/SPARE3",
+      "/ONE16-BIT IO EXPANDER/SPARE4"
+     ]
+    },
+    {
+     "blocking": [
+      "/MOTOR_EN"
+     ]
+    }
+   ]
+  },
+  {
+   "net": "/ONE16-BIT IO EXPANDER/SPARE7",
+   "via_a": [
+    67.875,
+    57.625
+   ],
+   "via_b": [
+    59.25,
+    57.25
+   ],
+   "home": "In2.Cu",
+   "excursion": "F.Cu",
+   "points": 5,
+   "reasons": [
+    {
+     "blocking": [
+      "/BZ",
+      "/M0",
+      "/M1",
+      "/ONE16-BIT IO EXPANDER/SPARE3",
+      "GND"
+     ]
+    },
+    {
+     "blocking": [
+      "/BZ",
+      "/M0",
+      "/M1",
+      "/ONE16-BIT IO EXPANDER/SPARE3",
+      "GND"
+     ]
+    }
+   ]
+  },
+  {
+   "net": "/ONE16-BIT IO EXPANDER/SPARE7",
+   "via_a": [
+    59.25,
+    57.25
+   ],
+   "via_b": [
+    59.0375,
+    63.725
+   ],
+   "home": "F.Cu",
+   "excursion": "In2.Cu",
+   "points": 4,
+   "reasons": [
+    {
+     "blocking": [
+      "/KEY",
+      "/MOTOR_EN",
+      "/MOTOR_TQ",
+      "GND"
+     ]
+    },
+    {
+     "blocking": [
+      "/KEY",
+      "/MOTOR_EN",
+      "/MOTOR_TQ"
+     ]
+    }
+   ]
+  },
+  {
+   "net": "Net-(U9-P04)",
+   "via_a": [
+    48.75,
+    69.25
+   ],
+   "via_b": [
+    64.0625,
+    62.075
+   ],
+   "home": "F.Cu",
+   "excursion": "B.Cu",
+   "points": 10,
+   "reasons": [
+    {
+     "blocking": [
+      "+3.3",
+      "/MOTOR_TQ",
+      "/ONE16-BIT IO EXPANDER/SPARE4",
+      "/ONE16-BIT IO EXPANDER/SPARE5",
+      "/ONE16-BIT IO EXPANDER/SPARE6",
+      "/Red",
+      "GND"
+     ]
+    },
+    {
+     "blocking": [
+      "+3.3",
+      "/Green",
+      "/M0",
+      "/M1",
+      "/M2",
+      "/ONE16-BIT IO EXPANDER/SPARE6",
+      "Net-(U9-A0)",
+      "Net-(U9-P03)"
+     ]
+    }
+   ]
+  },
+  {
+   "net": "/Red",
+   "via_a": [
+    43.25,
+    70.0
+   ],
+   "via_b": [
+    14.75,
+    83.75
+   ],
+   "home": "F.Cu",
+   "excursion": "In2.Cu",
+   "points": 4,
+   "reasons": [
+    {
+     "blocking": [
+      "+3.3",
+      "/Gap2",
+      "/IO15",
+      "/IO5",
+      "/OPTICAL DIGITAL SENSORS/G1_RAW",
+      "/OPTICAL DIGITAL SENSORS/G1_SENSE",
+      "/OPTICAL DIGITAL SENSORS/G1_SET",
+      "GND",
+      "Net-(Q4-C)",
+      "Net-(U13-IN+)"
+     ]
+    },
+    {
+     "blocking": [
+      "/IO15",
+      "/IO5",
+      "/KEY",
+      "GND",
+      "Net-(P3-Pad4)",
+      "Net-(Q3-B)",
+      "Net-(U13-OUT)"
+     ]
+    }
+   ]
+  },
+  {
+   "net": "/CL",
+   "via_a": [
+    52.375,
+    64.75
+   ],
+   "via_b": [
+    64.75,
+    64.125
+   ],
+   "home": "F.Cu",
+   "excursion": "B.Cu",
+   "points": 9,
+   "reasons": [
+    {
+     "blocking": [
+      "+3.3",
+      "/M1",
+      "/M2",
+      "/ONE16-BIT IO EXPANDER/SPARE5",
+      "/ONE16-BIT IO EXPANDER/SPARE7",
+      "GND",
+      "Net-(U9-A0)"
+     ]
+    },
+    {
+     "blocking": [
+      "+3.3",
+      "/M1",
+      "/M2",
+      "/ONE16-BIT IO EXPANDER/SPARE5",
+      "/ONE16-BIT IO EXPANDER/SPARE6",
+      "/SCL",
+      "Net-(U9-A0)"
+     ]
+    }
+   ]
+  },
+  {
+   "net": "/CL",
+   "via_a": [
+    12.5,
+    31.75
+   ],
+   "via_b": [
+    51.5,
+    60.625
+   ],
+   "home": "F.Cu",
+   "excursion": "B.Cu",
+   "points": 9,
+   "reasons": [
+    {
+     "blocking": [
+      "+3.3",
+      "/BZ",
+      "/D_N",
+      "/D_P",
+      "/EN",
+      "/Gap2",
+      "/IO2",
+      "/IO7",
+      "/IO8",
+      "/TX2",
+      "GND",
+      "Net-(P4-Pad2)"
+     ]
+    },
+    {
+     "blocking": [
+      "+3.3",
+      "/BZ",
+      "/DIR",
+      "/Gap2",
+      "/IO41",
+      "/IO42",
+      "/IO7",
+      "/PULSE",
+      "/RX2",
+      "/SDA",
+      "/TX2",
+      "/W5500_MISO",
+      "/W5500_MOSI",
+      "GND"
+     ]
+    }
+   ]
+  },
+  {
+   "net": "/ONE16-BIT IO EXPANDER/SPARE5",
+   "via_a": [
+    54.0,
+    72.25
+   ],
+   "via_b": [
+    50.75,
+    67.625
+   ],
+   "home": "B.Cu",
+   "excursion": "In2.Cu",
+   "points": 3,
+   "reasons": [
+    {
+     "blocking": [
+      "+3.3",
+      "/CL",
+      "Net-(U9-P03)",
+      "Net-(U9-P04)"
+     ]
+    },
+    {
+     "blocking": [
+      "+3.3",
+      "/CL",
+      "Net-(U9-P03)",
+      "Net-(U9-P04)"
+     ]
+    }
+   ]
+  },
+  {
+   "net": "Net-(U3-ALERT)",
+   "via_a": [
+    91.5,
+    57.0
+   ],
+   "via_b": [
+    90.0,
+    55.5
+   ],
+   "home": "F.Cu",
+   "excursion": "In2.Cu",
+   "points": 2,
+   "reasons": [
+    {
+     "blocking": [
+      "/IO38"
+     ]
+    },
+    {
+     "blocking": [
+      "/IO38"
+     ]
+    }
+   ]
+  },
+  {
+   "net": "/MOTOR TB6600HG/VREF",
+   "via_a": [
+    89.5,
+    69.0
+   ],
+   "via_b": [
+    86.5,
+    72.0
+   ],
+   "home": "F.Cu",
+   "excursion": "In2.Cu",
+   "points": 2,
+   "reasons": [
+    "protected interface, clock or power"
+   ]
+  },
+  {
+   "net": "Net-(R119-Pad2)",
+   "via_a": [
+    86.5,
+    68.0
+   ],
+   "via_b": [
+    84.5,
+    68.0
+   ],
+   "home": "F.Cu",
+   "excursion": "In2.Cu",
+   "points": 2,
+   "reasons": [
+    {
+     "blocking": [
+      "/IO7"
+     ]
+    },
+    {
+     "blocking": [
+      "/IO7"
+     ]
+    }
+   ]
+  },
+  {
+   "net": "3.3VA",
+   "via_a": [
+    52.0375,
+    28.25
+   ],
+   "via_b": [
+    52.75,
+    27.0375
+   ],
+   "home": "F.Cu",
+   "excursion": "B.Cu",
+   "points": 3,
+   "reasons": [
+    "protected interface, clock or power"
+   ]
+  },
+  {
+   "net": "/SDA",
+   "via_a": [
+    38.875,
+    38.5
+   ],
+   "via_b": [
+    32.75,
+    42.25
+   ],
+   "home": "F.Cu",
+   "excursion": "In2.Cu",
+   "points": 3,
+   "reasons": [
+    {
+     "blocking": [
+      "/IO7",
+      "/PULSE",
+      "/W5500_IRQ",
+      "/W5500_RST"
+     ]
+    },
+    {
+     "blocking": [
+      "/IO0",
+      "/PULSE",
+      "GND"
+     ]
+    }
+   ]
+  },
+  {
+   "net": "/LINK",
+   "via_a": [
+    66.0,
+    31.5
+   ],
+   "via_b": [
+    57.0,
+    31.5
+   ],
+   "home": "F.Cu",
+   "excursion": "B.Cu",
+   "points": 2,
+   "reasons": [
+    {
+     "blocking": [
+      "+3.3_MCU_Ex",
+      "Net-(U12-PMODE2)",
+      "unconnected-(U12-RSVD-Pad39)",
+      "unconnected-(U12-RSVD-Pad40)"
+     ]
+    },
+    {
+     "blocking": [
+      "+3.3_MCU_Ex",
+      "Net-(U12-PMODE2)",
+      "unconnected-(U12-RSVD-Pad39)",
+      "unconnected-(U12-RSVD-Pad40)"
+     ]
+    }
+   ]
+  },
+  {
+   "net": "/SCL",
+   "via_a": [
+    58.6375,
+    65.275
+   ],
+   "via_b": [
+    47.25,
+    57.5
+   ],
+   "home": "F.Cu",
+   "excursion": "In2.Cu",
+   "points": 4,
+   "reasons": [
+    {
+     "blocking": [
+      "+3.3",
+      "/BZ",
+      "/KEY",
+      "/MOTOR_EN",
+      "/MOTOR_RESET",
+      "/ONE16-BIT IO EXPANDER/SPARE5",
+      "/ONE16-BIT IO EXPANDER/SPARE6",
+      "/ONE16-BIT IO EXPANDER/SPARE7",
+      "GND",
+      "Net-(U9-A0)"
+     ]
+    },
+    {
+     "blocking": [
+      "+3.3",
+      "/BZ",
+      "/CL",
+      "/ONE16-BIT IO EXPANDER/SPARE5",
+      "GND"
+     ]
+    }
+   ]
+  },
+  {
+   "net": "/SCL",
+   "via_a": [
+    31.0,
+    51.25
+   ],
+   "via_b": [
+    37.25,
+    52.0
+   ],
+   "home": "F.Cu",
+   "excursion": "In2.Cu",
+   "points": 3,
+   "reasons": [
+    {
+     "blocking": [
+      "/D_N",
+      "/D_P",
+      "/IO8",
+      "/TX2"
+     ]
+    },
+    {
+     "blocking": [
+      "/Gap2",
+      "/IO8",
+      "GND",
+      "unconnected-(M1-IO3-Pad15)"
+     ]
+    }
+   ]
+  },
+  {
+   "net": "/DO2",
+   "via_a": [
+    94.375,
+    110.0
+   ],
+   "via_b": [
+    95.875,
+    109.5
+   ],
+   "home": "F.Cu",
+   "excursion": "In2.Cu",
+   "points": 3,
+   "reasons": [
+    {
+     "blocking": [
+      "/STB4"
+     ]
+    },
+    {
+     "blocking": [
+      "/STB4"
+     ]
+    }
+   ]
+  },
+  {
+   "net": "/OPTICAL DIGITAL SENSORS/G1_SENSE",
+   "via_a": [
+    24.75,
+    84.0
+   ],
+   "via_b": [
+    33.0,
+    87.0
+   ],
+   "home": "F.Cu",
+   "excursion": "In2.Cu",
+   "points": 3,
+   "reasons": [
+    {
+     "blocking": [
+      "/OPTICAL DIGITAL SENSORS/G1_LED_A",
+      "/OPTICAL DIGITAL SENSORS/G1_RAW"
+     ]
+    },
+    {
+     "blocking": [
+      "+3.3",
+      "/OPTICAL DIGITAL SENSORS/G1_RAW",
+      "GND"
+     ]
+    }
+   ]
+  },
+  {
+   "net": "/STB1",
+   "via_a": [
+    97.05,
+    83.75
+   ],
+   "via_b": [
+    98.04,
+    105.11
+   ],
+   "home": "F.Cu",
+   "excursion": "In2.Cu",
+   "points": 6,
+   "reasons": [
+    {
+     "blocking": [
+      "+24",
+      "/DO2",
+      "/IO38",
+      "GND",
+      "Net-(Q5-B)",
+      "Net-(Q5-C)"
+     ]
+    },
+    {
+     "blocking": [
+      "/DO2",
+      "/IO38",
+      "GND",
+      "Net-(Q5-B)",
+      "Net-(Q5-C)"
+     ]
+    }
+   ]
+  },
+  {
+   "net": "/M2",
+   "via_a": [
+    83.5,
+    57.0
+   ],
+   "via_b": [
+    95.75,
+    53.25
+   ],
+   "home": "F.Cu",
+   "excursion": "In2.Cu",
+   "points": 4,
+   "reasons": [
+    {
+     "blocking": [
+      "/IO38",
+      "/IO7",
+      "GND",
+      "Net-(U3-ALERT)"
+     ]
+    },
+    {
+     "blocking": [
+      "/IO38",
+      "/IO7",
+      "Net-(R119-Pad2)",
+      "Net-(U3-ALERT)"
+     ]
+    }
+   ]
+  },
+  {
+   "net": "/M1",
+   "via_a": [
+    61.75,
+    56.25
+   ],
+   "via_b": [
+    77.5,
+    38.0
+   ],
+   "home": "In2.Cu",
+   "excursion": "B.Cu",
+   "points": 4,
+   "reasons": [
+    {
+     "blocking": [
+      "+5",
+      "/ONE16-BIT IO EXPANDER/SPARE4"
+     ]
+    },
+    {
+     "blocking": [
+      "+5",
+      "/ONE16-BIT IO EXPANDER/SPARE4"
+     ]
+    }
+   ]
+  },
+  {
+   "net": "/M1",
+   "via_a": [
+    114.75,
+    51.75
+   ],
+   "via_b": [
+    77.5,
+    38.0
+   ],
+   "home": "B.Cu",
+   "excursion": "In2.Cu",
+   "points": 4,
+   "reasons": [
+    {
+     "blocking": [
+      "+24",
+      "+3.3",
+      "/EN"
+     ]
+    },
+    {
+     "blocking": [
+      "+24",
+      "+3.3",
+      "+5",
+      "/EN",
+      "GND"
+     ]
+    }
+   ]
+  },
+  {
+   "net": "/M0",
+   "via_a": [
+    75.5,
+    55.75
+   ],
+   "via_b": [
+    66.25,
+    55.75
+   ],
+   "home": "In2.Cu",
+   "excursion": "B.Cu",
+   "points": 2,
+   "reasons": [
+    {
+     "blocking": [
+      "+5",
+      "/ONE16-BIT IO EXPANDER/SPARE4"
+     ]
+    },
+    {
+     "blocking": [
+      "+5",
+      "/ONE16-BIT IO EXPANDER/SPARE4"
+     ]
+    }
+   ]
+  },
+  {
+   "net": "/BZ",
+   "via_a": [
+    62.875,
+    56.25
+   ],
+   "via_b": [
+    60.8625,
+    60.225
+   ],
+   "home": "F.Cu",
+   "excursion": "In2.Cu",
+   "points": 3,
+   "reasons": [
+    {
+     "blocking": [
+      "/KEY",
+      "/MOTOR_EN",
+      "/ONE16-BIT IO EXPANDER/SPARE7"
+     ]
+    },
+    {
+     "blocking": [
+      "/KEY",
+      "/MOTOR_EN",
+      "/ONE16-BIT IO EXPANDER/SPARE3",
+      "/ONE16-BIT IO EXPANDER/SPARE7",
+      "GND"
+     ]
+    }
+   ]
+  },
+  {
+   "net": "/KEY",
+   "via_a": [
+    73.25,
+    69.625
+   ],
+   "via_b": [
+    55.125,
+    77.5
+   ],
+   "home": "In2.Cu",
+   "excursion": "B.Cu",
+   "points": 3,
+   "reasons": [
+    {
+     "blocking": [
+      "/IO8",
+      "/MOTOR_RESET"
+     ]
+    },
+    {
+     "blocking": [
+      "/IO8",
+      "/M2",
+      "/MOTOR_RESET",
+      "GND"
+     ]
+    }
+   ]
+  },
+  {
+   "net": "/MOTOR_EN",
+   "via_a": [
+    105.875,
+    87.875
+   ],
+   "via_b": [
+    90.5,
+    77.25
+   ],
+   "home": "B.Cu",
+   "excursion": "In2.Cu",
+   "points": 5,
+   "reasons": [
+    {
+     "blocking": [
+      "+24",
+      "/IO38",
+      "GND"
+     ]
+    },
+    {
+     "blocking": [
+      "+24",
+      "/IO38",
+      "/STB1",
+      "/STB2",
+      "GND"
+     ]
+    }
+   ]
+  },
+  {
+   "net": "/MOTOR_RESET",
+   "via_a": [
+    67.25,
+    76.75
+   ],
+   "via_b": [
+    77.25,
+    76.75
+   ],
+   "home": "In2.Cu",
+   "excursion": "F.Cu",
+   "points": 2,
+   "reasons": [
+    {
+     "blocking": [
+      "+5"
+     ]
+    },
+    {
+     "blocking": [
+      "+5"
+     ]
+    }
+   ]
+  },
+  {
+   "net": "/MOTOR_RESET",
+   "via_a": [
+    67.25,
+    76.75
+   ],
+   "via_b": [
+    54.3875,
+    60.825
+   ],
+   "home": "F.Cu",
+   "excursion": "In2.Cu",
+   "points": 10,
+   "reasons": [
+    {
+     "blocking": [
+      "+3.3",
+      "/IO15",
+      "/M1",
+      "/M2",
+      "/ONE16-BIT IO EXPANDER/SPARE5",
+      "/ONE16-BIT IO EXPANDER/SPARE6",
+      "/SDA",
+      "GND",
+      "Net-(U9-A0)"
+     ]
+    },
+    {
+     "blocking": [
+      "+3.3",
+      "/IO15",
+      "/M1",
+      "/M2",
+      "/ONE16-BIT IO EXPANDER/SPARE5",
+      "/ONE16-BIT IO EXPANDER/SPARE6",
+      "/ONE16-BIT IO EXPANDER/SPARE7",
+      "/SCL",
+      "/SDA",
+      "GND",
+      "Net-(U9-A0)",
+      "Net-(U9-A1)",
+      "Net-(U9-A2)"
+     ]
+    }
+   ]
+  },
+  {
+   "net": "/MOTOR_TQ",
+   "via_a": [
+    70.75,
+    65.75
+   ],
+   "via_b": [
+    74.75,
+    61.75
+   ],
+   "home": "In2.Cu",
+   "excursion": "B.Cu",
+   "points": 2,
+   "reasons": [
+    {
+     "blocking": [
+      "+5",
+      "/KEY"
+     ]
+    },
+    {
+     "blocking": [
+      "+5",
+      "/KEY"
+     ]
+    }
+   ]
+  },
+  {
+   "net": "/MOTOR_TQ",
+   "via_a": [
+    86.5,
+    61.0
+   ],
+   "via_b": [
+    74.75,
+    61.75
+   ],
+   "home": "B.Cu",
+   "excursion": "In2.Cu",
+   "points": 3,
+   "reasons": [
+    {
+     "blocking": [
+      "+3.3",
+      "/M2",
+      "Net-(R118-Pad1)"
+     ]
+    },
+    {
+     "blocking": [
+      "+3.3",
+      "/M2",
+      "Net-(R118-Pad1)",
+      "Net-(R119-Pad2)"
+     ]
+    }
+   ]
+  },
+  {
+   "net": "/ONE16-BIT IO EXPANDER/SPARE3",
+   "via_a": [
+    65.25,
+    55.875
+   ],
+   "via_b": [
+    61.5,
+    59.125
+   ],
+   "home": "B.Cu",
+   "excursion": "In2.Cu",
+   "points": 5,
+   "reasons": [
+    {
+     "blocking": [
+      "/EN"
+     ]
+    },
+    {
+     "blocking": [
+      "/EN"
+     ]
+    }
+   ]
+  },
+  {
+   "net": "/ONE16-BIT IO EXPANDER/SPARE6",
+   "via_a": [
+    58.3375,
+    62.975
+   ],
+   "via_b": [
+    53.625,
+    64.875
+   ],
+   "home": "F.Cu",
+   "excursion": "B.Cu",
+   "points": 5,
+   "reasons": [
+    {
+     "blocking": [
+      "+3.3",
+      "/ONE16-BIT IO EXPANDER/SPARE5",
+      "/ONE16-BIT IO EXPANDER/SPARE7",
+      "/SCL",
+      "Net-(U9-A0)"
+     ]
+    },
+    {
+     "blocking": [
+      "+3.3",
+      "/ONE16-BIT IO EXPANDER/SPARE5"
+     ]
+    }
+   ]
+  },
+  {
+   "net": "Net-(U2-C2+)",
+   "via_a": [
+    31.75,
+    19.0
+   ],
+   "via_b": [
+    30.0,
+    23.25
+   ],
+   "home": "F.Cu",
+   "excursion": "In2.Cu",
+   "points": 3,
+   "reasons": [
+    {
+     "blocking": [
+      "unconnected-(U2-R1OUT-Pad12)"
+     ]
+    },
+    {
+     "blocking": [
+      "/TX2",
+      "GND"
+     ]
+    }
+   ]
+  },
+  {
+   "net": "Net-(U2-V-)",
+   "via_a": [
+    30.75,
+    24.75
+   ],
+   "via_b": [
+    37.5,
+    20.25
+   ],
+   "home": "F.Cu",
+   "excursion": "In2.Cu",
+   "points": 3,
+   "reasons": [
+    {
+     "blocking": [
+      "/RX2",
+      "Net-(D7-Pad1)",
+      "Net-(U2-C2-)"
+     ]
+    },
+    {
+     "blocking": [
+      "GND",
+      "Net-(D7-Pad1)",
+      "Net-(U2-R2IN)",
+      "Net-(U2-T2OUT)"
+     ]
+    }
+   ]
+  },
+  {
+   "net": "Net-(U2-R2IN)",
+   "via_a": [
+    36.125,
+    24.25
+   ],
+   "via_b": [
+    34.25,
+    26.125
+   ],
+   "home": "F.Cu",
+   "excursion": "In2.Cu",
+   "points": 2,
+   "reasons": [
+    {
+     "blocking": [
+      "Net-(U2-T2OUT)"
+     ]
+    },
+    {
+     "blocking": [
+      "Net-(U2-T2OUT)"
+     ]
+    }
+   ]
+  },
+  {
+   "net": "/RX2",
+   "via_a": [
+    29.0,
+    51.4
+   ],
+   "via_b": [
+    25.0,
+    41.6
+   ],
+   "home": "F.Cu",
+   "excursion": "B.Cu",
+   "points": 4,
+   "reasons": [
+    {
+     "blocking": [
+      "/IO7",
+      "/TX2",
+      "GND"
+     ]
+    },
+    {
+     "blocking": [
+      "/IO7",
+      "/TX2",
+      "GND"
+     ]
+    }
+   ]
+  },
+  {
+   "net": "/TX2",
+   "via_a": [
+    23.2,
+    20.8
+   ],
+   "via_b": [
+    33.5,
+    48.9
+   ],
+   "home": "B.Cu",
+   "excursion": "F.Cu",
+   "points": 5,
+   "reasons": [
+    {
+     "blocking": [
+      "+3.3",
+      "/Gap1",
+      "/IO0",
+      "/IO42",
+      "/RX",
+      "/TX",
+      "GND"
+     ]
+    },
+    {
+     "blocking": [
+      "+3.3",
+      "/DIR",
+      "/Gap1",
+      "/IO0",
+      "/PULSE",
+      "/SDA",
+      "/TX",
+      "GND"
+     ]
+    }
+   ]
+  },
+  {
+   "net": "/TX2",
+   "via_a": [
+    23.2,
+    20.8
+   ],
+   "via_b": [
+    32.174999,
+    20.025
+   ],
+   "home": "F.Cu",
+   "excursion": "B.Cu",
+   "points": 4,
+   "reasons": [
+    {
+     "blocking": [
+      "+3.3",
+      "GND",
+      "Net-(U2-C2+)",
+      "Net-(U2-C2-)"
+     ]
+    },
+    {
+     "blocking": [
+      "+3.3",
+      "GND",
+      "unconnected-(U2-R1IN-Pad13)",
+      "unconnected-(U2-R1OUT-Pad12)",
+      "unconnected-(U2-T1OUT-Pad14)"
+     ]
+    }
+   ]
+  },
+  {
+   "net": "/OPTICAL DIGITAL SENSORS/RB_LED_ADJ",
+   "via_a": [
+    76.75,
+    78.5
+   ],
+   "via_b": [
+    70.25,
+    94.0
+   ],
+   "home": "F.Cu",
+   "excursion": "B.Cu",
+   "points": 4,
+   "reasons": [
+    {
+     "blocking": [
+      "+3.3",
+      "/OPTICAL DIGITAL SENSORS/RB_LED_A",
+      "/OPTICAL DIGITAL SENSORS/RB_SENSE",
+      "GND"
+     ]
+    },
+    {
+     "blocking": [
+      "+3.3",
+      "+5",
+      "/IO8",
+      "/OPTICAL DIGITAL SENSORS/RB_LED_A",
+      "GND"
+     ]
+    }
+   ]
+  },
+  {
+   "net": "/OPTICAL DIGITAL SENSORS/RB_SENSE",
+   "via_a": [
+    70.0,
+    82.75
+   ],
+   "via_b": [
+    68.1375,
+    80.1
+   ],
+   "home": "F.Cu",
+   "excursion": "In2.Cu",
+   "points": 3,
+   "reasons": [
+    {
+     "blocking": [
+      "Net-(U15-OUT)"
+     ]
+    },
+    {
+     "blocking": [
+      "+3.3",
+      "Net-(U15-OUT)"
+     ]
+    }
+   ]
+  },
+  {
+   "net": "/IO38",
+   "via_a": [
+    92.125,
+    64.875
+   ],
+   "via_b": [
+    68.25,
+    26.375
+   ],
+   "home": "B.Cu",
+   "excursion": "F.Cu",
+   "points": 8,
+   "reasons": [
+    {
+     "blocking": [
+      "+3.3",
+      "/EN",
+      "/M1",
+      "/M2",
+      "/MOTOR_TQ",
+      "/RX",
+      "/TX",
+      "GND",
+      "Net-(R118-Pad1)",
+      "Net-(R119-Pad2)"
+     ]
+    },
+    {
+     "blocking": [
+      "+3.3",
+      "/EN",
+      "/MOTOR_TQ",
+      "/RX",
+      "/TX"
+     ]
+    }
+   ]
+  },
+  {
+   "net": "/IO38",
+   "via_a": [
+    92.125,
+    64.875
+   ],
+   "via_b": [
+    95.75,
+    96.875
+   ],
+   "home": "F.Cu",
+   "excursion": "B.Cu",
+   "points": 3,
+   "reasons": [
+    {
+     "blocking": [
+      "/MOTOR TB6600HG/VREF",
+      "/MOTOR_TQ",
+      "/STB1",
+      "/STB2",
+      "/STB_5V",
+      "GND",
+      "Net-(Q5-C)"
+     ]
+    },
+    {
+     "blocking": [
+      "/MOTOR TB6600HG/VREF",
+      "/MOTOR_RESET",
+      "/STB1",
+      "/STB_5V",
+      "GND",
+      "Net-(Q5-B)",
+      "Net-(Q5-C)"
+     ]
+    }
+   ]
+  },
+  {
+   "net": "/Gap2",
+   "via_a": [
+    32.25,
+    51.25
+   ],
+   "via_b": [
+    38.25,
+    57.25
+   ],
+   "home": "In2.Cu",
+   "excursion": "B.Cu",
+   "points": 2,
+   "reasons": [
+    {
+     "blocking": [
+      "+5",
+      "/SCL"
+     ]
+    },
+    {
+     "blocking": [
+      "+5",
+      "/SCL"
+     ]
+    }
+   ]
+  },
+  {
+   "net": "/ACT",
+   "via_a": [
+    41.0,
+    23.75
+   ],
+   "via_b": [
+    53.25,
+    32.75
+   ],
+   "home": "F.Cu",
+   "excursion": "B.Cu",
+   "points": 6,
+   "reasons": [
+    {
+     "blocking": [
+      "/LINK",
+      "3.3VA",
+      "GND",
+      "Net-(R72-Pad1)",
+      "Net-(U12-1V2O)",
+      "Net-(U12-TOCAP)",
+      "unconnected-(U12-SPDLED-Pad24)"
+     ]
+    },
+    {
+     "blocking": [
+      "/LINK",
+      "3.3VA",
+      "GND",
+      "Net-(U12-TOCAP)",
+      "unconnected-(U12-VBG-Pad18)"
+     ]
+    }
+   ]
+  },
+  {
+   "net": "/W5500_RST",
+   "via_a": [
+    49.25,
+    44.625
+   ],
+   "via_b": [
+    58.0,
+    43.125
+   ],
+   "home": "F.Cu",
+   "excursion": "In2.Cu",
+   "points": 3,
+   "reasons": [
+    {
+     "blocking": [
+      "/IO41",
+      "/XI",
+      "GND"
+     ]
+    },
+    {
+     "blocking": [
+      "/IO41",
+      "GND"
+     ]
+    }
+   ]
+  },
+  {
+   "net": "/OPTICAL DIGITAL SENSORS/G2_SENSE",
+   "via_a": [
+    55.0,
+    87.0
+   ],
+   "via_b": [
+    46.75,
+    83.75
+   ],
+   "home": "F.Cu",
+   "excursion": "In2.Cu",
+   "points": 3,
+   "reasons": [
+    {
+     "blocking": [
+      "+3.3",
+      "/OPTICAL DIGITAL SENSORS/G2_RAW",
+      "GND"
+     ]
+    },
+    {
+     "blocking": [
+      "/OPTICAL DIGITAL SENSORS/G2_LED_A",
+      "/OPTICAL DIGITAL SENSORS/G2_RAW"
+     ]
+    }
+   ]
+  },
+  {
+   "net": "/IO15",
+   "via_a": [
+    30.0,
+    57.8
+   ],
+   "via_b": [
+    33.6,
+    60.9
+   ],
+   "home": "F.Cu",
+   "excursion": "B.Cu",
+   "points": 3,
+   "reasons": [
+    {
+     "blocking": [
+      "/EN",
+      "Net-(J3-D+)",
+      "Net-(J3-D-)"
+     ]
+    },
+    {
+     "blocking": [
+      "+3.3",
+      "/EN",
+      "Net-(J3-D+)",
+      "Net-(J3-D-)"
+     ]
+    }
+   ]
+  },
+  {
+   "net": "/PULSE",
+   "via_a": [
+    30.75,
+    45.625
+   ],
+   "via_b": [
+    65.625,
+    49.0
+   ],
+   "home": "F.Cu",
+   "excursion": "In2.Cu",
+   "points": 11,
+   "reasons": [
+    "protected interface, clock or power"
+   ]
+  },
+  {
+   "net": "/PULSE",
+   "via_a": [
+    78.375,
+    54.25
+   ],
+   "via_b": [
+    65.625,
+    49.0
+   ],
+   "home": "In2.Cu",
+   "excursion": "F.Cu",
+   "points": 3,
+   "reasons": [
+    "protected interface, clock or power"
+   ]
+  },
+  {
+   "net": "/PULSE",
+   "via_a": [
+    78.375,
+    54.25
+   ],
+   "via_b": [
+    105.375,
+    79.125
+   ],
+   "home": "F.Cu",
+   "excursion": "In2.Cu",
+   "points": 10,
+   "reasons": [
+    "protected interface, clock or power"
+   ]
+  },
+  {
+   "net": "/DIR",
+   "via_a": [
+    25.125,
+    40.125
+   ],
+   "via_b": [
+    64.0,
+    48.375
+   ],
+   "home": "F.Cu",
+   "excursion": "In2.Cu",
+   "points": 9,
+   "reasons": [
+    "protected interface, clock or power"
+   ]
+  },
+  {
+   "net": "/DIR",
+   "via_a": [
+    105.375,
+    82.25
+   ],
+   "via_b": [
+    84.5,
+    70.375
+   ],
+   "home": "F.Cu",
+   "excursion": "In2.Cu",
+   "points": 9,
+   "reasons": [
+    "protected interface, clock or power"
+   ]
+  },
+  {
+   "net": "/DIR",
+   "via_a": [
+    64.0,
+    48.375
+   ],
+   "via_b": [
+    84.5,
+    70.375
+   ],
+   "home": "In2.Cu",
+   "excursion": "F.Cu",
+   "points": 4,
+   "reasons": [
+    "protected interface, clock or power"
+   ]
+  },
+  {
+   "net": "/OPTICAL DIGITAL SENSORS/G2_LED_ADJ",
+   "via_a": [
+    55.0,
+    82.5
+   ],
+   "via_b": [
+    49.75,
+    88.5
+   ],
+   "home": "F.Cu",
+   "excursion": "B.Cu",
+   "points": 4,
+   "reasons": [
+    {
+     "blocking": [
+      "+3.3",
+      "/OPTICAL DIGITAL SENSORS/G2_LED_A",
+      "/OPTICAL DIGITAL SENSORS/G2_RAW"
+     ]
+    },
+    {
+     "blocking": [
+      "+3.3",
+      "/OPTICAL DIGITAL SENSORS/G2_LED_A",
+      "/OPTICAL DIGITAL SENSORS/G2_RAW"
+     ]
+    }
+   ]
+  },
+  {
+   "net": "/W5500_IRQ",
+   "via_a": [
+    41.625,
+    41.0
+   ],
+   "via_b": [
+    58.625,
+    33.875
+   ],
+   "home": "F.Cu",
+   "excursion": "In2.Cu",
+   "points": 9,
+   "reasons": [
+    {
+     "blocking": [
+      "+3.3_MCU_Ex",
+      "/ACT",
+      "/IO41",
+      "/LINK",
+      "/W5500_CLK",
+      "/W5500_CS",
+      "/W5500_MISO",
+      "/W5500_MOSI",
+      "/W5500_RST",
+      "/XI",
+      "/XO",
+      "3.3VA",
+      "GND",
+      "Net-(R72-Pad1)",
+      "unconnected-(U12-DUPLED-Pad26)"
+     ]
+    },
+    {
+     "blocking": [
+      "+3.3_MCU_Ex",
+      "/IO41",
+      "/W5500_MOSI",
+      "/W5500_RST",
+      "/XI",
+      "/XO",
+      "GND"
+     ]
+    }
+   ]
+  },
+  {
+   "net": "/W5500_IRQ",
+   "via_a": [
+    62.75,
+    38.5
+   ],
+   "via_b": [
+    60.125,
+    35.875
+   ],
+   "home": "F.Cu",
+   "excursion": "B.Cu",
+   "points": 2,
+   "reasons": [
+    {
+     "blocking": [
+      "+3.3_MCU_Ex"
+     ]
+    },
+    {
+     "blocking": [
+      "+3.3_MCU_Ex"
+     ]
+    }
+   ]
+  },
+  {
+   "net": "/Gap1",
+   "via_a": [
+    19.6,
+    54.0
+   ],
+   "via_b": [
+    19.6,
+    75.0
+   ],
+   "home": "B.Cu",
+   "excursion": "In2.Cu",
+   "points": 2,
+   "reasons": [
+    {
+     "blocking": [
+      "+3.3",
+      "/CL",
+      "/IO6"
+     ]
+    },
+    {
+     "blocking": [
+      "+3.3",
+      "/CL",
+      "/IO6"
+     ]
+    }
+   ]
+  },
+  {
+   "net": "Net-(P1-EN)",
+   "via_a": [
+    12.5,
+    58.75
+   ],
+   "via_b": [
+    11.0,
+    62.25
+   ],
+   "home": "F.Cu",
+   "excursion": "B.Cu",
+   "points": 3,
+   "reasons": [
+    {
+     "blocking": [
+      "Net-(J3-D+)",
+      "Net-(J3-D-)"
+     ]
+    },
+    {
+     "blocking": [
+      "/IO1",
+      "GND",
+      "Net-(J3-D+)",
+      "Net-(J3-D-)"
+     ]
+    }
+   ]
+  },
+  {
+   "net": "/W5500_CS",
+   "via_a": [
+    41.75,
+    27.875
+   ],
+   "via_b": [
+    43.0,
+    36.75
+   ],
+   "home": "In2.Cu",
+   "excursion": "F.Cu",
+   "points": 6,
+   "reasons": [
+    {
+     "blocking": [
+      "3.3VA",
+      "GND"
+     ]
+    },
+    {
+     "blocking": [
+      "GND"
+     ]
+    }
+   ]
+  },
+  {
+   "net": "/W5500_CS",
+   "via_a": [
+    40.0,
+    42.25
+   ],
+   "via_b": [
+    43.0,
+    36.75
+   ],
+   "home": "F.Cu",
+   "excursion": "In2.Cu",
+   "points": 4,
+   "reasons": [
+    {
+     "blocking": [
+      "/IO41",
+      "/W5500_IRQ",
+      "/W5500_RST"
+     ]
+    },
+    {
+     "blocking": [
+      "/IO41",
+      "/W5500_IRQ",
+      "/W5500_RST",
+      "GND"
+     ]
+    }
+   ]
+  },
+  {
+   "net": "/W5500_CLK",
+   "via_a": [
+    56.1,
+    31.83
+   ],
+   "via_b": [
+    43.5,
+    43.0
+   ],
+   "home": "F.Cu",
+   "excursion": "B.Cu",
+   "points": 5,
+   "reasons": [
+    {
+     "blocking": [
+      "+3.3_MCU_Ex",
+      "/ACT",
+      "/IO41",
+      "/W5500_CS",
+      "/W5500_RST",
+      "/XI",
+      "GND",
+      "unconnected-(U12-DUPLED-Pad26)"
+     ]
+    },
+    {
+     "blocking": [
+      "/ACT",
+      "/IO41",
+      "/LINK",
+      "/W5500_CS",
+      "/W5500_RST",
+      "GND",
+      "unconnected-(U12-DUPLED-Pad26)"
+     ]
+    }
+   ]
+  },
+  {
+   "net": "/W5500_MISO",
+   "via_a": [
+    67.25,
+    34.0
+   ],
+   "via_b": [
+    39.5,
+    44.5
+   ],
+   "home": "F.Cu",
+   "excursion": "B.Cu",
+   "points": 7,
+   "reasons": [
+    {
+     "blocking": [
+      "+3.3_MCU_Ex",
+      "/IO41",
+      "/W5500_IRQ",
+      "/W5500_MOSI",
+      "/W5500_RST",
+      "GND"
+     ]
+    },
+    {
+     "blocking": [
+      "+3.3_MCU_Ex",
+      "/ACT",
+      "/IO41",
+      "/LINK",
+      "/W5500_CLK",
+      "/W5500_CS",
+      "/W5500_IRQ",
+      "/W5500_MOSI",
+      "/W5500_RST",
+      "/XI",
+      "/XO",
+      "3.3VA",
+      "GND",
+      "Net-(R72-Pad1)",
+      "unconnected-(U12-DUPLED-Pad26)"
+     ]
+    }
+   ]
+  },
+  {
+   "net": "/W5500_MISO",
+   "via_a": [
+    56.9,
+    32.52
+   ],
+   "via_b": [
+    62.75,
+    34.0
+   ],
+   "home": "F.Cu",
+   "excursion": "In2.Cu",
+   "points": 5,
+   "reasons": [
+    {
+     "blocking": [
+      "/W5500_IRQ",
+      "/W5500_RST"
+     ]
+    },
+    {
+     "blocking": [
+      "/W5500_RST",
+      "GND",
+      "Net-(U12-PMODE2)",
+      "unconnected-(U12-RSVD-Pad38)"
+     ]
+    }
+   ]
+  },
+  {
+   "net": "/W5500_MOSI",
+   "via_a": [
+    39.5,
+    45.75
+   ],
+   "via_b": [
+    65.625,
+    40.5
+   ],
+   "home": "F.Cu",
+   "excursion": "B.Cu",
+   "points": 5,
+   "reasons": [
+    {
+     "blocking": [
+      "+3.3_MCU_Ex",
+      "/IO41",
+      "/W5500_CLK",
+      "/W5500_RST",
+      "/XI",
+      "GND"
+     ]
+    },
+    {
+     "blocking": [
+      "+3.3_MCU_Ex",
+      "/IO41",
+      "/IO42",
+      "/IO7",
+      "/W5500_RST",
+      "GND"
+     ]
+    }
+   ]
+  },
+  {
+   "net": "Net-(P1-RXD)",
+   "via_a": [
+    11.0,
+    64.25
+   ],
+   "via_b": [
+    12.5,
+    62.75
+   ],
+   "home": "F.Cu",
+   "excursion": "In2.Cu",
+   "points": 2,
+   "reasons": [
+    "acute at retained junction",
+    "acute at retained junction"
+   ]
+  },
+  {
+   "net": "/IO6",
+   "via_a": [
+    26.625,
+    74.625
+   ],
+   "via_b": [
+    18.875,
+    63.5
+   ],
+   "home": "In2.Cu",
+   "excursion": "B.Cu",
+   "points": 4,
+   "reasons": [
+    {
+     "blocking": [
+      "+5",
+      "/Gap1",
+      "/Green",
+      "/Red",
+      "GND"
+     ]
+    },
+    {
+     "blocking": [
+      "+5",
+      "/Gap1",
+      "/Green",
+      "/Red",
+      "Net-(Q3-C)"
+     ]
+    }
+   ]
+  },
+  {
+   "net": "/IO6",
+   "via_a": [
+    26.625,
+    74.625
+   ],
+   "via_b": [
+    73.5,
+    94.375
+   ],
+   "home": "B.Cu",
+   "excursion": "In2.Cu",
+   "points": 4,
+   "reasons": [
+    {
+     "blocking": [
+      "+3.3",
+      "/OPTICAL DIGITAL SENSORS/G2_LED_A",
+      "/OPTICAL DIGITAL SENSORS/G2_RAW",
+      "/OPTICAL DIGITAL SENSORS/RB_LED_ADJ",
+      "/OPTICAL DIGITAL SENSORS/RB_RAW",
+      "/OPTICAL DIGITAL SENSORS/RB_SET",
+      "GND"
+     ]
+    },
+    {
+     "blocking": [
+      "+3.3",
+      "/KEY",
+      "/OPTICAL DIGITAL SENSORS/RB_LED_ADJ",
+      "/OPTICAL DIGITAL SENSORS/RB_RAW",
+      "/RB",
+      "GND"
+     ]
+    }
+   ]
+  },
+  {
+   "net": "/IO7",
+   "via_a": [
+    35.875,
+    40.125
+   ],
+   "via_b": [
+    58.75,
+    43.75
+   ],
+   "home": "F.Cu",
+   "excursion": "In2.Cu",
+   "points": 12,
+   "reasons": [
+    {
+     "blocking": [
+      "/IO41",
+      "/W5500_CLK",
+      "/W5500_CS",
+      "/W5500_IRQ",
+      "/W5500_RST",
+      "GND"
+     ]
+    },
+    {
+     "blocking": [
+      "+3.3_MCU_Ex",
+      "/IO41",
+      "/W5500_IRQ",
+      "/W5500_RST",
+      "/XI",
+      "GND"
+     ]
+    }
+   ]
+  },
+  {
+   "net": "/IO7",
+   "via_a": [
+    85.125,
+    74.0
+   ],
+   "via_b": [
+    58.75,
+    43.75
+   ],
+   "home": "In2.Cu",
+   "excursion": "F.Cu",
+   "points": 4,
+   "reasons": [
+    {
+     "blocking": [
+      "+5",
+      "/DIR",
+      "/IO42",
+      "/KEY",
+      "/M0",
+      "/ONE16-BIT IO EXPANDER/SPARE4",
+      "/PULSE",
+      "GND"
+     ]
+    },
+    {
+     "blocking": [
+      "+5",
+      "/DIR",
+      "/IO0",
+      "/IO42",
+      "/MOTOR TB6600HG/VREF",
+      "/MOTOR_TQ",
+      "/PULSE",
+      "GND",
+      "Net-(R118-Pad1)"
+     ]
+    }
+   ]
+  },
+  {
+   "net": "/IO7",
+   "via_a": [
+    85.125,
+    74.0
+   ],
+   "via_b": [
+    85.125,
+    79.625
+   ],
+   "home": "F.Cu",
+   "excursion": "In2.Cu",
+   "points": 2,
+   "reasons": [
+    {
+     "blocking": [
+      "/STB_5V"
+     ]
+    },
+    {
+     "blocking": [
+      "/STB_5V"
+     ]
+    }
+   ]
+  },
+  {
+   "net": "/IO8",
+   "via_a": [
+    36.875,
+    53.0
+   ],
+   "via_b": [
+    35.25,
+    51.375
+   ],
+   "home": "F.Cu",
+   "excursion": "B.Cu",
+   "points": 2,
+   "reasons": [
+    {
+     "blocking": [
+      "/D_P"
+     ]
+    },
+    {
+     "blocking": [
+      "/D_P"
+     ]
+    }
+   ]
+  },
+  {
+   "net": "/IO41",
+   "via_a": [
+    82.5,
+    76.25
+   ],
+   "via_b": [
+    82.5,
+    80.75
+   ],
+   "home": "F.Cu",
+   "excursion": "In2.Cu",
+   "points": 2,
+   "reasons": [
+    {
+     "blocking": [
+      "/STB_5V"
+     ]
+    },
+    {
+     "blocking": [
+      "/STB_5V"
+     ]
+    }
+   ]
+  },
+  {
+   "net": "/IO42",
+   "via_a": [
+    84.0,
+    81.125
+   ],
+   "via_b": [
+    79.25,
+    62.625
+   ],
+   "home": "F.Cu",
+   "excursion": "In2.Cu",
+   "points": 4,
+   "reasons": [
+    {
+     "blocking": [
+      "/DIR",
+      "/IO41",
+      "/STB_5V",
+      "unconnected-(U8-B5-Pad13)",
+      "unconnected-(U8-B6-Pad12)",
+      "unconnected-(U8-B7-Pad11)"
+     ]
+    },
+    {
+     "blocking": [
+      "/DIR",
+      "/STB_5V",
+      "GND",
+      "Net-(R119-Pad2)"
+     ]
+    }
+   ]
+  },
+  {
+   "net": "/IO42",
+   "via_a": [
+    60.0,
+    44.375
+   ],
+   "via_b": [
+    25.875,
+    34.0
+   ],
+   "home": "F.Cu",
+   "excursion": "B.Cu",
+   "points": 12,
+   "reasons": [
+    {
+     "blocking": [
+      "+3.3_MCU_Ex",
+      "/IO41",
+      "/IO7",
+      "/W5500_CS",
+      "/W5500_RST",
+      "/XI",
+      "GND",
+      "Net-(R72-Pad1)",
+      "Net-(U12-1V2O)"
+     ]
+    },
+    {
+     "blocking": [
+      "+3.3_MCU_Ex",
+      "/DIR",
+      "/IO41",
+      "/IO7",
+      "/PULSE",
+      "/W5500_MISO",
+      "/W5500_RST",
+      "GND"
+     ]
+    }
+   ]
+  }
+ ]
+}

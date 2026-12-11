@@ -1,0 +1,207 @@
+{
+ "hash": "334195c81583a48ac7a7eb776cfb8b78cd8b51b3d781bd674129821599dc26a5",
+ "signals": [
+  {
+   "net": "/W5500_MOSI",
+   "layer": "F.Cu",
+   "reference": "In1.Cu",
+   "track_centres_mm": 18.77341875212223,
+   "miss_mm": 0.0,
+   "gaps": []
+  },
+  {
+   "net": "/W5500_MISO",
+   "layer": "F.Cu",
+   "reference": "In1.Cu",
+   "track_centres_mm": 8.635550865276329,
+   "miss_mm": 0.0,
+   "gaps": []
+  },
+  {
+   "net": "/W5500_CS",
+   "layer": "F.Cu",
+   "reference": "In1.Cu",
+   "track_centres_mm": 16.14142531730425,
+   "miss_mm": 0.0,
+   "gaps": []
+  },
+  {
+   "net": "/W5500_IRQ",
+   "layer": "F.Cu",
+   "reference": "In1.Cu",
+   "track_centres_mm": 15.801093065034896,
+   "miss_mm": 0.0,
+   "gaps": []
+  },
+  {
+   "net": "/W5500_RST",
+   "layer": "F.Cu",
+   "reference": "In1.Cu",
+   "track_centres_mm": 38.13088147681805,
+   "miss_mm": 0.0,
+   "gaps": []
+  },
+  {
+   "net": "/W5500_CLK",
+   "layer": "F.Cu",
+   "reference": "In1.Cu",
+   "track_centres_mm": 8.920819984622147,
+   "miss_mm": 0.0,
+   "gaps": []
+  },
+  {
+   "net": "/DO2",
+   "layer": "F.Cu",
+   "reference": "In1.Cu",
+   "track_centres_mm": 40.08475882585484,
+   "miss_mm": 0.0,
+   "gaps": []
+  },
+  {
+   "net": "/DI2",
+   "layer": "F.Cu",
+   "reference": "In1.Cu",
+   "track_centres_mm": 43.9159855532189,
+   "miss_mm": 0.0,
+   "gaps": []
+  },
+  {
+   "net": "/IO5",
+   "layer": "F.Cu",
+   "reference": "In1.Cu",
+   "track_centres_mm": 82.81040092321523,
+   "miss_mm": 0.0,
+   "gaps": []
+  },
+  {
+   "net": "/W5500_MISO",
+   "layer": "In2.Cu",
+   "reference": "B.Cu",
+   "track_centres_mm": 6.893818177180202,
+   "miss_mm": 0.0,
+   "gaps": []
+  },
+  {
+   "net": "/W5500_CS",
+   "layer": "In2.Cu",
+   "reference": "B.Cu",
+   "track_centres_mm": 20.804825022501575,
+   "miss_mm": 0.0,
+   "gaps": []
+  },
+  {
+   "net": "/W5500_IRQ",
+   "layer": "In2.Cu",
+   "reference": "B.Cu",
+   "track_centres_mm": 18.54962120245875,
+   "miss_mm": 0.05543629397515447,
+   "gaps": [
+    [
+     [
+      62.3419464151829,
+      38.9080535848171
+     ],
+     [
+      62.38114579457658,
+      38.86885420542341
+     ]
+    ]
+   ]
+  },
+  {
+   "net": "/DO2",
+   "layer": "In2.Cu",
+   "reference": "B.Cu",
+   "track_centres_mm": 1.7071067811865475,
+   "miss_mm": 0.0,
+   "gaps": []
+  },
+  {
+   "net": "/IO5",
+   "layer": "In2.Cu",
+   "reference": "B.Cu",
+   "track_centres_mm": 2.875,
+   "miss_mm": 1.9317860000000024,
+   "gaps": [
+    [
+     [
+      26.625,
+      61.096607
+     ],
+     [
+      26.625,
+      63.028393
+     ]
+    ]
+   ]
+  },
+  {
+   "net": "/W5500_MOSI",
+   "layer": "B.Cu",
+   "reference": "In2.Cu",
+   "track_centres_mm": 43.72576656851997,
+   "miss_mm": 0.0,
+   "gaps": []
+  },
+  {
+   "net": "/W5500_MISO",
+   "layer": "B.Cu",
+   "reference": "In2.Cu",
+   "track_centres_mm": 36.5134559672906,
+   "miss_mm": 0.0,
+   "gaps": []
+  },
+  {
+   "net": "/W5500_CS",
+   "layer": "B.Cu",
+   "reference": "In2.Cu",
+   "track_centres_mm": 0.9239696961967007,
+   "miss_mm": 0.0,
+   "gaps": []
+  },
+  {
+   "net": "/W5500_IRQ",
+   "layer": "B.Cu",
+   "reference": "In2.Cu",
+   "track_centres_mm": 4.380203820042826,
+   "miss_mm": 0.0,
+   "gaps": []
+  },
+  {
+   "net": "/W5500_RST",
+   "layer": "B.Cu",
+   "reference": "In2.Cu",
+   "track_centres_mm": 11.247844507162112,
+   "miss_mm": 0.0,
+   "gaps": []
+  },
+  {
+   "net": "/W5500_CLK",
+   "layer": "B.Cu",
+   "reference": "In2.Cu",
+   "track_centres_mm": 17.56066376115481,
+   "miss_mm": 0.0,
+   "gaps": []
+  },
+  {
+   "net": "/IO5",
+   "layer": "B.Cu",
+   "reference": "In2.Cu",
+   "track_centres_mm": 3.7123106012293743,
+   "miss_mm": 2.7690960421387927,
+   "gaps": [
+    [
+     [
+      24.333476705423415,
+      58.333476705423415
+     ],
+     [
+      26.291523294576585,
+      60.291523294576585
+     ]
+    ]
+   ]
+  }
+ ],
+ "open_nets": {}
+}

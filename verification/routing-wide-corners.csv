@@ -1,0 +1,74 @@
+﻿Net,Lớp,X (mm),Y (mm),Góc ước tính (độ),Đặc điểm
+GND,In1.Cu,75.5,47.0,0.0,"Đường tiếp giáp giữa hai vùng cùng net, nằm trong vùng đồng liên tục"
+GND,In1.Cu,98.0475,53.8605,5.9,Mép đồng thực tạo góc tù hoặc là biên cong
+GND,In1.Cu,77.4,48.9,45.0,Mép đồng thực tạo góc tù hoặc là biên cong
+GND,In1.Cu,97.2,53.0,45.0,Mép đồng thực tạo góc tù hoặc là biên cong
+GND,In1.Cu,98.0502,53.8502,66.5,Mép đồng thực tạo góc tù hoặc là biên cong
+GND,In2.Cu,67.1417,34.5354,0.0,"Đường tiếp giáp giữa hai vùng cùng net, nằm trong vùng đồng liên tục"
+GND,In2.Cu,66.9389,34.6079,58.5,Mép đồng thực tạo góc tù hoặc là biên cong
+GND,In2.Cu,62.9278,44.74,82.9,Mép đồng thực tạo góc tù hoặc là biên cong
+GND,In2.Cu,38.8846,45.9596,0.0,"Đường tiếp giáp giữa hai vùng cùng net, nằm trong vùng đồng liên tục"
+GND,In2.Cu,44.0297,42.6547,0.0,"Đường tiếp giáp giữa hai vùng cùng net, nằm trong vùng đồng liên tục"
+GND,In2.Cu,43.9665,42.8072,52.5,Mép đồng thực tạo góc tù hoặc là biên cong
+GND,In2.Cu,44.6154,42.7596,54.4,"Đường tiếp giáp giữa hai vùng cùng net, nằm trong vùng đồng liên tục"
+GND,In2.Cu,45.8846,39.7404,58.7,"Đường tiếp giáp giữa hai vùng cùng net, nằm trong vùng đồng liên tục"
+GND,In2.Cu,46.3654,39.2596,58.7,"Đường tiếp giáp giữa hai vùng cùng net, nằm trong vùng đồng liên tục"
+GND,In2.Cu,62.9816,44.8638,35.5,Mép đồng thực tạo góc tù hoặc là biên cong
++5,In2.Cu,93.4431,109.0088,64.8,Chấu nối nhiệt của pad xuyên lỗ H1.17
++5,In2.Cu,92.5569,109.0088,64.8,Chấu nối nhiệt của pad xuyên lỗ H1.17
++24,B.Cu,106.6566,7.9077,72.0,Chấu nối nhiệt của pad xuyên lỗ SW1.2
++24,B.Cu,109.3434,7.9077,72.0,Chấu nối nhiệt của pad xuyên lỗ SW1.2
++24,B.Cu,108.7777,8.4734,72.0,Chấu nối nhiệt của pad xuyên lỗ SW1.2
++24,B.Cu,107.2223,8.4734,72.0,Chấu nối nhiệt của pad xuyên lỗ SW1.2
++3.3,B.Cu,6.6036,83.0307,66.6,Chấu nối nhiệt của pad xuyên lỗ P3.5
++3.3,B.Cu,5.7964,83.0307,66.6,Chấu nối nhiệt của pad xuyên lỗ P3.5
++3.3,B.Cu,5.2307,84.4036,66.6,Chấu nối nhiệt của pad xuyên lỗ P3.5
++3.3,B.Cu,5.2307,83.5964,66.6,Chấu nối nhiệt của pad xuyên lỗ P3.5
++3.3,B.Cu,7.1693,84.4036,66.6,Chấu nối nhiệt của pad xuyên lỗ P3.5
++3.3,B.Cu,7.1693,83.5964,66.6,Chấu nối nhiệt của pad xuyên lỗ P3.5
++3.3,B.Cu,18.6343,95.5936,65.1,Chấu nối nhiệt của pad xuyên lỗ RV1.1
++3.3,B.Cu,19.3957,95.5936,65.1,Chấu nối nhiệt của pad xuyên lỗ RV1.1
++3.3,B.Cu,18.0686,96.1593,65.1,Chấu nối nhiệt của pad xuyên lỗ RV1.1
++3.3,B.Cu,18.0686,96.9207,65.1,Chấu nối nhiệt của pad xuyên lỗ RV1.1
++3.3,B.Cu,19.9614,96.1593,65.1,Chấu nối nhiệt của pad xuyên lỗ RV1.1
++3.3,B.Cu,19.9614,96.9207,65.1,Chấu nối nhiệt của pad xuyên lỗ RV1.1
++3.3,B.Cu,18.6343,97.4864,65.1,Chấu nối nhiệt của pad xuyên lỗ RV1.1
++3.3,B.Cu,19.3957,97.4864,65.1,Chấu nối nhiệt của pad xuyên lỗ RV1.1
++3.3,B.Cu,41.3957,95.5936,65.1,Chấu nối nhiệt của pad xuyên lỗ RV2.1
++3.3,B.Cu,40.6343,95.5936,65.1,Chấu nối nhiệt của pad xuyên lỗ RV2.1
++3.3,B.Cu,40.0686,96.1593,65.1,Chấu nối nhiệt của pad xuyên lỗ RV2.1
++3.3,B.Cu,40.0686,96.9207,65.1,Chấu nối nhiệt của pad xuyên lỗ RV2.1
++3.3,B.Cu,40.6343,97.4864,65.1,Chấu nối nhiệt của pad xuyên lỗ RV2.1
++3.3,B.Cu,41.3957,97.4864,65.1,Chấu nối nhiệt của pad xuyên lỗ RV2.1
++3.3,B.Cu,41.9614,96.1593,65.1,Chấu nối nhiệt của pad xuyên lỗ RV2.1
++3.3,B.Cu,41.9614,96.9207,65.1,Chấu nối nhiệt của pad xuyên lỗ RV2.1
++3.3,B.Cu,62.0686,96.1593,65.1,Chấu nối nhiệt của pad xuyên lỗ RV3.1
++3.3,B.Cu,62.0686,96.9207,65.1,Chấu nối nhiệt của pad xuyên lỗ RV3.1
++3.3,B.Cu,63.3957,95.5936,65.1,Chấu nối nhiệt của pad xuyên lỗ RV3.1
++3.3,B.Cu,62.6343,95.5936,65.1,Chấu nối nhiệt của pad xuyên lỗ RV3.1
++3.3,B.Cu,63.9614,96.1593,65.1,Chấu nối nhiệt của pad xuyên lỗ RV3.1
++3.3,B.Cu,63.9614,96.9207,65.1,Chấu nối nhiệt của pad xuyên lỗ RV3.1
++3.3,B.Cu,62.6343,97.4864,65.1,Chấu nối nhiệt của pad xuyên lỗ RV3.1
++3.3,B.Cu,63.3957,97.4864,65.1,Chấu nối nhiệt của pad xuyên lỗ RV3.1
+Net-(JDC1-T),B.Cu,115.9777,5.7866,72.0,Chấu nối nhiệt của pad xuyên lỗ SW1.3
+Net-(JDC1-T),B.Cu,114.4223,5.7866,72.0,Chấu nối nhiệt của pad xuyên lỗ SW1.3
+/VH,B.Cu,75.9912,105.5569,64.8,Chấu nối nhiệt của pad xuyên lỗ H1.2
+/VH,B.Cu,75.9912,106.4431,64.8,Chấu nối nhiệt của pad xuyên lỗ H1.2
+/VH,B.Cu,75.9912,107.5569,64.8,Chấu nối nhiệt của pad xuyên lỗ H1.1
+/VH,B.Cu,75.9912,108.4431,64.8,Chấu nối nhiệt của pad xuyên lỗ H1.1
+/VH,B.Cu,77.4431,109.0088,64.8,Chấu nối nhiệt của pad xuyên lỗ H1.1
+/VH,B.Cu,76.5569,109.0088,64.8,Chấu nối nhiệt của pad xuyên lỗ H1.1
+/VH,B.Cu,79.4431,109.0088,64.8,Chấu nối nhiệt của pad xuyên lỗ H1.3
+/VH,B.Cu,78.5569,109.0088,64.8,Chấu nối nhiệt của pad xuyên lỗ H1.3
+/VH,B.Cu,81.4431,109.0088,64.8,Chấu nối nhiệt của pad xuyên lỗ H1.5
+/VH,B.Cu,80.5569,109.0088,64.8,Chấu nối nhiệt của pad xuyên lỗ H1.5
+/VH,B.Cu,83.4431,109.0088,64.8,Chấu nối nhiệt của pad xuyên lỗ H1.7
+/VH,B.Cu,82.5569,109.0088,64.8,Chấu nối nhiệt của pad xuyên lỗ H1.7
+/VH,B.Cu,76.5569,104.9912,64.8,Chấu nối nhiệt của pad xuyên lỗ H1.2
+/VH,B.Cu,77.4431,104.9912,64.8,Chấu nối nhiệt của pad xuyên lỗ H1.2
+/VH,B.Cu,78.5569,104.9912,64.8,Chấu nối nhiệt của pad xuyên lỗ H1.4
+/VH,B.Cu,79.4431,104.9912,64.8,Chấu nối nhiệt của pad xuyên lỗ H1.4
+/VH,B.Cu,80.5569,104.9912,64.8,Chấu nối nhiệt của pad xuyên lỗ H1.6
+/VH,B.Cu,81.4431,104.9912,64.8,Chấu nối nhiệt của pad xuyên lỗ H1.6
+/VH,B.Cu,82.5569,104.9912,64.8,Chấu nối nhiệt của pad xuyên lỗ H1.8
+/VH,B.Cu,83.4431,104.9912,64.8,Chấu nối nhiệt của pad xuyên lỗ H1.8

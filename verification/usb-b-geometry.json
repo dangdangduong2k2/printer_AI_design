@@ -1,0 +1,149 @@
+{
+  "board_sha256": "f03b64325be02114f2ddd94293810642f82b7361d114ea1621d863ebb1078f66",
+  "baseline_sha256": "081176408fdf22dfdd27cac2c416fb05290f81ff603661fd60b804bc8b09e95c",
+  "before": {
+    "board_sha256": "081176408fdf22dfdd27cac2c416fb05290f81ff603661fd60b804bc8b09e95c",
+    "paths": {
+      "/CH340_D+": {
+        "path": [
+          "PUSB1.3",
+          "D13.2",
+          "U4.1"
+        ],
+        "vias": 0,
+        "layer": "F.Cu",
+        "segments": 10,
+        "length_mm": 15.493911,
+        "launch_mm": 7.064306,
+        "launch_non_collinear_bends": 5,
+        "within_launch_lateral_overshoot_mm": 1.53,
+        "launch_extreme_x_mm": 78.05,
+        "trace_widths_mm": [
+          0.24,
+          0.29
+        ],
+        "max_deflection_degrees": 45.0,
+        "min_trace_to_trace_edge_gap_mm": 0.21,
+        "min_launch_copper_to_peer_mm": 0.205,
+        "min_launch_trace_to_third_net_mm": 0.25536,
+        "closest_third_net": "GND",
+        "closest_third_item": "32863ed9-dda1-517f-b8e4-15c7dc259962",
+        "fullwidth_parallel_overlap_at_0p21mm_mm": 10.565736,
+        "uncovered_in1_centerline_after_own_antipad_mm": 0.0,
+        "uncovered_in1_centerline_including_own_antipad_mm": 1.0255,
+        "uncovered_in1_trace_area_after_own_antipad_mm2": 0.0,
+        "ground_protection_return_connected": true
+      },
+      "/CH340_D-": {
+        "path": [
+          "PUSB1.2",
+          "D12.2",
+          "U4.2"
+        ],
+        "vias": 0,
+        "layer": "F.Cu",
+        "segments": 9,
+        "length_mm": 14.044163,
+        "launch_mm": 6.754558,
+        "launch_non_collinear_bends": 4,
+        "within_launch_lateral_overshoot_mm": 1.53,
+        "launch_extreme_x_mm": 77.55,
+        "trace_widths_mm": [
+          0.24,
+          0.29
+        ],
+        "max_deflection_degrees": 45.0,
+        "min_trace_to_trace_edge_gap_mm": 0.21,
+        "min_launch_copper_to_peer_mm": 0.205,
+        "min_launch_trace_to_third_net_mm": 0.405,
+        "closest_third_net": "GND",
+        "closest_third_item": "D12.1",
+        "fullwidth_parallel_overlap_at_0p21mm_mm": 10.565736,
+        "uncovered_in1_centerline_after_own_antipad_mm": 0.0,
+        "uncovered_in1_centerline_including_own_antipad_mm": 1.0255,
+        "uncovered_in1_trace_area_after_own_antipad_mm2": 0.0,
+        "ground_protection_return_connected": true
+      }
+    },
+    "intrapair_skew_mm": 1.449748
+  },
+  "after": {
+    "board_sha256": "f03b64325be02114f2ddd94293810642f82b7361d114ea1621d863ebb1078f66",
+    "paths": {
+      "/CH340_D+": {
+        "path": [
+          "PUSB1.3",
+          "D13.2",
+          "U4.1"
+        ],
+        "vias": 0,
+        "layer": "F.Cu",
+        "segments": 6,
+        "length_mm": 13.845656,
+        "launch_mm": 5.416051,
+        "launch_non_collinear_bends": 1,
+        "within_launch_lateral_overshoot_mm": 0.0,
+        "launch_extreme_x_mm": 76.52,
+        "trace_widths_mm": [
+          0.24,
+          0.29
+        ],
+        "max_deflection_degrees": 45.0,
+        "min_trace_to_trace_edge_gap_mm": 0.21,
+        "min_launch_copper_to_peer_mm": 0.205,
+        "min_launch_trace_to_third_net_mm": 0.25536,
+        "closest_third_net": "GND",
+        "closest_third_item": "32863ed9-dda1-517f-b8e4-15c7dc259962",
+        "fullwidth_parallel_overlap_at_0p21mm_mm": 8.985391,
+        "uncovered_in1_centerline_after_own_antipad_mm": 0.0,
+        "uncovered_in1_centerline_including_own_antipad_mm": 1.0255,
+        "uncovered_in1_trace_area_after_own_antipad_mm2": 0.0,
+        "ground_protection_return_connected": true
+      },
+      "/CH340_D-": {
+        "path": [
+          "PUSB1.2",
+          "D12.2",
+          "U4.2"
+        ],
+        "vias": 0,
+        "layer": "F.Cu",
+        "segments": 6,
+        "length_mm": 11.638549,
+        "launch_mm": 4.348944,
+        "launch_non_collinear_bends": 1,
+        "within_launch_lateral_overshoot_mm": 0.0,
+        "launch_extreme_x_mm": 76.02,
+        "trace_widths_mm": [
+          0.24,
+          0.29
+        ],
+        "max_deflection_degrees": 45.0,
+        "min_trace_to_trace_edge_gap_mm": 0.21,
+        "min_launch_copper_to_peer_mm": 0.205,
+        "min_launch_trace_to_third_net_mm": 0.405,
+        "closest_third_net": "GND",
+        "closest_third_item": "D12.1",
+        "fullwidth_parallel_overlap_at_0p21mm_mm": 8.985391,
+        "uncovered_in1_centerline_after_own_antipad_mm": 0.0,
+        "uncovered_in1_centerline_including_own_antipad_mm": 1.0255,
+        "uncovered_in1_trace_area_after_own_antipad_mm2": 0.0,
+        "ground_protection_return_connected": true
+      }
+    },
+    "intrapair_skew_mm": 2.207107
+  },
+  "all_footprints_preserved": true,
+  "all_connected_pad_groups_preserved": true,
+  "other_tracks_vias_pads_and_drawings_identical": true,
+  "foreign_filled_zone_changes": [],
+  "native_drc": {
+    "severity": {
+      "error": 34,
+      "warning": 2
+    },
+    "parity": 4,
+    "unconnected": 217,
+    "new_violations": 0
+  }
+}

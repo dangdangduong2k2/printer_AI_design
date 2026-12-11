@@ -1,0 +1,90 @@
+{
+  "sha": "d9e67cb2939c9e0dfa2257b710ecffb029e551fc5edef436eb04489b9847ff0b",
+  "before": "186c9b1d7a6322378d779c54c8b743c7f0bca50aa70d4c7882cbdd4a099ceedc",
+  "angular_sampling_lengths_mm": [
+    0.0002,
+    0.002,
+    0.01,
+    0.02,
+    0.035,
+    0.055
+  ],
+  "method": "First three windows measure the local polygon vertex. Larger windows may span multiple distinct corners on U4.",
+  "rows": [
+    {
+      "net": "/IO8",
+      "delta_without_In1_outside_own_antipads_mm2": 0.0,
+      "id": "9a432632-8890-5eb0-a262-6458d50b5b60",
+      "layer": "F.Cu",
+      "area_added_mm2": 0.0854638430685078,
+      "old_minimum_angle_deg": [
+        107.035,
+        107.035,
+        107.035,
+        107.035,
+        107.035,
+        107.035
+      ],
+      "new_minimum_angle_deg": [
+        135.0,
+        135.0,
+        135.0,
+        135.0,
+        135.0,
+        135.0
+      ],
+      "delta_with_In1_return_mm2": 0.04562321660858196,
+      "delta_without_direct_In1_return_mm2": 0.039840626459925664
+    },
+    {
+      "net": "/IO6",
+      "delta_without_In1_outside_own_antipads_mm2": 0.0,
+      "id": "ba7a7c5b-e585-579a-8970-427066e2d405",
+      "layer": "F.Cu",
+      "area_added_mm2": 0.14542118631633655,
+      "old_minimum_angle_deg": [
+        110.224,
+        110.224,
+        110.224,
+        110.224,
+        110.224,
+        110.224
+      ],
+      "new_minimum_angle_deg": [
+        135.0,
+        135.0,
+        135.0,
+        135.0,
+        135.0,
+        135.0
+      ],
+      "delta_with_In1_return_mm2": 0.0983747374760243,
+      "delta_without_direct_In1_return_mm2": 0.04704644884031192
+    },
+    {
+      "net": "Net-(U4-RTS#)",
+      "delta_without_In1_outside_own_antipads_mm2": 0.0,
+      "id": "e6f4fa33-59fb-5994-9cf1-f7aab091c0f9",
+      "layer": "F.Cu",
+      "area_added_mm2": 0.0018436112981880816,
+      "old_minimum_angle_deg": [
+        14.73,
+        14.73,
+        13.863,
+        12.803,
+        35.114,
+        93.057
+      ],
+      "new_minimum_angle_deg": [
+        135.0,
+        135.0,
+        135.0,
+        135.0,
+        126.706,
+        112.898
+      ],
+      "delta_with_In1_return_mm2": 0.0018436112981880814,
+      "delta_without_direct_In1_return_mm2": 0.0
+    }
+  ]
+}

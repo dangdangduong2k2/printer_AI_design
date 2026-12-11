@@ -1,0 +1,280 @@
+{
+  "sha": "56b5b2692a55257540a0f129943fd570d1d583750e444af9c813e7a5397509dc",
+  "net": "/EN",
+  "bounds": [
+    19.0,
+    51.0,
+    42.0,
+    62.5
+  ],
+  "reference": "global JDC1.2-connected In1.Cu",
+  "via_count": 4,
+  "C16_pad_to_B_Cu": {
+    "xy": [
+      40.25,
+      58.25
+    ],
+    "local_reference_bridge": null
+  },
+  "local_trace_strips": {
+    "F.Cu": {
+      "area_mm2": 6.154118,
+      "missing_area_mm2": 0.0,
+      "missing_centerline_mm": 0.0,
+      "missing_bounds": []
+    },
+    "In2.Cu": {
+      "area_mm2": 0.484868,
+      "missing_area_mm2": 0.0,
+      "missing_centerline_mm": 0.0,
+      "missing_bounds": []
+    }
+  },
+  "local_shared_transfers": [
+    {
+      "xy": [
+        34.625,
+        60.0
+      ],
+      "layers": {
+        "F.Cu": {
+          "outside_antipad_mm2": 0.306311,
+          "beyond_radius_1p5_mm2": 0.100245
+        },
+        "In2.Cu": {
+          "outside_antipad_mm2": 0.306313,
+          "beyond_radius_1p5_mm2": 0.100246
+        }
+      },
+      "reference": "In1.Cu",
+      "min_uncovered_sum_mm2": 0.0,
+      "verified": true
+    },
+    {
+      "xy": [
+        32.25,
+        57.625
+      ],
+      "layers": {
+        "F.Cu": {
+          "outside_antipad_mm2": 0.704338,
+          "beyond_radius_1p5_mm2": 0.26855
+        },
+        "In2.Cu": {
+          "outside_antipad_mm2": 0.306313,
+          "beyond_radius_1p5_mm2": 0.100246
+        }
+      },
+      "reference": "In1.Cu",
+      "min_uncovered_sum_mm2": 0.0,
+      "verified": true
+    }
+  ],
+  "remote_b_cu_segments": [
+    [
+      [
+        79.0,
+        26.5
+      ],
+      [
+        79.0,
+        54.5
+      ]
+    ],
+    [
+      [
+        79.0,
+        54.5
+      ],
+      [
+        75.25,
+        58.25
+      ]
+    ],
+    [
+      [
+        75.25,
+        58.25
+      ],
+      [
+        40.25,
+        58.25
+      ]
+    ],
+    [
+      [
+        79.75,
+        25.75
+      ],
+      [
+        79.0,
+        26.5
+      ]
+    ]
+  ],
+  "baseline": {
+    "sha": "4925275d8b503db7f6acaab2fdf1b56c9f2cb8bd33c445b0ba91e6d642d36c9d",
+    "net": "/EN",
+    "bounds": [
+      19.0,
+      51.0,
+      42.0,
+      62.5
+    ],
+    "reference": "global JDC1.2-connected In1.Cu",
+    "via_count": 6,
+    "C16_pad_to_B_Cu": {
+      "xy": [
+        40.25,
+        58.25
+      ],
+      "local_reference_bridge": null
+    },
+    "local_trace_strips": {
+      "F.Cu": {
+        "area_mm2": 7.274243,
+        "missing_area_mm2": 0.0,
+        "missing_centerline_mm": 0.0,
+        "missing_bounds": []
+      },
+      "In2.Cu": {
+        "area_mm2": 0.789674,
+        "missing_area_mm2": 0.0,
+        "missing_centerline_mm": 0.0,
+        "missing_bounds": []
+      }
+    },
+    "local_shared_transfers": [
+      {
+        "xy": [
+          34.625,
+          60.0
+        ],
+        "layers": {
+          "F.Cu": {
+            "outside_antipad_mm2": 0.306311,
+            "beyond_radius_1p5_mm2": 0.100245
+          },
+          "In2.Cu": {
+            "outside_antipad_mm2": 0.306313,
+            "beyond_radius_1p5_mm2": 0.100246
+          }
+        },
+        "reference": "In1.Cu",
+        "min_uncovered_sum_mm2": 0.0,
+        "verified": true
+      },
+      {
+        "xy": [
+          31.25,
+          60.25
+        ],
+        "layers": {
+          "F.Cu": {
+            "outside_antipad_mm2": 1.085647,
+            "beyond_radius_1p5_mm2": 0.414492
+          },
+          "In2.Cu": {
+            "outside_antipad_mm2": 0.325156,
+            "beyond_radius_1p5_mm2": 0.123301
+          }
+        },
+        "reference": "In1.Cu",
+        "min_uncovered_sum_mm2": 0.0,
+        "verified": true
+      },
+      {
+        "xy": [
+          32.5,
+          57.875
+        ],
+        "layers": {
+          "F.Cu": {
+            "outside_antipad_mm2": 1.048789,
+            "beyond_radius_1p5_mm2": 0.299605
+          },
+          "In2.Cu": {
+            "outside_antipad_mm2": 0.639384,
+            "beyond_radius_1p5_mm2": 0.213241
+          }
+        },
+        "reference": "In1.Cu",
+        "min_uncovered_sum_mm2": 0.0,
+        "verified": true
+      }
+    ],
+    "remote_b_cu_segments": [
+      [
+        [
+          79.0,
+          26.5
+        ],
+        [
+          79.0,
+          54.5
+        ]
+      ],
+      [
+        [
+          79.0,
+          54.5
+        ],
+        [
+          75.25,
+          58.25
+        ]
+      ],
+      [
+        [
+          75.25,
+          58.25
+        ],
+        [
+          40.25,
+          58.25
+        ]
+      ],
+      [
+        [
+          79.75,
+          25.75
+        ],
+        [
+          79.0,
+          26.5
+        ]
+      ]
+    ]
+  },
+  "retained_remote_b_cu": {
+    "remote_segment_list_unchanged": true,
+    "checked_ground_footprint_change_mm2_by_layer": {
+      "In1.Cu": {
+        "B452_to_492_mm2": 0.0,
+        "492_to_candidate_mm2": 0.0
+      },
+      "In2.Cu": {
+        "B452_to_492_mm2": 0.0,
+        "492_to_candidate_mm2": 1e-06
+      },
+      "F.Cu": {
+        "B452_to_492_mm2": 0.0,
+        "492_to_candidate_mm2": 0.0
+      },
+      "B.Cu": {
+        "B452_to_492_mm2": 0.0,
+        "492_to_candidate_mm2": 0.0
+      }
+    },
+    "historic_B452_screen": {
+      "centerline_mm": 57.276058,
+      "area_mm2": 11.505053,
+      "pending_transfer_xy": [
+        79.75,
+        25.75
+      ],
+      "baseline_sha": "b452abffe853e21781b0dabdac310e53e7f9c4268a4293d64b010bd1b807ceea"
+    },
+    "interpretation": "Remote return remains pending; its local-reference screen must not be called resolved following the pictured edit."
+  }
+}

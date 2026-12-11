@@ -1,0 +1,492 @@
+{
+  "boardSHA256": "191f0fa08f70468ebac49cc02286b62efcea05f3a10042ff4249a5bde2b37337",
+  "drc": {
+    "drc": 0,
+    "rats": 0,
+    "failedItems": 0,
+    "zero": 0,
+    "counts": {}
+  },
+  "visiblePCBCheck": {
+    "tab": "52caa9452ee66dee@3c5f4a47722ba28644e986c8a70526c24cdecb60b8b6405ba2c07e1f9e1fc039",
+    "pcb": "schematic",
+    "violations": 0,
+    "failed": 0,
+    "ratlines": 0
+  },
+  "ngspiceVersion": 42,
+  "spice": {
+    "motor_low": {
+      "ref": 0.3703986,
+      "ipeak": 0.262694
+    },
+    "motor_mid": {
+      "ref": 0.7619542,
+      "ipeak": 0.540393
+    },
+    "motor_high": {
+      "ref": 1.152341,
+      "ipeak": 0.8172628
+    },
+    "ena_nom": {
+      "ena24": 1.155789,
+      "vin13": 27.1812
+    },
+    "ena_min": {
+      "ena24": 1.134819,
+      "vin13": 27.7133
+    },
+    "ena_max": {
+      "ena24": 1.177126,
+      "vin13": 26.6598
+    },
+    "head_10_50": {
+      "vhmin": 23.82209,
+      "vpre": 23.95543,
+      "srcmax": 0.8499611,
+      "rebound": 23.95543
+    },
+    "head_10_100": {
+      "vhmin": 23.68875,
+      "vpre": 23.95543,
+      "srcmax": 1.34992,
+      "rebound": 23.95543
+    },
+    "head_10_165": {
+      "vhmin": 23.51541,
+      "vpre": 23.95543,
+      "srcmax": 1.999866,
+      "rebound": 23.95543
+    },
+    "head_10_200": {
+      "vhmin": 23.03961,
+      "vpre": 23.95543,
+      "srcmax": 2.00098,
+      "rebound": 23.95543
+    },
+    "head_30_50": {
+      "vhmin": 23.65306,
+      "vpre": 23.88543,
+      "srcmax": 0.846977,
+      "rebound": 23.88542
+    },
+    "head_30_100": {
+      "vhmin": 23.42069,
+      "vpre": 23.88543,
+      "srcmax": 1.343952,
+      "rebound": 23.88541
+    },
+    "head_30_165": {
+      "vhmin": 23.11861,
+      "vpre": 23.88543,
+      "srcmax": 1.990019,
+      "rebound": 23.8854
+    },
+    "head_30_200": {
+      "vhmin": 22.63844,
+      "vpre": 23.88543,
+      "srcmax": 2.001427,
+      "rebound": 23.88538
+    }
+  },
+  "pulseTrains": {
+    "single4": {
+      "backgroundA": 0.35,
+      "headA": 4,
+      "periodMs": 10,
+      "numberOfPulses": 1,
+      "firstmin": 18.8832,
+      "lastmin": 18.8832,
+      "beforelast": 23.88543
+    },
+    "rep2ms": {
+      "backgroundA": 0.35,
+      "headA": 2,
+      "periodMs": 2,
+      "numberOfPulses": 25,
+      "firstmin": 22.63843,
+      "lastmin": 22.63699,
+      "beforelast": 23.87873
+    },
+    "rep5ms": {
+      "backgroundA": 0.35,
+      "headA": 2,
+      "periodMs": 5,
+      "numberOfPulses": 10,
+      "firstmin": 22.63843,
+      "lastmin": 22.63843,
+      "beforelast": 23.88543
+    },
+    "rep2ms_bg1A": {
+      "backgroundA": 1.0,
+      "headA": 2,
+      "periodMs": 2,
+      "numberOfPulses": 25,
+      "firstmin": 21.46336,
+      "lastmin": 21.15611,
+      "beforelast": 23.32089
+    },
+    "rep5ms_bg1A": {
+      "backgroundA": 1.0,
+      "headA": 2,
+      "periodMs": 5,
+      "numberOfPulses": 10,
+      "firstmin": 21.46336,
+      "lastmin": 21.46336,
+      "beforelast": 23.67265
+    }
+  },
+  "vendorBuck": {
+    "buck": {
+      "ena_final": 1.267725,
+      "buck_final": 5.380895,
+      "rail5_avg": 5.009544
+    },
+    "buck_auto": {
+      "ena_final": 24.04829,
+      "buck_final": 5.380904,
+      "rail5_avg": 5.009553
+    }
+  },
+  "dcCopper": {
+    "jack": {
+      "0.14": {
+        "milliohm": 7.4338,
+        "sources": [
+          "JDC1.1"
+        ],
+        "loads": [
+          "SW1.3"
+        ]
+      },
+      "0.1": {
+        "milliohm": 7.3539,
+        "sources": [
+          "JDC1.1"
+        ],
+        "loads": [
+          "SW1.3"
+        ]
+      }
+    },
+    "switch_to_q1": {
+      "0.14": {
+        "milliohm": 11.1119,
+        "sources": [
+          "SW1.2"
+        ],
+        "loads": [
+          "Q1.3"
+        ]
+      },
+      "0.1": {
+        "milliohm": 11.3735,
+        "sources": [
+          "SW1.2"
+        ],
+        "loads": [
+          "Q1.3"
+        ]
+      }
+    },
+    "switch_to_buck": {
+      "0.14": {
+        "milliohm": 6.4364,
+        "sources": [
+          "SW1.2"
+        ],
+        "loads": [
+          "U1.7"
+        ]
+      },
+      "0.1": {
+        "milliohm": 6.7199,
+        "sources": [
+          "SW1.2"
+        ],
+        "loads": [
+          "U1.7"
+        ]
+      }
+    },
+    "VH": {
+      "0.14": {
+        "milliohm": 11.2869,
+        "sources": [
+          "Q1.4"
+        ],
+        "loads": [
+          "H1.1",
+          "H1.2",
+          "H1.3",
+          "H1.4",
+          "H1.5",
+          "H1.6",
+          "H1.7",
+          "H1.8"
+        ]
+      },
+      "0.1": {
+        "milliohm": 10.9998,
+        "sources": [
+          "Q1.4"
+        ],
+        "loads": [
+          "H1.1",
+          "H1.2",
+          "H1.3",
+          "H1.4",
+          "H1.5",
+          "H1.6",
+          "H1.7",
+          "H1.8"
+        ]
+      }
+    },
+    "VM": {
+      "0.14": {
+        "milliohm": 10.9765,
+        "sources": [
+          "F1.2"
+        ],
+        "loads": [
+          "U3.6",
+          "U3.20"
+        ]
+      },
+      "0.1": {
+        "milliohm": 11.0878,
+        "sources": [
+          "F1.2"
+        ],
+        "loads": [
+          "U3.6",
+          "U3.20"
+        ]
+      }
+    },
+    "GND_head": {
+      "0.35": {
+        "milliohm": 1.9628,
+        "sources": [
+          "JDC1.2"
+        ],
+        "loads": [
+          "H1.22",
+          "H1.23",
+          "H1.24",
+          "H1.25",
+          "H1.26",
+          "H1.27",
+          "H1.28",
+          "H1.29",
+          "H1.30",
+          "H1.15"
+        ]
+      },
+      "0.25": {
+        "milliohm": 1.959,
+        "sources": [
+          "JDC1.2"
+        ],
+        "loads": [
+          "H1.22",
+          "H1.23",
+          "H1.24",
+          "H1.25",
+          "H1.26",
+          "H1.27",
+          "H1.28",
+          "H1.29",
+          "H1.30",
+          "H1.15"
+        ]
+      }
+    },
+    "phaseA1": {
+      "0.14": {
+        "milliohm": 19.8191,
+        "sources": [
+          "U3.16"
+        ],
+        "loads": [
+          "P2.4"
+        ]
+      },
+      "0.1": {
+        "milliohm": 19.1845,
+        "sources": [
+          "U3.16"
+        ],
+        "loads": [
+          "P2.4"
+        ]
+      }
+    },
+    "phaseA2": {
+      "0.14": {
+        "milliohm": 21.9343,
+        "sources": [
+          "U3.14"
+        ],
+        "loads": [
+          "P2.3"
+        ]
+      },
+      "0.1": {
+        "milliohm": 20.9184,
+        "sources": [
+          "U3.14"
+        ],
+        "loads": [
+          "P2.3"
+        ]
+      }
+    },
+    "phaseB1": {
+      "0.14": {
+        "milliohm": 50.9608,
+        "sources": [
+          "U3.10"
+        ],
+        "loads": [
+          "P2.2"
+        ]
+      },
+      "0.1": {
+        "milliohm": 49.2196,
+        "sources": [
+          "U3.10"
+        ],
+        "loads": [
+          "P2.2"
+        ]
+      }
+    },
+    "phaseB2": {
+      "0.14": {
+        "milliohm": 45.403,
+        "sources": [
+          "U3.12"
+        ],
+        "loads": [
+          "P2.1"
+        ]
+      },
+      "0.1": {
+        "milliohm": 46.954,
+        "sources": [
+          "U3.12"
+        ],
+        "loads": [
+          "P2.1"
+        ]
+      }
+    },
+    "senseA": {
+      "0.14": {
+        "milliohm": 1.5797,
+        "sources": [
+          "U3.15"
+        ],
+        "loads": [
+          "R11.1"
+        ]
+      },
+      "0.1": {
+        "milliohm": 1.5458,
+        "sources": [
+          "U3.15"
+        ],
+        "loads": [
+          "R11.1"
+        ]
+      }
+    },
+    "senseB": {
+      "0.14": {
+        "milliohm": 1.5685,
+        "sources": [
+          "U3.11"
+        ],
+        "loads": [
+          "R12.1"
+        ]
+      },
+      "0.1": {
+        "milliohm": 1.5942,
+        "sources": [
+          "U3.11"
+        ],
+        "loads": [
+          "R12.1"
+        ]
+      }
+    }
+  },
+  "differentialImpedance": [
+    {
+      "pair": "Ethernet MDI",
+      "width": 0.215,
+      "gap": 0.2,
+      "gridMm": 0.01,
+      "diffOhm": 108.5
+    },
+    {
+      "pair": "Ethernet MDI",
+      "width": 0.215,
+      "gap": 0.2,
+      "gridMm": 0.005,
+      "diffOhm": 103.56
+    },
+    {
+      "pair": "Ethernet MDI",
+      "width": 0.215,
+      "gap": 0.2,
+      "gridMm": 0.0025,
+      "diffOhm": 102.48
+    },
+    {
+      "pair": "USB",
+      "width": 0.29,
+      "gap": 0.21,
+      "gridMm": 0.01,
+      "diffOhm": 98.08
+    },
+    {
+      "pair": "USB",
+      "width": 0.29,
+      "gap": 0.21,
+      "gridMm": 0.005,
+      "diffOhm": 92.6
+    },
+    {
+      "pair": "USB",
+      "width": 0.29,
+      "gap": 0.21,
+      "gridMm": 0.0025,
+      "diffOhm": 91.64
+    }
+  ],
+  "spiReturn": {
+    "W5500_MOSI": {
+      "track": "ie8971",
+      "nearestReferenceGapMm": 16.6292,
+      "inner2CopperUnderGapMm": {},
+      "gapOverInner1GNDmm": 16.6292
+    },
+    "W5500_MISO": {
+      "track": "ie8958",
+      "nearestReferenceGapMm": 13.7542,
+      "inner2CopperUnderGapMm": {},
+      "gapOverInner1GNDmm": 13.7542
+    },
+    "W5500_CLK": {
+      "track": "ie8941",
+      "nearestReferenceGapMm": 5.9842,
+      "inner2CopperUnderGapMm": {},
+      "gapOverInner1GNDmm": 5.4279
+    }
+  },
+  "vendorLibSHA256": "734997e39194a54d9404b6577a54bb296d022b496b04aa642461664b5fb09a96"
+}

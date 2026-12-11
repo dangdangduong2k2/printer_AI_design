@@ -1,0 +1,710 @@
+{
+ "board_sha256": "334195c81583a48ac7a7eb776cfb8b78cd8b51b3d781bd674129821599dc26a5",
+ "runs": [
+  {
+   "net": "/IO5",
+   "layer": "B.Cu",
+   "points": [
+    [
+     24.333476705423415,
+     58.333476705423415
+    ],
+    [
+     26.291523294576585,
+     60.291523294576585
+    ]
+   ],
+   "length": 2.7691,
+   "coplanar_envelope_mm": 3,
+   "contact_distances_mm": [
+    2.733981837497483,
+    2.3900658479481818
+   ],
+   "contact_points": [
+    [
+     [
+      27.05,
+      58.025
+     ],
+     "6885de2b-e238-5577-bc8c-0d2bd43d30e7"
+    ]
+   ],
+   "projection_on_In1_mm": 2.7691
+  },
+  {
+   "net": "/IO5",
+   "layer": "In2.Cu",
+   "points": [
+    [
+     26.625,
+     61.096607
+    ],
+    [
+     26.625,
+     63.028393
+    ]
+   ],
+   "length": 1.9318,
+   "coplanar_envelope_mm": 5,
+   "contact_distances_mm": [
+    null,
+    null
+   ],
+   "contact_points": [],
+   "projection_on_In1_mm": 1.9318
+  },
+  {
+   "net": "/IO6",
+   "layer": "B.Cu",
+   "points": [
+    [
+     26.993854205423414,
+     50.25614579457658
+    ],
+    [
+     29.006145794576586,
+     48.24385420542342
+    ]
+   ],
+   "length": 2.8458,
+   "coplanar_envelope_mm": 0.8,
+   "contact_distances_mm": [
+    null,
+    null
+   ],
+   "contact_points": [],
+   "projection_on_In1_mm": 2.8458
+  },
+  {
+   "net": "/IO6",
+   "layer": "In2.Cu",
+   "points": [
+    [
+     38.52738463455566,
+     33.47261536544434
+    ],
+    [
+     38.80292000512655,
+     33.19707999487345
+    ]
+   ],
+   "length": 0.3897,
+   "coplanar_envelope_mm": 0.55,
+   "contact_distances_mm": [
+    null,
+    null
+   ],
+   "contact_points": [],
+   "projection_on_In1_mm": 0.3897
+  },
+  {
+   "net": "/IO6",
+   "layer": "In2.Cu",
+   "points": [
+    [
+     40.7875145,
+     31.2124855
+    ],
+    [
+     41.3005,
+     30.6995
+    ]
+   ],
+   "length": 0.7255,
+   "coplanar_envelope_mm": 0.55,
+   "contact_distances_mm": [
+    null,
+    null
+   ],
+   "contact_points": [],
+   "projection_on_In1_mm": 0.7255
+  },
+  {
+   "net": "/IO6",
+   "layer": "In2.Cu",
+   "points": [
+    [
+     87.0,
+     74.271639
+    ],
+    [
+     87.0,
+     75.6755
+    ]
+   ],
+   "length": 1.4039,
+   "coplanar_envelope_mm": 0.55,
+   "contact_distances_mm": [
+    null,
+    null
+   ],
+   "contact_points": [],
+   "projection_on_In1_mm": 1.4039
+  },
+  {
+   "net": "/IO7",
+   "layer": "In2.Cu",
+   "points": [
+    [
+     41.4125145,
+     31.8374855
+    ],
+    [
+     41.88114579457658,
+     31.368854205423414
+    ]
+   ],
+   "length": 0.6627,
+   "coplanar_envelope_mm": 1.5,
+   "contact_distances_mm": [
+    null,
+    null
+   ],
+   "contact_points": [],
+   "projection_on_In1_mm": 0.6627
+  },
+  {
+   "net": "/IO7",
+   "layer": "In2.Cu",
+   "points": [
+    [
+     42.75,
+     41.4995
+    ],
+    [
+     42.75,
+     42.5005
+    ]
+   ],
+   "length": 1.001,
+   "coplanar_envelope_mm": 1.0,
+   "contact_distances_mm": [
+    null,
+    null
+   ],
+   "contact_points": [],
+   "projection_on_In1_mm": 1.001
+  },
+  {
+   "net": "/IO7",
+   "layer": "In2.Cu",
+   "points": [
+    [
+     48.09218150320248,
+     43.75
+    ],
+    [
+     49.50781327276401,
+     43.75
+    ]
+   ],
+   "length": 1.4156,
+   "coplanar_envelope_mm": 1.5,
+   "contact_distances_mm": [
+    null,
+    null
+   ],
+   "contact_points": [],
+   "projection_on_In1_mm": 1.4156
+  },
+  {
+   "net": "/IO7",
+   "layer": "In2.Cu",
+   "points": [
+    [
+     85.25,
+     74.271639
+    ],
+    [
+     85.25,
+     79.228361
+    ]
+   ],
+   "length": 4.9567,
+   "coplanar_envelope_mm": 0.8,
+   "contact_distances_mm": [
+    null,
+    null
+   ],
+   "contact_points": [],
+   "projection_on_In1_mm": 4.9567
+  },
+  {
+   "net": "/IO8",
+   "layer": "B.Cu",
+   "points": [
+    [
+     35.6995,
+     51.6995
+    ],
+    [
+     36.63114579457658,
+     52.63114579457659
+    ]
+   ],
+   "length": 1.3175,
+   "coplanar_envelope_mm": 0.55,
+   "contact_distances_mm": [
+    null,
+    null
+   ],
+   "contact_points": [],
+   "projection_on_In1_mm": 1.3175
+  },
+  {
+   "net": "/IO8",
+   "layer": "B.Cu",
+   "points": [
+    [
+     41.648801794576585,
+     69.47619820542342
+    ],
+    [
+     41.375,
+     69.75
+    ],
+    [
+     41.375,
+     69.753331
+    ]
+   ],
+   "length": 0.3905,
+   "coplanar_envelope_mm": 1.5,
+   "contact_distances_mm": [
+    1.1700626220323813,
+    1.5124168984777318
+   ],
+   "contact_points": [
+    [
+     [
+      42.79078,
+      69.22138
+     ],
+     "ee79bda5-8a52-5df6-a30b-4f91e2b0c2fd"
+    ]
+   ],
+   "projection_on_In1_mm": 0.3905
+  },
+  {
+   "net": "/IO8",
+   "layer": "In2.Cu",
+   "points": [
+    [
+     68.3557685825194,
+     89.0
+    ],
+    [
+     68.978361,
+     89.0
+    ]
+   ],
+   "length": 0.6226,
+   "coplanar_envelope_mm": 0.8,
+   "contact_distances_mm": [
+    null,
+    null
+   ],
+   "contact_points": [],
+   "projection_on_In1_mm": 0.6226
+  },
+  {
+   "net": "/IO38",
+   "layer": "B.Cu",
+   "points": [
+    [
+     92.0,
+     73.59283315784035
+    ],
+    [
+     92.0,
+     75.19367000000001
+    ]
+   ],
+   "length": 1.6008,
+   "coplanar_envelope_mm": 0.55,
+   "contact_distances_mm": [
+    null,
+    null
+   ],
+   "contact_points": [],
+   "projection_on_In1_mm": 1.6008
+  },
+  {
+   "net": "/IO38",
+   "layer": "B.Cu",
+   "points": [
+    [
+     92.0,
+     77.05632804097537
+    ],
+    [
+     92.0,
+     78.443672
+    ]
+   ],
+   "length": 1.3873,
+   "coplanar_envelope_mm": 0.55,
+   "contact_distances_mm": [
+    null,
+    null
+   ],
+   "contact_points": [],
+   "projection_on_In1_mm": 1.3873
+  },
+  {
+   "net": "/IO38",
+   "layer": "B.Cu",
+   "points": [
+    [
+     92.0,
+     84.60709611474371
+    ],
+    [
+     92.0,
+     91.3969138239647
+    ]
+   ],
+   "length": 6.7898,
+   "coplanar_envelope_mm": 0.55,
+   "contact_distances_mm": [
+    null,
+    null
+   ],
+   "contact_points": [],
+   "projection_on_In1_mm": 6.7898
+  },
+  {
+   "net": "/IO38",
+   "layer": "B.Cu",
+   "points": [
+    [
+     92.0,
+     91.85308535207133
+    ],
+    [
+     92.0,
+     93.25
+    ],
+    [
+     94.26770769951045,
+     95.51770769951045
+    ]
+   ],
+   "length": 4.6039,
+   "coplanar_envelope_mm": 0.55,
+   "contact_distances_mm": [
+    null,
+    null
+   ],
+   "contact_points": [],
+   "projection_on_In1_mm": 4.6039
+  },
+  {
+   "net": "/IO38",
+   "layer": "In2.Cu",
+   "points": [
+    [
+     33.647640079536885,
+     33.602359920463115
+    ],
+    [
+     37.7005,
+     29.549500000000002
+    ]
+   ],
+   "length": 5.7316,
+   "coplanar_envelope_mm": 0.8,
+   "contact_distances_mm": [
+    null,
+    null
+   ],
+   "contact_points": [],
+   "projection_on_In1_mm": 5.7316
+  },
+  {
+   "net": "/IO38",
+   "layer": "In2.Cu",
+   "points": [
+    [
+     40.6995,
+     26.5505
+    ],
+    [
+     41.3005,
+     25.9495
+    ]
+   ],
+   "length": 0.8499,
+   "coplanar_envelope_mm": 0.8,
+   "contact_distances_mm": [
+    null,
+    null
+   ],
+   "contact_points": [],
+   "projection_on_In1_mm": 0.8499
+  },
+  {
+   "net": "/IO38",
+   "layer": "In2.Cu",
+   "points": [
+    [
+     51.9148425,
+     27.1648425
+    ],
+    [
+     52.622735693555455,
+     27.87273569355546
+    ]
+   ],
+   "length": 1.0011,
+   "coplanar_envelope_mm": 3,
+   "contact_distances_mm": [
+    2.829262785976678,
+    1.8448666237355495
+   ],
+   "contact_points": [
+    [
+     [
+      53.6,
+      29.4375
+     ],
+     "2fe7d4d2-be09-5377-9878-2327c668f71e"
+    ]
+   ],
+   "projection_on_In1_mm": 1.0011
+  },
+  {
+   "net": "/STB1",
+   "layer": "B.Cu",
+   "points": [
+    [
+     93.07873928012161,
+     104.98126071987839
+    ],
+    [
+     93.1605,
+     104.8995
+    ],
+    [
+     96.794172,
+     104.8995
+    ]
+   ],
+   "length": 3.7493,
+   "coplanar_envelope_mm": 3,
+   "contact_distances_mm": [
+    4.051433740557024,
+    1.1195826970724367
+   ],
+   "contact_points": [
+    [
+     [
+      97.0,
+      106.0
+     ],
+     "H1.22"
+    ],
+    [
+     [
+      99.0,
+      106.0
+     ],
+     "H1.24"
+    ],
+    [
+     [
+      98.9,
+      105.1
+     ],
+     "c12aca44-be67-56b6-94f8-4ec5f4c73bf5"
+    ]
+   ],
+   "projection_on_In1_mm": 3.7493
+  },
+  {
+   "net": "/STB1",
+   "layer": "In2.Cu",
+   "points": [
+    [
+     97.05,
+     84.271639
+    ],
+    [
+     97.05,
+     84.55
+    ],
+    [
+     99.0,
+     86.5
+    ],
+    [
+     99.0,
+     98.3055
+    ]
+   ],
+   "length": 14.8416,
+   "coplanar_envelope_mm": 5,
+   "contact_distances_mm": [
+    16.344617724080347,
+    2.208377288870733
+   ],
+   "contact_points": [
+    [
+     [
+      99.7,
+      100.4
+     ],
+     "d6d80188-e8b9-5179-8500-c59c41880056"
+    ]
+   ],
+   "projection_on_In1_mm": 14.8416
+  },
+  {
+   "net": "/STB1",
+   "layer": "In2.Cu",
+   "points": [
+    [
+     99.0,
+     100.6945
+    ],
+    [
+     99.0,
+     102.0
+    ],
+    [
+     98.04,
+     102.96
+    ],
+    [
+     98.04,
+     104.588361
+    ]
+   ],
+   "length": 4.2915,
+   "coplanar_envelope_mm": 0.8,
+   "contact_distances_mm": [
+    0.7594275804841457,
+    4.5053266103936345
+   ],
+   "contact_points": [
+    [
+     [
+      99.7,
+      100.4
+     ],
+     "d6d80188-e8b9-5179-8500-c59c41880056"
+    ]
+   ],
+   "projection_on_In1_mm": 4.2915
+  },
+  {
+   "net": "/STB2",
+   "layer": "In2.Cu",
+   "points": [
+    [
+     95.72240520542341,
+     105.27759479457657
+    ],
+    [
+     96.414214,
+     104.585786
+    ],
+    [
+     96.414214,
+     100.6945
+    ]
+   ],
+   "length": 4.8697,
+   "coplanar_envelope_mm": 0.8,
+   "contact_distances_mm": [
+    null,
+    null
+   ],
+   "contact_points": [],
+   "projection_on_In1_mm": 4.8697
+  },
+  {
+   "net": "/STB2",
+   "layer": "In2.Cu",
+   "points": [
+    [
+     96.18,
+     90.3055
+    ],
+    [
+     96.18,
+     85.35
+    ],
+    [
+     96.4,
+     85.13
+    ],
+    [
+     96.4,
+     84.1826763605264
+    ]
+   ],
+   "length": 6.214,
+   "coplanar_envelope_mm": 1.5,
+   "contact_distances_mm": [
+    1.133547639051837,
+    6.6655061435374945
+   ],
+   "contact_points": [
+    [
+     [
+      97.2,
+      90.8
+     ],
+     "9634ba90-c0fc-5fae-8991-8d82e17476d9"
+    ]
+   ],
+   "projection_on_In1_mm": 6.214
+  },
+  {
+   "net": "/DI1",
+   "layer": "B.Cu",
+   "points": [
+    [
+     85.72240520542343,
+     105.27759479457657
+    ],
+    [
+     86.1005,
+     104.8995
+    ],
+    [
+     91.4495,
+     104.8995
+    ],
+    [
+     91.53376834080231,
+     104.98376834080231
+    ]
+   ],
+   "length": 6.0029,
+   "coplanar_envelope_mm": 5,
+   "contact_distances_mm": [
+    4.7042550820691655,
+    2.4740415838538534
+   ],
+   "contact_points": [
+    [
+     [
+      91.0,
+      108.0
+     ],
+     "H1.15"
+    ],
+    [
+     [
+      90.1,
+      107.0
+     ],
+     "2058e65f-c809-5b6c-a040-c579fa6c8616"
+    ]
+   ],
+   "projection_on_In1_mm": 5.9904
+  }
+ ]
+}

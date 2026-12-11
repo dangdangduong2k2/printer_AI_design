@@ -1,0 +1,151 @@
+{
+  "units": "mm",
+  "defaultMinimumTrack": 0.2,
+  "minimumCopperClearance": 0.2,
+  "overrides": {
+    "+24": {
+      "class": "POWER_24V",
+      "nominalTrack": 1.2
+    },
+    "$4N185": {
+      "class": "POWER_24V",
+      "nominalTrack": 1.2
+    },
+    "VH": {
+      "class": "POWER_24V",
+      "nominalTrack": 1.2
+    },
+    "$4I271\\VMOTOR": {
+      "class": "MOTOR_VM",
+      "nominalTrack": 0.8
+    },
+    "+5": {
+      "class": "POWER_5V",
+      "nominalTrack": 1.2
+    },
+    "$4N140": {
+      "class": "POWER_5V",
+      "nominalTrack": 1.2
+    },
+    "+3.3": {
+      "class": "POWER_3V3",
+      "nominalTrack": 0.6
+    },
+    "+3.3_MCU_Ex": {
+      "class": "POWER_3V3",
+      "nominalTrack": 0.6
+    },
+    "3.3VA": {
+      "class": "POWER_3V3",
+      "nominalTrack": 0.6
+    },
+    "$4I271\\VREG_5V": {
+      "class": "MOTOR_VREG",
+      "nominalTrack": 0.4
+    },
+    "$4N6": {
+      "class": "BUCK_PH",
+      "nominalTrack": 1.2
+    },
+    "$4N3": {
+      "class": "BUCK_BOOT",
+      "nominalTrack": 0.3
+    },
+    "TX+": {
+      "class": "ETH_MDI",
+      "nominalTrack": 0.215
+    },
+    "TX-": {
+      "class": "ETH_MDI",
+      "nominalTrack": 0.215
+    },
+    "RX+": {
+      "class": "ETH_MDI",
+      "nominalTrack": 0.215
+    },
+    "RX-": {
+      "class": "ETH_MDI",
+      "nominalTrack": 0.215
+    },
+    "$4N21": {
+      "class": "ETH_MDI",
+      "nominalTrack": 0.215
+    },
+    "$4N147": {
+      "class": "ETH_MDI",
+      "nominalTrack": 0.215
+    },
+    "CH340_D+": {
+      "class": "USB_FS",
+      "nominalTrack": 0.29
+    },
+    "CH340_D-": {
+      "class": "USB_FS",
+      "nominalTrack": 0.29
+    },
+    "$4I271\\A1": {
+      "class": "MOTOR_PHASE",
+      "nominalTrack": 1.04
+    },
+    "$4I271\\A2": {
+      "class": "MOTOR_PHASE",
+      "nominalTrack": 1.04
+    },
+    "$4I271\\B1": {
+      "class": "MOTOR_PHASE",
+      "nominalTrack": 1.04
+    },
+    "$4I271\\B2": {
+      "class": "MOTOR_PHASE",
+      "nominalTrack": 1.04
+    },
+    "$4I271\\$2N8": {
+      "class": "MOTOR_SENSE",
+      "nominalTrack": 1.48
+    },
+    "$4I271\\$2N10": {
+      "class": "MOTOR_SENSE",
+      "nominalTrack": 1.48
+    }
+  },
+  "MDI": {
+    "layer": "F.Cu",
+    "vias": 0,
+    "nominalPairGap": 0.2,
+    "parallelToOtherPairs": 0.508,
+    "targetOhm": 100,
+    "targetLengthMmBelow": 25
+  },
+  "chassisToGND": 2.04,
+  "signalViaLimitPerEndToEndPath": 5,
+  "activeNativeBindings": {
+    "+5": "R2_POWER_5V",
+    "+3.3": "R2_POWER_3V3",
+    "+24": "R2_POWER_24V",
+    "$4I271\\VMOTOR": "R2_MOTOR_VM",
+    "VH": "R2_POWER_24V",
+    "3.3VA": "R2_POWER_3V3",
+    "CH340_D+": "R2_USB_FS",
+    "CH340_D-": "R2_USB_FS",
+    "$4I271\\VREG_5V": "R2_MOTOR_VREG",
+    "RX-": "R2_ETH_MDI",
+    "$4I271\\B1": "R2_MOTOR_PHASE",
+    "$4I271\\B2": "R2_MOTOR_PHASE",
+    "$4I271\\A2": "R2_MOTOR_PHASE",
+    "$4I271\\A1": "R2_MOTOR_PHASE",
+    "TX-": "R2_ETH_MDI",
+    "TX+": "R2_ETH_MDI",
+    "RX+": "R2_ETH_MDI",
+    "$4N3": "R2_BUCK_BOOT",
+    "$4N6": "R2_BUCK_PH",
+    "$4I271\\$2N10": "R2_MOTOR_SENSE",
+    "$4N140": "R2_POWER_5V",
+    "$4I271\\$2N8": "R2_MOTOR_SENSE",
+    "$4N21": "R2_ETH_MDI",
+    "$4N147": "R2_ETH_MDI",
+    "$4N185": "R2_POWER_24V"
+  },
+  "schematicOnlyNetNames": [
+    "+3.3_MCU_Ex"
+  ]
+}

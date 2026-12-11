@@ -1,0 +1,43 @@
+{
+  "status": "SUPERSEDED_BY_POLYGON_LAYOUT",
+  "note": "Earlier track-only calculations do not describe the current board. See plane-width-audit.json for the current geometric audit. Current/thermal signoff is still pending.",
+  "historical_result": {
+    "status": "SUPERSEDED_BY_POLYGON_LAYOUT",
+    "note": "Earlier track-only calculations do not describe the current board. See plane-width-audit.json for the current geometric audit. Current/thermal signoff is still pending.",
+    "historical_result": {
+      "widened_to_1p2_mm": 49,
+      "kept_0p8_mm_at_H1_logic_power": [
+        [
+          [
+            79.7,
+            101.3
+          ],
+          [
+            75.4,
+            105.6
+          ]
+        ],
+        [
+          [
+            75.4,
+            108.4
+          ],
+          [
+            76.6,
+            109.6
+          ]
+        ],
+        [
+          [
+            91.4,
+            109.6
+          ],
+          [
+            93.0,
+            108.0
+          ]
+        ]
+      ]
+    }
+  }
+}

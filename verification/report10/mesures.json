@@ -1,0 +1,431 @@
+{
+ "board_sha256": "f7afc61f8cc6e4e20688c2ad2301481cd60d9319889096f43dc65b6d5f73356a",
+ "footprints": 266,
+ "open_nets": {},
+ "ground": {
+  "ids": 177,
+  "groups": 1,
+  "largest": 177,
+  "capacitor_pads_in_group": 63,
+  "capacitor_pads_total": 63
+ },
+ "rail_groups": {
+  "+24": 1,
+  "+5": 1,
+  "+3.3": 1,
+  "+3.3_MCU_Ex": 1,
+  "3.3VA": 1,
+  "/VH": 1,
+  "/MOTOR TB6600HG/VMOTOR": 1
+ },
+ "u1_and_outputs": {
+  "Net-(U1-VSENSE)": true,
+  "Net-(U1-ENA)": true,
+  "GND": true,
+  "/Gap1": true,
+  "/Gap2": true,
+  "/RB": true
+ },
+ "optical_nets": {
+  "/OPTICAL DIGITAL SENSORS/G1_SET": 1,
+  "/OPTICAL DIGITAL SENSORS/G1_LED_ADJ": 1,
+  "/OPTICAL DIGITAL SENSORS/RB_RAW": 1,
+  "Net-(U13-IN+)": 1,
+  "Net-(U15-OUT)": 1,
+  "/RB": 1,
+  "/OPTICAL DIGITAL SENSORS/RB_LED_A": 1,
+  "/OPTICAL DIGITAL SENSORS/RB_SET": 1,
+  "/OPTICAL DIGITAL SENSORS/G1_RAW": 1,
+  "/OPTICAL DIGITAL SENSORS/G1_SENSE": 1,
+  "Net-(U13-OUT)": 1,
+  "/OPTICAL DIGITAL SENSORS/RB_LED_ADJ": 1,
+  "/OPTICAL DIGITAL SENSORS/G2_SET": 1,
+  "/OPTICAL DIGITAL SENSORS/G2_RAW": 1,
+  "/OPTICAL DIGITAL SENSORS/G2_LED_A": 1,
+  "/OPTICAL DIGITAL SENSORS/RB_SENSE": 1,
+  "Net-(U15-IN+)": 1,
+  "/OPTICAL DIGITAL SENSORS/G1_LED_A": 1,
+  "Net-(U14-OUT)": 1,
+  "/Gap2": 1,
+  "/OPTICAL DIGITAL SENSORS/G2_SENSE": 1,
+  "/OPTICAL DIGITAL SENSORS/G2_LED_ADJ": 1,
+  "/Gap1": 1,
+  "Net-(U14-IN+)": 1
+ },
+ "fixed_resistors": {
+  "R109": [
+   [
+    "R109.1",
+    "+3.3",
+    [
+     "RV1.1",
+     "RV2.1",
+     "RV3.1"
+    ]
+   ],
+   [
+    "R109.2",
+    "/OPTICAL DIGITAL SENSORS/G1_SET",
+    [
+     "RV1.2"
+    ]
+   ]
+  ],
+  "R110": [
+   [
+    "R110.1",
+    "/OPTICAL DIGITAL SENSORS/G1_SET",
+    [
+     "RV1.2"
+    ]
+   ],
+   [
+    "R110.2",
+    "GND",
+    [
+     "RV1.3",
+     "RV2.3",
+     "RV3.3"
+    ]
+   ]
+  ],
+  "R111": [
+   [
+    "R111.1",
+    "/OPTICAL DIGITAL SENSORS/G1_LED_ADJ",
+    [
+     "RV4.1"
+    ]
+   ],
+   [
+    "R111.2",
+    "/OPTICAL DIGITAL SENSORS/G1_LED_A",
+    [
+     "RV4.2",
+     "RV4.3"
+    ]
+   ]
+  ],
+  "R112": [
+   [
+    "R112.1",
+    "+3.3",
+    [
+     "RV1.1",
+     "RV2.1",
+     "RV3.1"
+    ]
+   ],
+   [
+    "R112.2",
+    "/OPTICAL DIGITAL SENSORS/G2_SET",
+    [
+     "RV2.2"
+    ]
+   ]
+  ],
+  "R113": [
+   [
+    "R113.1",
+    "/OPTICAL DIGITAL SENSORS/G2_SET",
+    [
+     "RV2.2"
+    ]
+   ],
+   [
+    "R113.2",
+    "GND",
+    [
+     "RV1.3",
+     "RV2.3",
+     "RV3.3"
+    ]
+   ]
+  ],
+  "R114": [
+   [
+    "R114.1",
+    "/OPTICAL DIGITAL SENSORS/G2_LED_ADJ",
+    [
+     "RV5.1"
+    ]
+   ],
+   [
+    "R114.2",
+    "/OPTICAL DIGITAL SENSORS/G2_LED_A",
+    [
+     "RV5.2",
+     "RV5.3"
+    ]
+   ]
+  ],
+  "R115": [
+   [
+    "R115.1",
+    "+3.3",
+    [
+     "RV1.1",
+     "RV2.1",
+     "RV3.1"
+    ]
+   ],
+   [
+    "R115.2",
+    "/OPTICAL DIGITAL SENSORS/RB_SET",
+    [
+     "RV3.2"
+    ]
+   ]
+  ],
+  "R116": [
+   [
+    "R116.1",
+    "/OPTICAL DIGITAL SENSORS/RB_SET",
+    [
+     "RV3.2"
+    ]
+   ],
+   [
+    "R116.2",
+    "GND",
+    [
+     "RV1.3",
+     "RV2.3",
+     "RV3.3"
+    ]
+   ]
+  ],
+  "R117": [
+   [
+    "R117.1",
+    "/OPTICAL DIGITAL SENSORS/RB_LED_ADJ",
+    [
+     "RV6.1"
+    ]
+   ],
+   [
+    "R117.2",
+    "/OPTICAL DIGITAL SENSORS/RB_LED_A",
+    [
+     "RV6.2",
+     "RV6.3"
+    ]
+   ]
+  ],
+  "R118": [
+   [
+    "R118.1",
+    "Net-(R118-Pad1)",
+    [
+     "RV7.1"
+    ]
+   ],
+   [
+    "R118.2",
+    "/MOTOR TB6600HG/VREF",
+    [
+     "RV7.2"
+    ]
+   ]
+  ],
+  "R119": [
+   [
+    "R119.1",
+    "/MOTOR TB6600HG/VREF",
+    [
+     "RV7.2"
+    ]
+   ],
+   [
+    "R119.2",
+    "Net-(R119-Pad2)",
+    [
+     "RV7.3"
+    ]
+   ]
+  ]
+ },
+ "isolation_area_mm2": {
+  "F.Cu": 0.0,
+  "In1.Cu": 0.0,
+  "In2.Cu": 0.0,
+  "B.Cu": 0.0
+ },
+ "spi_gaps": [
+  [
+   "/W5500_MOSI",
+   "B.Cu",
+   "In2.Cu",
+   16.9749
+  ],
+  [
+   "/W5500_MISO",
+   "B.Cu",
+   "In2.Cu",
+   16.6784
+  ],
+  [
+   "/W5500_IRQ",
+   "In2.Cu",
+   "B.Cu",
+   5.3426
+  ],
+  [
+   "/W5500_CLK",
+   "B.Cu",
+   "In2.Cu",
+   5.2694
+  ],
+  [
+   "/W5500_IRQ",
+   "B.Cu",
+   "In2.Cu",
+   2.669
+  ],
+  [
+   "/W5500_RST",
+   "In2.Cu",
+   "B.Cu",
+   0.601
+  ]
+ ],
+ "printer_fcu_gaps": [],
+ "diff": {
+  "/CH340_D+": {
+   "segments_mm": 13.84566,
+   "vias": 0,
+   "groups": [
+    [
+     "D13.2",
+     "PUSB1.3",
+     "U4.1"
+    ]
+   ]
+  },
+  "/CH340_D-": {
+   "segments_mm": 11.63855,
+   "vias": 0,
+   "groups": [
+    [
+     "D12.2",
+     "PUSB1.2",
+     "U4.2"
+    ]
+   ]
+  },
+  "/D_N": {
+   "segments_mm": 2.61843,
+   "vias": 0,
+   "groups": [
+    [
+     "M1.13",
+     "R84.1"
+    ]
+   ]
+  },
+  "/D_P": {
+   "segments_mm": 2.2125,
+   "vias": 0,
+   "groups": [
+    [
+     "M1.14",
+     "R86.1"
+    ]
+   ]
+  },
+  "/RX+": {
+   "segments_mm": 9.74194,
+   "vias": 0,
+   "groups": [
+    [
+     "C36.2",
+     "R62.1",
+     "U12.6"
+    ]
+   ]
+  },
+  "/RX-": {
+   "segments_mm": 6.03847,
+   "vias": 0,
+   "groups": [
+    [
+     "C30.2",
+     "R60.2",
+     "U12.5"
+    ]
+   ]
+  },
+  "/TX+": {
+   "segments_mm": 16.7619,
+   "vias": 0,
+   "groups": [
+    [
+     "J4.1",
+     "R71.1",
+     "U12.2"
+    ]
+   ]
+  },
+  "/TX-": {
+   "segments_mm": 16.7619,
+   "vias": 0,
+   "groups": [
+    [
+     "J4.2",
+     "R67.2",
+     "U12.1"
+    ]
+   ]
+  },
+  "Net-(J3-D+)": {
+   "segments_mm": 82.52215,
+   "vias": 0,
+   "groups": [
+    [
+     "D16.2",
+     "J3.3",
+     "R86.2"
+    ]
+   ]
+  },
+  "Net-(J3-D-)": {
+   "segments_mm": 82.11622,
+   "vias": 0,
+   "groups": [
+    [
+     "D15.2",
+     "J3.2",
+     "R84.2"
+    ]
+   ]
+  },
+  "Net-(J4-RD+)": {
+   "segments_mm": 10.34754,
+   "vias": 0,
+   "groups": [
+    [
+     "C36.1",
+     "J4.3"
+    ]
+   ]
+  },
+  "Net-(J4-RD-)": {
+   "segments_mm": 11.94536,
+   "vias": 0,
+   "groups": [
+    [
+     "C30.1",
+     "J4.6"
+    ]
+   ]
+  }
+ },
+ "RXplus_EXRES1_mm": 0.5420327031185495,
+ "power_bank_vias": 98,
+ "min_bank_contact": 0.985312,
+ "ESP32_power_path": {
+  "from_vias": true,
+  "C13.2_opens_if_removed_with_0p05mm_shoulder": true,
+  "C14.2_opens_if_removed_with_0p05mm_shoulder": true
+ }
+}

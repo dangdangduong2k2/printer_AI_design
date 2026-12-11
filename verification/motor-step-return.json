@@ -1,0 +1,236 @@
+{
+  "sha256": "f03b64325be02114f2ddd94293810642f82b7361d114ea1621d863ebb1078f66",
+  "signals": [
+    {
+      "net": "/DIR",
+      "layer": "B.Cu",
+      "reference_layer": "In2.Cu",
+      "second_reference_in1_gnd_mm": 23.023,
+      "total_mm": 25.6605,
+      "evaluated_mm": 25.6605,
+      "actual_gnd_overlap_mm": 0.0,
+      "missing_including_antipads_mm": 25.6605,
+      "missing_away_from_drill_clearances_mm": 22.9373,
+      "longest_missing_away_from_drills_mm": 12.7306,
+      "gaps": [
+        {
+          "length_mm": 12.7306,
+          "from_xy": [
+            106.75,
+            78.50654141990992
+          ],
+          "to_xy": [
+            110.87835399999999,
+            80.0
+          ]
+        },
+        {
+          "length_mm": 10.2067,
+          "from_xy": [
+            67.52163900000001,
+            54.25
+          ],
+          "to_xy": [
+            77.72836099999999,
+            54.25
+          ]
+        }
+      ],
+      "alternate_power_reference_mm": {
+        "+5": 8.832,
+        "/MOTOR TB6600HG/VMOTOR": 0.032
+      }
+    },
+    {
+      "net": "/DIR",
+      "layer": "F.Cu",
+      "reference_layer": "In1.Cu",
+      "second_reference_in1_gnd_mm": null,
+      "total_mm": 24.1312,
+      "evaluated_mm": 24.1312,
+      "actual_gnd_overlap_mm": 22.6297,
+      "missing_including_antipads_mm": 1.5015,
+      "missing_away_from_drill_clearances_mm": 0.0,
+      "longest_missing_away_from_drills_mm": 0.0,
+      "gaps": [],
+      "alternate_power_reference_mm": {}
+    },
+    {
+      "net": "/DIR",
+      "layer": "In2.Cu",
+      "reference_layer": "B.Cu",
+      "second_reference_in1_gnd_mm": 62.596,
+      "total_mm": 64.6335,
+      "evaluated_mm": 64.6335,
+      "actual_gnd_overlap_mm": 15.3539,
+      "missing_including_antipads_mm": 49.2796,
+      "missing_away_from_drill_clearances_mm": 47.1564,
+      "longest_missing_away_from_drills_mm": 23.6632,
+      "gaps": [
+        {
+          "length_mm": 23.6632,
+          "from_xy": [
+            31.74385420542341,
+            41.11885420542341
+          ],
+          "to_xy": [
+            51.88114579457658,
+            48.36885420542342
+          ]
+        },
+        {
+          "length_mm": 12.5774,
+          "from_xy": [
+            78.61885420542342,
+            54.61885420542342
+          ],
+          "to_xy": [
+            89.08674927688716,
+            59.711749276887154
+          ]
+        },
+        {
+          "length_mm": 6.4794,
+          "from_xy": [
+            97.4945,
+            68.1195
+          ],
+          "to_xy": [
+            102.66191718007757,
+            71.28691718007757
+          ]
+        },
+        {
+          "length_mm": 3.5864,
+          "from_xy": [
+            105.712,
+            74.337
+          ],
+          "to_xy": [
+            106.75,
+            77.49345858009008
+          ]
+        },
+        {
+          "length_mm": 0.8499,
+          "from_xy": [
+            90.0745,
+            60.6995
+          ],
+          "to_xy": [
+            90.6755,
+            61.3005
+          ]
+        }
+      ],
+      "alternate_power_reference_mm": {
+        "+24": 5.744,
+        "+3.3": 10.453
+      }
+    },
+    {
+      "net": "/PULSE",
+      "layer": "B.Cu",
+      "reference_layer": "In2.Cu",
+      "second_reference_in1_gnd_mm": 14.313,
+      "total_mm": 15.3137,
+      "evaluated_mm": 15.3137,
+      "actual_gnd_overlap_mm": 0.0,
+      "missing_including_antipads_mm": 15.3137,
+      "missing_away_from_drill_clearances_mm": 14.2704,
+      "longest_missing_away_from_drills_mm": 14.2704,
+      "gaps": [
+        {
+          "length_mm": 14.2704,
+          "from_xy": [
+            30.375,
+            46.39663899999999
+          ],
+          "to_xy": [
+            40.10336100000001,
+            55.625
+          ]
+        }
+      ],
+      "alternate_power_reference_mm": {
+        "+5": 12.98
+      }
+    },
+    {
+      "net": "/PULSE",
+      "layer": "F.Cu",
+      "reference_layer": "In1.Cu",
+      "second_reference_in1_gnd_mm": null,
+      "total_mm": 57.0469,
+      "evaluated_mm": 57.0469,
+      "actual_gnd_overlap_mm": 55.5454,
+      "missing_including_antipads_mm": 1.5015,
+      "missing_away_from_drill_clearances_mm": 0.0,
+      "longest_missing_away_from_drills_mm": 0.0,
+      "gaps": [],
+      "alternate_power_reference_mm": {}
+    },
+    {
+      "net": "/PULSE",
+      "layer": "In2.Cu",
+      "reference_layer": "B.Cu",
+      "second_reference_in1_gnd_mm": 35.559,
+      "total_mm": 37.1599,
+      "evaluated_mm": 37.1599,
+      "actual_gnd_overlap_mm": 11.1446,
+      "missing_including_antipads_mm": 26.0153,
+      "missing_away_from_drill_clearances_mm": 24.372,
+      "longest_missing_away_from_drills_mm": 15.4585,
+      "gaps": [
+        {
+          "length_mm": 15.4585,
+          "from_xy": [
+            76.86885420542342,
+            68.11885420542342
+          ],
+          "to_xy": [
+            89.3055,
+            73.0
+          ]
+        },
+        {
+          "length_mm": 7.1462,
+          "from_xy": [
+            97.4945,
+            73.0
+          ],
+          "to_xy": [
+            102.8055,
+            77.4305
+          ]
+        },
+        {
+          "length_mm": 1.1664,
+          "from_xy": [
+            105.712,
+            79.0
+          ],
+          "to_xy": [
+            106.87835399999999,
+            79.0
+          ]
+        },
+        {
+          "length_mm": 0.601,
+          "from_xy": [
+            91.6995,
+            73.0
+          ],
+          "to_xy": [
+            92.3005,
+            73.0
+          ]
+        }
+      ],
+      "alternate_power_reference_mm": {
+        "+24": 6.409,
+        "+3.3": 15.074
+      }
+    }
+  ]
+}

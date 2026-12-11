@@ -1,0 +1,444 @@
+{
+  "esp32_source_to_C13_to_C14_to_M1": true,
+  "esp32_other_feed_bypass": false,
+  "esp32_feed_vias": [
+    [
+      16.45,
+      52.5
+    ],
+    [
+      16.45,
+      53.5
+    ]
+  ],
+  "topology_method": "Track centerlines split at physical C13/C14 supply-pad boundaries. Removing either pad region disconnects the ESP32 supply centerline graph from all feed vias. This accepts filled corner gussets within pad regions without requiring current to cross an artificial pad-center point. Native DRC independently checks copper connectivity.",
+  "cap_to_ic": [
+    {
+      "cap": "C14.2",
+      "pin": "M1.2",
+      "pad_center_distance_mm": 2.1
+    },
+    {
+      "cap": "C44.1",
+      "pin": "U2.16",
+      "pad_center_distance_mm": 2.525
+    },
+    {
+      "cap": "C56.2",
+      "pin": "U4.10",
+      "pad_center_distance_mm": 2.052
+    },
+    {
+      "cap": "C57.2",
+      "pin": "U4.7",
+      "pad_center_distance_mm": 2.945
+    },
+    {
+      "cap": "C69.1",
+      "pin": "U9.24",
+      "pad_center_distance_mm": 1.988
+    },
+    {
+      "cap": "C67.1",
+      "pin": "U13.5",
+      "pad_center_distance_mm": 2.135
+    },
+    {
+      "cap": "C66.1",
+      "pin": "U14.5",
+      "pad_center_distance_mm": 2.135
+    },
+    {
+      "cap": "C65.1",
+      "pin": "U15.5",
+      "pad_center_distance_mm": 2.135
+    },
+    {
+      "cap": "C61.1",
+      "pin": "U8.20",
+      "pad_center_distance_mm": 2.613
+    },
+    {
+      "cap": "C31.2",
+      "pin": "U12.28",
+      "pad_center_distance_mm": 2.872
+    },
+    {
+      "cap": "C4.2",
+      "pin": "IC1.3",
+      "pad_center_distance_mm": 2.4
+    },
+    {
+      "cap": "C42.2",
+      "pin": "IC2.3",
+      "pad_center_distance_mm": 2.983
+    }
+  ],
+  "ground_return_dry_run": [
+    {
+      "ref": "C13",
+      "pad": "1",
+      "pad_at": [
+        14.55,
+        54.85
+      ],
+      "proposed_via": [
+        14.55,
+        56.05
+      ],
+      "stub_mm": 1.2
+    },
+    {
+      "ref": "C14",
+      "pad": "1",
+      "pad_at": [
+        20.635,
+        56.75
+      ],
+      "proposed_via": [
+        20.635,
+        57.95
+      ],
+      "stub_mm": 1.2
+    },
+    {
+      "ref": "C4",
+      "pad": "1",
+      "pad_at": [
+        74.55,
+        41.3
+      ],
+      "proposed_via": [
+        74.55,
+        42.5
+      ],
+      "stub_mm": 1.2
+    },
+    {
+      "ref": "C5",
+      "pad": "1",
+      "pad_at": [
+        87.8,
+        34.25
+      ],
+      "proposed_via": [
+        86.6,
+        34.25
+      ],
+      "stub_mm": 1.2
+    },
+    {
+      "ref": "C42",
+      "pad": "1",
+      "pad_at": [
+        46.05,
+        50.0
+      ],
+      "proposed_via": [
+        46.05,
+        51.2
+      ],
+      "stub_mm": 1.2
+    },
+    {
+      "ref": "C43",
+      "pad": "1",
+      "pad_at": [
+        46.05,
+        47.0
+      ],
+      "proposed_via": [
+        46.05,
+        48.2
+      ],
+      "stub_mm": 1.2
+    },
+    {
+      "ref": "C44",
+      "pad": "2",
+      "pad_at": [
+        26.455,
+        19.0
+      ],
+      "proposed_via": [
+        26.455,
+        17.8
+      ],
+      "stub_mm": 1.2
+    },
+    {
+      "ref": "C56",
+      "pad": "1",
+      "pad_at": [
+        69.05,
+        23.0
+      ],
+      "proposed_via": [
+        69.05,
+        24.2
+      ],
+      "stub_mm": 1.2
+    },
+    {
+      "ref": "C57",
+      "pad": "1",
+      "pad_at": [
+        78.65,
+        21.0
+      ],
+      "proposed_via": [
+        78.65,
+        22.2
+      ],
+      "stub_mm": 1.2
+    },
+    {
+      "ref": "C68",
+      "pad": "2",
+      "pad_at": [
+        53.25,
+        63.6
+      ],
+      "proposed_via": [
+        53.25,
+        64.8
+      ],
+      "stub_mm": 1.2
+    },
+    {
+      "ref": "C69",
+      "pad": "2",
+      "pad_at": [
+        53.25,
+        66.575
+      ],
+      "proposed_via": [
+        53.25,
+        67.775
+      ],
+      "stub_mm": 1.2
+    },
+    {
+      "ref": "C61",
+      "pad": "2",
+      "pad_at": [
+        76.75,
+        84.55
+      ],
+      "proposed_via": [
+        76.75,
+        83.35
+      ],
+      "stub_mm": 1.2
+    },
+    {
+      "ref": "C17",
+      "pad": "1",
+      "pad_at": [
+        50.05,
+        23.5
+      ],
+      "proposed_via": [
+        50.05,
+        22.3
+      ],
+      "stub_mm": 1.2
+    },
+    {
+      "ref": "C18",
+      "pad": "1",
+      "pad_at": [
+        54.05,
+        23.5
+      ],
+      "proposed_via": [
+        53.0,
+        23.5
+      ],
+      "stub_mm": 1.05,
+      "waypoints_mm": [
+        [
+          54.05,
+          23.5
+        ],
+        [
+          53.0,
+          23.5
+        ]
+      ]
+    },
+    {
+      "ref": "C19",
+      "pad": "1",
+      "pad_at": [
+        46.55,
+        26.5
+      ],
+      "proposed_via": [
+        45.4893,
+        27.5607
+      ],
+      "stub_mm": 1.5
+    },
+    {
+      "ref": "C20",
+      "pad": "1",
+      "pad_at": [
+        46.55,
+        28.8
+      ],
+      "proposed_via": [
+        45.4893,
+        29.8607
+      ],
+      "stub_mm": 1.5
+    },
+    {
+      "ref": "C21",
+      "pad": "1",
+      "pad_at": [
+        46.55,
+        35.7
+      ],
+      "proposed_via": [
+        46.55,
+        36.9
+      ],
+      "stub_mm": 1.2
+    },
+    {
+      "ref": "C22",
+      "pad": "1",
+      "pad_at": [
+        42.65,
+        28.8
+      ],
+      "proposed_via": [
+        42.65,
+        27.6
+      ],
+      "stub_mm": 1.2
+    },
+    {
+      "ref": "C65",
+      "pad": "2",
+      "pad_at": [
+        71.95,
+        80.0
+      ],
+      "proposed_via": [
+        71.95,
+        81.2
+      ],
+      "stub_mm": 1.2
+    },
+    {
+      "ref": "C66",
+      "pad": "2",
+      "pad_at": [
+        49.95,
+        80.0
+      ],
+      "proposed_via": [
+        49.95,
+        81.2
+      ],
+      "stub_mm": 1.2
+    },
+    {
+      "ref": "C67",
+      "pad": "2",
+      "pad_at": [
+        27.95,
+        80.0
+      ],
+      "proposed_via": [
+        27.95,
+        81.2
+      ],
+      "stub_mm": 1.2
+    },
+    {
+      "ref": "C9",
+      "pad": "1",
+      "pad_at": [
+        98.0,
+        29.75
+      ],
+      "proposed_via": [
+        98.0,
+        30.95
+      ],
+      "stub_mm": 1.2
+    },
+    {
+      "ref": "C10",
+      "pad": "1",
+      "pad_at": [
+        98.0,
+        26.05
+      ],
+      "proposed_via": [
+        96.4444,
+        27.6056
+      ],
+      "stub_mm": 2.2
+    },
+    {
+      "ref": "C26",
+      "pad": "2",
+      "pad_at": [
+        118.0,
+        62.05
+      ],
+      "proposed_via": [
+        118.0,
+        60.85
+      ],
+      "stub_mm": 1.2
+    },
+    {
+      "ref": "C50",
+      "pad": "2",
+      "pad_at": [
+        118.0,
+        76.05
+      ],
+      "proposed_via": [
+        118.0,
+        74.85
+      ],
+      "stub_mm": 1.2
+    },
+    {
+      "ref": "C51",
+      "pad": "2",
+      "pad_at": [
+        118.0,
+        83.95
+      ],
+      "proposed_via": [
+        118.0,
+        85.15
+      ],
+      "stub_mm": 1.2
+    },
+    {
+      "ref": "C31",
+      "pad": "1",
+      "pad_at": [
+        50.05,
+        36.4
+      ],
+      "proposed_via": [
+        50.05,
+        37.6
+      ],
+      "stub_mm": 1.2
+    }
+  ],
+  "ground_return_no_short_escape": [],
+  "ground_changes_saved_to_board": false,
+  "scope": "Local dry-run against tracks, pads, vias and actual front-layer filled polygons. Ground plane on In1 remains reserved and must be filled and rechecked in final routing; power-zone necks must then be rechecked.",
+  "board_sha256": "892cf1acbe08bc189cffe26fcd5eddddcb1226ac20fc81972cd11ea235aebd30"
+}

@@ -1,0 +1,51 @@
+{
+ "sha": "d9e67cb2939c9e0dfa2257b710ecffb029e551fc5edef436eb04489b9847ff0b",
+ "via": [
+  84.5,
+  70.375
+ ],
+ "barrel": "81cadde9-b47d-5246-bfc3-44f68bd78f1f",
+ "common_reference": "In1.Cu",
+ "signal_layers": [
+  "F.Cu",
+  "In2.Cu"
+ ],
+ "interval_geometry": [
+  [
+   84.5,
+   70.375
+  ],
+  [
+   86.0,
+   68.875
+  ],
+  [
+   88.625,
+   68.875
+  ],
+  [
+   89.125,
+   68.375
+  ]
+ ],
+ "witnesses": [
+  {
+   "component_mm2": 32.4411597974041,
+   "full_width_arms_unreferenced_mm2": {
+    "F.Cu": 0.0,
+    "In2.Cu": 0.0
+   },
+   "own_antipad_boundary_mm": 0.5004999131409276,
+   "line_length_mm": 4.8184271247461865,
+   "continuous_full_width_after_aperture_mm": 4.66842712474619,
+   "nominal_band_missing_ground_mm2": 0.0,
+   "native_rounded_corner_area_delta_mm2": 1.4119003874587596e-05,
+   "coverage_to_xy": [
+    89.1037867965644,
+    68.3962132034356
+   ],
+   "confirmed": true
+  }
+ ],
+ "passed": true
+}

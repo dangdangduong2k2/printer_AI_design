@@ -1,0 +1,22 @@
+{
+  "board_sha256": "334195c81583a48ac7a7eb776cfb8b78cd8b51b3d781bd674129821599dc26a5",
+  "sites": [
+    {
+      "net": "/W5500_IRQ",
+      "layer": "In2.Cu",
+      "ref": "B.Cu",
+      "span_mm": 0.055436,
+      "via": [
+        62.75,
+        38.5
+      ],
+      "guaranteed_clearance_mm": 0.2,
+      "within_clearance_of_own_landing_mm": 0.049937,
+      "distance_to_landing_range_mm": [
+        0.15006,
+        0.2055
+      ],
+      "own_transition": false
+    }
+  ]
+}

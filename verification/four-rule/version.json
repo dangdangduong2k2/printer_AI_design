@@ -1,0 +1,38 @@
+{
+  "previous_sha256": "b7985701d4d6e5f44555d2b2abba7a8387dd2499321f8341e43dae207c86b7f8",
+  "board_sha256": "5a3c3224321f1bf6e69c495bffa2cb1a286af222a8e15f3cd6d60c326950789f",
+  "moved_footprints_mm": {
+    "C63": [
+      [
+        84.0,
+        102.5
+      ],
+      [
+        95.95,
+        112.0
+      ]
+    ],
+    "C64": [
+      [
+        88.0,
+        102.5
+      ],
+      [
+        92.05,
+        112.0
+      ]
+    ]
+  },
+  "layers": [
+    "F.Cu",
+    "In1.Cu",
+    "In2.Cu",
+    "B.Cu"
+  ],
+  "E03": {
+    "whole": 125,
+    "up_to_J4": 6
+  },
+  "angles_checked": 1382,
+  "report": "RA-4-RULE.md"
+}

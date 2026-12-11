@@ -1,0 +1,244 @@
+﻿Tuyến / nhánh,Chân phát hoặc đầu đo,Chân nhận,Loại,Via trước,Via sau,Áp dụng trần 5 via
+DIR,M1.33,U3.22,Tuyến chức năng,13,5,Có
+PULSE,M1.32,U3.21,Tuyến chức năng,10,4,Có
+MODE1,U9.6,U3.7,Tuyến chức năng,3,3,Có
+MODE2,U9.5,U3.8,Tuyến chức năng,4,4,Có
+MODE3,U9.4,U3.9,Tuyến chức năng,5,5,Có
+MOTOR.EN,U9.13,U3.18,Tuyến chức năng,6,4,Có
+MOTOR.RESET,U9.14,U3.19,Tuyến chức năng,4,4,Có
+MOTOR.TQ,U9.15,U3.3,Tuyến chức năng,5,5,Có
+UART0.RX,U4.8,M1.36,Tuyến chức năng,2,2,Có
+UART0.TX,M1.37,U4.9,Tuyến chức năng,2,2,Có
+RS232.MCU.RX,U2.9,M1.9,Tuyến chức năng,5,5,Có
+RS232.MCU.TX,M1.11,U2.10,Tuyến chức năng,5,5,Có
+RS232.PHY.RX,J2.3,U2.8,Tuyến chức năng,2,2,Có
+RS232.PHY.TX,U2.7,J2.2,Tuyến chức năng,1,1,Có
+RFID.RX,M1.39,P1.9,Tuyến chức năng,5,5,Có
+RFID.TX,P1.10,M1.38,Tuyến chức năng,4,4,Có
+I2C.SCL,M1.10,U9.22,Tuyến chức năng,4,4,Có
+ETH.SCLK,M1.21,U12.33,Tuyến chức năng,2,2,Có
+ETH.CS,M1.22,U12.32,Tuyến chức năng,5,5,Có
+ETH.MOSI,M1.19,U12.35,Tuyến chức năng,2,2,Có
+ETH.MISO,U12.34,M1.20,Tuyến chức năng,4,4,Có
+ETH.IRQ,U12.36,M1.23,Tuyến chức năng,6,2,Có
+ETH.RESET,M1.24,U12.37,Tuyến chức năng,6,2,Có
+ETH.TX+,U12.2,J4.1,Tuyến chức năng,0,0,Có
+ETH.TX-,U12.1,J4.2,Tuyến chức năng,0,0,Có
+ETH.RX+,J4.3,U12.6,Tuyến chức năng,0,0,Có
+ETH.RX-,J4.6,U12.5,Tuyến chức năng,0,0,Có
+ETH.LINK,U12.25,J4.10,Tuyến chức năng,2,2,Có
+ETH.ACT,U12.27,J4.11,Tuyến chức năng,2,2,Có
+PRINT.DI1.IN,M1.34,U8.2,Tuyến chức năng,2,2,Có
+PRINT.DI2.IN,M1.35,U8.3,Tuyến chức năng,6,4,Có
+PRINT.CLK.IN,M1.6,U8.4,Tuyến chức năng,8,5,Có
+PRINT.LAT.IN,M1.7,U8.5,Tuyến chức năng,10,4,Có
+PRINT.STB.IN,M1.12,U8.6,Tuyến chức năng,11,5,Có
+PRINT.DI1,U8.18,H1.10,Tuyến chức năng,0,0,Có
+PRINT.DI2,U8.17,H1.9,Tuyến chức năng,0,0,Có
+PRINT.CLK,U8.16,H1.16,Tuyến chức năng,0,0,Có
+PRINT.LAT,U8.15,H1.14,Tuyến chức năng,0,0,Có
+PRINT.STB1,U8.14,H1.18,Tuyến chức năng,2,2,Có
+PRINT.STB2,U8.14,H1.20,Tuyến chức năng,1,1,Có
+PRINT.STB3,U8.14,H1.21,Tuyến chức năng,1,1,Có
+PRINT.STB4,U8.14,H1.19,Tuyến chức năng,0,0,Có
+PRINT.TEMPERATURE,H1.13,M1.5,Tuyến chức năng,4,4,Có
+PRINT.HEAT.EN,M1.31,Q5.1,Tuyến chức năng,6,5,Có
+PRINT.HEAT.GATE,Q5.3,Q1.1,Tuyến chức năng,0,0,Có
+PRINT.BUF.EN,M1.8,Q6.1,Tuyến chức năng,2,2,Có
+PRINT.BUF.OE,Q6.3,U8.19,Tuyến chức năng,0,0,Có
+PANEL.GREEN.DRIVE,U9.7,Q2.1,Tuyến chức năng,7,5,Có
+PANEL.RED.DRIVE,U9.8,Q4.1,Tuyến chức năng,4,4,Có
+PANEL.BUZZ.DRIVE,U9.9,Q3.1,Tuyến chức năng,8,4,Có
+PANEL.KEY,P3.2,U9.11,Tuyến chức năng,7,5,Có
+PANEL.COVER,P4.2,U9.10,Tuyến chức năng,7,5,Có
+BOOT.AUTO,U4.6,M1.27,Tuyến chức năng,7,3,Có
+BOOT.BUTTON,S1.1,M1.27,Tuyến chức năng,4,2,Có
+RESET.AUTO,U4.4,M1.3,Tuyến chức năng,6,4,Có
+RESET.BUTTON,S2.1,M1.3,Tuyến chức năng,0,0,Có
+MOTOR.ALERT,U3.1,TP2.1,Tuyến chức năng,2,2,Có
+MOTOR.MO,U3.25,TP3.1,Tuyến chức năng,1,1,Có
+GAP1.COLLECTOR,P8.2,U13.4,Tuyến chức năng,3,3,Có
+GAP2.COLLECTOR,P5.3,U14.4,Tuyến chức năng,3,3,Có
+RIBBON.COLLECTOR,P6.2,U15.4,Tuyến chức năng,3,3,Có
+GAP1.DIGITAL,U13.1,M1.17,Tuyến chức năng,4,4,Có
+GAP2.DIGITAL,U14.1,M1.18,Tuyến chức năng,4,4,Có
+RIBBON.DIGITAL,U15.1,M1.4,Tuyến chức năng,3,3,Có
+PRINT.DO2.LOOPBACK,H1.11,H1.10,Tuyến chức năng,3,3,Xét riêng
+PRINT.DO2.SHARED,U8.18,H1.11,Tuyến chức năng,3,3,Xét riêng
+I2C.SDA,M1.25,U9.23,Tuyến chức năng,6,5,Có
+USB.NATIVE.D+,M1.14,J3.3,Tuyến chức năng,0,0,Có
+USB.NATIVE.D-,M1.13,J3.2,Tuyến chức năng,0,0,Có
+USB.BRIDGE.D+,U4.1,PUSB1.3,Tuyến chức năng,0,0,Có
+USB.BRIDGE.D-,U4.2,PUSB1.2,Tuyến chức năng,0,0,Có
+BUCK.FB,R2.1,U1.4,Tuyến chức năng,0,0,Có
+GAP1.HYSTERESIS,U13.1,U13.3,Tuyến chức năng,0,0,Có
+GAP2.HYSTERESIS,U14.1,U14.3,Tuyến chức năng,0,0,Có
+RIBBON.HYSTERESIS,U15.1,U15.3,Tuyến chức năng,0,0,Có
+GAP1.THRESHOLD,RV1.2,U13.3,Tuyến chức năng,0,0,Có
+GAP2.THRESHOLD,RV2.2,U14.3,Tuyến chức năng,1,1,Có
+RIBBON.THRESHOLD,RV3.2,U15.3,Tuyến chức năng,0,0,Có
+MOTOR.VREF,RV7.2,U3.5,Tuyến chức năng,1,1,Có
+MOTOR.VREF.TEST,RV7.2,TP1.1,Tuyến chức năng,1,1,Có
+BUCK.ENABLE,R82.1,U1.5,Tuyến chức năng,0,0,Có
+RFID.ENABLE,R99.1,P1.5,Tuyến chức năng,2,2,Có
+STRAP.DTR,U4.6,U4.5,Tuyến chức năng,4,2,Có
+TCA.A0,R131.2,U9.21,Tuyến chức năng,0,0,Có
+TCA.A1,R132.2,U9.2,Tuyến chức năng,0,0,Có
+TCA.A2,R133.2,U9.3,Tuyến chức năng,0,0,Có
+ETH.PMODE0,R54.2,U12.45,Tuyến chức năng,0,0,Có
+ETH.PMODE1,R56.2,U12.44,Tuyến chức năng,0,0,Có
+ETH.PMODE2,R58.2,U12.43,Tuyến chức năng,0,0,Có
+ETH.RESERVED,R72.1,U12.23,Tuyến chức năng,0,0,Có
+SPARE3,R126.2,U9.16,Tuyến chức năng,4,4,Có
+SPARE4,R127.2,U9.17,Tuyến chức năng,6,2,Có
+SPARE5,R128.2,U9.18,Tuyến chức năng,4,4,Có
+SPARE6,R129.2,U9.19,Tuyến chức năng,2,2,Có
+SPARE7,R130.2,U9.20,Tuyến chức năng,4,4,Có
+ETH.XO,U12.31,U5.3,Tuyến chức năng,0,0,Có
+ETH.XI,U5.1,U12.30,Tuyến chức năng,0,0,Có
+ETH.EXRES,R61.1,U12.10,Tuyến chức năng,0,0,Có
+MOTOR.OSC,R120.1,U3.23,Tuyến chức năng,0,0,Có
+MOTOR.SENSE.A,U3.15,R11.1,Tuyến chức năng,0,0,Có
+MOTOR.SENSE.B,U3.11,R12.1,Tuyến chức năng,0,0,Có
+MOTOR.VREF.TOP,R8.2,RV7.1,Tuyến chức năng,1,1,Có
+MOTOR.VREF.BOTTOM,R9.1,RV7.3,Tuyến chức năng,1,1,Có
+XTAL.DC_FEEDBACK,U12.31,U12.30,Tuyến chức năng,0,0,Có
+ETH.RX_BIAS.POS,U12.6,J4.5,Tuyến chức năng,1,1,Có
+ETH.RX_BIAS.NEG,U12.5,J4.5,Tuyến chức năng,1,1,Có
+ETH.TX_CT,R68.1,J4.4,Tuyến chức năng,2,2,Có
+PANEL.GREEN.LED,Q2.3,P3.4,Tuyến chức năng,1,1,Xét riêng
+PANEL.RED.LED,Q4.3,P3.3,Tuyến chức năng,0,0,Xét riêng
+PANEL.BUZZER,Q3.3,B1.2,Tuyến chức năng,1,1,Xét riêng
+MOTOR.OUT1A,U3.16,P2.4,Tuyến chức năng,0,0,Xét riêng
+MOTOR.OUT2A,U3.14,P2.3,Tuyến chức năng,0,0,Xét riêng
+MOTOR.OUT1B,U3.12,P2.1,Tuyến chức năng,0,0,Xét riêng
+MOTOR.OUT2B,U3.10,P2.2,Tuyến chức năng,0,0,Xét riêng
+GAP1.LED.ADJ,R36.2,RV4.1,Tuyến chức năng,3,3,Xét riêng
+GAP1.LED.OUT.2,RV4.2,P7.2,Tuyến chức năng,0,0,Xét riêng
+GAP1.LED.OUT.3,RV4.3,P7.2,Tuyến chức năng,0,0,Xét riêng
+GAP2.LED.ADJ,R31.2,RV5.1,Tuyến chức năng,3,3,Xét riêng
+GAP2.LED.OUT.2,RV5.2,P5.4,Tuyến chức năng,0,0,Xét riêng
+GAP2.LED.OUT.3,RV5.3,P5.4,Tuyến chức năng,0,0,Xét riêng
+RIBBON.LED.ADJ,R41.2,RV6.1,Tuyến chức năng,2,2,Xét riêng
+RIBBON.LED.OUT.2,RV6.2,P6.3,Tuyến chức năng,0,0,Xét riêng
+RIBBON.LED.OUT.3,RV6.3,P6.3,Tuyến chức năng,0,0,Xét riêng
+BOOT.AUTO,U4.6,C15.2,Nhánh phụ,12,5,Có
+BOOT.AUTO,U4.6,R39.2,Nhánh phụ,12,5,Có
+PRINT.STB.IN,M1.12,R65.1,Nhánh phụ,9,4,Có
+PANEL.KEY,P3.2,R87.2,Nhánh phụ,7,5,Có
+PANEL.GREEN.DRIVE,U9.7,R91.2,Nhánh phụ,7,5,Có
+ETH.RESET,M1.24,R63.2,Nhánh phụ,6,2,Có
+PRINT.HEAT.EN,M1.31,R50.1,Nhánh phụ,6,5,Có
+PANEL.COVER,R17.2,U9.10,Nhánh phụ,6,4,Có
+PANEL.KEY,R24.2,U9.11,Nhánh phụ,6,4,Có
+BOOT.AUTO,R39.2,M1.27,Nhánh phụ,6,4,Có
+RESET.AUTO,U4.4,R40.2,Nhánh phụ,6,4,Có
+PANEL.BUZZ.DRIVE,U9.9,R22.2,Nhánh phụ,6,4,Có
+MODE3,R94.2,U3.9,Nhánh phụ,5,5,Có
+MOTOR.EN,U9.13,R121.1,Nhánh phụ,5,3,Có
+MOTOR.TQ,U9.15,R123.1,Nhánh phụ,5,5,Có
+I2C.SDA,M1.25,R96.2,Nhánh phụ,4,4,Có
+ETH.IRQ,R81.2,M1.23,Nhánh phụ,4,4,Có
+PANEL.COVER,R88.2,U9.10,Nhánh phụ,4,2,Có
+PANEL.BUZZ.DRIVE,R89.1,Q3.1,Nhánh phụ,4,2,Có
+PANEL.GREEN.DRIVE,R91.2,Q2.1,Nhánh phụ,4,4,Có
+MODE1,R92.2,U3.7,Nhánh phụ,4,4,Có
+MODE2,R93.2,U3.8,Nhánh phụ,4,4,Có
+I2C.SDA,R96.2,M1.25,Nhánh phụ,4,4,Có
+RESET.AUTO,U4.4,C16.2,Nhánh phụ,4,2,Có
+MOTOR.RESET,U9.14,R122.1,Nhánh phụ,4,4,Có
+PANEL.BUZZ.DRIVE,U9.9,R89.1,Nhánh phụ,4,2,Có
+PANEL.COVER,P4.2,R88.2,Nhánh phụ,3,3,Có
+GAP2.COLLECTOR,P5.3,C71.1,Nhánh phụ,3,3,Có
+GAP1.COLLECTOR,P8.2,C70.1,Nhánh phụ,3,3,Có
+MOTOR.EN,R121.1,U3.18,Nhánh phụ,3,3,Có
+PRINT.TEMPERATURE,R43.2,M1.5,Nhánh phụ,3,3,Có
+MOTOR.VREF,RV7.2,R119.1,Nhánh phụ,3,3,Có
+MODE1,U9.6,R92.2,Nhánh phụ,3,3,Có
+I2C.SCL,M1.10,R95.2,Nhánh phụ,2,2,Có
+PRINT.BUF.EN,M1.8,R85.1,Nhánh phụ,2,2,Có
+PRINT.STB1,R10.1,H1.18,Nhánh phụ,2,2,Có
+MOTOR.RESET,R122.1,U3.19,Nhánh phụ,2,2,Có
+MOTOR.TQ,R123.1,U3.3,Nhánh phụ,2,2,Có
+PANEL.BUZZ.DRIVE,R22.2,Q3.1,Nhánh phụ,2,0,Có
+RIBBON.COLLECTOR,R33.2,U15.4,Nhánh phụ,2,2,Có
+GAP1.COLLECTOR,R34.2,U13.4,Nhánh phụ,2,2,Có
+GAP2.COLLECTOR,R35.2,U14.4,Nhánh phụ,2,2,Có
+MOTOR.ALERT,R5.1,TP2.1,Nhánh phụ,2,2,Có
+MOTOR.VREF,R6.1,U3.5,Nhánh phụ,2,2,Có
+PRINT.STB.IN,R65.1,U8.6,Nhánh phụ,2,3,Có
+MOTOR.MO,R7.1,TP3.1,Nhánh phụ,2,2,Có
+PANEL.RED.DRIVE,R90.2,Q4.1,Nhánh phụ,2,2,Có
+I2C.SCL,R95.2,U9.22,Nhánh phụ,2,2,Có
+I2C.SDA,R96.2,U9.23,Nhánh phụ,2,2,Có
+BOOT.BUTTON,S1.1,C15.2,Nhánh phụ,2,2,Có
+BOOT.BUTTON,S1.1,R39.2,Nhánh phụ,2,2,Có
+RESET.BUTTON,S2.1,C16.2,Nhánh phụ,2,2,Có
+ETH.IRQ,U12.36,R81.2,Nhánh phụ,2,2,Có
+I2C.SDA,U9.23,R96.2,Nhánh phụ,2,2,Có
+PANEL.RED.DRIVE,U9.8,R90.2,Nhánh phụ,2,2,Có
+PRINT.TEMPERATURE,H1.13,C35.2,Nhánh phụ,1,1,Có
+PRINT.TEMPERATURE,H1.13,C58.2,Nhánh phụ,1,1,Có
+PRINT.TEMPERATURE,H1.13,R43.2,Nhánh phụ,1,1,Có
+PANEL.KEY,P3.2,R24.2,Nhánh phụ,1,1,Có
+PANEL.COVER,P4.2,R17.2,Nhánh phụ,1,1,Có
+GAP2.COLLECTOR,P5.3,R35.2,Nhánh phụ,1,1,Có
+RIBBON.COLLECTOR,P6.2,C72.1,Nhánh phụ,1,1,Có
+RIBBON.COLLECTOR,P6.2,R33.2,Nhánh phụ,1,1,Có
+GAP1.COLLECTOR,P8.2,R34.2,Nhánh phụ,1,1,Có
+PRINT.STB2,R47.1,H1.20,Nhánh phụ,1,1,Có
+PRINT.STB3,R51.1,H1.21,Nhánh phụ,1,1,Có
+GAP2.THRESHOLD,RV2.2,R112.2,Nhánh phụ,1,1,Có
+GAP2.THRESHOLD,RV2.2,R113.1,Nhánh phụ,1,1,Có
+MOTOR.VREF,RV7.2,C24.1,Nhánh phụ,1,1,Có
+MOTOR.VREF,RV7.2,R118.2,Nhánh phụ,1,1,Có
+MOTOR.VREF,RV7.2,R6.1,Nhánh phụ,1,1,Có
+MOTOR.VREF,RV7.2,TP1.1,Nhánh phụ,1,1,Có
+MOTOR.MO,U3.25,R7.1,Nhánh phụ,1,1,Có
+RS232.PHY.RX,J2.3,D7.1,Nhánh phụ,0,0,Có
+USB.NATIVE.D-,J3.2,D15.2,Nhánh phụ,0,0,Có
+USB.NATIVE.D+,J3.3,D16.2,Nhánh phụ,0,0,Có
+ETH.RX+,J4.3,R62.1,Nhánh phụ,0,0,Có
+ETH.RX-,J4.6,R60.2,Nhánh phụ,0,0,Có
+USB.NATIVE.D-,M1.13,D15.2,Nhánh phụ,0,0,Có
+USB.NATIVE.D+,M1.14,D16.2,Nhánh phụ,0,0,Có
+USB.BRIDGE.D-,PUSB1.2,D12.2,Nhánh phụ,0,0,Có
+USB.BRIDGE.D+,PUSB1.3,D13.2,Nhánh phụ,0,0,Có
+PRINT.HEAT.GATE,Q5.3,R42.1,Nhánh phụ,0,0,Có
+PRINT.BUF.OE,Q6.3,R76.2,Nhánh phụ,0,0,Có
+BUCK.FB,R1.2,U1.4,Nhánh phụ,0,0,Có
+BUCK.FB,R2.1,R1.2,Nhánh phụ,0,0,Có
+RESET.AUTO,R40.2,M1.3,Nhánh phụ,0,0,Có
+PRINT.HEAT.GATE,R42.1,Q1.1,Nhánh phụ,0,0,Có
+PRINT.HEAT.EN,R50.1,Q5.1,Nhánh phụ,0,0,Có
+PRINT.STB4,R53.1,H1.19,Nhánh phụ,0,0,Có
+MOTOR.VREF.TEST,R6.1,TP1.1,Nhánh phụ,0,0,Có
+ETH.RESET,R63.2,U12.37,Nhánh phụ,0,0,Có
+PRINT.DI1,R73.1,H1.10,Nhánh phụ,0,0,Có
+PRINT.DI2,R75.1,H1.9,Nhánh phụ,0,0,Có
+PRINT.BUF.OE,R76.2,U8.19,Nhánh phụ,0,0,Có
+PRINT.CLK,R77.1,H1.16,Nhánh phụ,0,0,Có
+PRINT.LAT,R79.1,H1.14,Nhánh phụ,0,0,Có
+PRINT.BUF.EN,R85.1,Q6.1,Nhánh phụ,0,0,Có
+PANEL.KEY,R87.2,U9.11,Nhánh phụ,0,0,Có
+GAP1.THRESHOLD,RV1.2,R109.2,Nhánh phụ,0,0,Có
+GAP1.THRESHOLD,RV1.2,R110.1,Nhánh phụ,0,0,Có
+RIBBON.THRESHOLD,RV3.2,R115.2,Nhánh phụ,0,0,Có
+RIBBON.THRESHOLD,RV3.2,R116.1,Nhánh phụ,0,0,Có
+RESET.BUTTON,S2.1,R40.2,Nhánh phụ,0,0,Có
+ETH.TX-,U12.1,R67.2,Nhánh phụ,0,0,Có
+ETH.TX+,U12.2,R71.1,Nhánh phụ,0,0,Có
+RS232.PHY.TX,U2.7,D8.2,Nhánh phụ,0,0,Có
+MOTOR.ALERT,U3.1,R5.1,Nhánh phụ,0,0,Có
+USB.BRIDGE.D+,U4.1,D13.2,Nhánh phụ,0,0,Có
+USB.BRIDGE.D-,U4.2,D12.2,Nhánh phụ,0,0,Có
+PRINT.STB1,U8.14,R10.1,Nhánh phụ,0,0,Có
+PRINT.STB2,U8.14,R47.1,Nhánh phụ,0,0,Có
+PRINT.STB3,U8.14,R51.1,Nhánh phụ,0,0,Có
+PRINT.STB4,U8.14,R53.1,Nhánh phụ,0,0,Có
+PRINT.LAT,U8.15,R79.1,Nhánh phụ,0,0,Có
+PRINT.CLK,U8.16,R77.1,Nhánh phụ,0,0,Có
+PRINT.DI2,U8.17,R75.1,Nhánh phụ,0,0,Có
+PRINT.DI1,U8.18,R73.1,Nhánh phụ,0,0,Có
+MODE3,U9.4,R94.2,Nhánh phụ,0,0,Có
+MODE2,U9.5,R93.2,Nhánh phụ,0,0,Có

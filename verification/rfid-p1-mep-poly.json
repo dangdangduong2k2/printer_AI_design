@@ -1,0 +1,43 @@
+{
+  "baseline": "d438da802c0d77ba1b70abbf2ddd3481e07f31e7486d3f14a6cce00cf9bea0e2",
+  "board_sha256": "b452abffe853e21781b0dabdac310e53e7f9c4268a4293d64b010bd1b807ceea",
+  "layer": "In2.Cu",
+  "net": "+5",
+  "removed_excess_copper_mm2": 3.3629,
+  "removed_bounds": [
+    6.0,
+    67.620846,
+    8.741022,
+    71.0
+  ],
+  "added_in_region_mm2": 0.0,
+  "corridor_width_mm": 3.0,
+  "centerline": [
+    [
+      4.0,
+      66.0
+    ],
+    [
+      4.0,
+      69.0
+    ],
+    [
+      8.6,
+      73.6
+    ],
+    [
+      10.95,
+      73.6
+    ]
+  ],
+  "checks": {
+    "before": {
+      "missing_from_3mm_strip_mm2": 0.0,
+      "copper_in_region_mm2": 42.006627
+    },
+    "after": {
+      "missing_from_3mm_strip_mm2": 0.0,
+      "copper_in_region_mm2": 38.643723
+    }
+  }
+}

@@ -1,0 +1,261 @@
+{
+  "board_sha256": "1dd7e38f131442766536ae1d21610c7f94e663c7a6114164a2b637ccc6fc520c",
+  "signal_detours": {
+    "/IO38": {
+      "before": {
+        "length_mm": 137.5064,
+        "vias": 5,
+        "pad_groups": [
+          [
+            "M1.31",
+            "R48.2"
+          ]
+        ]
+      },
+      "after": {
+        "length_mm": 129.1845,
+        "vias": 5,
+        "pad_groups": [
+          [
+            "M1.31",
+            "R48.2"
+          ]
+        ]
+      },
+      "unrelated_copper_projection_gap_to_mdi_mm": 0.0,
+      "unrelated_copper_projection_gap_to_XI_XO_mm": 7.45
+    },
+    "/IO6": {
+      "before": {
+        "length_mm": 124.4058,
+        "vias": 5,
+        "pad_groups": [
+          [
+            "M1.6",
+            "U8.4"
+          ]
+        ]
+      },
+      "after": {
+        "length_mm": 122.324,
+        "vias": 5,
+        "pad_groups": [
+          [
+            "M1.6",
+            "U8.4"
+          ]
+        ]
+      },
+      "unrelated_copper_projection_gap_to_mdi_mm": 38.5494,
+      "unrelated_copper_projection_gap_to_XI_XO_mm": 28.7102
+    },
+    "/IO42": {
+      "before": {
+        "length_mm": 116.6695,
+        "vias": 2,
+        "pad_groups": [
+          [
+            "M1.35",
+            "U8.3"
+          ]
+        ]
+      },
+      "after": {
+        "length_mm": 102.9584,
+        "vias": 4,
+        "pad_groups": [
+          [
+            "M1.35",
+            "U8.3"
+          ]
+        ]
+      },
+      "unrelated_copper_projection_gap_to_mdi_mm": 15.7,
+      "unrelated_copper_projection_gap_to_XI_XO_mm": 0.0
+    }
+  },
+  "local_phy": {
+    "/XI": {
+      "groups": [
+        [
+          "C29.1",
+          "R57.1",
+          "U12.30",
+          "U5.1"
+        ]
+      ],
+      "length_mm": 10.6532,
+      "vias": 0,
+      "W5500_to_crystal_centerline_mm": 8.6032
+    },
+    "/XO": {
+      "groups": [
+        [
+          "C32.1",
+          "R57.2",
+          "U12.31",
+          "U5.3"
+        ]
+      ],
+      "length_mm": 7.1396,
+      "vias": 0,
+      "W5500_to_crystal_centerline_mm": 4.8396
+    },
+    "Net-(U12-TOCAP)": {
+      "groups": [
+        [
+          "C41.2",
+          "U12.20"
+        ]
+      ],
+      "length_mm": 2.4289,
+      "vias": 0
+    },
+    "Net-(U12-1V2O)": {
+      "groups": [
+        [
+          "C40.2",
+          "U12.22"
+        ]
+      ],
+      "length_mm": 3.6053,
+      "vias": 0
+    },
+    "Net-(U12-EXRES1)": {
+      "groups": [
+        [
+          "R61.1",
+          "U12.10"
+        ]
+      ],
+      "length_mm": 6.0064,
+      "vias": 0
+    },
+    "Net-(R72-Pad1)": {
+      "groups": [
+        [
+          "R72.1",
+          "U12.23"
+        ]
+      ],
+      "length_mm": 8.5384,
+      "vias": 0
+    },
+    "Net-(U12-PMODE0)": {
+      "groups": [
+        [
+          "R54.2",
+          "U12.45"
+        ]
+      ],
+      "length_mm": 3.8294,
+      "vias": 0
+    },
+    "Net-(U12-PMODE1)": {
+      "groups": [
+        [
+          "R56.2",
+          "U12.44"
+        ]
+      ],
+      "length_mm": 2.5286,
+      "vias": 0
+    },
+    "Net-(U12-PMODE2)": {
+      "groups": [
+        [
+          "R58.2",
+          "U12.43"
+        ]
+      ],
+      "length_mm": 4.3294,
+      "vias": 0
+    }
+  },
+  "approved_power_trunks": [
+    {
+      "net": "+24",
+      "layer": "B.Cu",
+      "width_mm": 2,
+      "from": [
+        108,
+        12
+      ],
+      "to": [
+        100,
+        94
+      ],
+      "continuous": true
+    },
+    {
+      "net": "/VH",
+      "layer": "B.Cu",
+      "width_mm": 2,
+      "from": [
+        115.8,
+        98.5
+      ],
+      "to": [
+        83,
+        103
+      ],
+      "continuous": true
+    },
+    {
+      "net": "/MOTOR TB6600HG/VMOTOR",
+      "layer": "In2.Cu",
+      "width_mm": 1.2,
+      "from": [
+        110.3,
+        55.5
+      ],
+      "to": [
+        110.3,
+        77
+      ],
+      "continuous": true
+    },
+    {
+      "net": "+5",
+      "layer": "In2.Cu",
+      "width_mm": 5,
+      "from": [
+        100,
+        45
+      ],
+      "to": [
+        71,
+        52
+      ],
+      "continuous": true
+    },
+    {
+      "net": "+5",
+      "layer": "In2.Cu",
+      "width_mm": 3,
+      "from": [
+        71,
+        52
+      ],
+      "to": [
+        12,
+        52
+      ],
+      "continuous": true
+    },
+    {
+      "net": "+3.3",
+      "layer": "B.Cu",
+      "width_mm": 1,
+      "from": [
+        84.5,
+        38.5
+      ],
+      "to": [
+        16.45,
+        55.5
+      ],
+      "continuous": true
+    }
+  ]
+}

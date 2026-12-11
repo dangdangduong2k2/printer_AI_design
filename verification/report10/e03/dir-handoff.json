@@ -1,0 +1,7 @@
+{
+ "sha": "f7afc61f8cc6e4e20688c2ad2301481cd60d9319889096f43dc65b6d5f73356a",
+ "net": "/DIR",
+ "confirmed": true,
+ "source": "e03/dir-native-copper.json",
+ "pending_inner_anchors_covered": 1
+}

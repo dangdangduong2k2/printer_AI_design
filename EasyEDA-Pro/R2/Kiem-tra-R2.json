@@ -1,0 +1,2066 @@
+{
+  "project": "printer_AI_design_R2",
+  "boardSHA256": "3fb1fb93c0f2a8602231c9e8380f305819f48610459eef4a832e7a570a70cea4",
+  "nativeDrc": {
+    "beforeInitialReroute": 212,
+    "after": 0,
+    "types": {},
+    "zeroDistance": {},
+    "failedItems": 0,
+    "ratlines": 0,
+    "matchedControl": {
+      "sameNativeRuleConfiguration": true,
+      "same25NetBindings": true,
+      "beforeRouting": 212,
+      "beforeRatlines": 0,
+      "beforeZeroDistance": 39,
+      "afterRouting": 0
+    }
+  },
+  "routingChanges": {
+    "nets": [
+      "$4I270\\$3N73",
+      "$4I271\\A1",
+      "$4I271\\A2",
+      "$4I271\\B2",
+      "$4I272\\$1N20",
+      "$4I272\\$1N36",
+      "$4I272\\SPARE5",
+      "$4I272\\SPARE7",
+      "$4N140",
+      "$4N151",
+      "$4N174",
+      "$4N176",
+      "$4N242",
+      "$4N6",
+      "$4N63",
+      "$4N80",
+      "+3.3",
+      "3.3VA",
+      "CH340_DTR",
+      "CL",
+      "DI1",
+      "DIR",
+      "EN",
+      "ETH_CHASSIS",
+      "GND",
+      "IO0",
+      "IO38",
+      "IO41",
+      "IO6",
+      "IO8",
+      "KEY",
+      "LAT",
+      "LINK",
+      "M1",
+      "M2",
+      "MOTOR_EN",
+      "Red",
+      "TX2",
+      "W5500_CS",
+      "W5500_RST"
+    ],
+    "netCount": 40,
+    "tracksAndViasAdded": 252,
+    "tracksAndViasRemoved": 105,
+    "tracksAndViasModified": 23
+  },
+  "pins": {
+    "schematicComponents": 264,
+    "pcbComponents": 264,
+    "sharedPinNumbers": 810,
+    "sharedPinNetMismatches": [],
+    "pcbOnlyPins": [],
+    "schematicOnlyPins": [],
+    "schematicFilesUnchanged": {
+      "io-expander.esch2": true,
+      "motor-tb6600.esch2": true,
+      "optical-digital.esch2": true,
+      "schematic.esch2": true
+    },
+    "libraryDevicesFootprintsMatch": true
+  },
+  "nativeWidthRuleBindings": {
+    "+5": "R2_POWER_5V",
+    "+3.3": "R2_POWER_3V3",
+    "+24": "R2_POWER_24V",
+    "$4I271\\VMOTOR": "R2_MOTOR_VM",
+    "VH": "R2_POWER_24V",
+    "3.3VA": "R2_POWER_3V3",
+    "CH340_D+": "R2_USB_FS",
+    "CH340_D-": "R2_USB_FS",
+    "$4I271\\VREG_5V": "R2_MOTOR_VREG",
+    "RX-": "R2_ETH_MDI",
+    "$4I271\\B1": "R2_MOTOR_PHASE",
+    "$4I271\\B2": "R2_MOTOR_PHASE",
+    "$4I271\\A2": "R2_MOTOR_PHASE",
+    "$4I271\\A1": "R2_MOTOR_PHASE",
+    "TX-": "R2_ETH_MDI",
+    "TX+": "R2_ETH_MDI",
+    "RX+": "R2_ETH_MDI",
+    "$4N3": "R2_BUCK_BOOT",
+    "$4N6": "R2_BUCK_PH",
+    "$4I271\\$2N10": "R2_MOTOR_SENSE",
+    "$4N140": "R2_POWER_5V",
+    "$4I271\\$2N8": "R2_MOTOR_SENSE",
+    "$4N21": "R2_ETH_MDI",
+    "$4N147": "R2_ETH_MDI",
+    "$4N185": "R2_POWER_24V"
+  },
+  "mdi": {
+    "allOriginalTracksAndViasUnchanged": true,
+    "nets": {
+      "TX+": {
+        "outsideIsolationMm": 9.82515,
+        "gapOutsideIsolationMm": 0.00359,
+        "traceLengthMm": 16.7619,
+        "widthsMm": [
+          0.215
+        ],
+        "layers": [
+          1
+        ],
+        "viaCount": 0,
+        "centerlineOverIn1GroundMm": 9.8216,
+        "centerlineOverIn1GroundPercent": 58.59
+      },
+      "TX-": {
+        "outsideIsolationMm": 10.09453,
+        "gapOutsideIsolationMm": 0.00359,
+        "traceLengthMm": 16.7619,
+        "widthsMm": [
+          0.215
+        ],
+        "layers": [
+          1
+        ],
+        "viaCount": 0,
+        "centerlineOverIn1GroundMm": 10.0909,
+        "centerlineOverIn1GroundPercent": 60.2
+      },
+      "RX+": {
+        "outsideIsolationMm": 9.74194,
+        "gapOutsideIsolationMm": 0.0,
+        "traceLengthMm": 9.7419,
+        "widthsMm": [
+          0.215
+        ],
+        "layers": [
+          1
+        ],
+        "viaCount": 0,
+        "centerlineOverIn1GroundMm": 9.7419,
+        "centerlineOverIn1GroundPercent": 100.0
+      },
+      "RX-": {
+        "outsideIsolationMm": 6.03847,
+        "gapOutsideIsolationMm": 0.0,
+        "traceLengthMm": 6.0385,
+        "widthsMm": [
+          0.215
+        ],
+        "layers": [
+          1
+        ],
+        "viaCount": 0,
+        "centerlineOverIn1GroundMm": 6.0385,
+        "centerlineOverIn1GroundPercent": 100.0
+      },
+      "$4N21": {
+        "outsideIsolationMm": 1.09957,
+        "gapOutsideIsolationMm": 0.00268,
+        "traceLengthMm": 10.3475,
+        "widthsMm": [
+          0.215
+        ],
+        "layers": [
+          1
+        ],
+        "viaCount": 0,
+        "centerlineOverIn1GroundMm": 1.0969,
+        "centerlineOverIn1GroundPercent": 10.6
+      },
+      "$4N147": {
+        "outsideIsolationMm": 4.87157,
+        "gapOutsideIsolationMm": 0.00254,
+        "traceLengthMm": 11.9454,
+        "widthsMm": [
+          0.215
+        ],
+        "layers": [
+          1
+        ],
+        "viaCount": 0,
+        "centerlineOverIn1GroundMm": 4.869,
+        "centerlineOverIn1GroundPercent": 40.76
+      }
+    },
+    "TXSkewMm": 0.0,
+    "method": "Copper centerline lengths and geometric intersection with rebuilt EasyEDA In1 GND. Arc contours approximated at up to 4 degrees. Excludes pad internal lengths. Impedance is unverified.",
+    "signalPathMm": {
+      "TX+": 16.7619,
+      "TX-": 16.7619,
+      "RX+": 17.7535,
+      "RX-": 17.69885
+    },
+    "RXEndToEndSkewMm": 0.05466,
+    "centerlineOutsideVerifiedPathToleranceMm": {
+      "TX+": 0.0,
+      "TX-": 0.0,
+      "RX+": 0.0,
+      "RX-": 0.0,
+      "$4N21": 0.0,
+      "$4N147": 0.0
+    },
+    "signalPathMethod": "Reference PHY-to-jack centerlines verified against current EasyEDA track copper centerlines to 0.001 mm; includes 1.9 mm across each series termination. TraceLengthMm per net also includes branches.",
+    "TXtoRXAllTopCopperGapMm": 0.52119
+  },
+  "chassisIsolation": {
+    "targetMm": 2.04,
+    "layers": {
+      "1": {
+        "fixedCopperGapMm": 2.4689,
+        "nearestGNDObject": "ie1623e16",
+        "gapToGNDPourMm": 27.9506
+      },
+      "2": {
+        "fixedCopperGapMm": 2.0737,
+        "nearestGNDObject": "ie1306e25",
+        "gapToGNDPourMm": 2.0631
+      },
+      "15": {
+        "fixedCopperGapMm": 2.7545,
+        "nearestGNDObject": "ie1306e25",
+        "gapToGNDPourMm": 2.0631
+      },
+      "16": {
+        "fixedCopperGapMm": 2.7545,
+        "nearestGNDObject": "ie1306e25",
+        "gapToGNDPourMm": 2.0631
+      }
+    },
+    "method": "Minimum native ETH_CHASSIS fixed copper to GND pads, tracks, vias, fills and rebuilt pours. Pad outlines approximated from native dimensions; round/oval lands polygonized."
+  },
+  "export": {
+    "archiveSHA256": "191f0fa08f70468ebac49cc02286b62efcea05f3a10042ff4249a5bde2b37337",
+    "matchingNativePCBRecords": 17864,
+    "documents": {
+      "FOOTPRINT": 53,
+      "SYMBOL": 99,
+      "DEVICE": 121,
+      "BOARD": 1,
+      "SCH": 4,
+      "SCH_PAGE": 4,
+      "PCB": 1,
+      "CONFIG": 1
+    }
+  },
+  "viaPathAudit": {
+    "method": "Current minimum layer transitions through physical vias in touching same-net track, pad and fixed-fill copper. Uses functional pin chains from the project; omits plane-only routes. Via touching tolerance 0.0033 mm. Source chain names may refer to different footprint pin numbers.",
+    "nonPowerRoutes": 107,
+    "signalGroupCount": 70,
+    "verified": 107,
+    "moreThanFive": [],
+    "unmapped": [],
+    "details": [
+      {
+        "route": "DIR",
+        "group": "Tín hiệu",
+        "segments": [
+          [
+            "DIR",
+            "M1.33",
+            "U3.22",
+            5
+          ]
+        ],
+        "signalVias": 5,
+        "status": "verified"
+      },
+      {
+        "route": "PRINT.STB.IN",
+        "group": "Tín hiệu",
+        "segments": [
+          [
+            "IO8",
+            "M1.12",
+            "U8.6",
+            5
+          ]
+        ],
+        "signalVias": 5,
+        "status": "verified"
+      },
+      {
+        "route": "PULSE",
+        "group": "Tín hiệu",
+        "segments": [
+          [
+            "PULSE",
+            "M1.32",
+            "U3.21",
+            4
+          ]
+        ],
+        "signalVias": 4,
+        "status": "verified"
+      },
+      {
+        "route": "PRINT.LAT.IN",
+        "group": "Tín hiệu",
+        "segments": [
+          [
+            "IO7",
+            "M1.7",
+            "U8.5",
+            4
+          ]
+        ],
+        "signalVias": 4,
+        "status": "verified"
+      },
+      {
+        "route": "PRINT.CLK.IN",
+        "group": "Tín hiệu",
+        "segments": [
+          [
+            "IO6",
+            "M1.6",
+            "U8.4",
+            5
+          ]
+        ],
+        "signalVias": 5,
+        "status": "verified"
+      },
+      {
+        "route": "PANEL.BUZZ.DRIVE",
+        "group": "Tín hiệu",
+        "segments": [
+          [
+            "BZ",
+            "U9.9",
+            "R18.2",
+            4
+          ],
+          [
+            "$4N84",
+            "R18.1",
+            "Q3.1",
+            0
+          ]
+        ],
+        "signalVias": 4,
+        "status": "verified"
+      },
+      {
+        "route": "PANEL.GREEN.DRIVE",
+        "group": "Tín hiệu",
+        "segments": [
+          [
+            "$4I272\\$1N20",
+            "U9.7",
+            "R124.1",
+            3
+          ],
+          [
+            "Green",
+            "R124.2",
+            "Q2.1",
+            2
+          ]
+        ],
+        "signalVias": 5,
+        "status": "verified"
+      },
+      {
+        "route": "PANEL.KEY",
+        "group": "Tín hiệu",
+        "segments": [
+          [
+            "$4N102",
+            "P3.2",
+            "R23.1",
+            1
+          ],
+          [
+            "KEY",
+            "R23.2",
+            "U9.11",
+            4
+          ]
+        ],
+        "signalVias": 5,
+        "status": "verified"
+      },
+      {
+        "route": "PANEL.COVER",
+        "group": "Tín hiệu",
+        "segments": [
+          [
+            "$4N76",
+            "P4.2",
+            "R19.1",
+            1
+          ],
+          [
+            "CL",
+            "R19.2",
+            "U9.10",
+            2
+          ]
+        ],
+        "signalVias": 3,
+        "status": "verified"
+      },
+      {
+        "route": "BOOT.AUTO",
+        "group": "Tín hiệu",
+        "segments": [
+          [
+            "CH340_DTR",
+            "U4.6",
+            "R134.1",
+            0
+          ],
+          [
+            "IO0",
+            "R134.2",
+            "M1.27",
+            3
+          ]
+        ],
+        "signalVias": 3,
+        "status": "verified"
+      },
+      {
+        "route": "MOTOR.EN",
+        "group": "Tín hiệu",
+        "segments": [
+          [
+            "MOTOR_EN",
+            "U9.13",
+            "U3.18",
+            4
+          ]
+        ],
+        "signalVias": 4,
+        "status": "verified"
+      },
+      {
+        "route": "ETH.IRQ",
+        "group": "Tín hiệu",
+        "segments": [
+          [
+            "W5500_IRQ",
+            "U12.36",
+            "M1.23",
+            2
+          ]
+        ],
+        "signalVias": 2,
+        "status": "verified"
+      },
+      {
+        "route": "ETH.RESET",
+        "group": "Tín hiệu",
+        "segments": [
+          [
+            "W5500_RST",
+            "M1.24",
+            "U12.37",
+            2
+          ]
+        ],
+        "signalVias": 2,
+        "status": "verified"
+      },
+      {
+        "route": "PRINT.DI2.IN",
+        "group": "Tín hiệu",
+        "segments": [
+          [
+            "IO42",
+            "M1.35",
+            "U8.3",
+            4
+          ]
+        ],
+        "signalVias": 4,
+        "status": "verified"
+      },
+      {
+        "route": "PRINT.HEAT.EN",
+        "group": "Tín hiệu",
+        "segments": [
+          [
+            "IO38",
+            "M1.31",
+            "R48.2",
+            5
+          ],
+          [
+            "$4N60",
+            "R48.1",
+            "Q5.1",
+            0
+          ]
+        ],
+        "signalVias": 5,
+        "status": "verified"
+      },
+      {
+        "route": "RESET.AUTO",
+        "group": "Tín hiệu",
+        "segments": [
+          [
+            "$4N57",
+            "U4.4",
+            "D6.1",
+            0
+          ],
+          [
+            "EN",
+            "D6.2",
+            "M1.3",
+            4
+          ]
+        ],
+        "signalVias": 4,
+        "status": "verified"
+      },
+      {
+        "route": "I2C.SDA",
+        "group": "Tín hiệu",
+        "segments": [
+          [
+            "SDA",
+            "M1.25",
+            "U9.23",
+            5
+          ]
+        ],
+        "signalVias": 5,
+        "status": "verified"
+      },
+      {
+        "route": "SPARE4",
+        "group": "Cấu hình / phân cực",
+        "segments": [
+          [
+            "$4I272\\SPARE4",
+            "R127.2",
+            "U9.17",
+            2
+          ]
+        ],
+        "signalVias": 2,
+        "status": "verified"
+      },
+      {
+        "route": "MODE3",
+        "group": "Tín hiệu",
+        "segments": [
+          [
+            "M2",
+            "U9.4",
+            "U3.9",
+            5
+          ]
+        ],
+        "signalVias": 5,
+        "status": "verified"
+      },
+      {
+        "route": "MOTOR.TQ",
+        "group": "Tín hiệu",
+        "segments": [
+          [
+            "MOTOR_TQ",
+            "U9.15",
+            "U3.3",
+            5
+          ]
+        ],
+        "signalVias": 5,
+        "status": "verified"
+      },
+      {
+        "route": "RS232.MCU.RX",
+        "group": "Tín hiệu",
+        "segments": [
+          [
+            "RX2",
+            "U2.9",
+            "M1.9",
+            5
+          ]
+        ],
+        "signalVias": 5,
+        "status": "verified"
+      },
+      {
+        "route": "RS232.MCU.TX",
+        "group": "Tín hiệu",
+        "segments": [
+          [
+            "TX2",
+            "M1.11",
+            "U2.10",
+            5
+          ]
+        ],
+        "signalVias": 5,
+        "status": "verified"
+      },
+      {
+        "route": "RFID.RX",
+        "group": "Tín hiệu",
+        "segments": [
+          [
+            "IO1",
+            "M1.39",
+            "R15.2",
+            3
+          ],
+          [
+            "$4N252",
+            "R15.1",
+            "P1.9",
+            2
+          ]
+        ],
+        "signalVias": 5,
+        "status": "verified"
+      },
+      {
+        "route": "ETH.CS",
+        "group": "Tín hiệu",
+        "segments": [
+          [
+            "W5500_CS",
+            "M1.22",
+            "U12.32",
+            5
+          ]
+        ],
+        "signalVias": 5,
+        "status": "verified"
+      },
+      {
+        "route": "MODE2",
+        "group": "Tín hiệu",
+        "segments": [
+          [
+            "M1",
+            "U9.5",
+            "U3.8",
+            4
+          ]
+        ],
+        "signalVias": 4,
+        "status": "verified"
+      },
+      {
+        "route": "MOTOR.RESET",
+        "group": "Tín hiệu",
+        "segments": [
+          [
+            "MOTOR_RESET",
+            "U9.14",
+            "U3.19",
+            4
+          ]
+        ],
+        "signalVias": 4,
+        "status": "verified"
+      },
+      {
+        "route": "RFID.TX",
+        "group": "Tín hiệu",
+        "segments": [
+          [
+            "$4N254",
+            "P1.10",
+            "R16.1",
+            2
+          ],
+          [
+            "IO2",
+            "R16.2",
+            "M1.38",
+            2
+          ]
+        ],
+        "signalVias": 4,
+        "status": "verified"
+      },
+      {
+        "route": "I2C.SCL",
+        "group": "Tín hiệu",
+        "segments": [
+          [
+            "SCL",
+            "M1.10",
+            "U9.22",
+            4
+          ]
+        ],
+        "signalVias": 4,
+        "status": "verified"
+      },
+      {
+        "route": "ETH.MISO",
+        "group": "Tín hiệu",
+        "segments": [
+          [
+            "W5500_MISO",
+            "U12.34",
+            "M1.20",
+            4
+          ]
+        ],
+        "signalVias": 4,
+        "status": "verified"
+      },
+      {
+        "route": "PRINT.TEMPERATURE",
+        "group": "Tín hiệu",
+        "segments": [
+          [
+            "TM1",
+            "H1.13",
+            "R45.1",
+            1
+          ],
+          [
+            "IO5",
+            "R45.2",
+            "M1.5",
+            3
+          ]
+        ],
+        "signalVias": 4,
+        "status": "verified"
+      },
+      {
+        "route": "PANEL.RED.DRIVE",
+        "group": "Tín hiệu",
+        "segments": [
+          [
+            "$4I272\\$1N23",
+            "U9.8",
+            "R125.1",
+            2
+          ],
+          [
+            "Red",
+            "R125.2",
+            "Q4.1",
+            2
+          ]
+        ],
+        "signalVias": 4,
+        "status": "verified"
+      },
+      {
+        "route": "BOOT.BUTTON",
+        "group": "Tín hiệu",
+        "segments": [
+          [
+            "IO0",
+            "S1.1",
+            "M1.27",
+            3
+          ]
+        ],
+        "signalVias": 3,
+        "status": "verified"
+      },
+      {
+        "route": "GAP1.DIGITAL",
+        "group": "Tín hiệu",
+        "segments": [
+          [
+            "$4I270\\$3N24",
+            "U13.1",
+            "R37.1",
+            0
+          ],
+          [
+            "Gap1",
+            "R37.2",
+            "M1.17",
+            4
+          ]
+        ],
+        "signalVias": 4,
+        "status": "verified"
+      },
+      {
+        "route": "GAP2.DIGITAL",
+        "group": "Tín hiệu",
+        "segments": [
+          [
+            "$4I270\\$3N49",
+            "U14.1",
+            "R32.1",
+            0
+          ],
+          [
+            "Gap2",
+            "R32.2",
+            "M1.18",
+            4
+          ]
+        ],
+        "signalVias": 4,
+        "status": "verified"
+      },
+      {
+        "route": "STRAP.DTR",
+        "group": "Cấu hình / phân cực",
+        "segments": [
+          [
+            "CH340_DTR",
+            "U4.6",
+            "R28.1",
+            0
+          ],
+          [
+            "$4N226",
+            "R28.2",
+            "U4.5",
+            2
+          ]
+        ],
+        "signalVias": 2,
+        "status": "verified"
+      },
+      {
+        "route": "SPARE3",
+        "group": "Cấu hình / phân cực",
+        "segments": [
+          [
+            "$4I272\\SPARE3",
+            "R126.2",
+            "U9.16",
+            4
+          ]
+        ],
+        "signalVias": 4,
+        "status": "verified"
+      },
+      {
+        "route": "SPARE5",
+        "group": "Cấu hình / phân cực",
+        "segments": [
+          [
+            "$4I272\\SPARE5",
+            "R128.2",
+            "U9.18",
+            4
+          ]
+        ],
+        "signalVias": 4,
+        "status": "verified"
+      },
+      {
+        "route": "SPARE7",
+        "group": "Cấu hình / phân cực",
+        "segments": [
+          [
+            "$4I272\\SPARE7",
+            "R130.2",
+            "U9.20",
+            4
+          ]
+        ],
+        "signalVias": 4,
+        "status": "verified"
+      },
+      {
+        "route": "MODE1",
+        "group": "Tín hiệu",
+        "segments": [
+          [
+            "M0",
+            "U9.6",
+            "U3.7",
+            3
+          ]
+        ],
+        "signalVias": 3,
+        "status": "verified"
+      },
+      {
+        "route": "GAP1.COLLECTOR",
+        "group": "Tín hiệu",
+        "segments": [
+          [
+            "$4I270\\G1_RAW",
+            "P8.2",
+            "R100.1",
+            1
+          ],
+          [
+            "$4I270\\G1_SENSE",
+            "R100.2",
+            "U13.4",
+            2
+          ]
+        ],
+        "signalVias": 3,
+        "status": "verified"
+      },
+      {
+        "route": "GAP2.COLLECTOR",
+        "group": "Tín hiệu",
+        "segments": [
+          [
+            "$4I270\\G2_RAW",
+            "P5.3",
+            "R103.1",
+            1
+          ],
+          [
+            "$4I270\\G2_SENSE",
+            "R103.2",
+            "U14.4",
+            2
+          ]
+        ],
+        "signalVias": 3,
+        "status": "verified"
+      },
+      {
+        "route": "RIBBON.COLLECTOR",
+        "group": "Tín hiệu",
+        "segments": [
+          [
+            "$4I270\\RB_RAW",
+            "P6.2",
+            "R106.1",
+            1
+          ],
+          [
+            "$4I270\\RB_SENSE",
+            "R106.2",
+            "U15.4",
+            2
+          ]
+        ],
+        "signalVias": 3,
+        "status": "verified"
+      },
+      {
+        "route": "RIBBON.DIGITAL",
+        "group": "Tín hiệu",
+        "segments": [
+          [
+            "$4I270\\$3N73",
+            "U15.1",
+            "R38.1",
+            0
+          ],
+          [
+            "RB",
+            "R38.2",
+            "M1.4",
+            3
+          ]
+        ],
+        "signalVias": 3,
+        "status": "verified"
+      },
+      {
+        "route": "PRINT.DO2.LOOPBACK",
+        "group": "Tín hiệu",
+        "segments": [
+          [
+            "DO2",
+            "H1.11",
+            "R55.1",
+            2
+          ],
+          [
+            "DI1",
+            "R55.2",
+            "H1.10",
+            1
+          ]
+        ],
+        "signalVias": 3,
+        "status": "verified"
+      },
+      {
+        "route": "PRINT.DO2.SHARED",
+        "group": "Chế độ đầu in",
+        "segments": [
+          [
+            "$4N165",
+            "U8.18",
+            "R59.2",
+            0
+          ],
+          [
+            "DI1",
+            "R59.1",
+            "R55.2",
+            3
+          ],
+          [
+            "DO2",
+            "R55.1",
+            "H1.11",
+            2
+          ]
+        ],
+        "signalVias": 5,
+        "status": "verified"
+      },
+      {
+        "route": "UART0.RX",
+        "group": "Tín hiệu",
+        "segments": [
+          [
+            "RX",
+            "U4.8",
+            "M1.36",
+            2
+          ]
+        ],
+        "signalVias": 2,
+        "status": "verified"
+      },
+      {
+        "route": "UART0.TX",
+        "group": "Tín hiệu",
+        "segments": [
+          [
+            "TX",
+            "M1.37",
+            "U4.9",
+            2
+          ]
+        ],
+        "signalVias": 2,
+        "status": "verified"
+      },
+      {
+        "route": "RS232.PHY.RX",
+        "group": "Tín hiệu",
+        "segments": [
+          [
+            "$4N145",
+            "J2.3",
+            "R13.2",
+            0
+          ],
+          [
+            "$4N93",
+            "R13.1",
+            "U2.8",
+            2
+          ]
+        ],
+        "signalVias": 2,
+        "status": "verified"
+      },
+      {
+        "route": "ETH.SCLK",
+        "group": "Tín hiệu",
+        "segments": [
+          [
+            "W5500_CLK",
+            "M1.21",
+            "U12.33",
+            2
+          ]
+        ],
+        "signalVias": 2,
+        "status": "verified"
+      },
+      {
+        "route": "ETH.MOSI",
+        "group": "Tín hiệu",
+        "segments": [
+          [
+            "W5500_MOSI",
+            "M1.19",
+            "U12.35",
+            2
+          ]
+        ],
+        "signalVias": 2,
+        "status": "verified"
+      },
+      {
+        "route": "ETH.LINK",
+        "group": "Tín hiệu",
+        "segments": [
+          [
+            "LINK",
+            "U12.25",
+            "R66.2",
+            2
+          ],
+          [
+            "$4N2",
+            "R66.1",
+            "J4.10",
+            0
+          ]
+        ],
+        "signalVias": 2,
+        "status": "verified"
+      },
+      {
+        "route": "ETH.ACT",
+        "group": "Tín hiệu",
+        "segments": [
+          [
+            "ACT",
+            "U12.27",
+            "R69.2",
+            2
+          ],
+          [
+            "$4N89",
+            "R69.1",
+            "J4.11",
+            0
+          ]
+        ],
+        "signalVias": 2,
+        "status": "verified"
+      },
+      {
+        "route": "PRINT.DI1.IN",
+        "group": "Tín hiệu",
+        "segments": [
+          [
+            "IO41",
+            "M1.34",
+            "U8.2",
+            2
+          ]
+        ],
+        "signalVias": 2,
+        "status": "verified"
+      },
+      {
+        "route": "PRINT.STB1",
+        "group": "Tín hiệu",
+        "segments": [
+          [
+            "STB_5V",
+            "U8.14",
+            "R4.2",
+            0
+          ],
+          [
+            "STB1",
+            "R4.1",
+            "H1.18",
+            2
+          ]
+        ],
+        "signalVias": 2,
+        "status": "verified"
+      },
+      {
+        "route": "PRINT.BUF.EN",
+        "group": "Tín hiệu",
+        "segments": [
+          [
+            "IO15",
+            "M1.8",
+            "R78.2",
+            2
+          ],
+          [
+            "$4N81",
+            "R78.1",
+            "Q6.1",
+            0
+          ]
+        ],
+        "signalVias": 2,
+        "status": "verified"
+      },
+      {
+        "route": "MOTOR.ALERT",
+        "group": "Tín hiệu",
+        "segments": [
+          [
+            "$4I271\\$2N13",
+            "U3.1",
+            "TP2.1",
+            2
+          ]
+        ],
+        "signalVias": 2,
+        "status": "verified"
+      },
+      {
+        "route": "RFID.ENABLE",
+        "group": "Cấu hình / phân cực",
+        "segments": [
+          [
+            "$4N250",
+            "R99.1",
+            "P1.5",
+            2
+          ]
+        ],
+        "signalVias": 2,
+        "status": "verified"
+      },
+      {
+        "route": "SPARE6",
+        "group": "Cấu hình / phân cực",
+        "segments": [
+          [
+            "$4I272\\SPARE6",
+            "R129.2",
+            "U9.19",
+            2
+          ]
+        ],
+        "signalVias": 2,
+        "status": "verified"
+      },
+      {
+        "route": "ETH.TX_CT",
+        "group": "Phân cực hồi tiếp",
+        "segments": [
+          [
+            "$4N91",
+            "R68.1",
+            "J4.4",
+            2
+          ]
+        ],
+        "signalVias": 2,
+        "status": "verified"
+      },
+      {
+        "route": "RS232.PHY.TX",
+        "group": "Tín hiệu",
+        "segments": [
+          [
+            "$4N34",
+            "U2.7",
+            "R14.1",
+            0
+          ],
+          [
+            "$4N176",
+            "R14.2",
+            "J2.2",
+            1
+          ]
+        ],
+        "signalVias": 1,
+        "status": "verified"
+      },
+      {
+        "route": "PRINT.STB2",
+        "group": "Tín hiệu",
+        "segments": [
+          [
+            "STB_5V",
+            "U8.14",
+            "R44.2",
+            0
+          ],
+          [
+            "STB2",
+            "R44.1",
+            "H1.20",
+            1
+          ]
+        ],
+        "signalVias": 1,
+        "status": "verified"
+      },
+      {
+        "route": "PRINT.STB3",
+        "group": "Tín hiệu",
+        "segments": [
+          [
+            "STB_5V",
+            "U8.14",
+            "R49.2",
+            0
+          ],
+          [
+            "STB3",
+            "R49.1",
+            "H1.21",
+            1
+          ]
+        ],
+        "signalVias": 1,
+        "status": "verified"
+      },
+      {
+        "route": "MOTOR.MO",
+        "group": "Tín hiệu",
+        "segments": [
+          [
+            "$4I271\\$2N14",
+            "U3.25",
+            "TP3.1",
+            1
+          ]
+        ],
+        "signalVias": 1,
+        "status": "verified"
+      },
+      {
+        "route": "GAP2.THRESHOLD",
+        "group": "Ngưỡng analog",
+        "segments": [
+          [
+            "$4I270\\G2_SET",
+            "RV2.2",
+            "R104.1",
+            1
+          ],
+          [
+            "$4I270\\$3N46",
+            "R104.2",
+            "U14.3",
+            0
+          ]
+        ],
+        "signalVias": 1,
+        "status": "verified"
+      },
+      {
+        "route": "MOTOR.VREF",
+        "group": "Ngưỡng analog",
+        "segments": [
+          [
+            "$4I271\\VREF",
+            "RV7.2",
+            "U3.5",
+            1
+          ]
+        ],
+        "signalVias": 1,
+        "status": "verified"
+      },
+      {
+        "route": "MOTOR.VREF.TEST",
+        "group": "Ngưỡng analog",
+        "segments": [
+          [
+            "$4I271\\VREF",
+            "RV7.2",
+            "TP1.1",
+            1
+          ]
+        ],
+        "signalVias": 1,
+        "status": "verified"
+      },
+      {
+        "route": "MOTOR.VREF.TOP",
+        "group": "Linh kiện cục bộ",
+        "segments": [
+          [
+            "$4I271\\$2N27",
+            "R8.2",
+            "RV7.3",
+            1
+          ]
+        ],
+        "signalVias": 1,
+        "status": "verified"
+      },
+      {
+        "route": "MOTOR.VREF.BOTTOM",
+        "group": "Linh kiện cục bộ",
+        "segments": [
+          [
+            "$4I271\\$2N28",
+            "R9.1",
+            "RV7.1",
+            1
+          ]
+        ],
+        "signalVias": 1,
+        "status": "verified"
+      },
+      {
+        "route": "ETH.RX_BIAS.POS",
+        "group": "Phân cực hồi tiếp",
+        "segments": [
+          [
+            "RX+",
+            "U12.6",
+            "R62.1",
+            0
+          ],
+          [
+            "$4N15",
+            "R62.2",
+            "J4.5",
+            1
+          ]
+        ],
+        "signalVias": 1,
+        "status": "verified"
+      },
+      {
+        "route": "ETH.RX_BIAS.NEG",
+        "group": "Phân cực hồi tiếp",
+        "segments": [
+          [
+            "RX-",
+            "U12.5",
+            "R60.2",
+            0
+          ],
+          [
+            "$4N15",
+            "R60.1",
+            "J4.5",
+            1
+          ]
+        ],
+        "signalVias": 1,
+        "status": "verified"
+      },
+      {
+        "route": "ETH.TX+",
+        "group": "Tín hiệu",
+        "segments": [
+          [
+            "TX+",
+            "U12.2",
+            "J4.1",
+            0
+          ]
+        ],
+        "signalVias": 0,
+        "status": "verified"
+      },
+      {
+        "route": "ETH.TX-",
+        "group": "Tín hiệu",
+        "segments": [
+          [
+            "TX-",
+            "U12.1",
+            "J4.2",
+            0
+          ]
+        ],
+        "signalVias": 0,
+        "status": "verified"
+      },
+      {
+        "route": "ETH.RX+",
+        "group": "Tín hiệu",
+        "segments": [
+          [
+            "$4N21",
+            "J4.3",
+            "C36.1",
+            0
+          ],
+          [
+            "RX+",
+            "C36.2",
+            "U12.6",
+            0
+          ]
+        ],
+        "signalVias": 0,
+        "status": "verified"
+      },
+      {
+        "route": "ETH.RX-",
+        "group": "Tín hiệu",
+        "segments": [
+          [
+            "$4N147",
+            "J4.6",
+            "C30.1",
+            0
+          ],
+          [
+            "RX-",
+            "C30.2",
+            "U12.5",
+            0
+          ]
+        ],
+        "signalVias": 0,
+        "status": "verified"
+      },
+      {
+        "route": "PRINT.DI1",
+        "group": "Tín hiệu",
+        "segments": [
+          [
+            "$4N165",
+            "U8.18",
+            "R59.2",
+            0
+          ],
+          [
+            "DI1",
+            "R59.1",
+            "H1.10",
+            2
+          ]
+        ],
+        "signalVias": 2,
+        "status": "verified"
+      },
+      {
+        "route": "PRINT.DI2",
+        "group": "Tín hiệu",
+        "segments": [
+          [
+            "$4N27",
+            "U8.17",
+            "R64.2",
+            0
+          ],
+          [
+            "DI2",
+            "R64.1",
+            "H1.9",
+            0
+          ]
+        ],
+        "signalVias": 0,
+        "status": "verified"
+      },
+      {
+        "route": "PRINT.CLK",
+        "group": "Tín hiệu",
+        "segments": [
+          [
+            "$4N13",
+            "U8.16",
+            "R70.2",
+            0
+          ],
+          [
+            "CLK",
+            "R70.1",
+            "H1.16",
+            0
+          ]
+        ],
+        "signalVias": 0,
+        "status": "verified"
+      },
+      {
+        "route": "PRINT.LAT",
+        "group": "Tín hiệu",
+        "segments": [
+          [
+            "$4N172",
+            "U8.15",
+            "R74.2",
+            0
+          ],
+          [
+            "LAT",
+            "R74.1",
+            "H1.14",
+            2
+          ]
+        ],
+        "signalVias": 2,
+        "status": "verified"
+      },
+      {
+        "route": "PRINT.STB4",
+        "group": "Tín hiệu",
+        "segments": [
+          [
+            "STB_5V",
+            "U8.14",
+            "R52.2",
+            0
+          ],
+          [
+            "STB4",
+            "R52.1",
+            "H1.19",
+            0
+          ]
+        ],
+        "signalVias": 0,
+        "status": "verified"
+      },
+      {
+        "route": "PRINT.HEAT.GATE",
+        "group": "Tín hiệu",
+        "segments": [
+          [
+            "$4N103",
+            "Q5.3",
+            "R46.1",
+            0
+          ],
+          [
+            "$4N66",
+            "R46.2",
+            "Q1.1",
+            0
+          ]
+        ],
+        "signalVias": 0,
+        "status": "verified"
+      },
+      {
+        "route": "PRINT.BUF.OE",
+        "group": "Tín hiệu",
+        "segments": [
+          [
+            "$4N174",
+            "Q6.3",
+            "U8.19",
+            0
+          ]
+        ],
+        "signalVias": 0,
+        "status": "verified"
+      },
+      {
+        "route": "RESET.BUTTON",
+        "group": "Tín hiệu",
+        "segments": [
+          [
+            "EN",
+            "S2.1",
+            "M1.3",
+            0
+          ]
+        ],
+        "signalVias": 0,
+        "status": "verified"
+      },
+      {
+        "route": "USB.NATIVE.D+",
+        "group": "Tín hiệu",
+        "segments": [
+          [
+            "D_P",
+            "M1.14",
+            "R86.1",
+            0
+          ],
+          [
+            "$4N63",
+            "R86.2",
+            "J3.3",
+            0
+          ]
+        ],
+        "signalVias": 0,
+        "status": "verified"
+      },
+      {
+        "route": "USB.NATIVE.D-",
+        "group": "Tín hiệu",
+        "segments": [
+          [
+            "D_N",
+            "M1.13",
+            "R84.1",
+            0
+          ],
+          [
+            "$4N80",
+            "R84.2",
+            "J3.2",
+            0
+          ]
+        ],
+        "signalVias": 0,
+        "status": "verified"
+      },
+      {
+        "route": "USB.BRIDGE.D+",
+        "group": "Tín hiệu",
+        "segments": [
+          [
+            "CH340_D+",
+            "U4.1",
+            "PUSB1.3",
+            0
+          ]
+        ],
+        "signalVias": 0,
+        "status": "verified"
+      },
+      {
+        "route": "USB.BRIDGE.D-",
+        "group": "Tín hiệu",
+        "segments": [
+          [
+            "CH340_D-",
+            "U4.2",
+            "PUSB1.2",
+            0
+          ]
+        ],
+        "signalVias": 0,
+        "status": "verified"
+      },
+      {
+        "route": "BUCK.FB",
+        "group": "Hồi tiếp",
+        "segments": [
+          [
+            "$4N44",
+            "R2.1",
+            "U1.4",
+            0
+          ]
+        ],
+        "signalVias": 0,
+        "status": "verified"
+      },
+      {
+        "route": "GAP1.HYSTERESIS",
+        "group": "Hồi tiếp",
+        "segments": [
+          [
+            "$4I270\\$3N24",
+            "U13.1",
+            "R102.2",
+            0
+          ],
+          [
+            "$4I270\\$3N21",
+            "R102.1",
+            "U13.3",
+            0
+          ]
+        ],
+        "signalVias": 0,
+        "status": "verified"
+      },
+      {
+        "route": "GAP2.HYSTERESIS",
+        "group": "Hồi tiếp",
+        "segments": [
+          [
+            "$4I270\\$3N49",
+            "U14.1",
+            "R105.2",
+            0
+          ],
+          [
+            "$4I270\\$3N46",
+            "R105.1",
+            "U14.3",
+            0
+          ]
+        ],
+        "signalVias": 0,
+        "status": "verified"
+      },
+      {
+        "route": "RIBBON.HYSTERESIS",
+        "group": "Hồi tiếp",
+        "segments": [
+          [
+            "$4I270\\$3N73",
+            "U15.1",
+            "R108.2",
+            2
+          ],
+          [
+            "$4I270\\$3N70",
+            "R108.1",
+            "U15.3",
+            0
+          ]
+        ],
+        "signalVias": 2,
+        "status": "verified"
+      },
+      {
+        "route": "GAP1.THRESHOLD",
+        "group": "Ngưỡng analog",
+        "segments": [
+          [
+            "$4I270\\G1_SET",
+            "RV1.2",
+            "R101.1",
+            0
+          ],
+          [
+            "$4I270\\$3N21",
+            "R101.2",
+            "U13.3",
+            0
+          ]
+        ],
+        "signalVias": 0,
+        "status": "verified"
+      },
+      {
+        "route": "RIBBON.THRESHOLD",
+        "group": "Ngưỡng analog",
+        "segments": [
+          [
+            "$4I270\\RB_SET",
+            "RV3.2",
+            "R107.1",
+            0
+          ],
+          [
+            "$4I270\\$3N70",
+            "R107.2",
+            "U15.3",
+            0
+          ]
+        ],
+        "signalVias": 0,
+        "status": "verified"
+      },
+      {
+        "route": "BUCK.ENABLE",
+        "group": "Cấu hình / phân cực",
+        "segments": [
+          [
+            "$4N180",
+            "R82.1",
+            "U1.5",
+            0
+          ]
+        ],
+        "signalVias": 0,
+        "status": "verified"
+      },
+      {
+        "route": "TCA.A0",
+        "group": "Cấu hình / phân cực",
+        "segments": [
+          [
+            "$4I272\\$1N32",
+            "R131.2",
+            "U9.21",
+            0
+          ]
+        ],
+        "signalVias": 0,
+        "status": "verified"
+      },
+      {
+        "route": "TCA.A1",
+        "group": "Cấu hình / phân cực",
+        "segments": [
+          [
+            "$4I272\\$1N34",
+            "R132.2",
+            "U9.2",
+            0
+          ]
+        ],
+        "signalVias": 0,
+        "status": "verified"
+      },
+      {
+        "route": "TCA.A2",
+        "group": "Cấu hình / phân cực",
+        "segments": [
+          [
+            "$4I272\\$1N36",
+            "R133.2",
+            "U9.3",
+            0
+          ]
+        ],
+        "signalVias": 0,
+        "status": "verified"
+      },
+      {
+        "route": "ETH.PMODE0",
+        "group": "Cấu hình / phân cực",
+        "segments": [
+          [
+            "$4N179",
+            "R54.2",
+            "U12.45",
+            0
+          ]
+        ],
+        "signalVias": 0,
+        "status": "verified"
+      },
+      {
+        "route": "ETH.PMODE1",
+        "group": "Cấu hình / phân cực",
+        "segments": [
+          [
+            "$4N231",
+            "R56.2",
+            "U12.44",
+            0
+          ]
+        ],
+        "signalVias": 0,
+        "status": "verified"
+      },
+      {
+        "route": "ETH.PMODE2",
+        "group": "Cấu hình / phân cực",
+        "segments": [
+          [
+            "$4N130",
+            "R58.2",
+            "U12.43",
+            0
+          ]
+        ],
+        "signalVias": 0,
+        "status": "verified"
+      },
+      {
+        "route": "ETH.RESERVED",
+        "group": "Cấu hình / phân cực",
+        "segments": [
+          [
+            "$4N42",
+            "R72.1",
+            "U12.23",
+            0
+          ]
+        ],
+        "signalVias": 0,
+        "status": "verified"
+      },
+      {
+        "route": "ETH.XO",
+        "group": "Linh kiện cục bộ",
+        "segments": [
+          [
+            "XO",
+            "U12.31",
+            "U5.3",
+            0
+          ]
+        ],
+        "signalVias": 0,
+        "status": "verified"
+      },
+      {
+        "route": "ETH.XI",
+        "group": "Linh kiện cục bộ",
+        "segments": [
+          [
+            "XI",
+            "U5.1",
+            "U12.30",
+            0
+          ]
+        ],
+        "signalVias": 0,
+        "status": "verified"
+      },
+      {
+        "route": "ETH.EXRES",
+        "group": "Linh kiện cục bộ",
+        "segments": [
+          [
+            "$4N149",
+            "R61.1",
+            "U12.10",
+            0
+          ]
+        ],
+        "signalVias": 0,
+        "status": "verified"
+      },
+      {
+        "route": "MOTOR.OSC",
+        "group": "Linh kiện cục bộ",
+        "segments": [
+          [
+            "$4I271\\$2N11",
+            "R120.1",
+            "U3.23",
+            0
+          ]
+        ],
+        "signalVias": 0,
+        "status": "verified"
+      },
+      {
+        "route": "MOTOR.SENSE.A",
+        "group": "Linh kiện cục bộ",
+        "segments": [
+          [
+            "$4I271\\$2N8",
+            "U3.15",
+            "R11.1",
+            0
+          ]
+        ],
+        "signalVias": 0,
+        "status": "verified"
+      },
+      {
+        "route": "MOTOR.SENSE.B",
+        "group": "Linh kiện cục bộ",
+        "segments": [
+          [
+            "$4I271\\$2N10",
+            "U3.11",
+            "R12.1",
+            0
+          ]
+        ],
+        "signalVias": 0,
+        "status": "verified"
+      },
+      {
+        "route": "XTAL.DC_FEEDBACK",
+        "group": "Phân cực hồi tiếp",
+        "segments": [
+          [
+            "XO",
+            "U12.31",
+            "R57.2",
+            0
+          ],
+          [
+            "XI",
+            "R57.1",
+            "U12.30",
+            0
+          ]
+        ],
+        "signalVias": 0,
+        "status": "verified"
+      }
+    ]
+  },
+  "powerViaComparison": {
+    "wholeNetViaCounts": {
+      "+24": 35,
+      "$4I271\\VMOTOR": 34
+    },
+    "allPositionsAndDrillsMatchNativeBaseline": true
+  },
+  "scopeLimits": [
+    "Ethernet differential impedance and USB impedance require fabrication stackup verification.",
+    "Power current capacity, temperature rise, and EMC were not measured.",
+    "Full board return-path integrity outside the MDI routing was not exhaustively measured."
+  ]
+}

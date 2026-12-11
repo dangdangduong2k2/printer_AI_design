@@ -1,0 +1,4272 @@
+{
+  "board_size_mm": [
+    120,
+    115
+  ],
+  "copper_layers": 4,
+  "main_board_components": 261,
+  "verified_footprints": 261,
+  "unresolved_reservations": [],
+  "board_only_holes": {
+    "MH1": [
+      17.0,
+      20.0
+    ],
+    "MH2": [
+      115.5,
+      29.7
+    ]
+  },
+  "hole_diameter_mm": 3.2,
+  "hole_left_y_confirmed": false,
+  "connector_x_from_left_mm": {
+    "J3": 6.5,
+    "J2": 27.5,
+    "J4": 55.5,
+    "PUSB1": 74,
+    "JDC1": 88.5,
+    "SW1": 108
+  },
+  "fixed_placement_collisions": [],
+  "placement": {
+    "J3": {
+      "x": 6.5,
+      "y": 8.86,
+      "rotation": 180.0,
+      "bbox": [
+        3.4,
+        -2.94,
+        9.65,
+        17.24
+      ],
+      "fixed": true,
+      "group": "USB_HOST",
+      "placeholder": false,
+      "side": "F.Cu"
+    },
+    "J2": {
+      "x": 27.5,
+      "y": 6.35,
+      "rotation": 180.0,
+      "bbox": [
+        12.1,
+        -0.0,
+        42.9,
+        9.5
+      ],
+      "fixed": true,
+      "group": "RS232",
+      "placeholder": false,
+      "side": "F.Cu"
+    },
+    "J4": {
+      "x": 55.5,
+      "y": 10.1,
+      "rotation": 180.0,
+      "bbox": [
+        47.48,
+        -2.8,
+        63.52,
+        18.5
+      ],
+      "fixed": true,
+      "group": "ETHERNET",
+      "placeholder": false,
+      "side": "F.Cu"
+    },
+    "SW1": {
+      "x": 108.0,
+      "y": 7.13,
+      "rotation": 0.0,
+      "bbox": [
+        97.07,
+        -2.8,
+        118.93,
+        9.06
+      ],
+      "fixed": true,
+      "group": "POWER",
+      "placeholder": false,
+      "side": "F.Cu"
+    },
+    "PUSB1": {
+      "x": 74.0,
+      "y": -2.8,
+      "rotation": 0.0,
+      "bbox": [
+        66.03,
+        -3.3,
+        81.97,
+        14.2
+      ],
+      "fixed": true,
+      "group": "USB_DEBUG",
+      "placeholder": false,
+      "side": "F.Cu"
+    },
+    "JDC1": {
+      "x": 88.5,
+      "y": 10.9,
+      "rotation": 180.0,
+      "bbox": [
+        82.0,
+        -3.3,
+        93.5,
+        12.7
+      ],
+      "fixed": true,
+      "group": "POWER",
+      "placeholder": false,
+      "side": "F.Cu"
+    },
+    "D3": {
+      "x": 6.5,
+      "y": 19.5,
+      "rotation": 0.0,
+      "bbox": [
+        3.0,
+        17.75,
+        10.0,
+        21.25
+      ],
+      "fixed": true,
+      "group": "USB_HOST",
+      "placeholder": false,
+      "side": "F.Cu"
+    },
+    "D15": {
+      "x": 5.1,
+      "y": 23.0,
+      "rotation": 90.0,
+      "bbox": [
+        4.65,
+        22.35,
+        5.55,
+        23.65
+      ],
+      "fixed": true,
+      "group": "USB_HOST",
+      "placeholder": false,
+      "side": "F.Cu"
+    },
+    "D16": {
+      "x": 7.3,
+      "y": 23.0,
+      "rotation": 90.0,
+      "bbox": [
+        6.85,
+        22.35,
+        7.75,
+        23.65
+      ],
+      "fixed": true,
+      "group": "USB_HOST",
+      "placeholder": false,
+      "side": "F.Cu"
+    },
+    "D14": {
+      "x": 10.7,
+      "y": 20.0,
+      "rotation": 90.0,
+      "bbox": [
+        10.25,
+        19.35,
+        11.15,
+        20.65
+      ],
+      "fixed": true,
+      "group": "USB_HOST",
+      "placeholder": false,
+      "side": "F.Cu"
+    },
+    "R84": {
+      "x": 5.1,
+      "y": 27.0,
+      "rotation": 90.0,
+      "bbox": [
+        4.15,
+        25.32,
+        6.05,
+        28.68
+      ],
+      "fixed": true,
+      "group": "USB_HOST",
+      "placeholder": false,
+      "side": "F.Cu"
+    },
+    "R86": {
+      "x": 7.6,
+      "y": 27.0,
+      "rotation": 90.0,
+      "bbox": [
+        6.65,
+        25.32,
+        8.55,
+        28.68
+      ],
+      "fixed": true,
+      "group": "USB_HOST",
+      "placeholder": false,
+      "side": "F.Cu"
+    },
+    "P4": {
+      "x": 6.2,
+      "y": 34.0,
+      "rotation": 90.0,
+      "bbox": [
+        0.6,
+        30.5,
+        11.8,
+        37.5
+      ],
+      "fixed": true,
+      "group": "IO_EXT",
+      "placeholder": false,
+      "side": "F.Cu"
+    },
+    "R19": {
+      "x": 14.0,
+      "y": 32.0,
+      "rotation": 90.0,
+      "bbox": [
+        13.05,
+        30.32,
+        14.95,
+        33.68
+      ],
+      "fixed": true,
+      "group": "IO_EXT",
+      "placeholder": false,
+      "side": "F.Cu"
+    },
+    "R17": {
+      "x": 14.0,
+      "y": 36.0,
+      "rotation": 90.0,
+      "bbox": [
+        13.05,
+        34.32,
+        14.95,
+        37.68
+      ],
+      "fixed": true,
+      "group": "IO_EXT",
+      "placeholder": false,
+      "side": "F.Cu"
+    },
+    "U2": {
+      "x": 29.0,
+      "y": 24.0,
+      "rotation": 90.0,
+      "bbox": [
+        23.8,
+        20.3,
+        34.2,
+        27.7
+      ],
+      "fixed": true,
+      "group": "RS232",
+      "placeholder": false,
+      "side": "F.Cu"
+    },
+    "D7": {
+      "x": 25.0,
+      "y": 15.5,
+      "rotation": 0.0,
+      "bbox": [
+        21.35,
+        13.25,
+        28.65,
+        17.75
+      ],
+      "fixed": true,
+      "group": "RS232",
+      "placeholder": false,
+      "side": "F.Cu"
+    },
+    "D8": {
+      "x": 33.0,
+      "y": 15.5,
+      "rotation": 0.0,
+      "bbox": [
+        29.35,
+        13.25,
+        36.65,
+        17.75
+      ],
+      "fixed": true,
+      "group": "RS232",
+      "placeholder": false,
+      "side": "F.Cu"
+    },
+    "C12": {
+      "x": 25.5,
+      "y": 30.0,
+      "rotation": 0.0,
+      "bbox": [
+        23.8,
+        29.02,
+        27.2,
+        30.98
+      ],
+      "fixed": true,
+      "group": "RS232",
+      "placeholder": false,
+      "side": "F.Cu"
+    },
+    "C11": {
+      "x": 29.0,
+      "y": 30.0,
+      "rotation": 90.0,
+      "bbox": [
+        28.02,
+        28.3,
+        29.98,
+        31.7
+      ],
+      "fixed": true,
+      "group": "RS232",
+      "placeholder": false,
+      "side": "F.Cu"
+    },
+    "C48": {
+      "x": 29.5,
+      "y": 19.0,
+      "rotation": 0.0,
+      "bbox": [
+        27.8,
+        18.02,
+        31.2,
+        19.98
+      ],
+      "fixed": true,
+      "group": "RS232",
+      "placeholder": false,
+      "side": "F.Cu"
+    },
+    "C49": {
+      "x": 39.0,
+      "y": 19.0,
+      "rotation": 90.0,
+      "bbox": [
+        38.02,
+        17.3,
+        39.98,
+        20.7
+      ],
+      "fixed": true,
+      "group": "RS232",
+      "placeholder": false,
+      "side": "F.Cu"
+    },
+    "C44": {
+      "x": 25.505,
+      "y": 19.0,
+      "rotation": 0.0,
+      "bbox": [
+        23.805,
+        18.02,
+        27.205,
+        19.98
+      ],
+      "fixed": true,
+      "group": "RS232",
+      "placeholder": false,
+      "side": "F.Cu"
+    },
+    "C45": {
+      "x": 21.75,
+      "y": 25.5,
+      "rotation": 90.0,
+      "bbox": [
+        20.77,
+        23.8,
+        22.73,
+        27.2
+      ],
+      "fixed": true,
+      "group": "RS232",
+      "placeholder": false,
+      "side": "F.Cu"
+    },
+    "R13": {
+      "x": 37.0,
+      "y": 23.0,
+      "rotation": 0.0,
+      "bbox": [
+        35.32,
+        22.05,
+        38.68,
+        23.95
+      ],
+      "fixed": true,
+      "group": "RS232",
+      "placeholder": false,
+      "side": "F.Cu"
+    },
+    "R14": {
+      "x": 37.0,
+      "y": 26.0,
+      "rotation": 0.0,
+      "bbox": [
+        35.32,
+        25.05,
+        38.68,
+        26.95
+      ],
+      "fixed": true,
+      "group": "RS232",
+      "placeholder": false,
+      "side": "F.Cu"
+    },
+    "U12": {
+      "x": 55.0,
+      "y": 30.0,
+      "rotation": -90.0,
+      "bbox": [
+        49.85,
+        24.85,
+        60.15,
+        35.15
+      ],
+      "fixed": true,
+      "group": "ETHERNET",
+      "placeholder": false,
+      "side": "F.Cu"
+    },
+    "U5": {
+      "x": 55.0,
+      "y": 39.2,
+      "rotation": 0.0,
+      "bbox": [
+        52.9,
+        37.45,
+        57.1,
+        40.95
+      ],
+      "fixed": true,
+      "group": "ETHERNET",
+      "placeholder": false,
+      "side": "F.Cu"
+    },
+    "C17": {
+      "x": 51.0,
+      "y": 23.5,
+      "rotation": 0.0,
+      "bbox": [
+        49.3,
+        22.52,
+        52.7,
+        24.48
+      ],
+      "fixed": true,
+      "group": "ETHERNET",
+      "placeholder": false,
+      "side": "F.Cu"
+    },
+    "C18": {
+      "x": 55.0,
+      "y": 23.5,
+      "rotation": 0.0,
+      "bbox": [
+        53.3,
+        22.52,
+        56.7,
+        24.48
+      ],
+      "fixed": true,
+      "group": "ETHERNET",
+      "placeholder": false,
+      "side": "F.Cu"
+    },
+    "C19": {
+      "x": 47.5,
+      "y": 26.5,
+      "rotation": 0.0,
+      "bbox": [
+        45.8,
+        25.52,
+        49.2,
+        27.48
+      ],
+      "fixed": true,
+      "group": "ETHERNET",
+      "placeholder": false,
+      "side": "F.Cu"
+    },
+    "C20": {
+      "x": 47.5,
+      "y": 28.8,
+      "rotation": 0.0,
+      "bbox": [
+        45.8,
+        27.82,
+        49.2,
+        29.78
+      ],
+      "fixed": true,
+      "group": "ETHERNET",
+      "placeholder": false,
+      "side": "F.Cu"
+    },
+    "C21": {
+      "x": 47.5,
+      "y": 35.7,
+      "rotation": 0.0,
+      "bbox": [
+        45.8,
+        34.72,
+        49.2,
+        36.68
+      ],
+      "fixed": true,
+      "group": "ETHERNET",
+      "placeholder": false,
+      "side": "F.Cu"
+    },
+    "C22": {
+      "x": 43.6,
+      "y": 28.8,
+      "rotation": 0.0,
+      "bbox": [
+        41.9,
+        27.82,
+        45.3,
+        29.78
+      ],
+      "fixed": true,
+      "group": "ETHERNET",
+      "placeholder": false,
+      "side": "F.Cu"
+    },
+    "C30": {
+      "x": 58.0,
+      "y": 21.0,
+      "rotation": 90.0,
+      "bbox": [
+        57.02,
+        19.3,
+        58.98,
+        22.7
+      ],
+      "fixed": true,
+      "group": "ETHERNET",
+      "placeholder": false,
+      "side": "F.Cu"
+    },
+    "C36": {
+      "x": 60.5,
+      "y": 21.0,
+      "rotation": 90.0,
+      "bbox": [
+        59.52,
+        19.3,
+        61.48,
+        22.7
+      ],
+      "fixed": true,
+      "group": "ETHERNET",
+      "placeholder": false,
+      "side": "F.Cu"
+    },
+    "R60": {
+      "x": 65.0,
+      "y": 18.5,
+      "rotation": 90.0,
+      "bbox": [
+        64.05,
+        16.82,
+        65.95,
+        20.18
+      ],
+      "fixed": true,
+      "group": "ETHERNET",
+      "placeholder": false,
+      "side": "F.Cu"
+    },
+    "R62": {
+      "x": 67.5,
+      "y": 18.5,
+      "rotation": 90.0,
+      "bbox": [
+        66.55,
+        16.82,
+        68.45,
+        20.18
+      ],
+      "fixed": true,
+      "group": "ETHERNET",
+      "placeholder": false,
+      "side": "F.Cu"
+    },
+    "R67": {
+      "x": 48.5,
+      "y": 21.0,
+      "rotation": 0.0,
+      "bbox": [
+        46.82,
+        20.05,
+        50.18,
+        21.95
+      ],
+      "fixed": true,
+      "group": "ETHERNET",
+      "placeholder": false,
+      "side": "F.Cu"
+    },
+    "R71": {
+      "x": 52.5,
+      "y": 21.0,
+      "rotation": 0.0,
+      "bbox": [
+        50.82,
+        20.05,
+        54.18,
+        21.95
+      ],
+      "fixed": true,
+      "group": "ETHERNET",
+      "placeholder": false,
+      "side": "F.Cu"
+    },
+    "C37": {
+      "x": 65.5,
+      "y": 22.0,
+      "rotation": 0.0,
+      "bbox": [
+        63.8,
+        21.02,
+        67.2,
+        22.98
+      ],
+      "fixed": true,
+      "group": "ETHERNET",
+      "placeholder": false,
+      "side": "F.Cu"
+    },
+    "C39": {
+      "x": 45.0,
+      "y": 18.0,
+      "rotation": 90.0,
+      "bbox": [
+        44.02,
+        16.3,
+        45.98,
+        19.7
+      ],
+      "fixed": true,
+      "group": "ETHERNET",
+      "placeholder": false,
+      "side": "F.Cu"
+    },
+    "R68": {
+      "x": 44.5,
+      "y": 22.0,
+      "rotation": 90.0,
+      "bbox": [
+        43.55,
+        20.32,
+        45.45,
+        23.68
+      ],
+      "fixed": true,
+      "group": "ETHERNET",
+      "placeholder": false,
+      "side": "F.Cu"
+    },
+    "C40": {
+      "x": 47.5,
+      "y": 33.4,
+      "rotation": 0.0,
+      "bbox": [
+        45.8,
+        32.42,
+        49.2,
+        34.38
+      ],
+      "fixed": true,
+      "group": "ETHERNET",
+      "placeholder": false,
+      "side": "F.Cu"
+    },
+    "C41": {
+      "x": 47.5,
+      "y": 31.1,
+      "rotation": 0.0,
+      "bbox": [
+        45.8,
+        30.12,
+        49.2,
+        32.08
+      ],
+      "fixed": true,
+      "group": "ETHERNET",
+      "placeholder": false,
+      "side": "F.Cu"
+    },
+    "R61": {
+      "x": 47.5,
+      "y": 24.2,
+      "rotation": 0.0,
+      "bbox": [
+        45.82,
+        23.25,
+        49.18,
+        25.15
+      ],
+      "fixed": true,
+      "group": "ETHERNET",
+      "placeholder": false,
+      "side": "F.Cu"
+    },
+    "C29": {
+      "x": 51.8,
+      "y": 40.7,
+      "rotation": 90.0,
+      "bbox": [
+        50.82,
+        39.0,
+        52.78,
+        42.4
+      ],
+      "fixed": true,
+      "group": "ETHERNET",
+      "placeholder": false,
+      "side": "F.Cu"
+    },
+    "C32": {
+      "x": 58.2,
+      "y": 38.5,
+      "rotation": 90.0,
+      "bbox": [
+        57.22,
+        36.8,
+        59.18,
+        40.2
+      ],
+      "fixed": true,
+      "group": "ETHERNET",
+      "placeholder": false,
+      "side": "F.Cu"
+    },
+    "R57": {
+      "x": 55.0,
+      "y": 36.3,
+      "rotation": 0.0,
+      "bbox": [
+        53.32,
+        35.35,
+        56.68,
+        37.25
+      ],
+      "fixed": true,
+      "group": "ETHERNET",
+      "placeholder": false,
+      "side": "F.Cu"
+    },
+    "R54": {
+      "x": 62.5,
+      "y": 27.0,
+      "rotation": 180.0,
+      "bbox": [
+        60.82,
+        26.05,
+        64.18,
+        27.95
+      ],
+      "fixed": true,
+      "group": "ETHERNET",
+      "placeholder": false,
+      "side": "F.Cu"
+    },
+    "R56": {
+      "x": 62.5,
+      "y": 29.5,
+      "rotation": 180.0,
+      "bbox": [
+        60.82,
+        28.55,
+        64.18,
+        30.45
+      ],
+      "fixed": true,
+      "group": "ETHERNET",
+      "placeholder": false,
+      "side": "F.Cu"
+    },
+    "R58": {
+      "x": 62.5,
+      "y": 32.0,
+      "rotation": 180.0,
+      "bbox": [
+        60.82,
+        31.05,
+        64.18,
+        32.95
+      ],
+      "fixed": true,
+      "group": "ETHERNET",
+      "placeholder": false,
+      "side": "F.Cu"
+    },
+    "R81": {
+      "x": 62.0,
+      "y": 37.0,
+      "rotation": 0.0,
+      "bbox": [
+        60.32,
+        36.05,
+        63.68,
+        37.95
+      ],
+      "fixed": true,
+      "group": "ETHERNET",
+      "placeholder": false,
+      "side": "F.Cu"
+    },
+    "R63": {
+      "x": 65.8,
+      "y": 37.0,
+      "rotation": 0.0,
+      "bbox": [
+        64.12,
+        36.05,
+        67.48,
+        37.95
+      ],
+      "fixed": true,
+      "group": "ETHERNET",
+      "placeholder": false,
+      "side": "F.Cu"
+    },
+    "R66": {
+      "x": 66.0,
+      "y": 31.0,
+      "rotation": 0.0,
+      "bbox": [
+        64.32,
+        30.05,
+        67.68,
+        31.95
+      ],
+      "fixed": true,
+      "group": "ETHERNET",
+      "placeholder": false,
+      "side": "F.Cu"
+    },
+    "R69": {
+      "x": 66.0,
+      "y": 34.0,
+      "rotation": 0.0,
+      "bbox": [
+        64.32,
+        33.05,
+        67.68,
+        34.95
+      ],
+      "fixed": true,
+      "group": "ETHERNET",
+      "placeholder": false,
+      "side": "F.Cu"
+    },
+    "R72": {
+      "x": 64.0,
+      "y": 43.0,
+      "rotation": 0.0,
+      "bbox": [
+        62.32,
+        42.05,
+        65.68,
+        43.95
+      ],
+      "fixed": true,
+      "group": "ETHERNET",
+      "placeholder": false,
+      "side": "F.Cu"
+    },
+    "IC2": {
+      "x": 54.0,
+      "y": 47.0,
+      "rotation": 0.0,
+      "bbox": [
+        49.6,
+        43.4,
+        58.4,
+        50.6
+      ],
+      "fixed": true,
+      "group": "ETHERNET",
+      "placeholder": false,
+      "side": "F.Cu"
+    },
+    "C31": {
+      "x": 51.0,
+      "y": 36.4,
+      "rotation": 0.0,
+      "bbox": [
+        49.3,
+        35.42,
+        52.7,
+        37.38
+      ],
+      "fixed": true,
+      "group": "ETHERNET",
+      "placeholder": false,
+      "side": "F.Cu"
+    },
+    "C43": {
+      "x": 47.0,
+      "y": 47.0,
+      "rotation": 0.0,
+      "bbox": [
+        45.3,
+        46.02,
+        48.7,
+        47.98
+      ],
+      "fixed": true,
+      "group": "ETHERNET",
+      "placeholder": false,
+      "side": "F.Cu"
+    },
+    "L4": {
+      "x": 44.0,
+      "y": 38.5,
+      "rotation": -90.0,
+      "bbox": [
+        43.15,
+        36.75,
+        44.85,
+        40.25
+      ],
+      "fixed": true,
+      "group": "ETHERNET",
+      "placeholder": false,
+      "side": "F.Cu"
+    },
+    "C38": {
+      "x": 48.0,
+      "y": 52.0,
+      "rotation": 0.0,
+      "bbox": [
+        46.3,
+        51.02,
+        49.7,
+        52.98
+      ],
+      "fixed": true,
+      "group": "ETHERNET",
+      "placeholder": false,
+      "side": "F.Cu"
+    },
+    "C42": {
+      "x": 47.0,
+      "y": 50.0,
+      "rotation": 0.0,
+      "bbox": [
+        45.3,
+        49.02,
+        48.7,
+        50.98
+      ],
+      "fixed": true,
+      "group": "ETHERNET",
+      "placeholder": false,
+      "side": "F.Cu"
+    },
+    "C46": {
+      "x": 56.0,
+      "y": 52.0,
+      "rotation": 0.0,
+      "bbox": [
+        54.3,
+        51.02,
+        57.7,
+        52.98
+      ],
+      "fixed": true,
+      "group": "ETHERNET",
+      "placeholder": false,
+      "side": "F.Cu"
+    },
+    "C47": {
+      "x": 60.0,
+      "y": 52.0,
+      "rotation": 0.0,
+      "bbox": [
+        58.3,
+        51.02,
+        61.7,
+        52.98
+      ],
+      "fixed": true,
+      "group": "ETHERNET",
+      "placeholder": false,
+      "side": "F.Cu"
+    },
+    "D5": {
+      "x": 74.0,
+      "y": 16.5,
+      "rotation": 0.0,
+      "bbox": [
+        70.5,
+        14.75,
+        77.5,
+        18.25
+      ],
+      "fixed": true,
+      "group": "USB_DEBUG",
+      "placeholder": false,
+      "side": "F.Cu"
+    },
+    "D12": {
+      "x": 71.0,
+      "y": 20.0,
+      "rotation": 90.0,
+      "bbox": [
+        70.55,
+        19.35,
+        71.45,
+        20.65
+      ],
+      "fixed": true,
+      "group": "USB_DEBUG",
+      "placeholder": false,
+      "side": "F.Cu"
+    },
+    "D13": {
+      "x": 73.5,
+      "y": 20.0,
+      "rotation": 90.0,
+      "bbox": [
+        73.05,
+        19.35,
+        73.95,
+        20.65
+      ],
+      "fixed": true,
+      "group": "USB_DEBUG",
+      "placeholder": false,
+      "side": "F.Cu"
+    },
+    "D9": {
+      "x": 78.0,
+      "y": 16.5,
+      "rotation": 90.0,
+      "bbox": [
+        77.55,
+        15.85,
+        78.45,
+        17.15
+      ],
+      "fixed": true,
+      "group": "USB_DEBUG",
+      "placeholder": false,
+      "side": "F.Cu"
+    },
+    "U4": {
+      "x": 74.0,
+      "y": 25.0,
+      "rotation": 90.0,
+      "bbox": [
+        72.25,
+        21.9,
+        75.75,
+        28.1
+      ],
+      "fixed": true,
+      "group": "USB_DEBUG",
+      "placeholder": false,
+      "side": "F.Cu"
+    },
+    "C56": {
+      "x": 70.0,
+      "y": 23.0,
+      "rotation": 0.0,
+      "bbox": [
+        68.3,
+        22.02,
+        71.7,
+        23.98
+      ],
+      "fixed": true,
+      "group": "USB_DEBUG",
+      "placeholder": false,
+      "side": "F.Cu"
+    },
+    "C57": {
+      "x": 77.7,
+      "y": 21.0,
+      "rotation": 180.0,
+      "bbox": [
+        76.0,
+        20.02,
+        79.4,
+        21.98
+      ],
+      "fixed": true,
+      "group": "USB_DEBUG",
+      "placeholder": false,
+      "side": "F.Cu"
+    },
+    "D6": {
+      "x": 79.0,
+      "y": 25.0,
+      "rotation": 90.0,
+      "bbox": [
+        78.05,
+        23.4,
+        79.95,
+        26.6
+      ],
+      "fixed": true,
+      "group": "USB_DEBUG",
+      "placeholder": false,
+      "side": "F.Cu"
+    },
+    "R28": {
+      "x": 79.0,
+      "y": 29.0,
+      "rotation": 90.0,
+      "bbox": [
+        78.05,
+        27.32,
+        79.95,
+        30.68
+      ],
+      "fixed": true,
+      "group": "USB_DEBUG",
+      "placeholder": false,
+      "side": "F.Cu"
+    },
+    "U1": {
+      "x": 93.0,
+      "y": 24.0,
+      "rotation": 0.0,
+      "bbox": [
+        89.25,
+        21.25,
+        96.75,
+        26.75
+      ],
+      "fixed": true,
+      "group": "POWER",
+      "placeholder": false,
+      "side": "F.Cu"
+    },
+    "C9": {
+      "x": 98.0,
+      "y": 28.8,
+      "rotation": 90.0,
+      "bbox": [
+        97.02,
+        27.1,
+        98.98,
+        30.5
+      ],
+      "fixed": true,
+      "group": "POWER",
+      "placeholder": false,
+      "side": "F.Cu"
+    },
+    "C10": {
+      "x": 98.0,
+      "y": 25.1,
+      "rotation": 90.0,
+      "bbox": [
+        97.02,
+        23.4,
+        98.98,
+        26.8
+      ],
+      "fixed": true,
+      "group": "POWER",
+      "placeholder": false,
+      "side": "F.Cu"
+    },
+    "C1": {
+      "x": 91.8,
+      "y": 19.5,
+      "rotation": 0.0,
+      "bbox": [
+        90.1,
+        18.52,
+        93.5,
+        20.48
+      ],
+      "fixed": true,
+      "group": "POWER",
+      "placeholder": false,
+      "side": "F.Cu"
+    },
+    "D1": {
+      "x": 98.795,
+      "y": 18.0,
+      "rotation": 0.0,
+      "bbox": [
+        94.995,
+        15.72,
+        102.605,
+        20.28
+      ],
+      "fixed": true,
+      "group": "POWER",
+      "placeholder": false,
+      "side": "F.Cu"
+    },
+    "C2": {
+      "x": 105.25,
+      "y": 35.5,
+      "rotation": 180.0,
+      "bbox": [
+        100.6,
+        32.1,
+        107.4,
+        38.9
+      ],
+      "fixed": true,
+      "group": "POWER",
+      "placeholder": false,
+      "side": "F.Cu"
+    },
+    "C8": {
+      "x": 111.75,
+      "y": 39.5,
+      "rotation": 0.0,
+      "bbox": [
+        109.6,
+        36.1,
+        116.4,
+        42.9
+      ],
+      "fixed": true,
+      "group": "POWER",
+      "placeholder": false,
+      "side": "F.Cu"
+    },
+    "C3": {
+      "x": 110.0,
+      "y": 34.3,
+      "rotation": -90.0,
+      "bbox": [
+        109.02,
+        32.6,
+        110.98,
+        36.0
+      ],
+      "fixed": true,
+      "group": "POWER",
+      "placeholder": false,
+      "side": "F.Cu"
+    },
+    "D10": {
+      "x": 104.0,
+      "y": 41.0,
+      "rotation": 0.0,
+      "bbox": [
+        100.5,
+        39.25,
+        107.5,
+        42.75
+      ],
+      "fixed": true,
+      "group": "POWER",
+      "placeholder": false,
+      "side": "F.Cu"
+    },
+    "D11": {
+      "x": 104.0,
+      "y": 46.0,
+      "rotation": 0.0,
+      "bbox": [
+        100.5,
+        44.25,
+        107.5,
+        47.75
+      ],
+      "fixed": true,
+      "group": "POWER",
+      "placeholder": false,
+      "side": "F.Cu"
+    },
+    "R1": {
+      "x": 87.0,
+      "y": 23.0,
+      "rotation": 0.0,
+      "bbox": [
+        85.32,
+        22.05,
+        88.68,
+        23.95
+      ],
+      "fixed": true,
+      "group": "POWER",
+      "placeholder": false,
+      "side": "F.Cu"
+    },
+    "R2": {
+      "x": 87.0,
+      "y": 25.5,
+      "rotation": 180.0,
+      "bbox": [
+        85.32,
+        24.55,
+        88.68,
+        26.45
+      ],
+      "fixed": true,
+      "group": "POWER",
+      "placeholder": false,
+      "side": "F.Cu"
+    },
+    "R82": {
+      "x": 87.0,
+      "y": 29.0,
+      "rotation": 0.0,
+      "bbox": [
+        85.32,
+        28.05,
+        88.68,
+        29.95
+      ],
+      "fixed": true,
+      "group": "POWER",
+      "placeholder": false,
+      "side": "F.Cu"
+    },
+    "R83": {
+      "x": 87.0,
+      "y": 31.5,
+      "rotation": 0.0,
+      "bbox": [
+        85.32,
+        30.55,
+        88.68,
+        32.45
+      ],
+      "fixed": true,
+      "group": "POWER",
+      "placeholder": false,
+      "side": "F.Cu"
+    },
+    "C28": {
+      "x": 92.3,
+      "y": 41.0,
+      "rotation": 0.0,
+      "bbox": [
+        89.55,
+        35.75,
+        100.05,
+        46.25
+      ],
+      "fixed": true,
+      "group": "POWER",
+      "placeholder": false,
+      "side": "F.Cu"
+    },
+    "IC1": {
+      "x": 82.0,
+      "y": 39.0,
+      "rotation": 0.0,
+      "bbox": [
+        77.6,
+        35.4,
+        86.4,
+        42.6
+      ],
+      "fixed": true,
+      "group": "POWER",
+      "placeholder": false,
+      "side": "F.Cu"
+    },
+    "C4": {
+      "x": 75.5,
+      "y": 41.3,
+      "rotation": 0.0,
+      "bbox": [
+        73.8,
+        40.32,
+        77.2,
+        42.28
+      ],
+      "fixed": true,
+      "group": "POWER",
+      "placeholder": false,
+      "side": "F.Cu"
+    },
+    "C5": {
+      "x": 87.8,
+      "y": 35.2,
+      "rotation": -90.0,
+      "bbox": [
+        86.82,
+        33.5,
+        88.78,
+        36.9
+      ],
+      "fixed": true,
+      "group": "POWER",
+      "placeholder": false,
+      "side": "F.Cu"
+    },
+    "C52": {
+      "x": 97.5,
+      "y": 50.0,
+      "rotation": 0.0,
+      "bbox": [
+        95.8,
+        49.02,
+        99.2,
+        50.98
+      ],
+      "fixed": true,
+      "group": "POWER",
+      "placeholder": false,
+      "side": "F.Cu"
+    },
+    "C53": {
+      "x": 101.5,
+      "y": 50.0,
+      "rotation": 0.0,
+      "bbox": [
+        99.8,
+        49.02,
+        103.2,
+        50.98
+      ],
+      "fixed": true,
+      "group": "POWER",
+      "placeholder": false,
+      "side": "F.Cu"
+    },
+    "C54": {
+      "x": 105.5,
+      "y": 50.0,
+      "rotation": 0.0,
+      "bbox": [
+        103.8,
+        49.02,
+        107.2,
+        50.98
+      ],
+      "fixed": true,
+      "group": "POWER",
+      "placeholder": false,
+      "side": "F.Cu"
+    },
+    "C55": {
+      "x": 109.5,
+      "y": 50.0,
+      "rotation": 0.0,
+      "bbox": [
+        107.8,
+        49.02,
+        111.2,
+        50.98
+      ],
+      "fixed": true,
+      "group": "POWER",
+      "placeholder": false,
+      "side": "F.Cu"
+    },
+    "LED1": {
+      "x": 100.0,
+      "y": 14.0,
+      "rotation": 0.0,
+      "bbox": [
+        98.32,
+        13.05,
+        101.68,
+        14.95
+      ],
+      "fixed": true,
+      "group": "POWER",
+      "placeholder": false,
+      "side": "F.Cu"
+    },
+    "R3": {
+      "x": 96.0,
+      "y": 14.0,
+      "rotation": 0.0,
+      "bbox": [
+        94.32,
+        13.05,
+        97.68,
+        14.95
+      ],
+      "fixed": true,
+      "group": "POWER",
+      "placeholder": false,
+      "side": "F.Cu"
+    },
+    "M1": {
+      "x": 27.775,
+      "y": 44.0,
+      "rotation": 90.0,
+      "bbox": [
+        17.925,
+        34.25,
+        38.075,
+        53.75
+      ],
+      "fixed": true,
+      "group": "MCU",
+      "placeholder": false,
+      "side": "F.Cu"
+    },
+    "C13": {
+      "x": 15.5,
+      "y": 54.85,
+      "rotation": 0.0,
+      "bbox": [
+        13.8,
+        53.87,
+        17.2,
+        55.83
+      ],
+      "fixed": true,
+      "group": "MCU",
+      "placeholder": false,
+      "side": "F.Cu"
+    },
+    "C14": {
+      "x": 20.635,
+      "y": 55.8,
+      "rotation": 90.0,
+      "bbox": [
+        19.655,
+        54.1,
+        21.615,
+        57.5
+      ],
+      "fixed": true,
+      "group": "MCU",
+      "placeholder": false,
+      "side": "F.Cu"
+    },
+    "S1": {
+      "x": 21.0,
+      "y": 60.0,
+      "rotation": 0.0,
+      "bbox": [
+        16.35,
+        57.7,
+        25.65,
+        62.3
+      ],
+      "fixed": true,
+      "group": "MCU",
+      "placeholder": false,
+      "side": "F.Cu"
+    },
+    "S2": {
+      "x": 33.0,
+      "y": 60.0,
+      "rotation": 0.0,
+      "bbox": [
+        28.35,
+        57.7,
+        37.65,
+        62.3
+      ],
+      "fixed": true,
+      "group": "MCU",
+      "placeholder": false,
+      "side": "F.Cu"
+    },
+    "R39": {
+      "x": 24.0,
+      "y": 55.8,
+      "rotation": 0.0,
+      "bbox": [
+        22.32,
+        54.85,
+        25.68,
+        56.75
+      ],
+      "fixed": true,
+      "group": "MCU",
+      "placeholder": false,
+      "side": "F.Cu"
+    },
+    "C15": {
+      "x": 28.0,
+      "y": 55.8,
+      "rotation": 0.0,
+      "bbox": [
+        26.3,
+        54.82,
+        29.7,
+        56.78
+      ],
+      "fixed": true,
+      "group": "MCU",
+      "placeholder": false,
+      "side": "F.Cu"
+    },
+    "R40": {
+      "x": 32.0,
+      "y": 56.0,
+      "rotation": 0.0,
+      "bbox": [
+        30.32,
+        55.05,
+        33.68,
+        56.95
+      ],
+      "fixed": true,
+      "group": "MCU",
+      "placeholder": false,
+      "side": "F.Cu"
+    },
+    "C16": {
+      "x": 36.0,
+      "y": 56.0,
+      "rotation": 0.0,
+      "bbox": [
+        34.3,
+        55.02,
+        37.7,
+        56.98
+      ],
+      "fixed": true,
+      "group": "MCU",
+      "placeholder": false,
+      "side": "F.Cu"
+    },
+    "R99": {
+      "x": 13.8,
+      "y": 58.0,
+      "rotation": 90.0,
+      "bbox": [
+        12.85,
+        56.32,
+        14.75,
+        59.68
+      ],
+      "fixed": true,
+      "group": "RFID",
+      "placeholder": false,
+      "side": "F.Cu"
+    },
+    "R15": {
+      "x": 13.8,
+      "y": 62.0,
+      "rotation": 90.0,
+      "bbox": [
+        12.85,
+        60.32,
+        14.75,
+        63.68
+      ],
+      "fixed": true,
+      "group": "RFID",
+      "placeholder": false,
+      "side": "F.Cu"
+    },
+    "R16": {
+      "x": 13.8,
+      "y": 66.0,
+      "rotation": 90.0,
+      "bbox": [
+        12.85,
+        64.32,
+        14.75,
+        67.68
+      ],
+      "fixed": true,
+      "group": "RFID",
+      "placeholder": false,
+      "side": "F.Cu"
+    },
+    "B1": {
+      "x": 23.0,
+      "y": 68.0,
+      "rotation": 0.0,
+      "bbox": [
+        18.0,
+        63.0,
+        28.0,
+        73.0
+      ],
+      "fixed": true,
+      "group": "IO_EXT",
+      "placeholder": false,
+      "side": "F.Cu"
+    },
+    "Q3": {
+      "x": 32.0,
+      "y": 68.0,
+      "rotation": 0.0,
+      "bbox": [
+        30.07,
+        66.3,
+        33.93,
+        69.7
+      ],
+      "fixed": true,
+      "group": "IO_EXT",
+      "placeholder": false,
+      "side": "F.Cu"
+    },
+    "D4": {
+      "x": 32.0,
+      "y": 64.0,
+      "rotation": 0.0,
+      "bbox": [
+        29.35,
+        62.9,
+        34.65,
+        65.1
+      ],
+      "fixed": true,
+      "group": "IO_EXT",
+      "placeholder": false,
+      "side": "F.Cu"
+    },
+    "R18": {
+      "x": 37.0,
+      "y": 68.0,
+      "rotation": 0.0,
+      "bbox": [
+        35.32,
+        67.05,
+        38.68,
+        68.95
+      ],
+      "fixed": true,
+      "group": "IO_EXT",
+      "placeholder": false,
+      "side": "F.Cu"
+    },
+    "R22": {
+      "x": 32.0,
+      "y": 72.0,
+      "rotation": 0.0,
+      "bbox": [
+        30.32,
+        71.05,
+        33.68,
+        72.95
+      ],
+      "fixed": true,
+      "group": "IO_EXT",
+      "placeholder": false,
+      "side": "F.Cu"
+    },
+    "C59": {
+      "x": 42.0,
+      "y": 63.0,
+      "rotation": 0.0,
+      "bbox": [
+        40.3,
+        62.02,
+        43.7,
+        63.98
+      ],
+      "fixed": true,
+      "group": "IO_EXT",
+      "placeholder": false,
+      "side": "F.Cu"
+    },
+    "C60": {
+      "x": 42.0,
+      "y": 66.5,
+      "rotation": 0.0,
+      "bbox": [
+        40.3,
+        65.52,
+        43.7,
+        67.48
+      ],
+      "fixed": true,
+      "group": "IO_EXT",
+      "placeholder": false,
+      "side": "F.Cu"
+    },
+    "C61": {
+      "x": 76.75,
+      "y": 85.5,
+      "rotation": 90.0,
+      "bbox": [
+        75.77,
+        83.8,
+        77.73,
+        87.2
+      ],
+      "fixed": true,
+      "group": "IO_EXT",
+      "placeholder": false,
+      "side": "F.Cu"
+    },
+    "C62": {
+      "x": 42.0,
+      "y": 73.5,
+      "rotation": 0.0,
+      "bbox": [
+        40.3,
+        72.52,
+        43.7,
+        74.48
+      ],
+      "fixed": true,
+      "group": "IO_EXT",
+      "placeholder": false,
+      "side": "F.Cu"
+    },
+    "P3": {
+      "x": 6.2,
+      "y": 88.0,
+      "rotation": 90.0,
+      "bbox": [
+        0.6,
+        81.5,
+        11.8,
+        94.5
+      ],
+      "fixed": true,
+      "group": "IO_EXT",
+      "placeholder": false,
+      "side": "F.Cu"
+    },
+    "Q2": {
+      "x": 14.0,
+      "y": 80.0,
+      "rotation": 0.0,
+      "bbox": [
+        12.07,
+        78.3,
+        15.93,
+        81.7
+      ],
+      "fixed": true,
+      "group": "IO_EXT",
+      "placeholder": false,
+      "side": "F.Cu"
+    },
+    "Q4": {
+      "x": 14.0,
+      "y": 85.0,
+      "rotation": 0.0,
+      "bbox": [
+        12.07,
+        83.3,
+        15.93,
+        86.7
+      ],
+      "fixed": true,
+      "group": "IO_EXT",
+      "placeholder": false,
+      "side": "F.Cu"
+    },
+    "R20": {
+      "x": 17.0,
+      "y": 80.0,
+      "rotation": 90.0,
+      "bbox": [
+        16.05,
+        78.32,
+        17.95,
+        81.68
+      ],
+      "fixed": true,
+      "group": "IO_EXT",
+      "placeholder": false,
+      "side": "F.Cu"
+    },
+    "R21": {
+      "x": 17.0,
+      "y": 84.0,
+      "rotation": 90.0,
+      "bbox": [
+        16.05,
+        82.32,
+        17.95,
+        85.68
+      ],
+      "fixed": true,
+      "group": "IO_EXT",
+      "placeholder": false,
+      "side": "F.Cu"
+    },
+    "R23": {
+      "x": 13.5,
+      "y": 74.0,
+      "rotation": 90.0,
+      "bbox": [
+        12.55,
+        72.32,
+        14.45,
+        75.68
+      ],
+      "fixed": true,
+      "group": "IO_EXT",
+      "placeholder": false,
+      "side": "F.Cu"
+    },
+    "R24": {
+      "x": 16.0,
+      "y": 74.0,
+      "rotation": 90.0,
+      "bbox": [
+        15.05,
+        72.32,
+        16.95,
+        75.68
+      ],
+      "fixed": true,
+      "group": "IO_EXT",
+      "placeholder": false,
+      "side": "F.Cu"
+    },
+    "U9": {
+      "x": 60.0,
+      "y": 63.0,
+      "rotation": 180.0,
+      "bbox": [
+        56.15,
+        58.85,
+        63.85,
+        67.15
+      ],
+      "fixed": true,
+      "group": "IO16",
+      "placeholder": false,
+      "side": "F.Cu"
+    },
+    "R87": {
+      "x": 51.5,
+      "y": 59.0,
+      "rotation": 0.0,
+      "bbox": [
+        49.82,
+        58.05,
+        53.18,
+        59.95
+      ],
+      "fixed": true,
+      "group": "IO16",
+      "placeholder": false,
+      "side": "F.Cu"
+    },
+    "R88": {
+      "x": 51.5,
+      "y": 61.5,
+      "rotation": 0.0,
+      "bbox": [
+        49.82,
+        60.55,
+        53.18,
+        62.45
+      ],
+      "fixed": true,
+      "group": "IO16",
+      "placeholder": false,
+      "side": "F.Cu"
+    },
+    "R89": {
+      "x": 50.5,
+      "y": 64.0,
+      "rotation": 0.0,
+      "bbox": [
+        48.82,
+        63.05,
+        52.18,
+        64.95
+      ],
+      "fixed": true,
+      "group": "IO16",
+      "placeholder": false,
+      "side": "F.Cu"
+    },
+    "R90": {
+      "x": 50.5,
+      "y": 66.5,
+      "rotation": 0.0,
+      "bbox": [
+        48.82,
+        65.55,
+        52.18,
+        67.45
+      ],
+      "fixed": true,
+      "group": "IO16",
+      "placeholder": false,
+      "side": "F.Cu"
+    },
+    "R91": {
+      "x": 51.5,
+      "y": 69.0,
+      "rotation": 0.0,
+      "bbox": [
+        49.82,
+        68.05,
+        53.18,
+        69.95
+      ],
+      "fixed": true,
+      "group": "IO16",
+      "placeholder": false,
+      "side": "F.Cu"
+    },
+    "R124": {
+      "x": 47.5,
+      "y": 64.0,
+      "rotation": 90.0,
+      "bbox": [
+        46.55,
+        62.32,
+        48.45,
+        65.68
+      ],
+      "fixed": true,
+      "group": "IO16",
+      "placeholder": false,
+      "side": "F.Cu"
+    },
+    "R125": {
+      "x": 47.5,
+      "y": 68.0,
+      "rotation": 90.0,
+      "bbox": [
+        46.55,
+        66.32,
+        48.45,
+        69.68
+      ],
+      "fixed": true,
+      "group": "IO16",
+      "placeholder": false,
+      "side": "F.Cu"
+    },
+    "R92": {
+      "x": 55.0,
+      "y": 70.5,
+      "rotation": 90.0,
+      "bbox": [
+        54.05,
+        68.82,
+        55.95,
+        72.18
+      ],
+      "fixed": true,
+      "group": "IO16",
+      "placeholder": false,
+      "side": "F.Cu"
+    },
+    "R93": {
+      "x": 58.0,
+      "y": 70.5,
+      "rotation": 90.0,
+      "bbox": [
+        57.05,
+        68.82,
+        58.95,
+        72.18
+      ],
+      "fixed": true,
+      "group": "IO16",
+      "placeholder": false,
+      "side": "F.Cu"
+    },
+    "R94": {
+      "x": 61.0,
+      "y": 70.5,
+      "rotation": 90.0,
+      "bbox": [
+        60.05,
+        68.82,
+        61.95,
+        72.18
+      ],
+      "fixed": true,
+      "group": "IO16",
+      "placeholder": false,
+      "side": "F.Cu"
+    },
+    "R126": {
+      "x": 67.5,
+      "y": 59.0,
+      "rotation": 0.0,
+      "bbox": [
+        65.82,
+        58.05,
+        69.18,
+        59.95
+      ],
+      "fixed": true,
+      "group": "IO16",
+      "placeholder": false,
+      "side": "F.Cu"
+    },
+    "R127": {
+      "x": 67.5,
+      "y": 61.5,
+      "rotation": 0.0,
+      "bbox": [
+        65.82,
+        60.55,
+        69.18,
+        62.45
+      ],
+      "fixed": true,
+      "group": "IO16",
+      "placeholder": false,
+      "side": "F.Cu"
+    },
+    "R128": {
+      "x": 67.5,
+      "y": 64.0,
+      "rotation": 0.0,
+      "bbox": [
+        65.82,
+        63.05,
+        69.18,
+        64.95
+      ],
+      "fixed": true,
+      "group": "IO16",
+      "placeholder": false,
+      "side": "F.Cu"
+    },
+    "R129": {
+      "x": 67.5,
+      "y": 66.5,
+      "rotation": 0.0,
+      "bbox": [
+        65.82,
+        65.55,
+        69.18,
+        67.45
+      ],
+      "fixed": true,
+      "group": "IO16",
+      "placeholder": false,
+      "side": "F.Cu"
+    },
+    "R130": {
+      "x": 67.5,
+      "y": 69.0,
+      "rotation": 0.0,
+      "bbox": [
+        65.82,
+        68.05,
+        69.18,
+        69.95
+      ],
+      "fixed": true,
+      "group": "IO16",
+      "placeholder": false,
+      "side": "F.Cu"
+    },
+    "R131": {
+      "x": 55.0,
+      "y": 55.0,
+      "rotation": 90.0,
+      "bbox": [
+        54.05,
+        53.32,
+        55.95,
+        56.68
+      ],
+      "fixed": true,
+      "group": "IO16",
+      "placeholder": false,
+      "side": "F.Cu"
+    },
+    "R132": {
+      "x": 59.0,
+      "y": 55.0,
+      "rotation": 90.0,
+      "bbox": [
+        58.05,
+        53.32,
+        59.95,
+        56.68
+      ],
+      "fixed": true,
+      "group": "IO16",
+      "placeholder": false,
+      "side": "F.Cu"
+    },
+    "R133": {
+      "x": 63.0,
+      "y": 55.0,
+      "rotation": 90.0,
+      "bbox": [
+        62.05,
+        53.32,
+        63.95,
+        56.68
+      ],
+      "fixed": true,
+      "group": "IO16",
+      "placeholder": false,
+      "side": "F.Cu"
+    },
+    "R95": {
+      "x": 70.8,
+      "y": 55.0,
+      "rotation": 90.0,
+      "bbox": [
+        69.85,
+        53.32,
+        71.75,
+        56.68
+      ],
+      "fixed": true,
+      "group": "IO16",
+      "placeholder": false,
+      "side": "F.Cu"
+    },
+    "R96": {
+      "x": 73.8,
+      "y": 55.0,
+      "rotation": 90.0,
+      "bbox": [
+        72.85,
+        53.32,
+        74.75,
+        56.68
+      ],
+      "fixed": true,
+      "group": "IO16",
+      "placeholder": false,
+      "side": "F.Cu"
+    },
+    "C69": {
+      "x": 54.2,
+      "y": 66.575,
+      "rotation": 180.0,
+      "bbox": [
+        52.5,
+        65.595,
+        55.9,
+        67.555
+      ],
+      "fixed": true,
+      "group": "IO16",
+      "placeholder": false,
+      "side": "F.Cu"
+    },
+    "C68": {
+      "x": 54.2,
+      "y": 63.6,
+      "rotation": 180.0,
+      "bbox": [
+        52.5,
+        62.62,
+        55.9,
+        64.58
+      ],
+      "fixed": true,
+      "group": "IO16",
+      "placeholder": false,
+      "side": "F.Cu"
+    },
+    "U13": {
+      "x": 23.0,
+      "y": 80.0,
+      "rotation": 0.0,
+      "bbox": [
+        20.95,
+        78.3,
+        25.05,
+        81.7
+      ],
+      "fixed": true,
+      "group": "GAP1",
+      "placeholder": false,
+      "side": "F.Cu"
+    },
+    "C67": {
+      "x": 27.0,
+      "y": 80.0,
+      "rotation": 0.0,
+      "bbox": [
+        25.3,
+        79.02,
+        28.7,
+        80.98
+      ],
+      "fixed": true,
+      "group": "GAP1",
+      "placeholder": false,
+      "side": "F.Cu"
+    },
+    "C70": {
+      "x": 27.0,
+      "y": 84.0,
+      "rotation": 0.0,
+      "bbox": [
+        25.3,
+        83.02,
+        28.7,
+        84.98
+      ],
+      "fixed": true,
+      "group": "GAP1",
+      "placeholder": false,
+      "side": "F.Cu"
+    },
+    "R34": {
+      "x": 31.0,
+      "y": 84.0,
+      "rotation": 90.0,
+      "bbox": [
+        30.05,
+        82.32,
+        31.95,
+        85.68
+      ],
+      "fixed": true,
+      "group": "GAP1",
+      "placeholder": false,
+      "side": "F.Cu"
+    },
+    "R36": {
+      "x": 31.0,
+      "y": 80.0,
+      "rotation": 90.0,
+      "bbox": [
+        30.05,
+        78.32,
+        31.95,
+        81.68
+      ],
+      "fixed": true,
+      "group": "GAP1",
+      "placeholder": false,
+      "side": "F.Cu"
+    },
+    "R37": {
+      "x": 18.0,
+      "y": 77.0,
+      "rotation": 0.0,
+      "bbox": [
+        16.32,
+        76.05,
+        19.68,
+        77.95
+      ],
+      "fixed": true,
+      "group": "GAP1",
+      "placeholder": false,
+      "side": "F.Cu"
+    },
+    "R100": {
+      "x": 31.0,
+      "y": 87.0,
+      "rotation": 0.0,
+      "bbox": [
+        29.32,
+        86.05,
+        32.68,
+        87.95
+      ],
+      "fixed": true,
+      "group": "GAP1",
+      "placeholder": false,
+      "side": "F.Cu"
+    },
+    "R101": {
+      "x": 19.0,
+      "y": 83.5,
+      "rotation": 90.0,
+      "bbox": [
+        18.05,
+        81.82,
+        19.95,
+        85.18
+      ],
+      "fixed": true,
+      "group": "GAP1",
+      "placeholder": false,
+      "side": "F.Cu"
+    },
+    "R102": {
+      "x": 22.0,
+      "y": 83.5,
+      "rotation": 90.0,
+      "bbox": [
+        21.05,
+        81.82,
+        22.95,
+        85.18
+      ],
+      "fixed": true,
+      "group": "GAP1",
+      "placeholder": false,
+      "side": "F.Cu"
+    },
+    "RV1": {
+      "x": 19.015,
+      "y": 96.54,
+      "rotation": 0.0,
+      "bbox": [
+        13.985,
+        88.98,
+        24.015,
+        99.02
+      ],
+      "fixed": true,
+      "group": "GAP1",
+      "placeholder": false,
+      "side": "F.Cu"
+    },
+    "RV4": {
+      "x": 30.015,
+      "y": 96.54,
+      "rotation": 0.0,
+      "bbox": [
+        24.985,
+        88.98,
+        35.015,
+        99.02
+      ],
+      "fixed": true,
+      "group": "GAP1",
+      "placeholder": false,
+      "side": "F.Cu"
+    },
+    "R109": {
+      "x": 18.0,
+      "y": 87.0,
+      "rotation": 0.0,
+      "bbox": [
+        16.32,
+        86.05,
+        19.68,
+        87.95
+      ],
+      "fixed": true,
+      "group": "GAP1",
+      "placeholder": false,
+      "side": "F.Cu"
+    },
+    "R110": {
+      "x": 22.0,
+      "y": 87.0,
+      "rotation": 0.0,
+      "bbox": [
+        20.32,
+        86.05,
+        23.68,
+        87.95
+      ],
+      "fixed": true,
+      "group": "GAP1",
+      "placeholder": false,
+      "side": "F.Cu"
+    },
+    "R111": {
+      "x": 26.0,
+      "y": 87.0,
+      "rotation": 90.0,
+      "bbox": [
+        25.05,
+        85.32,
+        26.95,
+        88.68
+      ],
+      "fixed": true,
+      "group": "GAP1",
+      "placeholder": false,
+      "side": "F.Cu"
+    },
+    "U14": {
+      "x": 45.0,
+      "y": 80.0,
+      "rotation": 0.0,
+      "bbox": [
+        42.95,
+        78.3,
+        47.05,
+        81.7
+      ],
+      "fixed": true,
+      "group": "GAP2",
+      "placeholder": false,
+      "side": "F.Cu"
+    },
+    "C66": {
+      "x": 49.0,
+      "y": 80.0,
+      "rotation": 0.0,
+      "bbox": [
+        47.3,
+        79.02,
+        50.7,
+        80.98
+      ],
+      "fixed": true,
+      "group": "GAP2",
+      "placeholder": false,
+      "side": "F.Cu"
+    },
+    "C71": {
+      "x": 49.0,
+      "y": 84.0,
+      "rotation": 0.0,
+      "bbox": [
+        47.3,
+        83.02,
+        50.7,
+        84.98
+      ],
+      "fixed": true,
+      "group": "GAP2",
+      "placeholder": false,
+      "side": "F.Cu"
+    },
+    "R35": {
+      "x": 53.0,
+      "y": 84.0,
+      "rotation": 90.0,
+      "bbox": [
+        52.05,
+        82.32,
+        53.95,
+        85.68
+      ],
+      "fixed": true,
+      "group": "GAP2",
+      "placeholder": false,
+      "side": "F.Cu"
+    },
+    "R31": {
+      "x": 53.0,
+      "y": 80.0,
+      "rotation": 90.0,
+      "bbox": [
+        52.05,
+        78.32,
+        53.95,
+        81.68
+      ],
+      "fixed": true,
+      "group": "GAP2",
+      "placeholder": false,
+      "side": "F.Cu"
+    },
+    "R32": {
+      "x": 40.0,
+      "y": 77.0,
+      "rotation": 0.0,
+      "bbox": [
+        38.32,
+        76.05,
+        41.68,
+        77.95
+      ],
+      "fixed": true,
+      "group": "GAP2",
+      "placeholder": false,
+      "side": "F.Cu"
+    },
+    "R103": {
+      "x": 53.0,
+      "y": 87.0,
+      "rotation": 0.0,
+      "bbox": [
+        51.32,
+        86.05,
+        54.68,
+        87.95
+      ],
+      "fixed": true,
+      "group": "GAP2",
+      "placeholder": false,
+      "side": "F.Cu"
+    },
+    "R104": {
+      "x": 41.0,
+      "y": 83.5,
+      "rotation": 90.0,
+      "bbox": [
+        40.05,
+        81.82,
+        41.95,
+        85.18
+      ],
+      "fixed": true,
+      "group": "GAP2",
+      "placeholder": false,
+      "side": "F.Cu"
+    },
+    "R105": {
+      "x": 44.0,
+      "y": 83.5,
+      "rotation": 90.0,
+      "bbox": [
+        43.05,
+        81.82,
+        44.95,
+        85.18
+      ],
+      "fixed": true,
+      "group": "GAP2",
+      "placeholder": false,
+      "side": "F.Cu"
+    },
+    "RV2": {
+      "x": 41.015,
+      "y": 96.54,
+      "rotation": 0.0,
+      "bbox": [
+        35.985,
+        88.98,
+        46.015,
+        99.02
+      ],
+      "fixed": true,
+      "group": "GAP2",
+      "placeholder": false,
+      "side": "F.Cu"
+    },
+    "RV5": {
+      "x": 52.015,
+      "y": 96.54,
+      "rotation": 0.0,
+      "bbox": [
+        46.985,
+        88.98,
+        57.015,
+        99.02
+      ],
+      "fixed": true,
+      "group": "GAP2",
+      "placeholder": false,
+      "side": "F.Cu"
+    },
+    "R112": {
+      "x": 40.0,
+      "y": 87.0,
+      "rotation": 0.0,
+      "bbox": [
+        38.32,
+        86.05,
+        41.68,
+        87.95
+      ],
+      "fixed": true,
+      "group": "GAP2",
+      "placeholder": false,
+      "side": "F.Cu"
+    },
+    "R113": {
+      "x": 44.0,
+      "y": 87.0,
+      "rotation": 0.0,
+      "bbox": [
+        42.32,
+        86.05,
+        45.68,
+        87.95
+      ],
+      "fixed": true,
+      "group": "GAP2",
+      "placeholder": false,
+      "side": "F.Cu"
+    },
+    "R114": {
+      "x": 48.0,
+      "y": 87.0,
+      "rotation": 90.0,
+      "bbox": [
+        47.05,
+        85.32,
+        48.95,
+        88.68
+      ],
+      "fixed": true,
+      "group": "GAP2",
+      "placeholder": false,
+      "side": "F.Cu"
+    },
+    "U15": {
+      "x": 67.0,
+      "y": 80.0,
+      "rotation": 0.0,
+      "bbox": [
+        64.95,
+        78.3,
+        69.05,
+        81.7
+      ],
+      "fixed": true,
+      "group": "RIBBON",
+      "placeholder": false,
+      "side": "F.Cu"
+    },
+    "C65": {
+      "x": 71.0,
+      "y": 80.0,
+      "rotation": 0.0,
+      "bbox": [
+        69.3,
+        79.02,
+        72.7,
+        80.98
+      ],
+      "fixed": true,
+      "group": "RIBBON",
+      "placeholder": false,
+      "side": "F.Cu"
+    },
+    "C72": {
+      "x": 71.0,
+      "y": 84.0,
+      "rotation": 0.0,
+      "bbox": [
+        69.3,
+        83.02,
+        72.7,
+        84.98
+      ],
+      "fixed": true,
+      "group": "RIBBON",
+      "placeholder": false,
+      "side": "F.Cu"
+    },
+    "R33": {
+      "x": 74.5,
+      "y": 84.0,
+      "rotation": 90.0,
+      "bbox": [
+        73.55,
+        82.32,
+        75.45,
+        85.68
+      ],
+      "fixed": true,
+      "group": "RIBBON",
+      "placeholder": false,
+      "side": "F.Cu"
+    },
+    "R41": {
+      "x": 75.0,
+      "y": 80.0,
+      "rotation": 90.0,
+      "bbox": [
+        74.05,
+        78.32,
+        75.95,
+        81.68
+      ],
+      "fixed": true,
+      "group": "RIBBON",
+      "placeholder": false,
+      "side": "F.Cu"
+    },
+    "R38": {
+      "x": 62.0,
+      "y": 77.0,
+      "rotation": 0.0,
+      "bbox": [
+        60.32,
+        76.05,
+        63.68,
+        77.95
+      ],
+      "fixed": true,
+      "group": "RIBBON",
+      "placeholder": false,
+      "side": "F.Cu"
+    },
+    "R106": {
+      "x": 73.5,
+      "y": 87.0,
+      "rotation": 0.0,
+      "bbox": [
+        71.82,
+        86.05,
+        75.18,
+        87.95
+      ],
+      "fixed": true,
+      "group": "RIBBON",
+      "placeholder": false,
+      "side": "F.Cu"
+    },
+    "R107": {
+      "x": 63.0,
+      "y": 83.5,
+      "rotation": 90.0,
+      "bbox": [
+        62.05,
+        81.82,
+        63.95,
+        85.18
+      ],
+      "fixed": true,
+      "group": "RIBBON",
+      "placeholder": false,
+      "side": "F.Cu"
+    },
+    "R108": {
+      "x": 66.0,
+      "y": 83.5,
+      "rotation": 90.0,
+      "bbox": [
+        65.05,
+        81.82,
+        66.95,
+        85.18
+      ],
+      "fixed": true,
+      "group": "RIBBON",
+      "placeholder": false,
+      "side": "F.Cu"
+    },
+    "RV3": {
+      "x": 63.015,
+      "y": 96.54,
+      "rotation": 0.0,
+      "bbox": [
+        57.985,
+        88.98,
+        68.015,
+        99.02
+      ],
+      "fixed": true,
+      "group": "RIBBON",
+      "placeholder": false,
+      "side": "F.Cu"
+    },
+    "RV6": {
+      "x": 74.015,
+      "y": 96.54,
+      "rotation": 0.0,
+      "bbox": [
+        68.985,
+        88.98,
+        79.015,
+        99.02
+      ],
+      "fixed": true,
+      "group": "RIBBON",
+      "placeholder": false,
+      "side": "F.Cu"
+    },
+    "R115": {
+      "x": 62.0,
+      "y": 87.0,
+      "rotation": 0.0,
+      "bbox": [
+        60.32,
+        86.05,
+        63.68,
+        87.95
+      ],
+      "fixed": true,
+      "group": "RIBBON",
+      "placeholder": false,
+      "side": "F.Cu"
+    },
+    "R116": {
+      "x": 66.0,
+      "y": 87.0,
+      "rotation": 0.0,
+      "bbox": [
+        64.32,
+        86.05,
+        67.68,
+        87.95
+      ],
+      "fixed": true,
+      "group": "RIBBON",
+      "placeholder": false,
+      "side": "F.Cu"
+    },
+    "R117": {
+      "x": 70.0,
+      "y": 87.0,
+      "rotation": 90.0,
+      "bbox": [
+        69.05,
+        85.32,
+        70.95,
+        88.68
+      ],
+      "fixed": true,
+      "group": "RIBBON",
+      "placeholder": false,
+      "side": "F.Cu"
+    },
+    "P7": {
+      "x": 19.0,
+      "y": 105.0,
+      "rotation": 0.0,
+      "bbox": [
+        15.5,
+        99.4,
+        22.5,
+        110.6
+      ],
+      "fixed": true,
+      "group": "GAP1",
+      "placeholder": false,
+      "side": "F.Cu"
+    },
+    "P8": {
+      "x": 30.0,
+      "y": 105.0,
+      "rotation": 0.0,
+      "bbox": [
+        26.5,
+        99.4,
+        33.5,
+        110.6
+      ],
+      "fixed": true,
+      "group": "GAP1",
+      "placeholder": false,
+      "side": "F.Cu"
+    },
+    "P5": {
+      "x": 46.0,
+      "y": 105.0,
+      "rotation": 0.0,
+      "bbox": [
+        40.5,
+        99.4,
+        51.5,
+        110.6
+      ],
+      "fixed": true,
+      "group": "GAP2",
+      "placeholder": false,
+      "side": "F.Cu"
+    },
+    "P6": {
+      "x": 65.0,
+      "y": 105.0,
+      "rotation": 0.0,
+      "bbox": [
+        60.5,
+        99.4,
+        69.5,
+        110.6
+      ],
+      "fixed": true,
+      "group": "RIBBON",
+      "placeholder": false,
+      "side": "F.Cu"
+    },
+    "U3": {
+      "x": 108.0,
+      "y": 59.0,
+      "rotation": -90.0,
+      "bbox": [
+        106.55,
+        55.85,
+        116.85,
+        86.15
+      ],
+      "fixed": true,
+      "group": "MOTOR",
+      "placeholder": false,
+      "side": "F.Cu"
+    },
+    "P2": {
+      "x": 113.0,
+      "y": 108.0,
+      "rotation": 0.0,
+      "bbox": [
+        107.5,
+        102.4,
+        118.5,
+        113.6
+      ],
+      "fixed": true,
+      "group": "MOTOR",
+      "placeholder": false,
+      "side": "F.Cu"
+    },
+    "F1": {
+      "x": 104.0,
+      "y": 54.0,
+      "rotation": 0.0,
+      "bbox": [
+        100.31,
+        52.17,
+        107.69,
+        55.83
+      ],
+      "fixed": true,
+      "group": "MOTOR",
+      "placeholder": false,
+      "side": "F.Cu"
+    },
+    "C25": {
+      "x": 94.25,
+      "y": 60.0,
+      "rotation": 0.0,
+      "bbox": [
+        91.75,
+        55.75,
+        100.25,
+        64.25
+      ],
+      "fixed": true,
+      "group": "MOTOR",
+      "placeholder": false,
+      "side": "F.Cu"
+    },
+    "C26": {
+      "x": 118.0,
+      "y": 63.0,
+      "rotation": 90.0,
+      "bbox": [
+        117.02,
+        61.3,
+        118.98,
+        64.7
+      ],
+      "fixed": true,
+      "group": "MOTOR",
+      "placeholder": false,
+      "side": "F.Cu"
+    },
+    "C50": {
+      "x": 118.0,
+      "y": 77.0,
+      "rotation": 90.0,
+      "bbox": [
+        117.02,
+        75.3,
+        118.98,
+        78.7
+      ],
+      "fixed": true,
+      "group": "MOTOR",
+      "placeholder": false,
+      "side": "F.Cu"
+    },
+    "R11": {
+      "x": 101.0,
+      "y": 73.0,
+      "rotation": 180.0,
+      "bbox": [
+        97.17,
+        71.07,
+        104.83,
+        74.93
+      ],
+      "fixed": true,
+      "group": "MOTOR",
+      "placeholder": false,
+      "side": "F.Cu"
+    },
+    "C51": {
+      "x": 118.0,
+      "y": 83.0,
+      "rotation": -90.0,
+      "bbox": [
+        117.02,
+        81.3,
+        118.98,
+        84.7
+      ],
+      "fixed": true,
+      "group": "MOTOR",
+      "placeholder": false,
+      "side": "F.Cu"
+    },
+    "C24": {
+      "x": 104.0,
+      "y": 63.0,
+      "rotation": 180.0,
+      "bbox": [
+        102.3,
+        62.02,
+        105.7,
+        63.98
+      ],
+      "fixed": true,
+      "group": "MOTOR",
+      "placeholder": false,
+      "side": "F.Cu"
+    },
+    "TP1": {
+      "x": 91.0,
+      "y": 66.0,
+      "rotation": 0.0,
+      "bbox": [
+        89.5,
+        64.5,
+        92.5,
+        67.5
+      ],
+      "fixed": true,
+      "group": "MOTOR",
+      "placeholder": false,
+      "side": "F.Cu"
+    },
+    "R6": {
+      "x": 95.0,
+      "y": 67.0,
+      "rotation": 0.0,
+      "bbox": [
+        93.32,
+        66.05,
+        96.68,
+        67.95
+      ],
+      "fixed": true,
+      "group": "MOTOR",
+      "placeholder": false,
+      "side": "F.Cu"
+    },
+    "R5": {
+      "x": 104.0,
+      "y": 57.0,
+      "rotation": 0.0,
+      "bbox": [
+        102.32,
+        56.05,
+        105.68,
+        57.95
+      ],
+      "fixed": true,
+      "group": "MOTOR",
+      "placeholder": false,
+      "side": "F.Cu"
+    },
+    "TP2": {
+      "x": 89.0,
+      "y": 53.0,
+      "rotation": 0.0,
+      "bbox": [
+        87.5,
+        51.5,
+        90.5,
+        54.5
+      ],
+      "fixed": true,
+      "group": "MOTOR",
+      "placeholder": false,
+      "side": "F.Cu"
+    },
+    "R7": {
+      "x": 104.0,
+      "y": 87.0,
+      "rotation": 0.0,
+      "bbox": [
+        102.32,
+        86.05,
+        105.68,
+        87.95
+      ],
+      "fixed": true,
+      "group": "MOTOR",
+      "placeholder": false,
+      "side": "F.Cu"
+    },
+    "TP3": {
+      "x": 104.0,
+      "y": 90.0,
+      "rotation": 0.0,
+      "bbox": [
+        102.5,
+        88.5,
+        105.5,
+        91.5
+      ],
+      "fixed": true,
+      "group": "MOTOR",
+      "placeholder": false,
+      "side": "F.Cu"
+    },
+    "TP4": {
+      "x": 115.0,
+      "y": 90.0,
+      "rotation": 0.0,
+      "bbox": [
+        113.5,
+        88.5,
+        116.5,
+        91.5
+      ],
+      "fixed": true,
+      "group": "MOTOR",
+      "placeholder": false,
+      "side": "F.Cu"
+    },
+    "R120": {
+      "x": 104.0,
+      "y": 84.5,
+      "rotation": 0.0,
+      "bbox": [
+        102.32,
+        83.55,
+        105.68,
+        85.45
+      ],
+      "fixed": true,
+      "group": "MOTOR",
+      "placeholder": false,
+      "side": "F.Cu"
+    },
+    "R121": {
+      "x": 89.0,
+      "y": 71.0,
+      "rotation": 90.0,
+      "bbox": [
+        88.05,
+        69.32,
+        89.95,
+        72.68
+      ],
+      "fixed": true,
+      "group": "MOTOR",
+      "placeholder": false,
+      "side": "F.Cu"
+    },
+    "R122": {
+      "x": 92.0,
+      "y": 71.0,
+      "rotation": 90.0,
+      "bbox": [
+        91.05,
+        69.32,
+        92.95,
+        72.68
+      ],
+      "fixed": true,
+      "group": "MOTOR",
+      "placeholder": false,
+      "side": "F.Cu"
+    },
+    "R123": {
+      "x": 95.0,
+      "y": 71.0,
+      "rotation": 90.0,
+      "bbox": [
+        94.05,
+        69.32,
+        95.95,
+        72.68
+      ],
+      "fixed": true,
+      "group": "MOTOR",
+      "placeholder": false,
+      "side": "F.Cu"
+    },
+    "RV7": {
+      "x": 84.015,
+      "y": 65.54,
+      "rotation": 0.0,
+      "bbox": [
+        78.985,
+        57.98,
+        89.015,
+        68.02
+      ],
+      "fixed": true,
+      "group": "MOTOR",
+      "placeholder": false,
+      "side": "F.Cu"
+    },
+    "R8": {
+      "x": 80.5,
+      "y": 55.5,
+      "rotation": 90.0,
+      "bbox": [
+        79.55,
+        53.82,
+        81.45,
+        57.18
+      ],
+      "fixed": true,
+      "group": "MOTOR",
+      "placeholder": false,
+      "side": "F.Cu"
+    },
+    "R9": {
+      "x": 86.5,
+      "y": 55.5,
+      "rotation": 90.0,
+      "bbox": [
+        85.55,
+        53.82,
+        87.45,
+        57.18
+      ],
+      "fixed": true,
+      "group": "MOTOR",
+      "placeholder": false,
+      "side": "F.Cu"
+    },
+    "R118": {
+      "x": 80.5,
+      "y": 70.0,
+      "rotation": 90.0,
+      "bbox": [
+        79.55,
+        68.32,
+        81.45,
+        71.68
+      ],
+      "fixed": true,
+      "group": "MOTOR",
+      "placeholder": false,
+      "side": "F.Cu"
+    },
+    "R119": {
+      "x": 86.5,
+      "y": 70.0,
+      "rotation": 90.0,
+      "bbox": [
+        85.55,
+        68.32,
+        87.45,
+        71.68
+      ],
+      "fixed": true,
+      "group": "MOTOR",
+      "placeholder": false,
+      "side": "F.Cu"
+    },
+    "H1": {
+      "x": 91.0,
+      "y": 107.0,
+      "rotation": 0.0,
+      "bbox": [
+        76.0,
+        105.0,
+        106.0,
+        109.0
+      ],
+      "fixed": true,
+      "group": "PRINT",
+      "placeholder": false,
+      "side": "F.Cu"
+    },
+    "U8": {
+      "x": 84.0,
+      "y": 81.0,
+      "rotation": 180.0,
+      "bbox": [
+        78.07,
+        74.35,
+        89.93,
+        87.65
+      ],
+      "fixed": true,
+      "group": "PRINT",
+      "placeholder": false,
+      "side": "F.Cu"
+    },
+    "C6": {
+      "x": 94.25,
+      "y": 87.5,
+      "rotation": 0.0,
+      "bbox": [
+        91.75,
+        83.25,
+        100.25,
+        91.75
+      ],
+      "fixed": true,
+      "group": "PRINT",
+      "placeholder": false,
+      "side": "F.Cu"
+    },
+    "Q1": {
+      "x": 110.84,
+      "y": 96.0,
+      "rotation": 0.0,
+      "bbox": [
+        104.45,
+        92.5,
+        115.55,
+        99.5
+      ],
+      "fixed": true,
+      "group": "PRINT",
+      "placeholder": false,
+      "side": "F.Cu"
+    },
+    "D2": {
+      "x": 101.0,
+      "y": 96.0,
+      "rotation": 0.0,
+      "bbox": [
+        98.35,
+        94.9,
+        103.65,
+        97.1
+      ],
+      "fixed": true,
+      "group": "PRINT",
+      "placeholder": false,
+      "side": "F.Cu"
+    },
+    "R42": {
+      "x": 101.0,
+      "y": 99.0,
+      "rotation": 0.0,
+      "bbox": [
+        99.32,
+        98.05,
+        102.68,
+        99.95
+      ],
+      "fixed": true,
+      "group": "PRINT",
+      "placeholder": false,
+      "side": "F.Cu"
+    },
+    "Q5": {
+      "x": 95.0,
+      "y": 96.0,
+      "rotation": 0.0,
+      "bbox": [
+        93.07,
+        94.3,
+        96.93,
+        97.7
+      ],
+      "fixed": true,
+      "group": "PRINT",
+      "placeholder": false,
+      "side": "F.Cu"
+    },
+    "R46": {
+      "x": 101.0,
+      "y": 93.5,
+      "rotation": 0.0,
+      "bbox": [
+        99.32,
+        92.55,
+        102.68,
+        94.45
+      ],
+      "fixed": true,
+      "group": "PRINT",
+      "placeholder": false,
+      "side": "F.Cu"
+    },
+    "R48": {
+      "x": 98.0,
+      "y": 99.0,
+      "rotation": 90.0,
+      "bbox": [
+        97.05,
+        97.32,
+        98.95,
+        100.68
+      ],
+      "fixed": true,
+      "group": "PRINT",
+      "placeholder": false,
+      "side": "F.Cu"
+    },
+    "R50": {
+      "x": 95.0,
+      "y": 100.0,
+      "rotation": 0.0,
+      "bbox": [
+        93.32,
+        99.05,
+        96.68,
+        100.95
+      ],
+      "fixed": true,
+      "group": "PRINT",
+      "placeholder": false,
+      "side": "F.Cu"
+    },
+    "Q6": {
+      "x": 76.0,
+      "y": 74.0,
+      "rotation": 0.0,
+      "bbox": [
+        74.07,
+        72.3,
+        77.93,
+        75.7
+      ],
+      "fixed": true,
+      "group": "PRINT",
+      "placeholder": false,
+      "side": "F.Cu"
+    },
+    "R78": {
+      "x": 72.0,
+      "y": 74.0,
+      "rotation": 0.0,
+      "bbox": [
+        70.32,
+        73.05,
+        73.68,
+        74.95
+      ],
+      "fixed": true,
+      "group": "PRINT",
+      "placeholder": false,
+      "side": "F.Cu"
+    },
+    "R85": {
+      "x": 76.0,
+      "y": 69.0,
+      "rotation": 0.0,
+      "bbox": [
+        74.32,
+        68.05,
+        77.68,
+        69.95
+      ],
+      "fixed": true,
+      "group": "PRINT",
+      "placeholder": false,
+      "side": "F.Cu"
+    },
+    "R76": {
+      "x": 76.0,
+      "y": 71.3,
+      "rotation": 0.0,
+      "bbox": [
+        74.32,
+        70.35,
+        77.68,
+        72.25
+      ],
+      "fixed": true,
+      "group": "PRINT",
+      "placeholder": false,
+      "side": "F.Cu"
+    },
+    "R59": {
+      "x": 81.0,
+      "y": 94.5,
+      "rotation": 90.0,
+      "bbox": [
+        80.05,
+        92.82,
+        81.95,
+        96.18
+      ],
+      "fixed": true,
+      "group": "PRINT",
+      "placeholder": false,
+      "side": "F.Cu"
+    },
+    "R64": {
+      "x": 84.3,
+      "y": 94.5,
+      "rotation": 90.0,
+      "bbox": [
+        83.35,
+        92.82,
+        85.25,
+        96.18
+      ],
+      "fixed": true,
+      "group": "PRINT",
+      "placeholder": false,
+      "side": "F.Cu"
+    },
+    "R70": {
+      "x": 87.6,
+      "y": 94.5,
+      "rotation": 90.0,
+      "bbox": [
+        86.65,
+        92.82,
+        88.55,
+        96.18
+      ],
+      "fixed": true,
+      "group": "PRINT",
+      "placeholder": false,
+      "side": "F.Cu"
+    },
+    "R74": {
+      "x": 90.9,
+      "y": 94.5,
+      "rotation": 90.0,
+      "bbox": [
+        89.95,
+        92.82,
+        91.85,
+        96.18
+      ],
+      "fixed": true,
+      "group": "PRINT",
+      "placeholder": false,
+      "side": "F.Cu"
+    },
+    "R73": {
+      "x": 81.0,
+      "y": 98.5,
+      "rotation": 90.0,
+      "bbox": [
+        80.05,
+        96.82,
+        81.95,
+        100.18
+      ],
+      "fixed": true,
+      "group": "PRINT",
+      "placeholder": false,
+      "side": "F.Cu"
+    },
+    "R75": {
+      "x": 84.3,
+      "y": 98.5,
+      "rotation": 90.0,
+      "bbox": [
+        83.35,
+        96.82,
+        85.25,
+        100.18
+      ],
+      "fixed": true,
+      "group": "PRINT",
+      "placeholder": false,
+      "side": "F.Cu"
+    },
+    "R77": {
+      "x": 87.6,
+      "y": 98.5,
+      "rotation": 90.0,
+      "bbox": [
+        86.65,
+        96.82,
+        88.55,
+        100.18
+      ],
+      "fixed": true,
+      "group": "PRINT",
+      "placeholder": false,
+      "side": "F.Cu"
+    },
+    "R79": {
+      "x": 90.9,
+      "y": 98.5,
+      "rotation": 90.0,
+      "bbox": [
+        89.95,
+        96.82,
+        91.85,
+        100.18
+      ],
+      "fixed": true,
+      "group": "PRINT",
+      "placeholder": false,
+      "side": "F.Cu"
+    },
+    "R4": {
+      "x": 91.5,
+      "y": 77.3,
+      "rotation": 90.0,
+      "bbox": [
+        90.55,
+        75.62,
+        92.45,
+        78.98
+      ],
+      "fixed": true,
+      "group": "PRINT",
+      "placeholder": false,
+      "side": "F.Cu"
+    },
+    "R44": {
+      "x": 94.2,
+      "y": 77.3,
+      "rotation": 90.0,
+      "bbox": [
+        93.25,
+        75.62,
+        95.15,
+        78.98
+      ],
+      "fixed": true,
+      "group": "PRINT",
+      "placeholder": false,
+      "side": "F.Cu"
+    },
+    "R49": {
+      "x": 96.9,
+      "y": 77.3,
+      "rotation": 90.0,
+      "bbox": [
+        95.95,
+        75.62,
+        97.85,
+        78.98
+      ],
+      "fixed": true,
+      "group": "PRINT",
+      "placeholder": false,
+      "side": "F.Cu"
+    },
+    "R52": {
+      "x": 99.6,
+      "y": 77.3,
+      "rotation": 90.0,
+      "bbox": [
+        98.65,
+        75.62,
+        100.55,
+        78.98
+      ],
+      "fixed": true,
+      "group": "PRINT",
+      "placeholder": false,
+      "side": "F.Cu"
+    },
+    "R10": {
+      "x": 91.5,
+      "y": 80.8,
+      "rotation": 90.0,
+      "bbox": [
+        90.55,
+        79.12,
+        92.45,
+        82.48
+      ],
+      "fixed": true,
+      "group": "PRINT",
+      "placeholder": false,
+      "side": "F.Cu"
+    },
+    "R47": {
+      "x": 94.2,
+      "y": 80.8,
+      "rotation": 90.0,
+      "bbox": [
+        93.25,
+        79.12,
+        95.15,
+        82.48
+      ],
+      "fixed": true,
+      "group": "PRINT",
+      "placeholder": false,
+      "side": "F.Cu"
+    },
+    "R51": {
+      "x": 96.9,
+      "y": 80.8,
+      "rotation": 90.0,
+      "bbox": [
+        95.95,
+        79.12,
+        97.85,
+        82.48
+      ],
+      "fixed": true,
+      "group": "PRINT",
+      "placeholder": false,
+      "side": "F.Cu"
+    },
+    "R53": {
+      "x": 99.6,
+      "y": 80.8,
+      "rotation": 90.0,
+      "bbox": [
+        98.65,
+        79.12,
+        100.55,
+        82.48
+      ],
+      "fixed": true,
+      "group": "PRINT",
+      "placeholder": false,
+      "side": "F.Cu"
+    },
+    "R55": {
+      "x": 92.0,
+      "y": 102.5,
+      "rotation": 0.0,
+      "bbox": [
+        90.32,
+        101.55,
+        93.68,
+        103.45
+      ],
+      "fixed": true,
+      "group": "PRINT",
+      "placeholder": false,
+      "side": "F.Cu"
+    },
+    "R65": {
+      "x": 82.0,
+      "y": 90.5,
+      "rotation": 0.0,
+      "bbox": [
+        80.32,
+        89.55,
+        83.68,
+        91.45
+      ],
+      "fixed": true,
+      "group": "PRINT",
+      "placeholder": false,
+      "side": "F.Cu"
+    },
+    "R45": {
+      "x": 80.0,
+      "y": 102.5,
+      "rotation": 0.0,
+      "bbox": [
+        78.32,
+        101.55,
+        81.68,
+        103.45
+      ],
+      "fixed": true,
+      "group": "PRINT",
+      "placeholder": false,
+      "side": "F.Cu"
+    },
+    "C63": {
+      "x": 84.0,
+      "y": 102.5,
+      "rotation": 0.0,
+      "bbox": [
+        82.3,
+        101.52,
+        85.7,
+        103.48
+      ],
+      "fixed": true,
+      "group": "PRINT",
+      "placeholder": false,
+      "side": "F.Cu"
+    },
+    "C64": {
+      "x": 88.0,
+      "y": 102.5,
+      "rotation": 0.0,
+      "bbox": [
+        86.3,
+        101.52,
+        89.7,
+        103.48
+      ],
+      "fixed": true,
+      "group": "PRINT",
+      "placeholder": false,
+      "side": "F.Cu"
+    },
+    "L1": {
+      "x": 105.7,
+      "y": 26.0,
+      "rotation": 0.0,
+      "bbox": [
+        100.0,
+        20.5,
+        111.4,
+        31.5
+      ],
+      "fixed": true,
+      "group": "POWER",
+      "placeholder": false,
+      "side": "F.Cu"
+    },
+    "P1": {
+      "x": 7.59,
+      "y": 64.4,
+      "rotation": -90.0,
+      "bbox": [
+        2.04,
+        54.65,
+        9.96,
+        74.15
+      ],
+      "fixed": true,
+      "group": "RFID",
+      "placeholder": false,
+      "side": "F.Cu"
+    },
+    "R43": {
+      "x": 73.0,
+      "y": 102.5,
+      "rotation": 0.0,
+      "bbox": [
+        71.32,
+        101.55,
+        74.68,
+        103.45
+      ],
+      "fixed": true,
+      "group": "PRINT",
+      "placeholder": false,
+      "side": "F.Cu"
+    },
+    "C35": {
+      "x": 73.0,
+      "y": 105.0,
+      "rotation": 0.0,
+      "bbox": [
+        71.3,
+        104.02,
+        74.7,
+        105.98
+      ],
+      "fixed": true,
+      "group": "PRINT",
+      "placeholder": false,
+      "side": "F.Cu"
+    },
+    "C58": {
+      "x": 73.0,
+      "y": 107.5,
+      "rotation": 0.0,
+      "bbox": [
+        71.3,
+        106.52,
+        74.7,
+        108.48
+      ],
+      "fixed": true,
+      "group": "PRINT",
+      "placeholder": false,
+      "side": "F.Cu"
+    },
+    "R12": {
+      "x": 101.0,
+      "y": 68.0,
+      "rotation": 180.0,
+      "bbox": [
+        97.17,
+        66.07,
+        104.83,
+        69.93
+      ],
+      "fixed": true,
+      "group": "MOTOR",
+      "placeholder": false,
+      "side": "F.Cu"
+    }
+  },
+  "groups": {
+    "IO_EXT": [
+      "B1",
+      "C59",
+      "C60",
+      "C61",
+      "C62",
+      "D4",
+      "P3",
+      "P4",
+      "Q2",
+      "Q3",
+      "Q4",
+      "R17",
+      "R18",
+      "R19",
+      "R20",
+      "R21",
+      "R22",
+      "R23",
+      "R24"
+    ],
+    "POWER": [
+      "C1",
+      "C2",
+      "C3",
+      "C4",
+      "C5",
+      "C8",
+      "C9",
+      "C10",
+      "C28",
+      "C52",
+      "C53",
+      "C54",
+      "C55",
+      "D1",
+      "D10",
+      "D11",
+      "IC1",
+      "JDC1",
+      "L1",
+      "LED1",
+      "R1",
+      "R2",
+      "R3",
+      "R82",
+      "R83",
+      "SW1",
+      "U1"
+    ],
+    "PRINT": [
+      "C6",
+      "C35",
+      "C58",
+      "C63",
+      "C64",
+      "D2",
+      "H1",
+      "Q1",
+      "Q5",
+      "Q6",
+      "R4",
+      "R10",
+      "R42",
+      "R43",
+      "R44",
+      "R45",
+      "R46",
+      "R47",
+      "R48",
+      "R49",
+      "R50",
+      "R51",
+      "R52",
+      "R53",
+      "R55",
+      "R59",
+      "R64",
+      "R65",
+      "R70",
+      "R73",
+      "R74",
+      "R75",
+      "R76",
+      "R77",
+      "R78",
+      "R79",
+      "R85",
+      "U8"
+    ],
+    "RS232": [
+      "C11",
+      "C12",
+      "C44",
+      "C45",
+      "C48",
+      "C49",
+      "D7",
+      "D8",
+      "R13",
+      "R14",
+      "U2",
+      "J2"
+    ],
+    "MCU": [
+      "C13",
+      "C14",
+      "C15",
+      "C16",
+      "M1",
+      "R39",
+      "R40",
+      "S1",
+      "S2"
+    ],
+    "ETHERNET": [
+      "C17",
+      "C18",
+      "C19",
+      "C20",
+      "C21",
+      "C22",
+      "C29",
+      "C30",
+      "C31",
+      "C32",
+      "C36",
+      "C37",
+      "C38",
+      "C39",
+      "C40",
+      "C41",
+      "C42",
+      "C43",
+      "C46",
+      "C47",
+      "IC2",
+      "J4",
+      "L4",
+      "R54",
+      "R56",
+      "R57",
+      "R58",
+      "R60",
+      "R61",
+      "R62",
+      "R63",
+      "R66",
+      "R67",
+      "R68",
+      "R69",
+      "R71",
+      "R72",
+      "R81",
+      "U5",
+      "U12"
+    ],
+    "USB_DEBUG": [
+      "C56",
+      "C57",
+      "D5",
+      "D6",
+      "D9",
+      "D12",
+      "D13",
+      "PUSB1",
+      "R28",
+      "U4"
+    ],
+    "USB_HOST": [
+      "D3",
+      "D14",
+      "D15",
+      "D16",
+      "J3",
+      "R84",
+      "R86"
+    ],
+    "RFID": [
+      "P1",
+      "R15",
+      "R16",
+      "R99"
+    ],
+    "RIBBON": [
+      "C65",
+      "C72",
+      "P6",
+      "R33",
+      "R38",
+      "R41",
+      "R106",
+      "R107",
+      "R108",
+      "R115",
+      "R116",
+      "R117",
+      "RV3",
+      "RV6",
+      "U15"
+    ],
+    "GAP2": [
+      "C66",
+      "C71",
+      "P5",
+      "R31",
+      "R32",
+      "R35",
+      "R103",
+      "R104",
+      "R105",
+      "R112",
+      "R113",
+      "R114",
+      "RV2",
+      "RV5",
+      "U14"
+    ],
+    "GAP1": [
+      "C67",
+      "C70",
+      "P7",
+      "P8",
+      "R34",
+      "R36",
+      "R37",
+      "R100",
+      "R101",
+      "R102",
+      "R109",
+      "R110",
+      "R111",
+      "RV1",
+      "RV4",
+      "U13"
+    ],
+    "MOTOR": [
+      "C24",
+      "C25",
+      "C26",
+      "C50",
+      "C51",
+      "F1",
+      "P2",
+      "R5",
+      "R6",
+      "R7",
+      "R8",
+      "R9",
+      "R11",
+      "R12",
+      "R118",
+      "R119",
+      "R120",
+      "R121",
+      "R122",
+      "R123",
+      "RV7",
+      "TP1",
+      "TP2",
+      "TP3",
+      "TP4",
+      "U3"
+    ],
+    "IO16": [
+      "C68",
+      "C69",
+      "R87",
+      "R88",
+      "R89",
+      "R90",
+      "R91",
+      "R92",
+      "R93",
+      "R94",
+      "R95",
+      "R96",
+      "R124",
+      "R125",
+      "R126",
+      "R127",
+      "R128",
+      "R129",
+      "R130",
+      "R131",
+      "R132",
+      "R133",
+      "U9"
+    ]
+  },
+  "routes": 209,
+  "source_netlist": "C:\\Users\\Duong\\Documents\\Codex\\2026-12-08\\https-github-com-aklofas-kicad-happy\\outputs\\schematic-kicad-digital-sensors\\verification\\schematic.net.xml",
+  "screw_access_collisions": [],
+  "edge_collisions": [],
+  "main_body_size_mm": [
+    120,
+    115
+  ],
+  "overall_size_mm": [
+    120,
+    115
+  ],
+  "outline_points_mm": [
+    [
+      0,
+      0
+    ],
+    [
+      120,
+      0
+    ],
+    [
+      120,
+      115
+    ],
+    [
+      0,
+      115
+    ]
+  ],
+  "module_mount": null,
+  "routing_stage": "Power polygon review pending",
+  "board_sha256": "da7f79594765716be4acc65102cc543ac2188e7f147c61bb70c7b5a4669dc6ee"
+}

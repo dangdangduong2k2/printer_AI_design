@@ -1,0 +1,116 @@
+{
+  "board_sha256": "f03b64325be02114f2ddd94293810642f82b7361d114ea1621d863ebb1078f66",
+  "method": "The widest sliding circular disk is a geometric throat metric. It is not ampacity. The whole feed includes the 0805 land and excludes U3 pin annulus as a sink. The outlet figure measures transverse extent of the arm outside both pads. Widths in mm.",
+  "branches": [
+    {
+      "capacitor": "C26.1",
+      "driver": "U3.6",
+      "land_bbox_mm": [
+        1.45,
+        1.0
+      ],
+      "via_count": 12,
+      "no_bypass_after_cutting_cap_land": true,
+      "bank_to_outlet_unperforated_mm": 0.9719,
+      "bank_to_outlet_with_drills_mm": 0.4777,
+      "outgoing_free_run_sliding_disk_mm": 1.6527,
+      "free_run_slice_minimum_mm": 1.0,
+      "near_x_minimum_mm": 117.1241,
+      "free_run_slices_x_width_mm": [
+        [
+          113.0,
+          1.74
+        ],
+        [
+          113.5,
+          1.74
+        ],
+        [
+          114.0,
+          1.9546
+        ],
+        [
+          114.5,
+          2.27
+        ],
+        [
+          115.0,
+          2.27
+        ],
+        [
+          115.5,
+          2.27
+        ],
+        [
+          116.0,
+          2.1148
+        ],
+        [
+          116.5,
+          1.6253
+        ],
+        [
+          117.0,
+          1.1182
+        ]
+      ],
+      "adjacent_same_net_air_slots_under_0p15_mm": [],
+      "acute_corner_samples": []
+    },
+    {
+      "capacitor": "C50.1",
+      "driver": "U3.20",
+      "land_bbox_mm": [
+        1.45,
+        1.0
+      ],
+      "via_count": 12,
+      "no_bypass_after_cutting_cap_land": true,
+      "bank_to_outlet_unperforated_mm": 0.9718,
+      "bank_to_outlet_with_drills_mm": 0.4756,
+      "outgoing_free_run_sliding_disk_mm": 1.6527,
+      "free_run_slice_minimum_mm": 1.0,
+      "near_x_minimum_mm": 117.1241,
+      "free_run_slices_x_width_mm": [
+        [
+          113.0,
+          1.74
+        ],
+        [
+          113.5,
+          1.74
+        ],
+        [
+          114.0,
+          1.9546
+        ],
+        [
+          114.5,
+          2.27
+        ],
+        [
+          115.0,
+          2.27
+        ],
+        [
+          115.5,
+          2.27
+        ],
+        [
+          116.0,
+          2.1148
+        ],
+        [
+          116.5,
+          1.6253
+        ],
+        [
+          117.0,
+          1.1182
+        ]
+      ],
+      "adjacent_same_net_air_slots_under_0p15_mm": [],
+      "acute_corner_samples": []
+    }
+  ]
+}

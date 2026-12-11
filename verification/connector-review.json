@@ -1,0 +1,32 @@
+{
+  "board_sha256": "f5616a0e82f6d0147a79e39625c46e47eeb31a48bbc975903f0ae5251c5d0a73",
+  "J2_origin_mm": [
+    27.5,
+    6.35
+  ],
+  "J2_rotation_deg": 180,
+  "J2_delta_mm": [
+    0,
+    -3.35
+  ],
+  "J2_flange_front_nominal_y_mm": 0,
+  "J2_flange_front_supplier_model_y_mm": 0.0091,
+  "J2_nose_y_mm": -5.891041104821587,
+  "SW1_footprint_and_nets_unchanged": true,
+  "SW1_body_type": "illustrative_right_angle",
+  "SW1_assumed_height_mm": 15,
+  "SW1_face_direction": "-Y, outward from top board edge",
+  "other_footprint_positions_unchanged": 262,
+  "native_model_aabb_potential_overlaps": 0,
+  "native_silkscreen_violations": 0,
+  "unconnected": 499,
+  "remaining_drc": {
+    "annular_width": 2,
+    "clearance": 20,
+    "drill_out_of_range": 12,
+    "padstack": 2
+  },
+  "portable_generator_matches_board": true,
+  "overlay_matches_rebuild": true,
+  "routing_readiness": "NOT_READY_FOR_ROUTING"
+}

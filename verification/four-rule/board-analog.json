@@ -1,0 +1,749 @@
+{
+ "sha": "5a3c3224321f1bf6e69c495bffa2cb1a286af222a8e15f3cd6d60c326950789f",
+ "analog": [
+  {
+   "power": "U12.4",
+   "reference": "U12.3",
+   "candidates": [
+    {
+     "cap": "C18",
+     "supply": {
+      "pad": "U12.4",
+      "center_distance_mm": 5.046,
+      "corridor_radius_mm": 1,
+      "barrels": [
+       "2dc24c80-f3cd-5365-a623-e61ba025481b",
+       "3b64f668-fa8a-584c-b606-36d00b41f51f"
+      ]
+     },
+     "ground": {
+      "pad": "U12.3",
+      "center_distance_mm": 6.371,
+      "corridor_radius_mm": 1.5,
+      "barrels": [
+       "87b84bdb-1c7f-5646-8d5c-3c1717a296ca",
+       "aade586c-24b4-5ad1-b7e5-7be53800df0b"
+      ]
+     },
+     "cost": 14.417
+    },
+    {
+     "cap": "C17",
+     "supply": {
+      "pad": "U12.4",
+      "center_distance_mm": 6.958,
+      "corridor_radius_mm": 1,
+      "barrels": [
+       "a714fccf-e85a-5898-9068-3b5bb8a72150",
+       "3b64f668-fa8a-584c-b606-36d00b41f51f"
+      ]
+     },
+     "ground": {
+      "pad": "U12.3",
+      "center_distance_mm": 9.082,
+      "corridor_radius_mm": 1.5,
+      "barrels": [
+       "9a8df4d6-d2c8-59d6-8de9-f717bfebd816",
+       "aade586c-24b4-5ad1-b7e5-7be53800df0b"
+      ]
+     },
+     "cost": 19.04
+    },
+    {
+     "cap": "C19",
+     "supply": {
+      "pad": "U12.4",
+      "center_distance_mm": 7.828,
+      "corridor_radius_mm": 1,
+      "barrels": [
+       "53db4621-483f-51ca-8956-024dd2129038",
+       "3b64f668-fa8a-584c-b606-36d00b41f51f"
+      ]
+     },
+     "ground": {
+      "pad": "U12.3",
+      "center_distance_mm": 10.221,
+      "corridor_radius_mm": 1.5,
+      "barrels": [
+       "18590f21-9429-566a-a9d3-c854c83c7aef",
+       "aade586c-24b4-5ad1-b7e5-7be53800df0b"
+      ]
+     },
+     "cost": 21.049
+    },
+    {
+     "cap": "C20",
+     "supply": {
+      "pad": "U12.4",
+      "center_distance_mm": 8.344,
+      "corridor_radius_mm": 1.5,
+      "barrels": [
+       "40630393-60fd-56e9-9157-0f9190506ea2",
+       "3b64f668-fa8a-584c-b606-36d00b41f51f"
+      ]
+     },
+     "ground": {
+      "pad": "U12.3",
+      "center_distance_mm": 10.622,
+      "corridor_radius_mm": 1.5,
+      "barrels": [
+       "2e03f060-c4c6-554e-93c8-184d94a9ea95",
+       "aade586c-24b4-5ad1-b7e5-7be53800df0b"
+      ]
+     },
+     "cost": 21.966
+    },
+    {
+     "cap": "C22",
+     "supply": {
+      "pad": "U12.4",
+      "center_distance_mm": 12.069,
+      "corridor_radius_mm": 1.5,
+      "barrels": [
+       "c7bc8a11-cec8-55e3-a617-b9558c01be33",
+       "3b64f668-fa8a-584c-b606-36d00b41f51f"
+      ]
+     },
+     "ground": {
+      "pad": "U12.3",
+      "center_distance_mm": 14.408,
+      "corridor_radius_mm": 1.5,
+      "barrels": [
+       "f991ca31-22aa-52b7-8495-e8e564ddd344",
+       "aade586c-24b4-5ad1-b7e5-7be53800df0b"
+      ]
+     },
+     "cost": 29.477
+    }
+   ]
+  },
+  {
+   "power": "U12.8",
+   "reference": "U12.9",
+   "candidates": [
+    {
+     "cap": "C17",
+     "supply": {
+      "pad": "U12.8",
+      "center_distance_mm": 5.367,
+      "corridor_radius_mm": 1,
+      "barrels": [
+       "a714fccf-e85a-5898-9068-3b5bb8a72150",
+       "19d0bc12-7baf-51ab-8c98-594bc6d86e30"
+      ]
+     },
+     "ground": {
+      "pad": "U12.9",
+      "center_distance_mm": 6.457,
+      "corridor_radius_mm": 4,
+      "barrels": [
+       "9a8df4d6-d2c8-59d6-8de9-f717bfebd816",
+       "2fe7d4d2-be09-5377-9878-2327c668f71e"
+      ]
+     },
+     "cost": 19.824
+    },
+    {
+     "cap": "C19",
+     "supply": {
+      "pad": "U12.8",
+      "center_distance_mm": 5.838,
+      "corridor_radius_mm": 1,
+      "barrels": [
+       "53db4621-483f-51ca-8956-024dd2129038",
+       "19d0bc12-7baf-51ab-8c98-594bc6d86e30"
+      ]
+     },
+     "ground": {
+      "pad": "U12.9",
+      "center_distance_mm": 7.23,
+      "corridor_radius_mm": 4,
+      "barrels": [
+       "18590f21-9429-566a-a9d3-c854c83c7aef",
+       "2fe7d4d2-be09-5377-9878-2327c668f71e"
+      ]
+     },
+     "cost": 21.068
+    },
+    {
+     "cap": "C20",
+     "supply": {
+      "pad": "U12.8",
+      "center_distance_mm": 6.513,
+      "corridor_radius_mm": 1.5,
+      "barrels": [
+       "40630393-60fd-56e9-9157-0f9190506ea2",
+       "19d0bc12-7baf-51ab-8c98-594bc6d86e30"
+      ]
+     },
+     "ground": {
+      "pad": "U12.9",
+      "center_distance_mm": 7.786,
+      "corridor_radius_mm": 4,
+      "barrels": [
+       "2e03f060-c4c6-554e-93c8-184d94a9ea95",
+       "2fe7d4d2-be09-5377-9878-2327c668f71e"
+      ]
+     },
+     "cost": 22.299
+    },
+    {
+     "cap": "C18",
+     "supply": {
+      "pad": "U12.8",
+      "center_distance_mm": 6.947,
+      "corridor_radius_mm": 1,
+      "barrels": [
+       "2dc24c80-f3cd-5365-a623-e61ba025481b",
+       "19d0bc12-7baf-51ab-8c98-594bc6d86e30"
+      ]
+     },
+     "ground": {
+      "pad": "U12.9",
+      "center_distance_mm": 9.284,
+      "corridor_radius_mm": 4,
+      "barrels": [
+       "87b84bdb-1c7f-5646-8d5c-3c1717a296ca",
+       "2fe7d4d2-be09-5377-9878-2327c668f71e"
+      ]
+     },
+     "cost": 24.231
+    },
+    {
+     "cap": "C22",
+     "supply": {
+      "pad": "U12.8",
+      "center_distance_mm": 10.142,
+      "corridor_radius_mm": 1.5,
+      "barrels": [
+       "c7bc8a11-cec8-55e3-a617-b9558c01be33",
+       "19d0bc12-7baf-51ab-8c98-594bc6d86e30"
+      ]
+     },
+     "ground": {
+      "pad": "U12.9",
+      "center_distance_mm": 11.489,
+      "corridor_radius_mm": 4,
+      "barrels": [
+       "f991ca31-22aa-52b7-8495-e8e564ddd344",
+       "2fe7d4d2-be09-5377-9878-2327c668f71e"
+      ]
+     },
+     "cost": 29.631
+    }
+   ]
+  },
+  {
+   "power": "U12.11",
+   "reference": "U12.9",
+   "candidates": [
+    {
+     "cap": "C17",
+     "supply": {
+      "pad": "U12.11",
+      "center_distance_mm": 4.4,
+      "corridor_radius_mm": 1,
+      "barrels": [
+       "a714fccf-e85a-5898-9068-3b5bb8a72150",
+       "8ce7d321-e7b3-50d0-9f87-cb4eadfaec71"
+      ]
+     },
+     "ground": {
+      "pad": "U12.9",
+      "center_distance_mm": 6.457,
+      "corridor_radius_mm": 4,
+      "barrels": [
+       "9a8df4d6-d2c8-59d6-8de9-f717bfebd816",
+       "2fe7d4d2-be09-5377-9878-2327c668f71e"
+      ]
+     },
+     "cost": 18.857
+    },
+    {
+     "cap": "C19",
+     "supply": {
+      "pad": "U12.11",
+      "center_distance_mm": 4.351,
+      "corridor_radius_mm": 1,
+      "barrels": [
+       "53db4621-483f-51ca-8956-024dd2129038",
+       "8ce7d321-e7b3-50d0-9f87-cb4eadfaec71"
+      ]
+     },
+     "ground": {
+      "pad": "U12.9",
+      "center_distance_mm": 7.23,
+      "corridor_radius_mm": 4,
+      "barrels": [
+       "18590f21-9429-566a-a9d3-c854c83c7aef",
+       "2fe7d4d2-be09-5377-9878-2327c668f71e"
+      ]
+     },
+     "cost": 19.581
+    },
+    {
+     "cap": "C20",
+     "supply": {
+      "pad": "U12.11",
+      "center_distance_mm": 5.222,
+      "corridor_radius_mm": 1.5,
+      "barrels": [
+       "40630393-60fd-56e9-9157-0f9190506ea2",
+       "8ce7d321-e7b3-50d0-9f87-cb4eadfaec71"
+      ]
+     },
+     "ground": {
+      "pad": "U12.9",
+      "center_distance_mm": 7.786,
+      "corridor_radius_mm": 4,
+      "barrels": [
+       "2e03f060-c4c6-554e-93c8-184d94a9ea95",
+       "2fe7d4d2-be09-5377-9878-2327c668f71e"
+      ]
+     },
+     "cost": 21.008000000000003
+    },
+    {
+     "cap": "C18",
+     "supply": {
+      "pad": "U12.11",
+      "center_distance_mm": 8.403,
+      "corridor_radius_mm": 1,
+      "barrels": [
+       "2dc24c80-f3cd-5365-a623-e61ba025481b",
+       "8ce7d321-e7b3-50d0-9f87-cb4eadfaec71"
+      ]
+     },
+     "ground": {
+      "pad": "U12.9",
+      "center_distance_mm": 9.284,
+      "corridor_radius_mm": 4,
+      "barrels": [
+       "87b84bdb-1c7f-5646-8d5c-3c1717a296ca",
+       "2fe7d4d2-be09-5377-9878-2327c668f71e"
+      ]
+     },
+     "cost": 25.686999999999998
+    },
+    {
+     "cap": "C22",
+     "supply": {
+      "pad": "U12.11",
+      "center_distance_mm": 8.719,
+      "corridor_radius_mm": 1.5,
+      "barrels": [
+       "c7bc8a11-cec8-55e3-a617-b9558c01be33",
+       "8ce7d321-e7b3-50d0-9f87-cb4eadfaec71"
+      ]
+     },
+     "ground": {
+      "pad": "U12.9",
+      "center_distance_mm": 11.489,
+      "corridor_radius_mm": 4,
+      "barrels": [
+       "f991ca31-22aa-52b7-8495-e8e564ddd344",
+       "2fe7d4d2-be09-5377-9878-2327c668f71e"
+      ]
+     },
+     "cost": 28.208000000000002
+    }
+   ]
+  },
+  {
+   "power": "U12.15",
+   "reference": "U12.14",
+   "candidates": [
+    {
+     "cap": "C20",
+     "supply": {
+      "pad": "U12.15",
+      "center_distance_mm": 2.45,
+      "corridor_radius_mm": 1,
+      "barrels": [
+       "40630393-60fd-56e9-9157-0f9190506ea2",
+       "401001c7-c9c1-5271-9779-ca6bf4f85de1"
+      ]
+     },
+     "ground": {
+      "pad": "U12.14",
+      "center_distance_mm": 4.414,
+      "corridor_radius_mm": 0.6,
+      "barrels": [
+       "2e03f060-c4c6-554e-93c8-184d94a9ea95",
+       "beb8dfe5-aed7-57bf-946a-4bd9ad654227"
+      ]
+     },
+     "cost": 8.864
+    },
+    {
+     "cap": "C19",
+     "supply": {
+      "pad": "U12.15",
+      "center_distance_mm": 2.96,
+      "corridor_radius_mm": 1,
+      "barrels": [
+       "53db4621-483f-51ca-8956-024dd2129038",
+       "401001c7-c9c1-5271-9779-ca6bf4f85de1"
+      ]
+     },
+     "ground": {
+      "pad": "U12.14",
+      "center_distance_mm": 4.466,
+      "corridor_radius_mm": 0.6,
+      "barrels": [
+       "18590f21-9429-566a-a9d3-c854c83c7aef",
+       "beb8dfe5-aed7-57bf-946a-4bd9ad654227"
+      ]
+     },
+     "cost": 9.426
+    },
+    {
+     "cap": "C17",
+     "supply": {
+      "pad": "U12.15",
+      "center_distance_mm": 6.119,
+      "corridor_radius_mm": 1,
+      "barrels": [
+       "a714fccf-e85a-5898-9068-3b5bb8a72150",
+       "401001c7-c9c1-5271-9779-ca6bf4f85de1"
+      ]
+     },
+     "ground": {
+      "pad": "U12.14",
+      "center_distance_mm": 6.088,
+      "corridor_radius_mm": 1,
+      "barrels": [
+       "9a8df4d6-d2c8-59d6-8de9-f717bfebd816",
+       "beb8dfe5-aed7-57bf-946a-4bd9ad654227"
+      ]
+     },
+     "cost": 14.207
+    },
+    {
+     "cap": "C22",
+     "supply": {
+      "pad": "U12.15",
+      "center_distance_mm": 6.312,
+      "corridor_radius_mm": 1.5,
+      "barrels": [
+       "c7bc8a11-cec8-55e3-a617-b9558c01be33",
+       "401001c7-c9c1-5271-9779-ca6bf4f85de1"
+      ]
+     },
+     "ground": {
+      "pad": "U12.14",
+      "center_distance_mm": 8.255,
+      "corridor_radius_mm": 1,
+      "barrels": [
+       "f991ca31-22aa-52b7-8495-e8e564ddd344",
+       "beb8dfe5-aed7-57bf-946a-4bd9ad654227"
+      ]
+     },
+     "cost": 17.567
+    },
+    {
+     "cap": "C18",
+     "supply": {
+      "pad": "U12.15",
+      "center_distance_mm": 10.969,
+      "corridor_radius_mm": 1,
+      "barrels": [
+       "2dc24c80-f3cd-5365-a623-e61ba025481b",
+       "401001c7-c9c1-5271-9779-ca6bf4f85de1"
+      ]
+     },
+     "ground": {
+      "pad": "U12.14",
+      "center_distance_mm": 12.584,
+      "corridor_radius_mm": 1,
+      "barrels": [
+       "87b84bdb-1c7f-5646-8d5c-3c1717a296ca",
+       "beb8dfe5-aed7-57bf-946a-4bd9ad654227"
+      ]
+     },
+     "cost": 25.552999999999997
+    },
+    {
+     "cap": "C21",
+     "supply": {
+      "pad": "U12.15",
+      "center_distance_mm": 7.823,
+      "corridor_radius_mm": 6,
+      "barrels": [
+       "6e38cdba-d5c3-5f10-9a6a-117d85d953a5",
+       "d0aca3e0-d873-5c86-a54d-b08f187e4b41",
+       "c7bc8a11-cec8-55e3-a617-b9558c01be33",
+       "401001c7-c9c1-5271-9779-ca6bf4f85de1"
+      ]
+     },
+     "ground": {
+      "pad": "U12.14",
+      "center_distance_mm": 9.032,
+      "corridor_radius_mm": 1,
+      "barrels": [
+       "3dddcca5-d411-5607-9e95-5489265da7ac",
+       "beb8dfe5-aed7-57bf-946a-4bd9ad654227"
+      ]
+     },
+     "cost": 28.855
+    }
+   ]
+  },
+  {
+   "power": "U12.17",
+   "reference": "U12.16",
+   "candidates": [
+    {
+     "cap": "C20",
+     "supply": {
+      "pad": "U12.17",
+      "center_distance_mm": 2.43,
+      "corridor_radius_mm": 1,
+      "barrels": [
+       "40630393-60fd-56e9-9157-0f9190506ea2",
+       "f9cbdb8b-a711-57ea-a944-93340ac7c640"
+      ]
+     },
+     "ground": {
+      "pad": "U12.16",
+      "center_distance_mm": 4.288,
+      "corridor_radius_mm": 0.6,
+      "barrels": [
+       "2e03f060-c4c6-554e-93c8-184d94a9ea95",
+       "0df1706f-7720-5c80-8b32-18e36f6de5c0"
+      ]
+     },
+     "cost": 8.718
+    },
+    {
+     "cap": "C19",
+     "supply": {
+      "pad": "U12.17",
+      "center_distance_mm": 3.642,
+      "corridor_radius_mm": 1,
+      "barrels": [
+       "53db4621-483f-51ca-8956-024dd2129038",
+       "f9cbdb8b-a711-57ea-a944-93340ac7c640"
+      ]
+     },
+     "ground": {
+      "pad": "U12.16",
+      "center_distance_mm": 4.842,
+      "corridor_radius_mm": 0.6,
+      "barrels": [
+       "18590f21-9429-566a-a9d3-c854c83c7aef",
+       "0df1706f-7720-5c80-8b32-18e36f6de5c0"
+      ]
+     },
+     "cost": 10.483999999999998
+    },
+    {
+     "cap": "C17",
+     "supply": {
+      "pad": "U12.17",
+      "center_distance_mm": 7.117,
+      "corridor_radius_mm": 1,
+      "barrels": [
+       "a714fccf-e85a-5898-9068-3b5bb8a72150",
+       "f9cbdb8b-a711-57ea-a944-93340ac7c640"
+      ]
+     },
+     "ground": {
+      "pad": "U12.16",
+      "center_distance_mm": 7.019,
+      "corridor_radius_mm": 1,
+      "barrels": [
+       "9a8df4d6-d2c8-59d6-8de9-f717bfebd816",
+       "0df1706f-7720-5c80-8b32-18e36f6de5c0"
+      ]
+     },
+     "cost": 16.136000000000003
+    },
+    {
+     "cap": "C22",
+     "supply": {
+      "pad": "U12.17",
+      "center_distance_mm": 6.304,
+      "corridor_radius_mm": 2.5,
+      "barrels": [
+       "c7bc8a11-cec8-55e3-a617-b9558c01be33",
+       "f9cbdb8b-a711-57ea-a944-93340ac7c640"
+      ]
+     },
+     "ground": {
+      "pad": "U12.16",
+      "center_distance_mm": 8.188,
+      "corridor_radius_mm": 1,
+      "barrels": [
+       "f991ca31-22aa-52b7-8495-e8e564ddd344",
+       "0df1706f-7720-5c80-8b32-18e36f6de5c0"
+      ]
+     },
+     "cost": 19.492
+    },
+    {
+     "cap": "C18",
+     "supply": {
+      "pad": "U12.17",
+      "center_distance_mm": 11.394,
+      "corridor_radius_mm": 1,
+      "barrels": [
+       "2dc24c80-f3cd-5365-a623-e61ba025481b",
+       "f9cbdb8b-a711-57ea-a944-93340ac7c640"
+      ]
+     },
+     "ground": {
+      "pad": "U12.16",
+      "center_distance_mm": 12.918,
+      "corridor_radius_mm": 1,
+      "barrels": [
+       "87b84bdb-1c7f-5646-8d5c-3c1717a296ca",
+       "0df1706f-7720-5c80-8b32-18e36f6de5c0"
+      ]
+     },
+     "cost": 26.311999999999998
+    },
+    {
+     "cap": "C21",
+     "supply": {
+      "pad": "U12.17",
+      "center_distance_mm": 6.878,
+      "corridor_radius_mm": 6,
+      "barrels": [
+       "6e38cdba-d5c3-5f10-9a6a-117d85d953a5",
+       "d0aca3e0-d873-5c86-a54d-b08f187e4b41",
+       "c7bc8a11-cec8-55e3-a617-b9558c01be33",
+       "f9cbdb8b-a711-57ea-a944-93340ac7c640"
+      ]
+     },
+     "ground": {
+      "pad": "U12.16",
+      "center_distance_mm": 8.166,
+      "corridor_radius_mm": 1,
+      "barrels": [
+       "3dddcca5-d411-5607-9e95-5489265da7ac",
+       "0df1706f-7720-5c80-8b32-18e36f6de5c0"
+      ]
+     },
+     "cost": 27.044
+    }
+   ]
+  },
+  {
+   "power": "U12.21",
+   "reference": "U12.19",
+   "candidates": [
+    {
+     "cap": "C20",
+     "supply": {
+      "pad": "U12.21",
+      "center_distance_mm": 3.421,
+      "corridor_radius_mm": 1,
+      "barrels": [
+       "40630393-60fd-56e9-9157-0f9190506ea2",
+       "5f75712c-f9b2-564c-b001-21366e4458c2"
+      ]
+     },
+     "ground": {
+      "pad": "U12.19",
+      "center_distance_mm": 4.526,
+      "corridor_radius_mm": 2.5,
+      "barrels": [
+       "2e03f060-c4c6-554e-93c8-184d94a9ea95",
+       "b3fb3d79-b9e3-5a3c-9a54-b2d3baf76050"
+      ]
+     },
+     "cost": 12.947
+    },
+    {
+     "cap": "C19",
+     "supply": {
+      "pad": "U12.21",
+      "center_distance_mm": 5.316,
+      "corridor_radius_mm": 1,
+      "barrels": [
+       "53db4621-483f-51ca-8956-024dd2129038",
+       "5f75712c-f9b2-564c-b001-21366e4458c2"
+      ]
+     },
+     "ground": {
+      "pad": "U12.19",
+      "center_distance_mm": 5.696,
+      "corridor_radius_mm": 2.5,
+      "barrels": [
+       "18590f21-9429-566a-a9d3-c854c83c7aef",
+       "b3fb3d79-b9e3-5a3c-9a54-b2d3baf76050"
+      ]
+     },
+     "cost": 16.012
+    },
+    {
+     "cap": "C22",
+     "supply": {
+      "pad": "U12.21",
+      "center_distance_mm": 6.748,
+      "corridor_radius_mm": 2.5,
+      "barrels": [
+       "c7bc8a11-cec8-55e3-a617-b9558c01be33",
+       "5f75712c-f9b2-564c-b001-21366e4458c2"
+      ]
+     },
+     "ground": {
+      "pad": "U12.19",
+      "center_distance_mm": 8.315,
+      "corridor_radius_mm": 2.5,
+      "barrels": [
+       "f991ca31-22aa-52b7-8495-e8e564ddd344",
+       "b3fb3d79-b9e3-5a3c-9a54-b2d3baf76050"
+      ]
+     },
+     "cost": 20.063000000000002
+    },
+    {
+     "cap": "C17",
+     "supply": {
+      "pad": "U12.21",
+      "center_distance_mm": 9.113,
+      "corridor_radius_mm": 1,
+      "barrels": [
+       "a714fccf-e85a-5898-9068-3b5bb8a72150",
+       "5f75712c-f9b2-564c-b001-21366e4458c2"
+      ]
+     },
+     "ground": {
+      "pad": "U12.19",
+      "center_distance_mm": 8.445,
+      "corridor_radius_mm": 2.5,
+      "barrels": [
+       "9a8df4d6-d2c8-59d6-8de9-f717bfebd816",
+       "b3fb3d79-b9e3-5a3c-9a54-b2d3baf76050"
+      ]
+     },
+     "cost": 22.558
+    },
+    {
+     "cap": "C18",
+     "supply": {
+      "pad": "U12.21",
+      "center_distance_mm": 12.443,
+      "corridor_radius_mm": 1,
+      "barrels": [
+       "2dc24c80-f3cd-5365-a623-e61ba025481b",
+       "5f75712c-f9b2-564c-b001-21366e4458c2"
+      ]
+     },
+     "ground": {
+      "pad": "U12.19",
+      "center_distance_mm": 13.541,
+      "corridor_radius_mm": 1.5,
+      "barrels": [
+       "87b84bdb-1c7f-5646-8d5c-3c1717a296ca",
+       "b3fb3d79-b9e3-5a3c-9a54-b2d3baf76050"
+      ]
+     },
+     "cost": 28.984
+    }
+   ]
+  }
+ ]
+}

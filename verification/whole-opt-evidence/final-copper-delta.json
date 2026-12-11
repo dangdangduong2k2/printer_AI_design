@@ -1,0 +1,47 @@
+{
+ "before": "186c9b1d7a6322378d779c54c8b743c7f0bca50aa70d4c7882cbdd4a099ceedc",
+ "after": "d9e67cb2939c9e0dfa2257b710ecffb029e551fc5edef436eb04489b9847ff0b",
+ "groups_identical": true,
+ "placements_identical": true,
+ "features_changed": [
+  {
+   "kind": "drawing",
+   "id": "9a432632-8890-5eb0-a262-6458d50b5b60",
+   "net": "/IO8",
+   "layer": "F.Cu",
+   "area_mm2": 0.584783400000001,
+   "bounds": [
+    89.275,
+    80.065,
+    90.25,
+    80.799639
+   ]
+  },
+  {
+   "kind": "drawing",
+   "id": "ba7a7c5b-e585-579a-8970-427066e2d405",
+   "net": "/IO6",
+   "layer": "F.Cu",
+   "area_mm2": 0.6896281699999989,
+   "bounds": [
+    86.875,
+    82.605,
+    88.025,
+    83.299639
+   ]
+  },
+  {
+   "kind": "drawing",
+   "id": "e6f4fa33-59fb-5994-9cf1-f7aab091c0f9",
+   "net": "Net-(U4-RTS#)",
+   "layer": "F.Cu",
+   "area_mm2": 0.0405000000000009,
+   "bounds": [
+    73.35,
+    23.54,
+    73.65,
+    23.685
+   ]
+  }
+ ]
+}

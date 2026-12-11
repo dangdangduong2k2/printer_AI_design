@@ -1,0 +1,391 @@
+{
+  "board_sha256": "334195c81583a48ac7a7eb776cfb8b78cd8b51b3d781bd674129821599dc26a5",
+  "previous_board_sha256": "11574c6dc1389f0780f0de33fb9c5bc8ed36a9be4d440cb30c8677d8740ab47c",
+  "straight": {
+    "sha": "334195c81583a48ac7a7eb776cfb8b78cd8b51b3d781bd674129821599dc26a5",
+    "segments": 2254,
+    "chains": 865,
+    "aligned_alternatives": 56,
+    "counts": {
+      "foreign_copper_or_keepout": 16,
+      "junction_angle": 39,
+      "would_change_existing_junction": 1
+    },
+    "found": []
+  },
+  "ordinary": {
+    "candidate_count": 0,
+    "candidate_nets": [],
+    "coverage": {
+      "power, bypass or matched interface": 288,
+      "no admissible shorter path with fewer bends, original landing shapes, no new plane gap and existing clearances": 266,
+      "already straight": 87,
+      "sensor block or corresponding digital output; separately evaluated": 80,
+      "specific reference, crystal or clock corridor": 127,
+      "power / high-current width": 17
+    }
+  },
+  "vias": {
+    "candidate_count": 0,
+    "candidate_nets": [],
+    "coverage": {
+      "power, bypass or matched interface": 288,
+      "no admissible shorter path with fewer bends, original landing shapes, no new plane gap and existing clearances": 266,
+      "already straight": 87,
+      "sensor block or corresponding digital output; separately evaluated": 80,
+      "specific reference, crystal or clock corridor": 127,
+      "power / high-current width": 17
+    }
+  },
+  "sensors": {
+    "candidate_count": 0,
+    "candidate_nets": [],
+    "coverage": {
+      "outside optical nets": 785,
+      "no admissible shorter path with fewer bends, original landing shapes, no new plane gap and existing clearances": 64,
+      "already straight": 16
+    }
+  },
+  "constrained": {
+    "candidate_count": 4,
+    "candidate_nets": [
+      "Net-(J3-D-)",
+      "Net-(J3-D-)",
+      "Net-(J3-D+)",
+      "Net-(J3-D+)"
+    ],
+    "coverage": {
+      "already direct or one bend": 320,
+      "no admissible shorter path with fewer bends, original landing shapes, no new plane gap and existing clearances": 108,
+      "reduced": 4
+    }
+  },
+  "usb_pair": {
+    "source_sha": "334195c81583a48ac7a7eb776cfb8b78cd8b51b3d781bd674129821599dc26a5",
+    "full_assembly_len_includes": [
+      "J3_to_series_resistors",
+      "series_resistors_to_M1"
+    ],
+    "comparison": "Absolute skew and longitudinal overlap of parallel runs separated by 0.50 +/- 0.02 mm in the J3± conductor pair",
+    "trials": [
+      {
+        "mask": 0,
+        "skew_mm": 4.5760845068798517e-07,
+        "paired_length_mm": 73.72077877324263,
+        "bends_removed": 0,
+        "change_in_paired_length_mm": 0.0,
+        "holds_original_skew_and_parallel_length": true
+      },
+      {
+        "mask": 1,
+        "skew_mm": 4.5760845068798517e-07,
+        "paired_length_mm": 72.43433177324262,
+        "bends_removed": 2,
+        "change_in_paired_length_mm": -1.2864470000000097,
+        "holds_original_skew_and_parallel_length": false
+      },
+      {
+        "mask": 2,
+        "skew_mm": 4.576084791096946e-07,
+        "paired_length_mm": 70.44933177324265,
+        "bends_removed": 2,
+        "change_in_paired_length_mm": -3.2714469999999807,
+        "holds_original_skew_and_parallel_length": false
+      },
+      {
+        "mask": 3,
+        "skew_mm": 4.5760845068798517e-07,
+        "paired_length_mm": 69.16288477324265,
+        "bends_removed": 4,
+        "change_in_paired_length_mm": -4.557893999999976,
+        "holds_original_skew_and_parallel_length": false
+      },
+      {
+        "mask": 4,
+        "skew_mm": 0.9465483084970856,
+        "paired_length_mm": 69.03153972889588,
+        "bends_removed": 2,
+        "change_in_paired_length_mm": -4.689239044346749,
+        "holds_original_skew_and_parallel_length": false
+      },
+      {
+        "mask": 5,
+        "skew_mm": 0.9465483084970856,
+        "paired_length_mm": 69.03153972889588,
+        "bends_removed": 4,
+        "change_in_paired_length_mm": -4.689239044346749,
+        "holds_original_skew_and_parallel_length": false
+      },
+      {
+        "mask": 6,
+        "skew_mm": 0.946548308497114,
+        "paired_length_mm": 65.7600927288959,
+        "bends_removed": 4,
+        "change_in_paired_length_mm": -7.96068604434673,
+        "holds_original_skew_and_parallel_length": false
+      },
+      {
+        "mask": 7,
+        "skew_mm": 0.9465483084970856,
+        "paired_length_mm": 65.76009272889588,
+        "bends_removed": 6,
+        "change_in_paired_length_mm": -7.960686044346744,
+        "holds_original_skew_and_parallel_length": false
+      },
+      {
+        "mask": 8,
+        "skew_mm": 0.06213249196443371,
+        "paired_length_mm": 70.34326575606464,
+        "bends_removed": 2,
+        "change_in_paired_length_mm": -3.3775130171779892,
+        "holds_original_skew_and_parallel_length": false
+      },
+      {
+        "mask": 9,
+        "skew_mm": 0.06213249196443371,
+        "paired_length_mm": 69.05681875606464,
+        "bends_removed": 4,
+        "change_in_paired_length_mm": -4.663960017177985,
+        "holds_original_skew_and_parallel_length": false
+      },
+      {
+        "mask": 10,
+        "skew_mm": 0.06213249196446213,
+        "paired_length_mm": 70.34326575606465,
+        "bends_removed": 4,
+        "change_in_paired_length_mm": -3.377513017177975,
+        "holds_original_skew_and_parallel_length": false
+      },
+      {
+        "mask": 11,
+        "skew_mm": 0.06213249196443371,
+        "paired_length_mm": 69.05681875606466,
+        "bends_removed": 6,
+        "change_in_paired_length_mm": -4.6639600171779705,
+        "holds_original_skew_and_parallel_length": false
+      },
+      {
+        "mask": 12,
+        "skew_mm": 1.0086803428530686,
+        "paired_length_mm": 65.6540267117179,
+        "bends_removed": 4,
+        "change_in_paired_length_mm": -8.066752061524724,
+        "holds_original_skew_and_parallel_length": false
+      },
+      {
+        "mask": 13,
+        "skew_mm": 1.0086803428530686,
+        "paired_length_mm": 65.6540267117179,
+        "bends_removed": 6,
+        "change_in_paired_length_mm": -8.066752061524724,
+        "holds_original_skew_and_parallel_length": false
+      },
+      {
+        "mask": 14,
+        "skew_mm": 1.008680342853097,
+        "paired_length_mm": 65.6540267117179,
+        "bends_removed": 6,
+        "change_in_paired_length_mm": -8.066752061524724,
+        "holds_original_skew_and_parallel_length": false
+      },
+      {
+        "mask": 15,
+        "skew_mm": 1.0086803428530686,
+        "paired_length_mm": 65.6540267117179,
+        "bends_removed": 8,
+        "change_in_paired_length_mm": -8.066752061524724,
+        "holds_original_skew_and_parallel_length": false
+      }
+    ],
+    "positions": [
+      {
+        "net": "Net-(J3-D-)",
+        "old": [
+          [
+            6.5,
+            10.86
+          ],
+          [
+            7.7,
+            10.86
+          ],
+          [
+            8.96,
+            12.12
+          ],
+          [
+            10.453553,
+            12.12
+          ],
+          [
+            12.25,
+            13.916447
+          ],
+          [
+            12.25,
+            16.3
+          ]
+        ],
+        "new": [
+          [
+            6.5,
+            10.86
+          ],
+          [
+            9.193553,
+            10.86
+          ],
+          [
+            12.25,
+            13.916447
+          ],
+          [
+            12.25,
+            16.3
+          ]
+        ]
+      },
+      {
+        "net": "Net-(J3-D-)",
+        "old": [
+          [
+            12.325,
+            17.2
+          ],
+          [
+            12.325,
+            17.925
+          ],
+          [
+            12.25,
+            18.0
+          ],
+          [
+            12.25,
+            21.478553
+          ],
+          [
+            9.0,
+            24.728553
+          ],
+          [
+            9.0,
+            48.271447
+          ]
+        ],
+        "new": [
+          [
+            12.325,
+            17.2
+          ],
+          [
+            12.325,
+            21.403553
+          ],
+          [
+            9.0,
+            24.728553
+          ],
+          [
+            9.0,
+            48.271447
+          ]
+        ]
+      },
+      {
+        "net": "Net-(J3-D+)",
+        "old": [
+          [
+            6.5,
+            12.86
+          ],
+          [
+            7.7,
+            12.86
+          ],
+          [
+            7.94,
+            12.62
+          ],
+          [
+            10.246447,
+            12.62
+          ],
+          [
+            11.75,
+            14.123553
+          ],
+          [
+            11.75,
+            16.3
+          ]
+        ],
+        "new": [
+          [
+            6.5,
+            12.86
+          ],
+          [
+            9.21,
+            12.86
+          ],
+          [
+            11.75,
+            15.4
+          ],
+          [
+            11.75,
+            16.3
+          ]
+        ]
+      },
+      {
+        "net": "Net-(J3-D+)",
+        "old": [
+          [
+            11.675,
+            17.2
+          ],
+          [
+            11.675,
+            17.925
+          ],
+          [
+            11.75,
+            18.0
+          ],
+          [
+            11.75,
+            21.271447
+          ],
+          [
+            8.5,
+            24.521447
+          ],
+          [
+            8.5,
+            48.478553
+          ]
+        ],
+        "new": [
+          [
+            11.675,
+            17.2
+          ],
+          [
+            11.675,
+            21.346447
+          ],
+          [
+            8.5,
+            24.521447
+          ],
+          [
+            8.5,
+            48.478553
+          ]
+        ]
+      }
+    ]
+  }
+}

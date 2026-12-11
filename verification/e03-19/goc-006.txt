@@ -1,0 +1,11 @@
+baseline 0.060 mm | clustered concave corners <134.999: 1080 (of which <130: 1011) | by layer <130: {'F.Cu': 11, 'In1.Cu': 5, 'In2.Cu': 683, 'B.Cu': 312}
+corners <130 not attached to any pad/via entry: 1011 | nets: [('GND', 717), ('/VH', 99), ('+3.3', 89), ('+24', 50), ('+5', 27), ('Net-(JDC1-T)', 10), ('/MOTOR TB6600HG/VMOTOR', 9), ('+3.3_MCU_Ex', 6)]
+SMD: entries into wider pad/via 666 | sharp (<130) 0 [signal 0, power 0; pads/vias 0; nets 0] | borderline 130-134: 0 | clean 666
+   by layer: {} | min-angle buckets: []
+   by (w, dim): []
+THT: entries into wider pad/via 103 | sharp (<130) 0 [signal 0, power 0; pads/vias 0; nets 0] | borderline 130-134: 0 | clean 103
+   by layer: {} | min-angle buckets: []
+   by (w, dim): []
+VIA: entries into wider pad/via 608 | sharp (<130) 0 [signal 0, power 0; pads/vias 0; nets 0] | borderline 130-134: 0 | clean 608
+   by layer: {} | min-angle buckets: []
+   by (w, dim): []

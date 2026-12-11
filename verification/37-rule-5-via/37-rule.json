@@ -1,0 +1,255 @@
+{
+  "pcb_sha256": "b452abffe853e21781b0dabdac310e53e7f9c4268a4293d64b010bd1b807ceea",
+  "limit_signal_vias": 5,
+  "counts": {
+    "PASS": 25,
+    "PENDING": 11,
+    "FAIL": 1
+  },
+  "rules": {
+    "E01": {
+      "status": "PASS",
+      "evidence": "KiCad xác nhận 0 net tách cụm trên PCB hiện hành. VSENSE, ENA, chân nguồn/hồi của U1 và các đầu ra cảm biến khớp sơ đồ. 177/177 chân GND chung một cụm. So với bản duyệt, bốn schematic và các nhóm pad theo net giữ nguyên.",
+      "sources": [
+        "chung-cu/mesures.json",
+        "chung-cu/delta.json"
+      ]
+    },
+    "E02": {
+      "status": "PASS",
+      "evidence": "Lịch sử duyệt nguồn trước khi đi từng khối tín hiệu có trong POWER-REVIEW.md và PCB_DECISIONS.md. Cả bảy rail dương đều liên tục trên bản đang kiểm. Hình đồng nguồn chính tại U1 và U3 khớp bản đã duyệt.",
+      "sources": [
+        "chung-cu/mesures.json",
+        "chung-cu/delta.json",
+        "chung-cu/POWER-REVIEW.md"
+      ]
+    },
+    "E03": {
+      "status": "PENDING",
+      "evidence": "69/131 net tín hiệu, điều khiển và analog đạt trong phép kiểm hình học đường hồi. 198/297 lần chuyển lớp có đường hồi đã lần được. Trong số đó, phép rà lần này xác nhận thêm 19 chỗ cùng dùng một vùng GND và 10 chỗ nối xuyên lớp. DIR đạt ở 13/13 vị trí, PULSE đạt ở 10/10 vị trí.",
+      "caveat": "62 net còn ít nhất một đoạn hoặc vị trí đổi lớp cần xác minh, gồm 99 lần đổi lớp. Bảng theo net cho biết phần tim, bề rộng và số vị trí còn mở. Các số này mô tả hình học đồng. Chưa có bằng chứng kết luận những vị trí còn mở bị đứt GND. Trong 95 đoạn trên lớp trong xét GND thay thế, 39 đoạn còn thiếu bằng chứng tại lối vào hoặc lối ra."
+    },
+    "E04": {
+      "status": "PASS",
+      "evidence": "Đo lại sáu hành lang liên tục trên phần đồng đã đổ. +24 V và VH đạt 2,0 mm, VMOTOR đạt 1,2 mm, hai đoạn +5 V đạt 5,0 và 3,0 mm, +3,3 V đạt 1,0 mm. Polygon +5 V bổ sung tại P1 nối với plane In2.Cu.",
+      "sources": [
+        "chung-cu/rails.json",
+        "chung-cu/rfid-p1-copper.json"
+      ]
+    },
+    "E04b": {
+      "status": "PASS",
+      "evidence": "Đo lại 98 via của chín cụm công suất. Tỷ lệ vành tiếp xúc polygon sau khi trừ lỗ khoan nhỏ nhất 98,53%. Tại P1, bốn via +5 V và bốn via GND Ø0,60/0,30 mm nối đặc trên hai lớp có liên quan. Việc xác nhận tải của bộ đầu nối nằm ở E10/C03.",
+      "sources": [
+        "chung-cu/via-cong-suat.csv",
+        "chung-cu/rfid-p1-copper.json"
+      ]
+    },
+    "E04c": {
+      "status": "PASS",
+      "evidence": "Hình đồng +24 V và VH quanh Q1 giữ nguyên trên cả bốn lớp. Ở P1, các vai lõm trên biên pad hợp nhất với polygon +5 V/GND đều từ 135° trở lên, hành lang +5 V cạnh vị trí đã gọt rộng 3 mm và liên tục.",
+      "sources": [
+        "chung-cu/delta.json",
+        "chung-cu/rfid-p1-mep-poly.json"
+      ]
+    },
+    "E05": {
+      "status": "PASS",
+      "evidence": "Đủ 63/63 chân GND của tụ trong cụm GND chung. So phần đồng đã đổ quanh U1/C9/C10/D1, driver U3/C26/C50 và mạch analog W5500 với bản đã kiểm đường cấp/hồi. Hình đồng nguồn và GND tại các cụm này khớp trong sai số đa giác.",
+      "sources": [
+        "chung-cu/mesures.json",
+        "chung-cu/delta.json"
+      ]
+    },
+    "E05a": {
+      "status": "PASS",
+      "evidence": "M1.2 có đường cấp từ via. Khi cắt thử riêng pad C13.2 hoặc C14.2 cùng vai 0,05 mm, đường cấp bị ngắt trong cả hai phép thử. Polygon VIN tại U1 và các polygon VMOTOR tại U3/C26/C50 giữ đúng hình đồng đã duyệt.",
+      "sources": [
+        "chung-cu/mesures.json",
+        "chung-cu/delta.json"
+      ]
+    },
+    "E07": {
+      "status": "PASS",
+      "evidence": "Hai chân L4 lần lượt trên 3.3VA và +3.3_MCU_Ex. Hai chân F1 lần lượt trên +24 và VMOTOR. So khớp nhóm pad, hình đồng vùng lọc và báo cáo KiCad của bản hiện hành.",
+      "sources": [
+        "chung-cu/delta.json",
+        "chung-cu/mesures.json"
+      ]
+    },
+    "E08a": {
+      "status": "PASS",
+      "evidence": "Quét lại biên đồng bốn lớp. Đoạn DIR vừa đổi gồm ba đoạn F.Cu cùng rộng 0,20 mm, chuyển trục qua hai lần 45°. Máy quét góc/vai đã phân loại không phát hiện vị trí mới.",
+      "sources": [
+        "chung-cu/rescan.json",
+        "chung-cu/audit.json",
+        "chung-cu/delta.json"
+      ]
+    },
+    "E08b": {
+      "status": "PASS",
+      "evidence": "Đo lại đạt cả tám điểm ngã T từng được đánh dấu. Quét biên đồng hợp nhất bốn lớp cho 0 nhóm vai hoặc điểm rẽ vi phạm theo bộ phân loại.",
+      "sources": [
+        "chung-cu/verified.json",
+        "chung-cu/rescan.json"
+      ]
+    },
+    "E08c": {
+      "status": "PASS",
+      "evidence": "Cả 23 điểm nối pad/via đã chỉ trước đây đều đạt khi đo lại. Phép quét độc lập trên đồng hợp nhất không phát hiện tiếp giáp nhọn dây–pad/via.",
+      "sources": [
+        "chung-cu/verified.json",
+        "chung-cu/audit.json"
+      ]
+    },
+    "E08d": {
+      "status": "PASS",
+      "evidence": "53/54 điểm vai pad cũ đạt phép đo trực tiếp. Riêng G59/P1.1, vị trí cũ nay là mép thẳng pad. Đường cấp mới ở đầu phải, tiếp xúc đủ bề rộng 0,600 mm với diện tích 0,190593 mm², các vai thực của polygon +5 V đều 135°. Kiểm độc lập đạt vị trí thứ 54.",
+      "sources": [
+        "chung-cu/verified.json",
+        "chung-cu/delta.json",
+        "chung-cu/rfid-p1-copper.json"
+      ]
+    },
+    "E08e": {
+      "status": "FAIL",
+      "evidence": "87/105 tuyến chức năng dùng 0–5 via. 18 tuyến dùng 6–13 via. Có 6 tuyến dùng đúng 5 via trong nhóm đạt giới hạn. Đường DO2 ở hai chế độ đều dùng 3 via. Có 8 via ở nhánh cụt trên 4 net.",
+      "caveat": "12/120 nhánh phụ có trên 5 via. Các nhánh phụ có thể dùng chung đồng với tuyến chính. Xét vai trò và đoạn chung khi chọn chỗ sửa."
+    },
+    "E09": {
+      "status": "PASS",
+      "evidence": "Cụm đồng U12.20 chỉ nối C41 (4,7 µF), U12.22 chỉ nối C40 (10 nF). VREG_5V của U3.24 nối C51, R5 và R7 theo sơ đồ. Mỗi net nội liền một cụm, vẫn tách khỏi rail ngoài.",
+      "sources": [
+        "chung-cu/delta.json",
+        "chung-cu/rails.json"
+      ]
+    },
+    "E10": {
+      "status": "PENDING",
+      "evidence": "Đầu vào khoảng 24 V/2 A. Chưa có dòng pha motor, dòng đầu in theo số dot và duty, hoặc phép đo sụt áp và nhiệt ở tải cực đại. Phần đồng 5 V tại P1 đã tăng, định mức tải cho bộ FFC/đầu cắm thực tế còn cần xác nhận.",
+      "sources": [
+        "chung-cu/PCB_DECISIONS.md",
+        "chung-cu/rfid-p1-copper.json"
+      ]
+    },
+    "E11": {
+      "status": "PASS",
+      "evidence": "Cả bốn file schematic khớp từng byte với bản đã kiểm 24 net nội khối. Hồ sơ từng net ghi chân và số nhóm dây trước/sau. Không phát hiện thay đổi tại sơ đồ hoặc BOM.",
+      "sources": [
+        "chung-cu/delta.json",
+        "chung-cu/rule37-schematic.json"
+      ]
+    },
+    "E12": {
+      "status": "PENDING",
+      "evidence": "Các cặp USB và MDI đi trên F.Cu, dùng 0 via. USB Host dài 84,942 mm mỗi nhánh, USB-B lệch 2,207 mm. Mô hình stackup cho 100,4 Ω MDI và 89,8 Ω USB.",
+      "sources": [
+        "chung-cu/mesures.json",
+        "chung-cu/delta.json",
+        "chung-cu/ETHERNET-ROUTING.md",
+        "chung-cu/USB-B-REVIEW.md"
+      ],
+      "caveat": "Sát J4, ngoài vùng cách ly, RD+ còn 0,689 mm theo tim và 0,1478 mm² theo bề rộng cần rà đường hồi. RD− đã có GND cho phần tim, còn 0,0126 mm² theo bề rộng. Trở kháng thực trên bo chế tạo cần coupon hoặc phép đo TDR."
+    },
+    "E13": {
+      "status": "PENDING",
+      "evidence": "Diện tích plane GND hoặc nguồn trong vùng cấm của biến áp là 0 mm² trên cả bốn lớp. 19 pad nguồn analog liền một cụm. Phần thiếu hình chiếu theo tim của W5500_IRQ đã tìm được đường hồi thay thế.",
+      "sources": [
+        "chung-cu/mesures.json",
+        "chung-cu/delta.json",
+        "duong-hoi-gnd.json"
+      ],
+      "caveat": "Tại via W5500_IRQ (62,000 mm, 36,125 mm), đã thấy kết nối GND từ B.Cu tới In1.Cu ở vùng lân cận rộng hơn. Cần xác nhận đường hồi sát tín hiệu ngay tại điểm chuyển lớp. Hai đoạn cạnh J4 có chi tiết ở E12."
+    },
+    "M01": {
+      "status": "PASS",
+      "evidence": "Bo 120 × 115 mm, 4 lớp, 266 footprint mặt trên và 2 lỗ M3. So với bản tham chiếu 334195c8, cả 266 footprint cùng đường bao, bảng lớp và stackup đều trùng.",
+      "caveat": ""
+    },
+    "M02": {
+      "status": "PENDING",
+      "evidence": "Các mốc USB Host, DB9, RJ45, USB-B, DC, SW1 và hướng P1 trùng bản đã đối chiếu CAD.",
+      "caveat": "Cần thử cắm, rút và kiểm tra chiều cao công tắc SW1 với vỏ thật."
+    },
+    "M03": {
+      "status": "PENDING",
+      "evidence": "MH1 và MH2 có lỗ Ø3,2 mm ở (17,0; 20,0) và (115,5; 29,7) mm. Khoảng cách ngang hai tâm 98,5 mm.",
+      "caveat": "Cần đo Y = 20 mm của trụ trái trên cụm lắp thật."
+    },
+    "M05": {
+      "status": "PENDING",
+      "evidence": "260 thân linh kiện, 33.670 cặp hộp bao 3D, 0 cặp giao danh định. R57 tại (55; 36,6) ở trước U5 tại (55; 39,5) mm theo hướng đã chốt.",
+      "caveat": "Cần thử thao tác và khoảng hở thực tế khi lắp vỏ, cáp và phụ kiện."
+    },
+    "M07": {
+      "status": "PASS",
+      "evidence": "Cả 50 đối tượng chữ và 266 footprint giữ đúng hình học bản đã kiểm. Bốn sheet schematic giữ nguyên. DRC chuẩn trên bản hiện tại có 0 lỗi/cảnh báo chữ in.",
+      "caveat": ""
+    },
+    "M08": {
+      "status": "PASS",
+      "evidence": "260 liên kết model phân giải, 54 tệp model trùng SHA-256. Bốn test point và hai lỗ là đặc tính của PCB. Có 3 model minh họa, 17 model giản lược theo kích thước và 7 model theo họ linh kiện.",
+      "caveat": "Kích thước lắp ráp thực của các model đại diện thuộc M02/M05."
+    },
+    "C01": {
+      "status": "PENDING",
+      "evidence": "Đủ 266 footprint cùng số pad/chức năng như bản đã so. AOD407 chân 1 G, 2 D, 3 S và tab D. KiCad báo 0 sai khác schematic–PCB.",
+      "caveat": "Cần mã đặt hàng cụ thể của Q2, Q3 và Q4 để xác nhận package và chân từng biến thể."
+    },
+    "C02": {
+      "status": "PENDING",
+      "evidence": "BOM hiện tại, thư viện, footprint và schematic trùng với bản đã kiểm. RV1–RV7 ghi 3386P, IC1/IC2 ghi AMS1117-3.3.",
+      "caveat": "L1 bán dưới tên OEM. Cần mã hãng của lô 22 µH, dòng đỉnh và RMS của ứng dụng để chốt mức tải. Cáp và đầu ghép P1 cũng chưa có bằng chứng dòng tải thực."
+    },
+    "C03": {
+      "status": "PENDING",
+      "evidence": "P1 là F-FPC1M12P-B310 12 chân, pad 1–2 nối +5 V, pad 3–4 nối GND. P2–P8 dùng HY2.0 đứng, xuyên lỗ. Pinout và footprint giữ đúng bản đã kiểm.",
+      "caveat": "Cần đối chiếu mặt tiếp xúc FFC và đầu cáp hai phía trên mẫu thật. Dòng định mức cáp và đầu nối tại P1 chưa được xác nhận."
+    },
+    "C05": {
+      "status": "PENDING",
+      "evidence": "18 net xác định theo sheet cảm biến và tên đầu ra đều có một cụm pad. GAP1/GAP2/RB lần lượt đến M1.17/.18/.4. GAP1 thu–phát riêng, GAP2 và ribbon dùng cảm biến tích hợp bên ngoài bo.",
+      "caveat": "Cần thử ngưỡng và phân biệt vật liệu thật khi kéo 60 mm/s."
+    },
+    "C06": {
+      "status": "PASS",
+      "evidence": "11/11 điện trở thay biến trở (R109–R119) thông đúng hai đầu tương ứng RV1–RV7 trên PCB. Bốn cầu chia có hai điện trở, ba biến trở nối hai cực có một điện trở. BOM phương án tinh chỉnh đánh dấu cả 11 vị trí DNP.",
+      "caveat": ""
+    },
+    "C07": {
+      "status": "PASS",
+      "evidence": "U9 dùng TCA9535. R131 kéo A0 xuống GND, R132/R133 kéo riêng A1/A2 lên 3,3 V, địa chỉ 7-bit 0x26. SCL/SDA ở U9.22/.23. PULSE từ M1.32 đến U3.21, DIR từ M1.33 đến U3.22.",
+      "caveat": ""
+    },
+    "V01": {
+      "status": "PASS",
+      "evidence": "Áp dụng pcb-verify, KiCad 10.0.6, kiểm đồng đã refill và connectivity, đối chiếu số pad theo schematic, hồ sơ cơ khí và cơ sở xác minh 3D.",
+      "caveat": ""
+    },
+    "V02": {
+      "status": "PASS",
+      "evidence": "DRC chuẩn có 0 vi phạm, 0 hở và 0 sai khác schematic–PCB. ERC cả 4 sheet có 0 mục. Bật thêm 5 kiểm tra tùy chọn trên bản sao phát hiện 1 mục (footprint_type_mismatch).",
+      "caveat": "Ghi nhận riêng cảnh báo tùy chọn về nhận diện loại footprint U1 nếu xem cấu hình DRC mở rộng."
+    },
+    "V03": {
+      "status": "PASS",
+      "evidence": "266 footprint, stackup và cấu hình KiCad .kicad_dru/.kicad_pro giữ nguyên. Ghi riêng các giới hạn hình học đo được và điểm chưa xác minh vật lý. Kết quả tiêu chí 5 via và E03 nằm trong bảng điện của lần kiểm này.",
+      "caveat": ""
+    },
+    "V04": {
+      "status": "PASS",
+      "evidence": "PCB chính và bản khôi phục có cùng SHA-256. Bộ rule, bảng áp dụng, báo cáo và ảnh được đối chiếu với bản đóng gói theo từng file.",
+      "caveat": ""
+    },
+    "V05": {
+      "status": "PASS",
+      "evidence": "Dữ liệu connectivity và báo cáo P1 đính danh B452abff. 266 footprint và 54 tệp model trùng bằng chứng đo 3D đã duyệt. Phân biệt kiểm hình học với thử dòng, tín hiệu và cơ khí thực tế.",
+      "caveat": "Báo cáo, ảnh và dữ liệu của lần kiểm này có SHA-256 trong manifest bàn giao."
+    },
+    "V06": {
+      "status": "PASS",
+      "evidence": "Rà theo mã rule cho toàn bo. Bằng chứng ghép pad, nối nguồn, via tín hiệu và GND được đối chiếu trên phiên bản PCB đang kiểm. Các số áp dụng riêng của máy in được lưu trong hồ sơ bo.",
+      "caveat": ""
+    }
+  }
+}

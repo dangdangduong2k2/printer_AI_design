@@ -1,0 +1,41 @@
+{
+  "baseline_sha256": "da7f79594765716be4acc65102cc543ac2188e7f147c61bb70c7b5a4669dc6ee",
+  "source_sha256": "7fd33774c2a6fd0fe55a08cb7eb7d6bcc22ef03149848c2c5ec1c0837a9c0432",
+  "VH_layer": "B.Cu",
+  "VH_area_removed_mm2": 0.010255392600527328,
+  "VH_area_added_mm2": 7.470982783065056e-09,
+  "VH_maximum_recession_mm": 0.0019318,
+  "VH_change_bounds_mm": [
+    86.03041,
+    101.0,
+    116.733333,
+    104.5
+  ],
+  "VH_copper_difference_outside_two_track_corridor_mm2": 3.0695226406539204e-08,
+  "VH_copper_difference_within_corridor_bounds_mm": [
+    86.03041,
+    104.18052,
+    97.51959,
+    104.5
+  ],
+  "B_trace_row_y_mm": 104.8995,
+  "B_trace_width_mm": 0.2,
+  "VH_minimum_continuous_trunk_mm": 2,
+  "VH_eroded_connectivity": true,
+  "VH_trunk_probe_points_mm": [
+    [
+      115.8,
+      98.5
+    ],
+    [
+      83,
+      103
+    ]
+  ],
+  "unchanged_polygon_symmetric_difference_mm2": {
+    "Pad exit C61.1 right": 0.0,
+    "24V power domain1": 0.0,
+    "Fused motor supply1": 0.0
+  },
+  "scope": "Signal-routing milestone before Q1 power changes. See q1-via-copper.json and plane-width-audit.json for the present power geometry."
+}

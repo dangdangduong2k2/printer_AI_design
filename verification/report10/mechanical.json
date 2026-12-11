@@ -1,0 +1,61 @@
+{
+  "board_sha256": "f7afc61f8cc6e4e20688c2ad2301481cd60d9319889096f43dc65b6d5f73356a",
+  "mechanical_reference": "334195c81583a48ac7a7eb776cfb8b78cd8b51b3d781bd674129821599dc26a5",
+  "identical_board_object_counts": {
+    "footprint": 266,
+    "gr_text": 50,
+    "gr_line": 4,
+    "gr_rect": 1,
+    "layers": 1,
+    "setup": 1
+  },
+  "identical_source_library_files": 362,
+  "model_assets_verified": 54,
+  "model_instances": 260,
+  "nominal_candidate_pairs": 33670,
+  "overlaps": [],
+  "holes": {
+    "MH2.": [
+      [
+        115.5,
+        29.7
+      ],
+      [
+        3.2,
+        3.2
+      ]
+    ],
+    "MH1.": [
+      [
+        17.0,
+        20.0
+      ],
+      [
+        3.2,
+        3.2
+      ]
+    ]
+  },
+  "sensor_nets": [
+    "/Gap1",
+    "/Gap2",
+    "/OPTICAL DIGITAL SENSORS/G1_LED_A",
+    "/OPTICAL DIGITAL SENSORS/G1_LED_ADJ",
+    "/OPTICAL DIGITAL SENSORS/G1_RAW",
+    "/OPTICAL DIGITAL SENSORS/G1_SENSE",
+    "/OPTICAL DIGITAL SENSORS/G1_SET",
+    "/OPTICAL DIGITAL SENSORS/G2_LED_A",
+    "/OPTICAL DIGITAL SENSORS/G2_LED_ADJ",
+    "/OPTICAL DIGITAL SENSORS/G2_RAW",
+    "/OPTICAL DIGITAL SENSORS/G2_SENSE",
+    "/OPTICAL DIGITAL SENSORS/G2_SET",
+    "/OPTICAL DIGITAL SENSORS/RB_LED_A",
+    "/OPTICAL DIGITAL SENSORS/RB_LED_ADJ",
+    "/OPTICAL DIGITAL SENSORS/RB_RAW",
+    "/OPTICAL DIGITAL SENSORS/RB_SENSE",
+    "/OPTICAL DIGITAL SENSORS/RB_SET",
+    "/RB"
+  ],
+  "replacement_resistors": 11,
+  "verified_named_pad_records": 809
+}

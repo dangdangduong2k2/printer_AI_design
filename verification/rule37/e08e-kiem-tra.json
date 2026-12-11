@@ -1,0 +1,201 @@
+{
+  "source": "1b0bd9f8648d8959b48410f9c70da1b4e9556db9df162da02f9c29f3dbe0bdba",
+  "final": "11574c6dc1389f0780f0de33fb9c5bc8ed36a9be4d440cb30c8677d8740ab47c",
+  "chains": 855,
+  "nets": 170,
+  "segments_before": 2314,
+  "segments_after": 2256,
+  "routes": 28,
+  "nets_modified": 22,
+  "old_bends": 139,
+  "new_bends": 81,
+  "saved_mm": 9.53,
+  "layers": {
+    "F.Cu": 24,
+    "B.Cu": 1,
+    "In2.Cu": 3
+  },
+  "ordinary": {
+    "counts": {
+      "power, bypass or matched interface": 288,
+      "no admissible shorter path with fewer bends, original landing shapes, no new plane gap and existing clearances": 266,
+      "already straight": 87,
+      "sensor block or corresponding digital output; separately evaluated": 80,
+      "specific reference, crystal or clock corridor": 117,
+      "power / high-current width": 17
+    },
+    "candidate_count": 0
+  },
+  "sensors": {
+    "counts": {
+      "outside optical nets": 775,
+      "no admissible shorter path with fewer bends, original landing shapes, no new plane gap and existing clearances": 64,
+      "already straight": 16
+    },
+    "candidate_count": 0
+  },
+  "vias": {
+    "counts": {
+      "power, bypass or matched interface": 288,
+      "no admissible shorter path with fewer bends, original landing shapes, no new plane gap and existing clearances": 266,
+      "already straight": 87,
+      "sensor block or corresponding digital output; separately evaluated": 80,
+      "specific reference, crystal or clock corridor": 117,
+      "power / high-current width": 17
+    },
+    "candidate_count": 0
+  },
+  "constrained": {
+    "counts": {
+      "already direct or one bend": 310,
+      "no admissible shorter path with fewer bends, original landing shapes, no new plane gap and existing clearances": 108,
+      "reduced": 4
+    },
+    "candidate_count": 4
+  },
+  "direct": {
+    "sha": "11574c6dc1389f0780f0de33fb9c5bc8ed36a9be4d440cb30c8677d8740ab47c",
+    "segments": 2256,
+    "chains": 855,
+    "aligned_alternatives": 54,
+    "counts": {
+      "foreign_copper_or_keepout": 20,
+      "junction_angle": 33,
+      "would_change_existing_junction": 1
+    },
+    "found": []
+  },
+  "usb_pair": {
+    "comparison": "Absolute skew and longitudinal overlap of parallel runs separated by 0.50 +/- 0.02 mm in the J3± conductor pair",
+    "trials": [
+      {
+        "mask": 0,
+        "skew_mm": 4.5760845068798517e-07,
+        "paired_length_mm": 73.72077877324263,
+        "bends_removed": 0,
+        "change_in_paired_length_mm": 0.0,
+        "holds_original_skew_and_parallel_length": true
+      },
+      {
+        "mask": 1,
+        "skew_mm": 4.5760845068798517e-07,
+        "paired_length_mm": 72.43433177324262,
+        "bends_removed": 2,
+        "change_in_paired_length_mm": -1.2864470000000097,
+        "holds_original_skew_and_parallel_length": false
+      },
+      {
+        "mask": 2,
+        "skew_mm": 4.576084791096946e-07,
+        "paired_length_mm": 70.44933177324265,
+        "bends_removed": 2,
+        "change_in_paired_length_mm": -3.2714469999999807,
+        "holds_original_skew_and_parallel_length": false
+      },
+      {
+        "mask": 3,
+        "skew_mm": 4.5760845068798517e-07,
+        "paired_length_mm": 69.16288477324265,
+        "bends_removed": 4,
+        "change_in_paired_length_mm": -4.557893999999976,
+        "holds_original_skew_and_parallel_length": false
+      },
+      {
+        "mask": 4,
+        "skew_mm": 0.9465483084970856,
+        "paired_length_mm": 69.03153972889588,
+        "bends_removed": 2,
+        "change_in_paired_length_mm": -4.689239044346749,
+        "holds_original_skew_and_parallel_length": false
+      },
+      {
+        "mask": 5,
+        "skew_mm": 0.9465483084970856,
+        "paired_length_mm": 69.03153972889588,
+        "bends_removed": 4,
+        "change_in_paired_length_mm": -4.689239044346749,
+        "holds_original_skew_and_parallel_length": false
+      },
+      {
+        "mask": 6,
+        "skew_mm": 0.946548308497114,
+        "paired_length_mm": 65.7600927288959,
+        "bends_removed": 4,
+        "change_in_paired_length_mm": -7.96068604434673,
+        "holds_original_skew_and_parallel_length": false
+      },
+      {
+        "mask": 7,
+        "skew_mm": 0.9465483084970856,
+        "paired_length_mm": 65.76009272889588,
+        "bends_removed": 6,
+        "change_in_paired_length_mm": -7.960686044346744,
+        "holds_original_skew_and_parallel_length": false
+      },
+      {
+        "mask": 8,
+        "skew_mm": 0.06213249196443371,
+        "paired_length_mm": 70.34326575606464,
+        "bends_removed": 2,
+        "change_in_paired_length_mm": -3.3775130171779892,
+        "holds_original_skew_and_parallel_length": false
+      },
+      {
+        "mask": 9,
+        "skew_mm": 0.06213249196443371,
+        "paired_length_mm": 69.05681875606464,
+        "bends_removed": 4,
+        "change_in_paired_length_mm": -4.663960017177985,
+        "holds_original_skew_and_parallel_length": false
+      },
+      {
+        "mask": 10,
+        "skew_mm": 0.06213249196446213,
+        "paired_length_mm": 70.34326575606465,
+        "bends_removed": 4,
+        "change_in_paired_length_mm": -3.377513017177975,
+        "holds_original_skew_and_parallel_length": false
+      },
+      {
+        "mask": 11,
+        "skew_mm": 0.06213249196443371,
+        "paired_length_mm": 69.05681875606466,
+        "bends_removed": 6,
+        "change_in_paired_length_mm": -4.6639600171779705,
+        "holds_original_skew_and_parallel_length": false
+      },
+      {
+        "mask": 12,
+        "skew_mm": 1.0086803428530686,
+        "paired_length_mm": 65.6540267117179,
+        "bends_removed": 4,
+        "change_in_paired_length_mm": -8.066752061524724,
+        "holds_original_skew_and_parallel_length": false
+      },
+      {
+        "mask": 13,
+        "skew_mm": 1.0086803428530686,
+        "paired_length_mm": 65.6540267117179,
+        "bends_removed": 6,
+        "change_in_paired_length_mm": -8.066752061524724,
+        "holds_original_skew_and_parallel_length": false
+      },
+      {
+        "mask": 14,
+        "skew_mm": 1.008680342853097,
+        "paired_length_mm": 65.6540267117179,
+        "bends_removed": 6,
+        "change_in_paired_length_mm": -8.066752061524724,
+        "holds_original_skew_and_parallel_length": false
+      },
+      {
+        "mask": 15,
+        "skew_mm": 1.0086803428530686,
+        "paired_length_mm": 65.6540267117179,
+        "bends_removed": 8,
+        "change_in_paired_length_mm": -8.066752061524724,
+        "holds_original_skew_and_parallel_length": false
+      }
+    ]
+  }
+}

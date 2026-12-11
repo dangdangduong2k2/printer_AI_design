@@ -1,0 +1,27 @@
+﻿Reference,Value,MPN,Manufacturer,Footprint,DNP,Notes
+U3,TB6600HG,TB6600HG,Toshiba,project_motor:HZIP25-P-1.00F_Vertical,no,"LCSC C66042. Active-HIGH ENABLE, active-LOW RESET. Latch/Auto=LOW. Datasheet2026-04-07. Verify heatsink design."
+F1,1A FAST / 125V,0451001.MRL,Littelfuse,Fuse:Fuse_Littelfuse-NANO2-451_453,no,Prototype branch protection; verify inrush/fault-current coordination. Fuse does not set phase current.
+C25,100uF / 50V,EEUFR1H101,Panasonic,Capacitor_THT:CP_Radial_D8.0mm_P3.50mm,no,C25: lowESR D8x11.5mm pitch3.5mm. C26/C50: X7R at both VCC pins;50V rating.
+C26,100nF / 50V,,,Capacitor_SMD:C_0805_2012Metric,no,C25: lowESR D8x11.5mm pitch3.5mm. C26/C50: X7R at both VCC pins;50V rating.
+C50,100nF / 50V,,,Capacitor_SMD:C_0805_2012Metric,no,C25: lowESR D8x11.5mm pitch3.5mm. C26/C50: X7R at both VCC pins;50V rating.
+P2,HY2.0 4P,HY-4A,,project_mechanical:TGIC_HY-4A_P2.00mm_Vertical,no,Original P2 numbering:1B2 2B1 3A2 4A1. Verify actual winding pairs with ohmmeter; do not infer colours. Footprint unresolved without connector drawing.
+R11,0R47 1% 1W,,,Resistor_SMD:R_2512_6332Metric,no,"2512 low-inductance shunt >=1W; RNF0.47ohm; Kelvin-route NFA/NFB, join return at PGND."
+R12,0R47 1% 1W,,,Resistor_SMD:R_2512_6332Metric,no,"2512 low-inductance shunt >=1W; RNF0.47ohm; Kelvin-route NFA/NFB, join return at PGND."
+R120,51k 1%,,,Resistor_SMD:R_0805_2012Metric,no,Toshiba nominal40kHz chopper oscillator.
+C51,100nF / 16V,,,Capacitor_SMD:C_0805_2012Metric,no,"Required VREG bypass,0.1uF. Internal5V output is NOT mainboard3.3V."
+R5,33k,,,Resistor_SMD:R_0805_2012Metric,no,Datasheetp16:>=30k pullup at5V; using VREG avoids injecting3.3V when motor supply is off.
+TP2,ALERT_5V,,,TestPoint:TestPoint_Pad_D2.0mm,no,Copper test land integral to PCB; no separately purchased component. 5V-domain measurement only; not connected to ESP32.
+R7,33k,,,Resistor_SMD:R_0805_2012Metric,no,Datasheetp16:>=30k pullup at5V; using VREG avoids injecting3.3V when motor supply is off.
+TP3,MO_5V,,,TestPoint:TestPoint_Pad_D2.0mm,no,Copper test land integral to PCB; no separately purchased component. 5V-domain measurement only; not connected to ESP32.
+R121,10k,,,Resistor_SMD:R_0805_2012Metric,no,External LOW at power-on while TCA9535 outputs are high impedance.
+R122,10k,,,Resistor_SMD:R_0805_2012Metric,no,External LOW at power-on while TCA9535 outputs are high impedance.
+R123,10k,,,Resistor_SMD:R_0805_2012Metric,no,External LOW at power-on while TCA9535 outputs are high impedance.
+R8,27k 1%,,,Resistor_SMD:R_0805_2012Metric,no,Upper end-stop resistor; retain after RV7 replacement.
+RV7,10k,3386P-1-103LF,Bourns,Potentiometer_THT:Potentiometer_Bourns_3386P_Vertical,no,Start near pin3/minimum. Measure VREF before ENABLE. Remove after tune and fit R118/R119; retain R8/R9.
+R9,4k7 1%,,,Resistor_SMD:R_0805_2012Metric,no,Lower end-stop; retain after RV7 replacement.
+R118,TUNE,,,Resistor_SMD:R_0805_2012Metric,yes,0805 fixed replacement arm. Leave empty while tuning; remove RV7 and populate BOTH R118/R119 after calibration.
+R119,TUNE,,,Resistor_SMD:R_0805_2012Metric,yes,0805 fixed replacement arm. Leave empty while tuning; remove RV7 and populate BOTH R118/R119 after calibration.
+R6,1M,,,Resistor_SMD:R_0805_2012Metric,no,Wiper fail-low bleed
+C24,100nF,,,Capacitor_SMD:C_0805_2012Metric,no,Current-reference filter; wait>=5ms before enabling.
+TP1,VREF,,,TestPoint:TestPoint_Pad_D2.0mm,no,Copper test land integral to PCB; no separately purchased component. Probe against TP4 before enable. I100%=VREF/1.41 amperes. Motor rated current unknown.
+TP4,GND,,,TestPoint:TestPoint_Pad_D2.0mm,no,Copper test land integral to PCB; no separately purchased component. Ground measurement reference.

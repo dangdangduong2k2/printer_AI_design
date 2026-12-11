@@ -1,0 +1,505 @@
+{
+  "/IO0": [
+    {
+      "a": "C15.2",
+      "b": "M1.27",
+      "vias": 4,
+      "via_xy": [
+        [
+          25.25,
+          57.75
+        ],
+        [
+          22.875,
+          58.75
+        ],
+        [
+          18.875,
+          49.53
+        ],
+        [
+          35.875,
+          39.0
+        ]
+      ],
+      "via_ids": [
+        "561633ac-7c8d-5520-8ef8-3935f7997f3e",
+        "c1b3485a-a293-5ca3-86ea-adda9b89bcac",
+        "089f589e-78c5-5e5b-b087-ddf311eb0d04",
+        "6ad5885e-bcb4-5ceb-a3f4-b4baf2514dde"
+      ],
+      "representative_layer_pairs": [
+        [
+          "F.Cu",
+          "In2.Cu"
+        ],
+        [
+          "In2.Cu",
+          "F.Cu"
+        ],
+        [
+          "F.Cu",
+          "B.Cu"
+        ],
+        [
+          "B.Cu",
+          "F.Cu"
+        ]
+      ],
+      "max_simple_layer_path_vias": 4,
+      "number_of_distinct_simple_barrel_sequences": 1,
+      "via_path_enumeration_complete": true,
+      "kicad_connected": true,
+      "length_mm": 65.961843,
+      "length_method": "xy_centerline"
+    },
+    {
+      "a": "C15.2",
+      "b": "R134.2",
+      "vias": 5,
+      "via_xy": [
+        [
+          25.25,
+          57.75
+        ],
+        [
+          22.875,
+          58.75
+        ],
+        [
+          18.875,
+          49.53
+        ],
+        [
+          61.75,
+          46.375
+        ],
+        [
+          76.375,
+          31.625
+        ]
+      ],
+      "via_ids": [
+        "561633ac-7c8d-5520-8ef8-3935f7997f3e",
+        "c1b3485a-a293-5ca3-86ea-adda9b89bcac",
+        "089f589e-78c5-5e5b-b087-ddf311eb0d04",
+        "176f1bb7-bd5d-5644-a136-9c58a5c829dd",
+        "a933232e-d32c-5850-a7ad-f56c3574a8e9"
+      ],
+      "representative_layer_pairs": [
+        [
+          "F.Cu",
+          "In2.Cu"
+        ],
+        [
+          "In2.Cu",
+          "F.Cu"
+        ],
+        [
+          "F.Cu",
+          "B.Cu"
+        ],
+        [
+          "B.Cu",
+          "In2.Cu"
+        ],
+        [
+          "In2.Cu",
+          "F.Cu"
+        ]
+      ],
+      "max_simple_layer_path_vias": 5,
+      "number_of_distinct_simple_barrel_sequences": 1,
+      "via_path_enumeration_complete": true,
+      "kicad_connected": true,
+      "length_mm": 115.069401,
+      "length_method": "xy_centerline"
+    },
+    {
+      "a": "C15.2",
+      "b": "R39.2",
+      "vias": 0,
+      "via_xy": [],
+      "via_ids": [],
+      "representative_layer_pairs": [],
+      "max_simple_layer_path_vias": 0,
+      "number_of_distinct_simple_barrel_sequences": 1,
+      "via_path_enumeration_complete": true,
+      "kicad_connected": true,
+      "length_mm": 8.158174,
+      "length_method": "xy_centerline"
+    },
+    {
+      "a": "C15.2",
+      "b": "S1.1",
+      "vias": 2,
+      "via_xy": [
+        [
+          25.25,
+          57.75
+        ],
+        [
+          22.875,
+          58.75
+        ]
+      ],
+      "via_ids": [
+        "561633ac-7c8d-5520-8ef8-3935f7997f3e",
+        "c1b3485a-a293-5ca3-86ea-adda9b89bcac"
+      ],
+      "representative_layer_pairs": [
+        [
+          "F.Cu",
+          "In2.Cu"
+        ],
+        [
+          "In2.Cu",
+          "F.Cu"
+        ]
+      ],
+      "max_simple_layer_path_vias": 2,
+      "number_of_distinct_simple_barrel_sequences": 1,
+      "via_path_enumeration_complete": true,
+      "kicad_connected": true,
+      "length_mm": 15.489697,
+      "length_method": "xy_centerline"
+    },
+    {
+      "a": "M1.27",
+      "b": "R134.2",
+      "vias": 3,
+      "via_xy": [
+        [
+          35.875,
+          39.0
+        ],
+        [
+          61.75,
+          46.375
+        ],
+        [
+          76.375,
+          31.625
+        ]
+      ],
+      "via_ids": [
+        "6ad5885e-bcb4-5ceb-a3f4-b4baf2514dde",
+        "176f1bb7-bd5d-5644-a136-9c58a5c829dd",
+        "a933232e-d32c-5850-a7ad-f56c3574a8e9"
+      ],
+      "representative_layer_pairs": [
+        [
+          "F.Cu",
+          "B.Cu"
+        ],
+        [
+          "B.Cu",
+          "In2.Cu"
+        ],
+        [
+          "In2.Cu",
+          "F.Cu"
+        ]
+      ],
+      "max_simple_layer_path_vias": 3,
+      "number_of_distinct_simple_barrel_sequences": 1,
+      "via_path_enumeration_complete": true,
+      "kicad_connected": true,
+      "length_mm": 61.375325,
+      "length_method": "xy_centerline"
+    },
+    {
+      "a": "M1.27",
+      "b": "R39.2",
+      "vias": 4,
+      "via_xy": [
+        [
+          35.875,
+          39.0
+        ],
+        [
+          18.875,
+          49.53
+        ],
+        [
+          22.875,
+          58.75
+        ],
+        [
+          25.25,
+          57.75
+        ]
+      ],
+      "via_ids": [
+        "6ad5885e-bcb4-5ceb-a3f4-b4baf2514dde",
+        "089f589e-78c5-5e5b-b087-ddf311eb0d04",
+        "c1b3485a-a293-5ca3-86ea-adda9b89bcac",
+        "561633ac-7c8d-5520-8ef8-3935f7997f3e"
+      ],
+      "representative_layer_pairs": [
+        [
+          "F.Cu",
+          "B.Cu"
+        ],
+        [
+          "B.Cu",
+          "F.Cu"
+        ],
+        [
+          "F.Cu",
+          "In2.Cu"
+        ],
+        [
+          "In2.Cu",
+          "F.Cu"
+        ]
+      ],
+      "max_simple_layer_path_vias": 4,
+      "number_of_distinct_simple_barrel_sequences": 1,
+      "via_path_enumeration_complete": true,
+      "kicad_connected": true,
+      "length_mm": 61.983264,
+      "length_method": "xy_centerline"
+    },
+    {
+      "a": "M1.27",
+      "b": "S1.1",
+      "vias": 2,
+      "via_xy": [
+        [
+          35.875,
+          39.0
+        ],
+        [
+          18.875,
+          49.53
+        ]
+      ],
+      "via_ids": [
+        "6ad5885e-bcb4-5ceb-a3f4-b4baf2514dde",
+        "089f589e-78c5-5e5b-b087-ddf311eb0d04"
+      ],
+      "representative_layer_pairs": [
+        [
+          "F.Cu",
+          "B.Cu"
+        ],
+        [
+          "B.Cu",
+          "F.Cu"
+        ]
+      ],
+      "max_simple_layer_path_vias": 2,
+      "number_of_distinct_simple_barrel_sequences": 1,
+      "via_path_enumeration_complete": true,
+      "kicad_connected": true,
+      "length_mm": 57.48636,
+      "length_method": "xy_centerline"
+    },
+    {
+      "a": "R134.2",
+      "b": "R39.2",
+      "vias": 5,
+      "via_xy": [
+        [
+          76.375,
+          31.625
+        ],
+        [
+          61.75,
+          46.375
+        ],
+        [
+          18.875,
+          49.53
+        ],
+        [
+          22.875,
+          58.75
+        ],
+        [
+          25.25,
+          57.75
+        ]
+      ],
+      "via_ids": [
+        "a933232e-d32c-5850-a7ad-f56c3574a8e9",
+        "176f1bb7-bd5d-5644-a136-9c58a5c829dd",
+        "089f589e-78c5-5e5b-b087-ddf311eb0d04",
+        "c1b3485a-a293-5ca3-86ea-adda9b89bcac",
+        "561633ac-7c8d-5520-8ef8-3935f7997f3e"
+      ],
+      "representative_layer_pairs": [
+        [
+          "F.Cu",
+          "In2.Cu"
+        ],
+        [
+          "In2.Cu",
+          "B.Cu"
+        ],
+        [
+          "B.Cu",
+          "F.Cu"
+        ],
+        [
+          "F.Cu",
+          "In2.Cu"
+        ],
+        [
+          "In2.Cu",
+          "F.Cu"
+        ]
+      ],
+      "max_simple_layer_path_vias": 5,
+      "number_of_distinct_simple_barrel_sequences": 1,
+      "via_path_enumeration_complete": true,
+      "kicad_connected": true,
+      "length_mm": 111.090821,
+      "length_method": "xy_centerline"
+    },
+    {
+      "a": "R134.2",
+      "b": "S1.1",
+      "vias": 3,
+      "via_xy": [
+        [
+          76.375,
+          31.625
+        ],
+        [
+          61.75,
+          46.375
+        ],
+        [
+          18.875,
+          49.53
+        ]
+      ],
+      "via_ids": [
+        "a933232e-d32c-5850-a7ad-f56c3574a8e9",
+        "176f1bb7-bd5d-5644-a136-9c58a5c829dd",
+        "089f589e-78c5-5e5b-b087-ddf311eb0d04"
+      ],
+      "representative_layer_pairs": [
+        [
+          "F.Cu",
+          "In2.Cu"
+        ],
+        [
+          "In2.Cu",
+          "B.Cu"
+        ],
+        [
+          "B.Cu",
+          "F.Cu"
+        ]
+      ],
+      "max_simple_layer_path_vias": 3,
+      "number_of_distinct_simple_barrel_sequences": 1,
+      "via_path_enumeration_complete": true,
+      "kicad_connected": true,
+      "length_mm": 106.593917,
+      "length_method": "xy_centerline"
+    },
+    {
+      "a": "R39.2",
+      "b": "S1.1",
+      "vias": 2,
+      "via_xy": [
+        [
+          25.25,
+          57.75
+        ],
+        [
+          22.875,
+          58.75
+        ]
+      ],
+      "via_ids": [
+        "561633ac-7c8d-5520-8ef8-3935f7997f3e",
+        "c1b3485a-a293-5ca3-86ea-adda9b89bcac"
+      ],
+      "representative_layer_pairs": [
+        [
+          "F.Cu",
+          "In2.Cu"
+        ],
+        [
+          "In2.Cu",
+          "F.Cu"
+        ]
+      ],
+      "max_simple_layer_path_vias": 2,
+      "number_of_distinct_simple_barrel_sequences": 1,
+      "via_path_enumeration_complete": true,
+      "kicad_connected": true,
+      "length_mm": 11.511117,
+      "length_method": "xy_centerline"
+    }
+  ],
+  "/IO6": [
+    {
+      "a": "M1.6",
+      "b": "U8.4",
+      "vias": 5,
+      "via_xy": [
+        [
+          16.125,
+          57.875
+        ],
+        [
+          18.875,
+          63.5
+        ],
+        [
+          26.625,
+          74.625
+        ],
+        [
+          73.5,
+          94.375
+        ],
+        [
+          86.875,
+          83.0
+        ]
+      ],
+      "via_ids": [
+        "5c1a7fa6-3dd2-5ad3-b232-f459384a88f5",
+        "5809017e-8103-5576-9d40-e02a9d06f25c",
+        "41c9ad7c-9220-513c-8671-6b6351e7a230",
+        "dd17ac5c-34b0-5e40-bff8-2cdc89dc50e9",
+        "c517ac69-d572-50cf-b085-1024c467f8fd"
+      ],
+      "representative_layer_pairs": [
+        [
+          "F.Cu",
+          "In2.Cu"
+        ],
+        [
+          "In2.Cu",
+          "B.Cu"
+        ],
+        [
+          "B.Cu",
+          "In2.Cu"
+        ],
+        [
+          "In2.Cu",
+          "B.Cu"
+        ],
+        [
+          "B.Cu",
+          "F.Cu"
+        ]
+      ],
+      "max_simple_layer_path_vias": 5,
+      "number_of_distinct_simple_barrel_sequences": 1,
+      "via_path_enumeration_complete": true,
+      "kicad_connected": true,
+      "length_mm": 122.367901,
+      "length_method": "xy_centerline"
+    }
+  ]
+}

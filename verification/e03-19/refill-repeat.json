@@ -1,0 +1,10 @@
+{
+  "before": "b7985701d4d6e5f44555d2b2abba7a8387dd2499321f8341e43dae207c86b7f8",
+  "after_refill": "b7985701d4d6e5f44555d2b2abba7a8387dd2499321f8341e43dae207c86b7f8",
+  "changed_area_total_mm2": 0.0,
+  "max_foil_difference_mm2": 0.0,
+  "violations": 0,
+  "opens": 0,
+  "parity": 0,
+  "refill_warning": "12:45:21 PM: Warning: Zone fills may be incorrect: iterative refill did not converge after 8 passes.\n\nThis can happen with complex overlapping zones.  Consider simplifying your zones."
+}

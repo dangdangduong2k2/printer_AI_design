@@ -1,0 +1,401 @@
+{
+  "status": "SUPERSEDED",
+  "current_report": "corner-style-update.json",
+  "reason": "User clarified constant-width turns versus T-junction gussets and subsequently edited the raw 5 V routing. Do not treat the old 17-gusset count as current.",
+  "historical_result": {
+    "vreg_vertical_aligned_x": 106.1125,
+    "vreg_feed_vias": [
+      [
+        106.1125,
+        57
+      ],
+      [
+        106.1125,
+        87
+      ]
+    ],
+    "method": "Short 45-degree copper gussets at right-angle junctions. Offset <=1.2 track width, geometric union verified not to introduce an enclosed void. Corners already filled by same-net pad/copper need no extra segment.",
+    "corners": [
+      {
+        "net": "+5",
+        "layer": "F.Cu",
+        "corner": [
+          101.2,
+          41.0
+        ],
+        "width": 1.0,
+        "status": "filled_45_degree_gusset",
+        "points": [
+          [
+            100.6,
+            41.6
+          ],
+          [
+            100.6,
+            40.4
+          ]
+        ],
+        "new_area_mm2": 0.16543758191702407
+      },
+      {
+        "net": "+5",
+        "layer": "F.Cu",
+        "corner": [
+          47.95,
+          50.0
+        ],
+        "width": 0.6,
+        "status": "filled_45_degree_gusset",
+        "points": [
+          [
+            48.67,
+            50.0
+          ],
+          [
+            47.95,
+            49.28
+          ]
+        ],
+        "new_area_mm2": 0.06637083354591106
+      },
+      {
+        "net": "+5",
+        "layer": "F.Cu",
+        "corner": [
+          76.45,
+          41.3
+        ],
+        "width": 0.6,
+        "status": "filled_45_degree_gusset",
+        "points": [
+          [
+            76.45,
+            42.02
+          ],
+          [
+            77.17,
+            41.3
+          ]
+        ],
+        "new_area_mm2": 0.06637083354590653
+      },
+      {
+        "net": "+3.3",
+        "layer": "F.Cu",
+        "corner": [
+          20.635,
+          54.85
+        ],
+        "width": 0.6,
+        "status": "filled_45_degree_gusset",
+        "points": [
+          [
+            20.635,
+            54.13
+          ],
+          [
+            19.915,
+            54.85
+          ]
+        ],
+        "new_area_mm2": 0.06637083354590921
+      },
+      {
+        "net": "+3.3",
+        "layer": "F.Cu",
+        "corner": [
+          73.0,
+          21.95
+        ],
+        "width": 0.2,
+        "status": "filled_45_degree_gusset",
+        "points": [
+          [
+            73.0,
+            22.19
+          ],
+          [
+            72.76,
+            21.95
+          ]
+        ],
+        "new_area_mm2": 0.013162752531694247
+      },
+      {
+        "net": "+3.3",
+        "layer": "F.Cu",
+        "corner": [
+          55.15,
+          66.575
+        ],
+        "width": 0.3,
+        "status": "already_filled_by_pad_or_existing_copper",
+        "new_area_mm2": 0.0
+      },
+      {
+        "net": "+3.3",
+        "layer": "F.Cu",
+        "corner": [
+          16.45,
+          54.85
+        ],
+        "width": 0.6,
+        "status": "filled_45_degree_gusset",
+        "points": [
+          [
+            16.45,
+            54.13
+          ],
+          [
+            17.17,
+            54.85
+          ]
+        ],
+        "new_area_mm2": 0.06637083354591021
+      },
+      {
+        "net": "+3.3",
+        "layer": "F.Cu",
+        "corner": [
+          74.5,
+          21.0
+        ],
+        "width": 0.2,
+        "status": "filled_45_degree_gusset",
+        "points": [
+          [
+            74.5,
+            21.24
+          ],
+          [
+            74.74,
+            21.0
+          ]
+        ],
+        "new_area_mm2": 0.01645685424949282
+      },
+      {
+        "net": "+24",
+        "layer": "F.Cu",
+        "corner": [
+          101.545,
+          54.0
+        ],
+        "width": 0.8,
+        "status": "filled_45_degree_gusset",
+        "points": [
+          [
+            100.866177,
+            53.321177
+          ],
+          [
+            100.866177,
+            54.678823
+          ]
+        ],
+        "new_area_mm2": 0.0592938000000069
+      },
+      {
+        "net": "+24",
+        "layer": "F.Cu",
+        "corner": [
+          99.4,
+          24.15
+        ],
+        "width": 0.6,
+        "status": "filled_45_degree_gusset",
+        "points": [
+          [
+            99.4,
+            24.87
+          ],
+          [
+            98.68,
+            24.15
+          ]
+        ],
+        "new_area_mm2": 0.133786525766975
+      },
+      {
+        "net": "Net-(D10-A)",
+        "layer": "F.Cu",
+        "corner": [
+          110.2,
+          31.0
+        ],
+        "width": 1.5,
+        "status": "filled_45_degree_gusset",
+        "points": [
+          [
+            109.75,
+            31.0
+          ],
+          [
+            110.2,
+            30.55
+          ]
+        ],
+        "new_area_mm2": 0.006178781058477852
+      },
+      {
+        "net": "Net-(D10-A)",
+        "layer": "F.Cu",
+        "corner": [
+          105.25,
+          35.5
+        ],
+        "width": 1.5,
+        "status": "filled_45_degree_gusset",
+        "points": [
+          [
+            106.522792,
+            36.772792
+          ],
+          [
+            106.522792,
+            34.227208
+          ]
+        ],
+        "new_area_mm2": 0.9256976548742784
+      },
+      {
+        "net": "Net-(D10-A)",
+        "layer": "F.Cu",
+        "corner": [
+          111.75,
+          39.5
+        ],
+        "width": 1.5,
+        "status": "filled_45_degree_gusset",
+        "points": [
+          [
+            110.75,
+            40.5
+          ],
+          [
+            110.75,
+            38.5
+          ]
+        ],
+        "new_area_mm2": 0.3786796564403494
+      },
+      {
+        "net": "Net-(D10-A)",
+        "layer": "In2.Cu",
+        "corner": [
+          105.25,
+          26.7
+        ],
+        "width": 0.5,
+        "status": "filled_45_degree_gusset",
+        "points": [
+          [
+            104.65,
+            26.7
+          ],
+          [
+            105.25,
+            27.3
+          ]
+        ],
+        "new_area_mm2": 0.1028553390593269
+      },
+      {
+        "net": "Net-(D1-BOT)",
+        "layer": "F.Cu",
+        "corner": [
+          95.7,
+          22.095
+        ],
+        "width": 1.2,
+        "status": "filled_45_degree_gusset",
+        "points": [
+          [
+            97.14,
+            22.095
+          ],
+          [
+            95.7,
+            20.655
+          ]
+        ],
+        "new_area_mm2": 0.5924467529817338
+      },
+      {
+        "net": "/MOTOR TB6600HG/VMOTOR",
+        "layer": "F.Cu",
+        "corner": [
+          106.455,
+          54.0
+        ],
+        "width": 0.8,
+        "status": "filled_45_degree_gusset",
+        "points": [
+          [
+            107.133823,
+            53.321177
+          ],
+          [
+            107.133823,
+            54.678823
+          ]
+        ],
+        "new_area_mm2": 0.0790584000000078
+      },
+      {
+        "net": "+3.3_MCU_Ex",
+        "layer": "F.Cu",
+        "corner": [
+          47.95,
+          47.0
+        ],
+        "width": 0.8,
+        "status": "filled_45_degree_gusset",
+        "points": [
+          [
+            47.95,
+            46.04
+          ],
+          [
+            48.91,
+            47.0
+          ]
+        ],
+        "new_area_mm2": 0.23080966799187663
+      },
+      {
+        "net": "/VH",
+        "layer": "F.Cu",
+        "corner": [
+          112.1,
+          96.0
+        ],
+        "width": 1.0,
+        "status": "already_filled_by_pad_or_existing_copper",
+        "new_area_mm2": 0.0
+      },
+      {
+        "net": "/MOTOR TB6600HG/VREG_5V",
+        "layer": "B.Cu",
+        "corner": [
+          106.1125,
+          87.0
+        ],
+        "width": 0.4,
+        "status": "filled_45_degree_gusset",
+        "points": [
+          [
+            106.5925,
+            87.0
+          ],
+          [
+            106.1125,
+            86.52
+          ]
+        ],
+        "new_area_mm2": 0.06554682889245259
+      }
+    ],
+    "board_sha256": "31817b2feae03e9157a2770da674c32193907297f076eae4a5ec13fb421c68ea"
+  }
+}

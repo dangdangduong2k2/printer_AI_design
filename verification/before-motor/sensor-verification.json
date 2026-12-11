@@ -1,0 +1,201 @@
+{
+  "result": "PASS for revised sensor circuit and preservation checks; whole project still has inherited ERC errors",
+  "component_count": 247,
+  "mainboard_components": 243,
+  "external_components": [
+    "D17",
+    "Q7",
+    "U16",
+    "U17"
+  ],
+  "sensor_components": 50,
+  "unaffected_components_verified": 197,
+  "default_dnp_parts": [
+    "R109",
+    "R110",
+    "R111",
+    "R112",
+    "R113",
+    "R114",
+    "R115",
+    "R116",
+    "R117"
+  ],
+  "fixed_replacements": [
+    {
+      "Channel": "G1",
+      "Pot": "RV1",
+      "Type": "DIVIDER",
+      "Resistors": [
+        "R109",
+        "R110"
+      ],
+      "Pins": {
+        "upper": "1-2",
+        "lower": "2-3"
+      }
+    },
+    {
+      "Channel": "G1",
+      "Pot": "RV4",
+      "Type": "RHEOSTAT",
+      "Resistors": [
+        "R111"
+      ],
+      "Pins": {
+        "resistance": "1 to tied 2+3"
+      },
+      "Keep": "R36"
+    },
+    {
+      "Channel": "G2",
+      "Pot": "RV2",
+      "Type": "DIVIDER",
+      "Resistors": [
+        "R112",
+        "R113"
+      ],
+      "Pins": {
+        "upper": "1-2",
+        "lower": "2-3"
+      }
+    },
+    {
+      "Channel": "G2",
+      "Pot": "RV5",
+      "Type": "RHEOSTAT",
+      "Resistors": [
+        "R114"
+      ],
+      "Pins": {
+        "resistance": "1 to tied 2+3"
+      },
+      "Keep": "R31"
+    },
+    {
+      "Channel": "RB",
+      "Pot": "RV3",
+      "Type": "DIVIDER",
+      "Resistors": [
+        "R115",
+        "R116"
+      ],
+      "Pins": {
+        "upper": "1-2",
+        "lower": "2-3"
+      }
+    },
+    {
+      "Channel": "RB",
+      "Pot": "RV6",
+      "Type": "RHEOSTAT",
+      "Resistors": [
+        "R117"
+      ],
+      "Pins": {
+        "resistance": "1 to tied 2+3"
+      },
+      "Keep": "R41"
+    }
+  ],
+  "populated_mainboard_tuning": 234,
+  "populated_mainboard_fixed": 237,
+  "fixed_options_verified": "9 DNP 0805 parts; exact terminal mapping; original 238 components retain their connections; main sheet byte-identical",
+  "designed_sensor_pins_verified": 122,
+  "unaffected_root_objects_preserved": 1509,
+  "native_erc_before": {
+    "error": 35,
+    "warning": 1237
+  },
+  "native_erc_after": {
+    "error": 35,
+    "warning": 1172
+  },
+  "sensor_sheet_erc": {
+    "error": 0,
+    "warning": 0
+  },
+  "gpio_map": {
+    "GAP1": 9,
+    "GAP2": 10,
+    "RIBBON": 4
+  },
+  "connector_pin_nets": {
+    "P7": {
+      "1": "GND",
+      "2": "G1_LED_A"
+    },
+    "P8": {
+      "1": "GND",
+      "2": "G1_RAW"
+    },
+    "P5": {
+      "1": "GND",
+      "2": "GND",
+      "3": "G2_RAW",
+      "4": "G2_LED_A"
+    },
+    "P6": {
+      "1": "GND",
+      "2": "RB_RAW",
+      "3": "RB_LED_A"
+    }
+  },
+  "ribbon_pinout_note": "P6 remains 3 pins:1=common K/E return,2=C,3=A. Current limit moved from pin1 return to pin3 supply; pin3 is no longer an unresisted +3.3V rail.",
+  "new_footprint_pad_checks": {
+    "Resistor_SMD:R_0805_2012Metric": [
+      "1",
+      "2"
+    ],
+    "Potentiometer_THT:Potentiometer_Bourns_3386P_Vertical": [
+      "1",
+      "2",
+      "3"
+    ],
+    "Capacitor_SMD:C_0805_2012Metric": [
+      "1",
+      "2"
+    ],
+    "Package_TO_SOT_SMD:SOT-23-5": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5"
+    ],
+    "OptoDevice:Everlight_ITR8307": [
+      "1",
+      "2",
+      "3",
+      "4"
+    ]
+  },
+  "unresolved_mainboard_footprints": [
+    "B1",
+    "C2",
+    "C6",
+    "C8",
+    "C25",
+    "C28",
+    "JDC1",
+    "L1",
+    "P1",
+    "P2",
+    "P3",
+    "P4",
+    "PUSB1",
+    "S1",
+    "S2",
+    "P5",
+    "P6",
+    "P7",
+    "P8"
+  ],
+  "verification_scope": "Native ERC/netlist, exact pin-net partition, unchanged root-object comparison, manufacturer pin map, footprint pad set, PDF visual inspection. No hardware or SPICE test.",
+  "files_sha256": {
+    "schematic.kicad_sch": "9fc627cd4aef553935a52d1bfe4b8d2949b07215d3b8f6ace2a603a04acc2eee",
+    "optical-digital.kicad_sch": "88d23f90feef02e6a61e5515488bf2237bb6ae772dc86ac9d1d73f4b6aef077d",
+    "project_optical.kicad_sym": "27565d67b5d45e68988ffc4fd9a3fd84cc8219c64c88469c2ad659dd6d0383aa",
+    "schematic.kicad_pro": "76319465ffcc6b57b676345e0f72635870872cc6abd14772cb0e4e4a60d1cf9d"
+  }
+}

@@ -1,0 +1,129 @@
+{
+  "sha": "f7afc61f8cc6e4e20688c2ad2301481cd60d9319889096f43dc65b6d5f73356a",
+  "rows": {
+    "G10": {
+      "ref": "U4.4",
+      "net": "Net-(U4-RTS#)",
+      "actual_pad_xy": [
+        73.5,
+        22.9
+      ],
+      "layer": "F.Cu",
+      "old_points": [
+        [
+          73.6,
+          21.541813
+        ]
+      ],
+      "old_points_external": true,
+      "old_failing_turns": [],
+      "positive_copper_overlap_mm2": 0.165563,
+      "current_pad_noncompliant_turns": [],
+      "active_owners": [
+        "ce76cd30-b1f8-57f7-b795-1af69b063b2c",
+        "e6f4fa33-59fb-5994-9cf1-f7aab091c0f9",
+        "8ca86435-b0a2-5fc7-89dd-4eee3faf73d6",
+        "c6fefadc-2d9d-5844-9a1f-5a6ebd7eb102"
+      ],
+      "resolved": true
+    },
+    "G12": {
+      "ref": "R81.2",
+      "net": "/W5500_IRQ",
+      "actual_pad_xy": [
+        62.9125,
+        37.0
+      ],
+      "layer": "F.Cu",
+      "old_points": [
+        [
+          62.809374,
+          38.016874
+        ]
+      ],
+      "old_points_external": true,
+      "old_failing_turns": [],
+      "positive_copper_overlap_mm2": 0.303417,
+      "current_pad_noncompliant_turns": [],
+      "active_owners": [
+        "fda33ced-1815-51b4-87cc-273b9f8414e9",
+        "a716567e-cc3d-5584-a739-e741780b8e93",
+        "5cef9502-6aed-5d64-983c-2c02d647e2bd"
+      ],
+      "resolved": true
+    },
+    "G14": {
+      "ref": "R63.2",
+      "net": "/W5500_RST",
+      "actual_pad_xy": [
+        66.7125,
+        37.0
+      ],
+      "layer": "F.Cu",
+      "old_points": [
+        [
+          59.791813,
+          44.9
+        ]
+      ],
+      "old_points_external": true,
+      "old_failing_turns": [],
+      "positive_copper_overlap_mm2": 0.155646,
+      "current_pad_noncompliant_turns": [],
+      "active_owners": [
+        "1d8def5b-1a23-56dd-937c-ad1928db19ba",
+        "594f92a0-c792-558c-9a68-fa8ec512cff6"
+      ],
+      "resolved": true
+    },
+    "G18": {
+      "ref": "S2.1",
+      "net": "/EN",
+      "actual_pad_xy": [
+        29.2,
+        60.0
+      ],
+      "layer": "F.Cu",
+      "old_points": [
+        [
+          30.958187,
+          60.1
+        ]
+      ],
+      "old_points_external": true,
+      "old_failing_turns": [],
+      "positive_copper_overlap_mm2": 0.135646,
+      "current_pad_noncompliant_turns": [],
+      "active_owners": [
+        "65d28adc-a115-5019-a4ea-8aca505b80e9",
+        "d0e70166-5637-5762-ac29-5753b4e5b100",
+        "4609d0e7-c696-52b3-81f3-d2102f27244b",
+        "09432840-0f42-5754-8eef-13e018b91ac9"
+      ],
+      "resolved": true
+    },
+    "G31": {
+      "ref": "M1.24",
+      "net": "/W5500_RST",
+      "actual_pad_xy": [
+        37.125,
+        39.555
+      ],
+      "layer": "B.Cu",
+      "old_points": [
+        [
+          40.708187,
+          39.35
+        ]
+      ],
+      "old_points_external": true,
+      "old_failing_turns": [],
+      "positive_copper_overlap_mm2": 0.165646,
+      "current_pad_noncompliant_turns": [],
+      "active_owners": [
+        "7d01e1ca-72a2-563c-afcd-22d975c0a26c"
+      ],
+      "resolved": true
+    }
+  }
+}

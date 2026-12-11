@@ -1,0 +1,51 @@
+﻿Reference,Value,MPN,Manufacturer,Footprint,Assembly,DNP,Assembly_Option,Replaces,Replace_With,Tuned_Value_Ohm,Notes
+D17,TSAL4400,TSAL4400,Vishay,,EXTERNAL_SENSOR,no,,,,,"Selected reference emitter; mounted opposite Q7, paper between. Not a mainboard PCB component."
+Q7,TEFT4300,TEFT4300,Vishay,,EXTERNAL_SENSOR,no,,,,,"Selected reference phototransistor; verify lead E/C physically, not a photodiode. Not a mainboard PCB component."
+P7,HY2.0 2P,HY-2A,,project_mechanical:TGIC_HY-2A_P2.00mm_Vertical,MAIN_BOARD,no,,,,,"Original HY2.0 2P retained. P7:1=K/GND,2=A/LED+; P8:1=E/GND,2=C/RAW. Footprint requires original connector geometry."
+P8,HY2.0 2P,HY-2A,,project_mechanical:TGIC_HY-2A_P2.00mm_Vertical,MAIN_BOARD,no,,,,,"Original HY2.0 2P retained. P7:1=K/GND,2=A/LED+; P8:1=E/GND,2=C/RAW. Footprint requires original connector geometry."
+R36,100R,,,Resistor_SMD:R_0805_2012Metric,MAIN_BOARD,no,,,,,Hard current limit; 0805 1% >=0.125W. Never bypass this resistor.
+RV4,1k LED,3386P-1-102LF,Bourns,Potentiometer_THT:Potentiometer_Bourns_3386P_Vertical,MAIN_BOARD,no,TUNE_ONLY,,R111,,LED current adjust. Wiper2 tied to end3; open wiper leaves full series resistance. Start at maximum resistance. TUNE_ONLY: after calibration remove this pot and populate R111; never fit both options.
+R34,10k,,,Resistor_SMD:R_0805_2012Metric,MAIN_BOARD,no,,,,,Receiver load default10k; tune4.7k-22k only if LED trim cannot avoid saturation / improve contrast.
+R100,1k,,,Resistor_SMD:R_0805_2012Metric,MAIN_BOARD,no,,,,,Input filter series resistance
+C70,22nF,,,Capacitor_SMD:C_0805_2012Metric,MAIN_BOARD,no,,,,,Receiver RC; dark-state tau=(10k+1k)*22nF=242us nominal.
+RV1,10k THRESH,3386P-1-103LF,Bourns,Potentiometer_THT:Potentiometer_Bourns_3386P_Vertical,MAIN_BOARD,no,TUNE_ONLY,,R109+R110,,Independent switching threshold. Start near midpoint; calibrate with actual media. TUNE_ONLY: after calibration remove this pot and populate R109+R110; never fit both options.
+R101,22k,CRCW080522K0FKEAC,VISHAY,Resistor_SMD:R_0805_2012Metric,MAIN_BOARD,no,,,,,Threshold isolation resistor for positive feedback; 1%
+U13,TLV7031DBVR,TLV7031DBVR,Texas Instruments,Package_TO_SOT_SMD:SOT-23-5,MAIN_BOARD,no,,,,,Push-pull3.3V output. IN-=sensor; IN+=adjustable threshold plus positive feedback. HIGH=more received light.
+R102,1M,,,Resistor_SMD:R_0805_2012Metric,MAIN_BOARD,no,,,,,"External hysteresis ~71-79mV ideal, plus comparator internal hysteresis; 1%"
+R37,100R,,,Resistor_SMD:R_0805_2012Metric,MAIN_BOARD,no,,,,,Series damping/protection to existing ESP32 digital input; no ADC required
+C67,100nF,,,Capacitor_SMD:C_0805_2012Metric,MAIN_BOARD,no,,,,,Local comparator bypass; place at pins5/2
+U16,ITR8307/TR8,ITR8307/TR8,Everlight,OptoDevice:Everlight_ITR8307,EXTERNAL_SENSOR,no,,,,,"External sensor PCB/cable. Logical pins exactly match vendor:1K,2A,3C,4E. Standard library footprint is a PCB-cutout mounting style; confirm mechanics on sensor PCB."
+P5,HY2.0 4P,HY-4A,,project_mechanical:TGIC_HY-4A_P2.00mm_Vertical,MAIN_BOARD,no,,,,,"Original P5 HY2.0 4P pinout:1=K/GND,2=E/GND,3=C/RAW,4=A/current-limited LED supply. Sensor pad numbers differ from connector pin numbers. Footprint requires original geometry."
+R31,100R,,,Resistor_SMD:R_0805_2012Metric,MAIN_BOARD,no,,,,,Hard current limit; 0805 1% >=0.125W. Never bypass this resistor.
+RV5,1k LED,3386P-1-102LF,Bourns,Potentiometer_THT:Potentiometer_Bourns_3386P_Vertical,MAIN_BOARD,no,TUNE_ONLY,,R114,,LED current adjust. Wiper2 tied to end3; open wiper leaves full series resistance. Start at maximum resistance. TUNE_ONLY: after calibration remove this pot and populate R114; never fit both options.
+R35,10k,,,Resistor_SMD:R_0805_2012Metric,MAIN_BOARD,no,,,,,Receiver load default10k; tune4.7k-22k only if LED trim cannot avoid saturation / improve contrast.
+R103,1k,,,Resistor_SMD:R_0805_2012Metric,MAIN_BOARD,no,,,,,Input filter series resistance
+C71,22nF,,,Capacitor_SMD:C_0805_2012Metric,MAIN_BOARD,no,,,,,Receiver RC; dark-state tau=(10k+1k)*22nF=242us nominal.
+RV2,10k THRESH,3386P-1-103LF,Bourns,Potentiometer_THT:Potentiometer_Bourns_3386P_Vertical,MAIN_BOARD,no,TUNE_ONLY,,R112+R113,,Independent switching threshold. Start near midpoint; calibrate with actual media. TUNE_ONLY: after calibration remove this pot and populate R112+R113; never fit both options.
+R104,22k,CRCW080522K0FKEAC,VISHAY,Resistor_SMD:R_0805_2012Metric,MAIN_BOARD,no,,,,,Threshold isolation resistor for positive feedback; 1%
+U14,TLV7031DBVR,TLV7031DBVR,Texas Instruments,Package_TO_SOT_SMD:SOT-23-5,MAIN_BOARD,no,,,,,Push-pull3.3V output. IN-=sensor; IN+=adjustable threshold plus positive feedback. HIGH=more received light.
+R105,1M,,,Resistor_SMD:R_0805_2012Metric,MAIN_BOARD,no,,,,,"External hysteresis ~71-79mV ideal, plus comparator internal hysteresis; 1%"
+R32,100R,,,Resistor_SMD:R_0805_2012Metric,MAIN_BOARD,no,,,,,Series damping/protection to existing ESP32 digital input; no ADC required
+C66,100nF,,,Capacitor_SMD:C_0805_2012Metric,MAIN_BOARD,no,,,,,Local comparator bypass; place at pins5/2
+U17,ITR8307/TR8,ITR8307/TR8,Everlight,OptoDevice:Everlight_ITR8307,EXTERNAL_SENSOR,no,,,,,"External sensor PCB/cable. Logical pins exactly match vendor:1K,2A,3C,4E. Standard library footprint is a PCB-cutout mounting style; confirm mechanics on sensor PCB."
+P6,HY2.0 3P,HY-3A,,project_mechanical:TGIC_HY-3A_P2.00mm_Vertical,MAIN_BOARD,no,,,,,"Original P6 HY2.0 3P count/roles retained:1=common K+E return/GND,2=C/RAW,3=A/LED supply. Tie sensor pads1+4 at external head. R41 moved from return to supply, so pin1 is now direct GND and pin3 is current-limited (not a general +3.3V rail). Footprint requires original geometry."
+R41,100R,,,Resistor_SMD:R_0805_2012Metric,MAIN_BOARD,no,,,,,Hard current limit; 0805 1% >=0.125W. Never bypass this resistor.
+RV6,1k LED,3386P-1-102LF,Bourns,Potentiometer_THT:Potentiometer_Bourns_3386P_Vertical,MAIN_BOARD,no,TUNE_ONLY,,R117,,LED current adjust. Wiper2 tied to end3; open wiper leaves full series resistance. Start at maximum resistance. TUNE_ONLY: after calibration remove this pot and populate R117; never fit both options.
+R33,10k,,,Resistor_SMD:R_0805_2012Metric,MAIN_BOARD,no,,,,,Receiver load default10k; tune4.7k-22k only if LED trim cannot avoid saturation / improve contrast.
+R106,1k,,,Resistor_SMD:R_0805_2012Metric,MAIN_BOARD,no,,,,,Input filter series resistance
+C72,22nF,,,Capacitor_SMD:C_0805_2012Metric,MAIN_BOARD,no,,,,,Receiver RC; dark-state tau=(10k+1k)*22nF=242us nominal.
+RV3,10k THRESH,3386P-1-103LF,Bourns,Potentiometer_THT:Potentiometer_Bourns_3386P_Vertical,MAIN_BOARD,no,TUNE_ONLY,,R115+R116,,Independent switching threshold. Start near midpoint; calibrate with actual media. TUNE_ONLY: after calibration remove this pot and populate R115+R116; never fit both options.
+R107,22k,CRCW080522K0FKEAC,VISHAY,Resistor_SMD:R_0805_2012Metric,MAIN_BOARD,no,,,,,Threshold isolation resistor for positive feedback; 1%
+U15,TLV7031DBVR,TLV7031DBVR,Texas Instruments,Package_TO_SOT_SMD:SOT-23-5,MAIN_BOARD,no,,,,,Push-pull3.3V output. IN-=sensor; IN+=adjustable threshold plus positive feedback. HIGH=more received light.
+R108,1M,,,Resistor_SMD:R_0805_2012Metric,MAIN_BOARD,no,,,,,"External hysteresis ~71-79mV ideal, plus comparator internal hysteresis; 1%"
+R38,100R,,,Resistor_SMD:R_0805_2012Metric,MAIN_BOARD,no,,,,,Series damping/protection to existing ESP32 digital input; no ADC required
+C65,100nF,,,Capacitor_SMD:C_0805_2012Metric,MAIN_BOARD,no,,,,,Local comparator bypass; place at pins5/2
+R109,TUNE,,,Resistor_SMD:R_0805_2012Metric,MAIN_BOARD,yes,FIXED_ONLY,RV1,,,"Fixed option for RV1: upper divider resistor. After tuning, power off, remove pot, measure terminals1-2 off circuit. Fit measured value, 0805 1%. Fit R110 together; never populate with the pot."
+R110,TUNE,,,Resistor_SMD:R_0805_2012Metric,MAIN_BOARD,yes,FIXED_ONLY,RV1,,,"Fixed option for RV1: lower divider resistor. After tuning, power off, remove pot, measure terminals2-3 off circuit. Fit measured value, 0805 1%. Fit R109 together. Preserve both absolute values to retain source impedance and hysteresis."
+R111,TUNE,,,Resistor_SMD:R_0805_2012Metric,MAIN_BOARD,yes,FIXED_ONLY,RV4,,,"Fixed option for rheostat RV4. After tuning, power off and remove pot. Measure terminal1 to tied terminals2+3 off circuit; fit this resistance, 0805 1% >=0.125W. Retain fixed 100-ohm limiter R36. Never populate with the pot."
+R112,TUNE,,,Resistor_SMD:R_0805_2012Metric,MAIN_BOARD,yes,FIXED_ONLY,RV2,,,"Fixed option for RV2: upper divider resistor. After tuning, power off, remove pot, measure terminals1-2 off circuit. Fit measured value, 0805 1%. Fit R113 together; never populate with the pot."
+R113,TUNE,,,Resistor_SMD:R_0805_2012Metric,MAIN_BOARD,yes,FIXED_ONLY,RV2,,,"Fixed option for RV2: lower divider resistor. After tuning, power off, remove pot, measure terminals2-3 off circuit. Fit measured value, 0805 1%. Fit R112 together. Preserve both absolute values to retain source impedance and hysteresis."
+R114,TUNE,,,Resistor_SMD:R_0805_2012Metric,MAIN_BOARD,yes,FIXED_ONLY,RV5,,,"Fixed option for rheostat RV5. After tuning, power off and remove pot. Measure terminal1 to tied terminals2+3 off circuit; fit this resistance, 0805 1% >=0.125W. Retain fixed 100-ohm limiter R31. Never populate with the pot."
+R115,TUNE,,,Resistor_SMD:R_0805_2012Metric,MAIN_BOARD,yes,FIXED_ONLY,RV3,,,"Fixed option for RV3: upper divider resistor. After tuning, power off, remove pot, measure terminals1-2 off circuit. Fit measured value, 0805 1%. Fit R116 together; never populate with the pot."
+R116,TUNE,,,Resistor_SMD:R_0805_2012Metric,MAIN_BOARD,yes,FIXED_ONLY,RV3,,,"Fixed option for RV3: lower divider resistor. After tuning, power off, remove pot, measure terminals2-3 off circuit. Fit measured value, 0805 1%. Fit R115 together. Preserve both absolute values to retain source impedance and hysteresis."
+R117,TUNE,,,Resistor_SMD:R_0805_2012Metric,MAIN_BOARD,yes,FIXED_ONLY,RV6,,,"Fixed option for rheostat RV6. After tuning, power off and remove pot. Measure terminal1 to tied terminals2+3 off circuit; fit this resistance, 0805 1% >=0.125W. Retain fixed 100-ohm limiter R41. Never populate with the pot."

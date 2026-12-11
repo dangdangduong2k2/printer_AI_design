@@ -1,0 +1,2 @@
+vias centred inside SMD pads: []
+vias overlapping SMD pad edge:

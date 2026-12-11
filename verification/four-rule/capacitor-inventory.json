@@ -1,0 +1,1359 @@
+{
+ "sha": "5a3c3224321f1bf6e69c495bffa2cb1a286af222a8e15f3cd6d60c326950789f",
+ "rows": [
+  {
+   "ref": "C1",
+   "role": "other",
+   "function": "Bootstrap TPS5430"
+  },
+  {
+   "ref": "C2",
+   "role": "distributed",
+   "target": "L1.2",
+   "supply": {
+    "pad": "L1.2",
+    "center_distance_mm": 10.712,
+    "corridor_radius_mm": 2.5,
+    "barrels": []
+   },
+   "ground": {
+    "pad": "D1.1",
+    "center_distance_mm": 18.452,
+    "corridor_radius_mm": 0.6,
+    "barrels": [
+     "C2.2",
+     "b6a382d3-8d5a-530f-b1d6-beba62125b01"
+    ]
+   },
+   "ground_target": "D1.1",
+   "supply_plane": null,
+   "ground_plane": {
+    "radius_mm": 1.0,
+    "barrel": "C2.2",
+    "barrel_xy": [
+     102.75,
+     35.5
+    ]
+   }
+  },
+  {
+   "ref": "C3",
+   "role": "distributed",
+   "target": "L1.2",
+   "supply": {
+    "pad": "L1.2",
+    "center_distance_mm": 7.353,
+    "corridor_radius_mm": 0.6,
+    "barrels": []
+   },
+   "ground": {
+    "pad": "D1.1",
+    "center_distance_mm": 19.994,
+    "corridor_radius_mm": 1,
+    "barrels": [
+     "f578fe8a-3adf-516a-89d4-83d0922b0b7e",
+     "13756836-1920-559b-8382-49ca9a05b420"
+    ]
+   },
+   "ground_target": "D1.1",
+   "supply_plane": null,
+   "ground_plane": {
+    "radius_mm": 1.5,
+    "barrel": "f578fe8a-3adf-516a-89d4-83d0922b0b7e",
+    "barrel_xy": [
+     111.245,
+     35.25
+    ]
+   }
+  },
+  {
+   "ref": "C4",
+   "role": "local",
+   "target": "IC1.3",
+   "supply": {
+    "pad": "IC1.3",
+    "center_distance_mm": 2.4,
+    "corridor_radius_mm": 0.6,
+    "barrels": []
+   },
+   "ground": {
+    "pad": "IC1.1",
+    "center_distance_mm": 6.297,
+    "corridor_radius_mm": 2.5,
+    "barrels": [
+     "4639e822-bc42-5ff0-8fd4-931aec8306cb",
+     "0a028b6e-1526-5492-986e-43320e5c7376"
+    ]
+   }
+  },
+  {
+   "ref": "C5",
+   "role": "local",
+   "target": "IC1.2",
+   "supply": {
+    "pad": "IC1.2",
+    "center_distance_mm": 9.393,
+    "corridor_radius_mm": 1.5,
+    "barrels": []
+   },
+   "ground": {
+    "pad": "IC1.1",
+    "center_distance_mm": 9.279,
+    "corridor_radius_mm": 0.6,
+    "barrels": [
+     "8d8fd478-1702-5cdf-9d03-a6126db78bc0",
+     "0a028b6e-1526-5492-986e-43320e5c7376"
+    ]
+   }
+  },
+  {
+   "ref": "C6",
+   "role": "distributed",
+   "target": "Q1.3",
+   "supply": {
+    "pad": "Q1.3",
+    "center_distance_mm": 15.799,
+    "corridor_radius_mm": 1,
+    "barrels": [
+     "C6.1",
+     "1a044343-64d0-5abe-8336-d9280b29abd1"
+    ]
+   },
+   "ground": null,
+   "ground_target": "H1.15",
+   "supply_plane": {
+    "radius_mm": 1.0,
+    "barrel": "C6.1",
+    "barrel_xy": [
+     94.25,
+     87.5
+    ]
+   },
+   "ground_plane": {
+    "radius_mm": 1.0,
+    "barrel": "C6.2",
+    "barrel_xy": [
+     97.75,
+     87.5
+    ]
+   }
+  },
+  {
+   "ref": "C8",
+   "role": "distributed",
+   "target": "L1.2",
+   "supply": {
+    "pad": "L1.2",
+    "center_distance_mm": 13.589,
+    "corridor_radius_mm": 6,
+    "barrels": []
+   },
+   "ground": {
+    "pad": "D1.1",
+    "center_distance_mm": 25.715,
+    "corridor_radius_mm": 0.6,
+    "barrels": [
+     "C8.2",
+     "13756836-1920-559b-8382-49ca9a05b420"
+    ]
+   },
+   "ground_target": "D1.1",
+   "supply_plane": null,
+   "ground_plane": {
+    "radius_mm": 1.0,
+    "barrel": "C8.2",
+    "barrel_xy": [
+     114.25,
+     39.5
+    ]
+   }
+  },
+  {
+   "ref": "C9",
+   "role": "local",
+   "target": "U1.7",
+   "supply": {
+    "pad": "U1.7",
+    "center_distance_mm": 5.04,
+    "corridor_radius_mm": 2.5,
+    "barrels": []
+   },
+   "ground": {
+    "pad": "U1.6",
+    "center_distance_mm": 5.608,
+    "corridor_radius_mm": 0.6,
+    "barrels": []
+   }
+  },
+  {
+   "ref": "C10",
+   "role": "local",
+   "target": "U1.7",
+   "supply": {
+    "pad": "U1.7",
+    "center_distance_mm": 2.43,
+    "corridor_radius_mm": 0.6,
+    "barrels": []
+   },
+   "ground": {
+    "pad": "U1.6",
+    "center_distance_mm": 2.7,
+    "corridor_radius_mm": 0.6,
+    "barrels": []
+   }
+  },
+  {
+   "ref": "C11",
+   "role": "other",
+   "function": "Bơm điện tích U2"
+  },
+  {
+   "ref": "C12",
+   "role": "other",
+   "function": "Bơm điện tích U2"
+  },
+  {
+   "ref": "C13",
+   "role": "local",
+   "target": "M1.2",
+   "supply": {
+    "pad": "M1.2",
+    "center_distance_mm": 4.682,
+    "corridor_radius_mm": 1.5,
+    "barrels": []
+   },
+   "ground": {
+    "pad": "M1.1",
+    "center_distance_mm": 5.253,
+    "corridor_radius_mm": 1.5,
+    "barrels": [
+     "fcdf31d7-26ea-5a36-af6a-e673e2174d32",
+     "4381793a-6269-5e37-94c6-492be9647dea"
+    ]
+   }
+  },
+  {
+   "ref": "C14",
+   "role": "local",
+   "target": "M1.2",
+   "supply": {
+    "pad": "M1.2",
+    "center_distance_mm": 2.1,
+    "corridor_radius_mm": 0.6,
+    "barrels": []
+   },
+   "ground": {
+    "pad": "M1.1",
+    "center_distance_mm": 4.197,
+    "corridor_radius_mm": 1.5,
+    "barrels": [
+     "c8156eac-bd6a-5b1a-abbc-45065a10b03b",
+     "4381793a-6269-5e37-94c6-492be9647dea"
+    ]
+   }
+  },
+  {
+   "ref": "C15",
+   "role": "other",
+   "function": "BOOT"
+  },
+  {
+   "ref": "C16",
+   "role": "other",
+   "function": "EN"
+  },
+  {
+   "ref": "C17",
+   "role": "local",
+   "target": "U12.8",
+   "supply": {
+    "pad": "U12.8",
+    "center_distance_mm": 5.367,
+    "corridor_radius_mm": 1,
+    "barrels": [
+     "a714fccf-e85a-5898-9068-3b5bb8a72150",
+     "19d0bc12-7baf-51ab-8c98-594bc6d86e30"
+    ]
+   },
+   "ground": {
+    "pad": "U12.14",
+    "center_distance_mm": 6.088,
+    "corridor_radius_mm": 1,
+    "barrels": [
+     "9a8df4d6-d2c8-59d6-8de9-f717bfebd816",
+     "beb8dfe5-aed7-57bf-946a-4bd9ad654227"
+    ]
+   }
+  },
+  {
+   "ref": "C18",
+   "role": "local",
+   "target": "U12.4",
+   "supply": {
+    "pad": "U12.4",
+    "center_distance_mm": 5.046,
+    "corridor_radius_mm": 1,
+    "barrels": [
+     "2dc24c80-f3cd-5365-a623-e61ba025481b",
+     "3b64f668-fa8a-584c-b606-36d00b41f51f"
+    ]
+   },
+   "ground": {
+    "pad": "U12.48",
+    "center_distance_mm": 4.915,
+    "corridor_radius_mm": 1,
+    "barrels": [
+     "87b84bdb-1c7f-5646-8d5c-3c1717a296ca",
+     "a20215aa-3926-5d38-9742-f886af37ff92"
+    ]
+   }
+  },
+  {
+   "ref": "C19",
+   "role": "local",
+   "target": "U12.11",
+   "supply": {
+    "pad": "U12.11",
+    "center_distance_mm": 4.351,
+    "corridor_radius_mm": 1,
+    "barrels": [
+     "53db4621-483f-51ca-8956-024dd2129038",
+     "8ce7d321-e7b3-50d0-9f87-cb4eadfaec71"
+    ]
+   },
+   "ground": {
+    "pad": "U12.14",
+    "center_distance_mm": 4.466,
+    "corridor_radius_mm": 0.6,
+    "barrels": [
+     "18590f21-9429-566a-a9d3-c854c83c7aef",
+     "beb8dfe5-aed7-57bf-946a-4bd9ad654227"
+    ]
+   }
+  },
+  {
+   "ref": "C20",
+   "role": "local",
+   "target": "U12.21",
+   "supply": {
+    "pad": "U12.21",
+    "center_distance_mm": 3.421,
+    "corridor_radius_mm": 1,
+    "barrels": [
+     "40630393-60fd-56e9-9157-0f9190506ea2",
+     "5f75712c-f9b2-564c-b001-21366e4458c2"
+    ]
+   },
+   "ground": {
+    "pad": "U12.16",
+    "center_distance_mm": 4.288,
+    "corridor_radius_mm": 0.6,
+    "barrels": [
+     "2e03f060-c4c6-554e-93c8-184d94a9ea95",
+     "0df1706f-7720-5c80-8b32-18e36f6de5c0"
+    ]
+   }
+  },
+  {
+   "ref": "C21",
+   "role": "local",
+   "target": "U12.17",
+   "supply": {
+    "pad": "U12.17",
+    "center_distance_mm": 6.878,
+    "corridor_radius_mm": 6,
+    "barrels": [
+     "6e38cdba-d5c3-5f10-9a6a-117d85d953a5",
+     "d0aca3e0-d873-5c86-a54d-b08f187e4b41",
+     "c7bc8a11-cec8-55e3-a617-b9558c01be33",
+     "f9cbdb8b-a711-57ea-a944-93340ac7c640"
+    ]
+   },
+   "ground": {
+    "pad": "U12.19",
+    "center_distance_mm": 6.934,
+    "corridor_radius_mm": 2.5,
+    "barrels": [
+     "3dddcca5-d411-5607-9e95-5489265da7ac",
+     "b3fb3d79-b9e3-5a3c-9a54-b2d3baf76050"
+    ]
+   }
+  },
+  {
+   "ref": "C22",
+   "role": "local",
+   "target": "U12.15",
+   "supply": {
+    "pad": "U12.15",
+    "center_distance_mm": 6.312,
+    "corridor_radius_mm": 1.5,
+    "barrels": [
+     "c7bc8a11-cec8-55e3-a617-b9558c01be33",
+     "401001c7-c9c1-5271-9779-ca6bf4f85de1"
+    ]
+   },
+   "ground": {
+    "pad": "U12.16",
+    "center_distance_mm": 8.188,
+    "corridor_radius_mm": 1,
+    "barrels": [
+     "f991ca31-22aa-52b7-8495-e8e564ddd344",
+     "0df1706f-7720-5c80-8b32-18e36f6de5c0"
+    ]
+   }
+  },
+  {
+   "ref": "C24",
+   "role": "other",
+   "function": "VREF"
+  },
+  {
+   "ref": "C25",
+   "role": "local",
+   "target": "F1.2",
+   "supply": {
+    "pad": "F1.2",
+    "center_distance_mm": 13.6,
+    "corridor_radius_mm": 2.5,
+    "barrels": [
+     "C25.1",
+     "8f9a1be4-5a19-5d04-8d74-d34e90fc472a"
+    ]
+   },
+   "ground": {
+    "pad": "U3.13",
+    "center_distance_mm": 15.035,
+    "corridor_radius_mm": 0.6,
+    "barrels": [
+     "C25.2",
+     "U3.13"
+    ]
+   }
+  },
+  {
+   "ref": "C26",
+   "role": "local",
+   "target": "U3.6",
+   "supply": {
+    "pad": "U3.6",
+    "center_distance_mm": 6.067,
+    "corridor_radius_mm": 0.6,
+    "barrels": []
+   },
+   "ground": {
+    "pad": "U3.13",
+    "center_distance_mm": 12.806,
+    "corridor_radius_mm": 1.5,
+    "barrels": [
+     "1499fe0f-dacf-5fde-9792-bdfa211767f7",
+     "U3.13"
+    ]
+   }
+  },
+  {
+   "ref": "C28",
+   "role": "distributed",
+   "target": "U1.7",
+   "supply": null,
+   "ground": {
+    "pad": "U1.6",
+    "center_distance_mm": 16.443,
+    "corridor_radius_mm": 1,
+    "barrels": [
+     "C28.2",
+     "457df88f-6be4-57e8-8922-a4187aa9acc1"
+    ]
+   },
+   "ground_target": "U1.6",
+   "supply_plane": {
+    "radius_mm": 1.0,
+    "barrel": "C28.1",
+    "barrel_xy": [
+     92.3,
+     41.0
+    ]
+   },
+   "ground_plane": {
+    "radius_mm": 1.0,
+    "barrel": "C28.2",
+    "barrel_xy": [
+     97.3,
+     41.0
+    ]
+   }
+  },
+  {
+   "ref": "C29",
+   "role": "other",
+   "function": "Tải thạch anh XI"
+  },
+  {
+   "ref": "C30",
+   "role": "other",
+   "function": "Ghép vi sai RX−"
+  },
+  {
+   "ref": "C31",
+   "role": "local",
+   "target": "U12.28",
+   "supply": {
+    "pad": "U12.28",
+    "center_distance_mm": 2.872,
+    "corridor_radius_mm": 1,
+    "barrels": []
+   },
+   "ground": {
+    "pad": "U12.29",
+    "center_distance_mm": 4.759,
+    "corridor_radius_mm": 1,
+    "barrels": [
+     "6cb57df1-b55a-54a7-9867-c59bd77e7b5d",
+     "4accb987-45f2-507b-8d52-5c2b5752ed48"
+    ]
+   }
+  },
+  {
+   "ref": "C32",
+   "role": "other",
+   "function": "Tải thạch anh XO"
+  },
+  {
+   "ref": "C35",
+   "role": "other",
+   "function": "Lọc TM1"
+  },
+  {
+   "ref": "C36",
+   "role": "other",
+   "function": "Ghép vi sai RX+"
+  },
+  {
+   "ref": "C37",
+   "role": "other",
+   "function": "Lọc RXCT"
+  },
+  {
+   "ref": "C38",
+   "role": "distributed",
+   "target": "IC2.3",
+   "supply": {
+    "pad": "IC2.3",
+    "center_distance_mm": 3.302,
+    "corridor_radius_mm": 2.5,
+    "barrels": [
+     "48e9a734-8e72-51ea-be33-b7338a8f8916",
+     "374cd020-2fb0-5e56-a3d8-e770b7cb6faf"
+    ]
+   },
+   "ground": {
+    "pad": "IC2.1",
+    "center_distance_mm": 8.23,
+    "corridor_radius_mm": 2.5,
+    "barrels": [
+     "dc3a7c29-7e25-5e54-804a-e76fe1ce2912",
+     "559d8cf3-0f58-5827-a367-e39fe8373ce2"
+    ]
+   },
+   "ground_target": "IC2.1",
+   "supply_plane": {
+    "radius_mm": 1.5,
+    "barrel": "48e9a734-8e72-51ea-be33-b7338a8f8916",
+    "barrel_xy": [
+     48.95,
+     53.2
+    ]
+   },
+   "ground_plane": {
+    "radius_mm": 2.5,
+    "barrel": "dc3a7c29-7e25-5e54-804a-e76fe1ce2912",
+    "barrel_xy": [
+     45.155,
+     51.35
+    ]
+   }
+  },
+  {
+   "ref": "C39",
+   "role": "other",
+   "function": "Lọc TXCT"
+  },
+  {
+   "ref": "C40",
+   "role": "local",
+   "target": "U12.22",
+   "supply": {
+    "pad": "U12.22",
+    "center_distance_mm": 3.331,
+    "corridor_radius_mm": 0.6,
+    "barrels": []
+   },
+   "ground": {
+    "pad": "U12.19",
+    "center_distance_mm": 5.695,
+    "corridor_radius_mm": 2.5,
+    "barrels": [
+     "a79f4d84-f41e-55c9-af4c-5dc2ea3e42b2",
+     "b3fb3d79-b9e3-5a3c-9a54-b2d3baf76050"
+    ]
+   }
+  },
+  {
+   "ref": "C41",
+   "role": "local",
+   "target": "U12.20",
+   "supply": {
+    "pad": "U12.20",
+    "center_distance_mm": 2.39,
+    "corridor_radius_mm": 0.6,
+    "barrels": []
+   },
+   "ground": {
+    "pad": "U12.19",
+    "center_distance_mm": 4.329,
+    "corridor_radius_mm": 2.5,
+    "barrels": [
+     "a79f4d84-f41e-55c9-af4c-5dc2ea3e42b2",
+     "b3fb3d79-b9e3-5a3c-9a54-b2d3baf76050"
+    ]
+   }
+  },
+  {
+   "ref": "C42",
+   "role": "local",
+   "target": "IC2.3",
+   "supply": {
+    "pad": "IC2.3",
+    "center_distance_mm": 2.983,
+    "corridor_radius_mm": 0.6,
+    "barrels": []
+   },
+   "ground": {
+    "pad": "IC2.1",
+    "center_distance_mm": 7.151,
+    "corridor_radius_mm": 1.5,
+    "barrels": [
+     "6d468319-3377-5f3e-a2f0-26bb6118674d",
+     "559d8cf3-0f58-5827-a367-e39fe8373ce2"
+    ]
+   }
+  },
+  {
+   "ref": "C43",
+   "role": "local",
+   "target": "IC2.2",
+   "supply": {
+    "pad": "IC2.2",
+    "center_distance_mm": 2.9,
+    "corridor_radius_mm": 0.6,
+    "barrels": []
+   },
+   "ground": {
+    "pad": "IC2.1",
+    "center_distance_mm": 5.323,
+    "corridor_radius_mm": 1.5,
+    "barrels": [
+     "6f2a1f61-8a25-5d3a-8404-661f3a92a4ad",
+     "559d8cf3-0f58-5827-a367-e39fe8373ce2"
+    ]
+   }
+  },
+  {
+   "ref": "C44",
+   "role": "local",
+   "target": "U2.16",
+   "supply": {
+    "pad": "U2.16",
+    "center_distance_mm": 2.525,
+    "corridor_radius_mm": 0.6,
+    "barrels": []
+   },
+   "ground": {
+    "pad": "U2.15",
+    "center_distance_mm": 2.602,
+    "corridor_radius_mm": 1,
+    "barrels": [
+     "6baa7fcb-fdb1-56c4-86e7-71d9dfcec269",
+     "bc579e97-06ea-5efb-89d4-529a174e138e"
+    ]
+   }
+  },
+  {
+   "ref": "C45",
+   "role": "local",
+   "target": "U2.16",
+   "supply": {
+    "pad": "U2.16",
+    "center_distance_mm": 4.125,
+    "corridor_radius_mm": 4,
+    "barrels": [
+     "8ac7f93b-91f6-5c4d-92e0-bd04d38b91b4",
+     "e91b11da-f58d-519d-8aaf-c182f41747b5"
+    ]
+   },
+   "ground": {
+    "pad": "U2.15",
+    "center_distance_mm": 6.392,
+    "corridor_radius_mm": 1.5,
+    "barrels": [
+     "457b87ec-dc2a-5e68-ace9-a6a6fdf860bd",
+     "bc579e97-06ea-5efb-89d4-529a174e138e"
+    ]
+   }
+  },
+  {
+   "ref": "C46",
+   "role": "distributed",
+   "target": "IC2.3",
+   "supply": {
+    "pad": "IC2.3",
+    "center_distance_mm": 6.671,
+    "corridor_radius_mm": 4,
+    "barrels": [
+     "813a2bca-e086-56cf-91de-bcd7e82ca748",
+     "374cd020-2fb0-5e56-a3d8-e770b7cb6faf"
+    ]
+   },
+   "ground": {
+    "pad": "IC2.1",
+    "center_distance_mm": 8.422,
+    "corridor_radius_mm": 1.5,
+    "barrels": [
+     "718dc9b9-2bb0-5f3c-b5d0-824ab2376437",
+     "559d8cf3-0f58-5827-a367-e39fe8373ce2"
+    ]
+   },
+   "ground_target": "IC2.1",
+   "supply_plane": {
+    "radius_mm": 1.5,
+    "barrel": "813a2bca-e086-56cf-91de-bcd7e82ca748",
+    "barrel_xy": [
+     56.95,
+     53.2
+    ]
+   },
+   "ground_plane": {
+    "radius_mm": 2.5,
+    "barrel": "718dc9b9-2bb0-5f3c-b5d0-824ab2376437",
+    "barrel_xy": [
+     53.155,
+     51.35
+    ]
+   }
+  },
+  {
+   "ref": "C47",
+   "role": "distributed",
+   "target": "IC2.3",
+   "supply": {
+    "pad": "IC2.3",
+    "center_distance_mm": 10.455,
+    "corridor_radius_mm": 4,
+    "barrels": [
+     "89bd1f35-a344-54e2-856c-d55fcf1ed01c",
+     "374cd020-2fb0-5e56-a3d8-e770b7cb6faf"
+    ]
+   },
+   "ground": {
+    "pad": "IC2.1",
+    "center_distance_mm": 10.979,
+    "corridor_radius_mm": 1.5,
+    "barrels": [
+     "109f644c-d663-55ca-a7d8-6aa307834f35",
+     "559d8cf3-0f58-5827-a367-e39fe8373ce2"
+    ]
+   },
+   "ground_target": "IC2.1",
+   "supply_plane": {
+    "radius_mm": 1.5,
+    "barrel": "89bd1f35-a344-54e2-856c-d55fcf1ed01c",
+    "barrel_xy": [
+     60.95,
+     53.2
+    ]
+   },
+   "ground_plane": {
+    "radius_mm": 1.0,
+    "barrel": "109f644c-d663-55ca-a7d8-6aa307834f35",
+    "barrel_xy": [
+     58.175,
+     52.0
+    ]
+   }
+  },
+  {
+   "ref": "C48",
+   "role": "other",
+   "function": "Bơm điện tích U2"
+  },
+  {
+   "ref": "C49",
+   "role": "other",
+   "function": "Bơm điện tích U2"
+  },
+  {
+   "ref": "C50",
+   "role": "local",
+   "target": "U3.20",
+   "supply": {
+    "pad": "U3.20",
+    "center_distance_mm": 6.067,
+    "corridor_radius_mm": 0.6,
+    "barrels": []
+   },
+   "ground": {
+    "pad": "U3.17",
+    "center_distance_mm": 10.77,
+    "corridor_radius_mm": 1.5,
+    "barrels": [
+     "321be87b-b16e-55fe-803e-6e5b9f4235c1",
+     "U3.17"
+    ]
+   }
+  },
+  {
+   "ref": "C51",
+   "role": "local",
+   "target": "U3.24",
+   "supply": {
+    "pad": "U3.24",
+    "center_distance_mm": 6.0,
+    "corridor_radius_mm": 0.6,
+    "barrels": []
+   },
+   "ground": {
+    "pad": "U3.2",
+    "center_distance_mm": 24.69,
+    "corridor_radius_mm": 2.5,
+    "barrels": [
+     "25c19cf7-86b4-50c6-8ede-c967814be63c",
+     "U3.2"
+    ]
+   }
+  },
+  {
+   "ref": "C52",
+   "role": "distributed",
+   "target": "D10.2",
+   "supply": {
+    "pad": "D10.2",
+    "center_distance_mm": 10.522,
+    "corridor_radius_mm": 1,
+    "barrels": [
+     "36d45435-e907-5973-bbf7-8083aefe2c31",
+     "22faf566-5d9b-55d0-adab-e7086bbebaf3"
+    ]
+   },
+   "ground": {
+    "pad": "U1.6",
+    "center_distance_mm": 25.514,
+    "corridor_radius_mm": 1,
+    "barrels": [
+     "31fbeae4-7d92-5fe7-877e-ab0630ca6491",
+     "457df88f-6be4-57e8-8922-a4187aa9acc1"
+    ]
+   },
+   "ground_target": "U1.6",
+   "supply_plane": {
+    "radius_mm": 1.5,
+    "barrel": "36d45435-e907-5973-bbf7-8083aefe2c31",
+    "barrel_xy": [
+     96.55,
+     51.2
+    ]
+   },
+   "ground_plane": {
+    "radius_mm": 1.5,
+    "barrel": "31fbeae4-7d92-5fe7-877e-ab0630ca6491",
+    "barrel_xy": [
+     98.45,
+     48.755
+    ]
+   }
+  },
+  {
+   "ref": "C53",
+   "role": "distributed",
+   "target": "D10.2",
+   "supply": {
+    "pad": "D10.2",
+    "center_distance_mm": 9.011,
+    "corridor_radius_mm": 2.5,
+    "barrels": [
+     "add5b38b-e966-54b1-bc1f-946cd547152f",
+     "22faf566-5d9b-55d0-adab-e7086bbebaf3"
+    ]
+   },
+   "ground": {
+    "pad": "U1.6",
+    "center_distance_mm": 25.825,
+    "corridor_radius_mm": 1,
+    "barrels": [
+     "fc40b4cd-ed6e-5698-b636-f9e6cc5af165",
+     "457df88f-6be4-57e8-8922-a4187aa9acc1"
+    ]
+   },
+   "ground_target": "U1.6",
+   "supply_plane": {
+    "radius_mm": 1.5,
+    "barrel": "add5b38b-e966-54b1-bc1f-946cd547152f",
+    "barrel_xy": [
+     102.45,
+     51.2
+    ]
+   },
+   "ground_plane": {
+    "radius_mm": 1.5,
+    "barrel": "fc40b4cd-ed6e-5698-b636-f9e6cc5af165",
+    "barrel_xy": [
+     100.55,
+     48.755
+    ]
+   }
+  },
+  {
+   "ref": "C54",
+   "role": "distributed",
+   "target": "D10.2",
+   "supply": {
+    "pad": "D10.2",
+    "center_distance_mm": 10.04,
+    "corridor_radius_mm": 2.5,
+    "barrels": [
+     "dbd13625-31ba-5432-a202-df6187611cd7",
+     "22faf566-5d9b-55d0-adab-e7086bbebaf3"
+    ]
+   },
+   "ground": {
+    "pad": "U1.6",
+    "center_distance_mm": 26.865,
+    "corridor_radius_mm": 1,
+    "barrels": [
+     "0b353be7-ce53-5cdf-936f-f1b77ace28be",
+     "457df88f-6be4-57e8-8922-a4187aa9acc1"
+    ]
+   },
+   "ground_target": "U1.6",
+   "supply_plane": {
+    "radius_mm": 1.5,
+    "barrel": "dbd13625-31ba-5432-a202-df6187611cd7",
+    "barrel_xy": [
+     106.45,
+     51.2
+    ]
+   },
+   "ground_plane": {
+    "radius_mm": 2.5,
+    "barrel": "0b353be7-ce53-5cdf-936f-f1b77ace28be",
+    "barrel_xy": [
+     104.55,
+     48.435
+    ]
+   }
+  },
+  {
+   "ref": "C55",
+   "role": "distributed",
+   "target": "D10.2",
+   "supply": {
+    "pad": "D10.2",
+    "center_distance_mm": 12.345,
+    "corridor_radius_mm": 4,
+    "barrels": [
+     "d6fb2e03-b5c5-5c98-ac2e-70b7b6bb7bab",
+     "22faf566-5d9b-55d0-adab-e7086bbebaf3"
+    ]
+   },
+   "ground": {
+    "pad": "U1.6",
+    "center_distance_mm": 28.434,
+    "corridor_radius_mm": 1,
+    "barrels": [
+     "c0955764-07db-5a65-ac76-009ef85e9839",
+     "69c39b37-33d1-517e-8df9-aad390467971"
+    ]
+   },
+   "ground_target": "U1.6",
+   "supply_plane": {
+    "radius_mm": 1.5,
+    "barrel": "d6fb2e03-b5c5-5c98-ac2e-70b7b6bb7bab",
+    "barrel_xy": [
+     110.45,
+     51.2
+    ]
+   },
+   "ground_plane": {
+    "radius_mm": 1.5,
+    "barrel": "c0955764-07db-5a65-ac76-009ef85e9839",
+    "barrel_xy": [
+     108.55,
+     51.245
+    ]
+   }
+  },
+  {
+   "ref": "C56",
+   "role": "local",
+   "target": "U4.7",
+   "supply": {
+    "pad": "U4.7",
+    "center_distance_mm": 2.516,
+    "corridor_radius_mm": 2.5,
+    "barrels": []
+   },
+   "ground": {
+    "pad": "U4.3",
+    "center_distance_mm": 3.175,
+    "corridor_radius_mm": 1,
+    "barrels": [
+     "d9fe2844-7899-5b23-992f-68339e46c15b",
+     "221ede3b-cc28-5a69-bea8-65b02d44211e"
+    ]
+   }
+  },
+  {
+   "ref": "C57",
+   "role": "local",
+   "target": "U4.10",
+   "supply": {
+    "pad": "U4.10",
+    "center_distance_mm": 2.6,
+    "corridor_radius_mm": 0.6,
+    "barrels": []
+   },
+   "ground": {
+    "pad": "U4.3",
+    "center_distance_mm": 7.393,
+    "corridor_radius_mm": 1.5,
+    "barrels": [
+     "07f09dd8-032e-5374-9129-b901329a9a21",
+     "221ede3b-cc28-5a69-bea8-65b02d44211e"
+    ]
+   }
+  },
+  {
+   "ref": "C58",
+   "role": "other",
+   "function": "Lọc TM1"
+  },
+  {
+   "ref": "C59",
+   "role": "distributed",
+   "target": "U9.24",
+   "supply": null,
+   "ground": {
+    "pad": "U9.12",
+    "center_distance_mm": 20.231,
+    "corridor_radius_mm": 1.5,
+    "barrels": [
+     "07460891-3000-586c-8a8b-e5b1c669bb96",
+     "ed8fde8a-31f3-597c-baf1-b65e7831a241"
+    ]
+   },
+   "ground_target": "U9.12",
+   "supply_plane": {
+    "radius_mm": 1.5,
+    "barrel": "7b385580-459b-5b1d-909a-9e56c187f1e9",
+    "barrel_xy": [
+     41.05,
+     64.2
+    ]
+   },
+   "ground_plane": {
+    "radius_mm": 1.5,
+    "barrel": "07460891-3000-586c-8a8b-e5b1c669bb96",
+    "barrel_xy": [
+     44.195,
+     63.0
+    ]
+   }
+  },
+  {
+   "ref": "C60",
+   "role": "distributed",
+   "target": "U9.24",
+   "supply": {
+    "pad": "U9.24",
+    "center_distance_mm": 16.088,
+    "corridor_radius_mm": 6,
+    "barrels": [
+     "93b3dee2-16f3-5cc0-9e1f-88709d1da5ee",
+     "3b6e9f7e-bfd8-5415-8e50-9e968d7f4dc9",
+     "5ad87cba-9539-5d7d-8788-81b7d0fcc3e2",
+     "c43b7a2f-7b74-5d18-a91a-bc5495c90580"
+    ]
+   },
+   "ground": {
+    "pad": "U9.12",
+    "center_distance_mm": 21.132,
+    "corridor_radius_mm": 1.5,
+    "barrels": [
+     "bce80d4c-b14a-5756-aaff-6f6232b936ed",
+     "ed8fde8a-31f3-597c-baf1-b65e7831a241"
+    ]
+   },
+   "ground_target": "U9.12",
+   "supply_plane": {
+    "radius_mm": 1.5,
+    "barrel": "93b3dee2-16f3-5cc0-9e1f-88709d1da5ee",
+    "barrel_xy": [
+     41.05,
+     67.7
+    ]
+   },
+   "ground_plane": {
+    "radius_mm": 1.5,
+    "barrel": "bce80d4c-b14a-5756-aaff-6f6232b936ed",
+    "barrel_xy": [
+     42.95,
+     67.745
+    ]
+   }
+  },
+  {
+   "ref": "C61",
+   "role": "local",
+   "target": "U8.20",
+   "supply": {
+    "pad": "U8.20",
+    "center_distance_mm": 2.613,
+    "corridor_radius_mm": 0.6,
+    "barrels": []
+   },
+   "ground": {
+    "pad": "U8.10",
+    "center_distance_mm": 15.081,
+    "corridor_radius_mm": 1.5,
+    "barrels": [
+     "ad07329e-b591-5dcc-b88c-e51f08e43d8b",
+     "b63091df-d062-55ac-b2e2-77db6954a861"
+    ]
+   }
+  },
+  {
+   "ref": "C62",
+   "role": "distributed",
+   "target": "U14.5",
+   "supply": {
+    "pad": "U14.5",
+    "center_distance_mm": 7.529,
+    "corridor_radius_mm": 4,
+    "barrels": [
+     "e437ee76-98fa-5ee0-b927-ed4fb5c62e1b",
+     "085eefc7-4a20-5b6e-bb36-fe68dc57606c"
+    ]
+   },
+   "ground": {
+    "pad": "U14.2",
+    "center_distance_mm": 6.564,
+    "corridor_radius_mm": 1,
+    "barrels": [
+     "dbe75250-297c-59a8-94f8-f37b5db8f816",
+     "495c8627-253e-5def-b59e-94af2b75378d"
+    ]
+   },
+   "ground_target": "U14.2",
+   "supply_plane": {
+    "radius_mm": 1.5,
+    "barrel": "e437ee76-98fa-5ee0-b927-ed4fb5c62e1b",
+    "barrel_xy": [
+     41.05,
+     74.7
+    ]
+   },
+   "ground_plane": {
+    "radius_mm": 1.5,
+    "barrel": "dbe75250-297c-59a8-94f8-f37b5db8f816",
+    "barrel_xy": [
+     42.95,
+     74.745
+    ]
+   }
+  },
+  {
+   "ref": "C63",
+   "role": "local",
+   "target": "H1.17",
+   "supply": {
+    "pad": "H1.17",
+    "center_distance_mm": 4.472,
+    "corridor_radius_mm": 1.5,
+    "barrels": [
+     "837d5c19-924d-5f4c-8676-ebf806b4f84a",
+     "H1.17"
+    ]
+   },
+   "ground": {
+    "pad": "H1.23",
+    "center_distance_mm": 4.518,
+    "corridor_radius_mm": 1,
+    "barrels": [
+     "28d25e52-9a1a-50bd-86bf-2f38c4143c8b",
+     "H1.23"
+    ]
+   }
+  },
+  {
+   "ref": "C64",
+   "role": "local",
+   "target": "H1.17",
+   "supply": {
+    "pad": "H1.17",
+    "center_distance_mm": 4.0,
+    "corridor_radius_mm": 0.6,
+    "barrels": [
+     "837d5c19-924d-5f4c-8676-ebf806b4f84a",
+     "H1.17"
+    ]
+   },
+   "ground": {
+    "pad": "H1.15",
+    "center_distance_mm": 4.001,
+    "corridor_radius_mm": 0.6,
+    "barrels": [
+     "14f15ddb-0561-599b-8b42-34d2d77f2a1c",
+     "H1.15"
+    ]
+   }
+  },
+  {
+   "ref": "C65",
+   "role": "local",
+   "target": "U15.5",
+   "supply": {
+    "pad": "U15.5",
+    "center_distance_mm": 2.135,
+    "corridor_radius_mm": 0.6,
+    "barrels": []
+   },
+   "ground": {
+    "pad": "U15.2",
+    "center_distance_mm": 6.088,
+    "corridor_radius_mm": 1,
+    "barrels": [
+     "4d9efcbe-0e55-5c1a-b9dd-a50329c66847",
+     "6a862c7b-4931-53dd-9fb9-1e23ff7a13f2"
+    ]
+   }
+  },
+  {
+   "ref": "C66",
+   "role": "local",
+   "target": "U14.5",
+   "supply": {
+    "pad": "U14.5",
+    "center_distance_mm": 2.135,
+    "corridor_radius_mm": 0.6,
+    "barrels": []
+   },
+   "ground": {
+    "pad": "U14.2",
+    "center_distance_mm": 6.088,
+    "corridor_radius_mm": 1,
+    "barrels": [
+     "708c86c1-aa46-57c2-80a1-c175d89afd03",
+     "495c8627-253e-5def-b59e-94af2b75378d"
+    ]
+   }
+  },
+  {
+   "ref": "C67",
+   "role": "local",
+   "target": "U13.5",
+   "supply": {
+    "pad": "U13.5",
+    "center_distance_mm": 2.135,
+    "corridor_radius_mm": 0.6,
+    "barrels": []
+   },
+   "ground": {
+    "pad": "U13.2",
+    "center_distance_mm": 6.087,
+    "corridor_radius_mm": 1,
+    "barrels": [
+     "fb8b5ed4-531d-5d53-b2b0-c44f71df83c5",
+     "0f4202bf-1d76-57ef-868d-70351ffecf82"
+    ]
+   }
+  },
+  {
+   "ref": "C68",
+   "role": "local",
+   "target": "U9.24",
+   "supply": {
+    "pad": "U9.24",
+    "center_distance_mm": 3.578,
+    "corridor_radius_mm": 1.5,
+    "barrels": []
+   },
+   "ground": {
+    "pad": "U9.12",
+    "center_distance_mm": 10.48,
+    "corridor_radius_mm": 1.5,
+    "barrels": [
+     "734b8408-3903-594e-bae5-e8a92f3f3d04",
+     "ed8fde8a-31f3-597c-baf1-b65e7831a241"
+    ]
+   }
+  },
+  {
+   "ref": "C69",
+   "role": "local",
+   "target": "U9.24",
+   "supply": {
+    "pad": "U9.24",
+    "center_distance_mm": 1.988,
+    "corridor_radius_mm": 0.6,
+    "barrels": []
+   },
+   "ground": {
+    "pad": "U9.12",
+    "center_distance_mm": 11.98,
+    "corridor_radius_mm": 2.5,
+    "barrels": [
+     "ca160e36-939e-582c-8b8a-d2475c422011",
+     "ed8fde8a-31f3-597c-baf1-b65e7831a241"
+    ]
+   }
+  },
+  {
+   "ref": "C70",
+   "role": "other",
+   "function": "Lọc GAP1"
+  },
+  {
+   "ref": "C71",
+   "role": "other",
+   "function": "Lọc GAP2"
+  },
+  {
+   "ref": "C72",
+   "role": "other",
+   "function": "Lọc ribbon"
+  },
+  {
+   "ref": "C73",
+   "role": "other",
+   "function": "Cách ly mass vỏ"
+  },
+  {
+   "ref": "C74",
+   "role": "local",
+   "target": "L4.1",
+   "supply": {
+    "pad": "L4.1",
+    "center_distance_mm": 2.319,
+    "corridor_radius_mm": 0.6,
+    "barrels": []
+   },
+   "ground": {
+    "pad": "U12.29",
+    "center_distance_mm": 9.759,
+    "corridor_radius_mm": 1,
+    "barrels": [
+     "7183f4f6-198e-5e45-8116-96227841f245",
+     "4accb987-45f2-507b-8d52-5c2b5752ed48"
+    ]
+   }
+  }
+ ]
+}

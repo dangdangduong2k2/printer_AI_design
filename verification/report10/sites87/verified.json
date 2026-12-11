@@ -1,0 +1,2474 @@
+{
+ "board_hash": "f7afc61f8cc6e4e20688c2ad2301481cd60d9319889096f43dc65b6d5f73356a",
+ "sites": [
+  {
+   "id": "G01",
+   "rule": "E08b",
+   "net": "Net-(D1-BOT)",
+   "layer": "F.Cu",
+   "ref": "U1.8",
+   "xy": [
+    95.7,
+    20.655
+   ],
+   "original_points": [
+    [
+     95.1,
+     20.505
+    ],
+    [
+     95.1,
+     20.805
+    ]
+   ],
+   "depth_mm": [
+    0.29,
+    0.29
+   ],
+   "min_measured_angle_deg": 135.0,
+   "remaining_turns": [],
+   "inside": true,
+   "change_mm2": 0.216,
+   "status": "đã sửa"
+  },
+  {
+   "id": "G02",
+   "rule": "E08b",
+   "net": "+24",
+   "layer": "F.Cu",
+   "ref": "Q1 / R42.2",
+   "xy": [
+    103.1,
+    99.0
+   ],
+   "original_points": [
+    [
+     103.1,
+     98.7
+    ],
+    [
+     103.1,
+     99.3
+    ]
+   ],
+   "depth_mm": [
+    0.29,
+    0.29
+   ],
+   "min_measured_angle_deg": 135.0,
+   "remaining_turns": [],
+   "inside": true,
+   "change_mm2": 0.2298,
+   "status": "đã sửa"
+  },
+  {
+   "id": "G03",
+   "rule": "E08b",
+   "net": "3.3VA",
+   "layer": "In2.Cu",
+   "ref": "J4.12",
+   "xy": [
+    46.15,
+    3.36
+   ],
+   "original_points": [
+    [
+     46.5,
+     3.36
+    ],
+    [
+     45.8,
+     3.36
+    ]
+   ],
+   "depth_mm": [
+    0.29,
+    0.29
+   ],
+   "min_measured_angle_deg": 135.0,
+   "remaining_turns": [],
+   "inside": true,
+   "change_mm2": 0.1682,
+   "status": "đã sửa"
+  },
+  {
+   "id": "G04",
+   "rule": "E08b",
+   "net": "3.3VA",
+   "layer": "In2.Cu",
+   "ref": "C18.2",
+   "xy": [
+    60.0,
+    23.29
+   ],
+   "original_points": [
+    [
+     60.0,
+     23.29
+    ]
+   ],
+   "depth_mm": [
+    0.29
+   ],
+   "min_measured_angle_deg": 135.0,
+   "remaining_turns": [],
+   "inside": true,
+   "change_mm2": 0.0841,
+   "status": "đã sửa"
+  },
+  {
+   "id": "G05",
+   "rule": "E08b",
+   "net": "GND",
+   "layer": "In2.Cu",
+   "ref": "IC2.1",
+   "xy": [
+    49.625,
+    47.65
+   ],
+   "original_points": [
+    [
+     50.125001,
+     47.65
+    ],
+    [
+     49.125,
+     47.65
+    ]
+   ],
+   "depth_mm": [
+    0.3495,
+    0.3495
+   ],
+   "min_measured_angle_deg": 180,
+   "remaining_turns": [],
+   "inside": true,
+   "change_mm2": 3.08476,
+   "status": "đã sửa"
+  },
+  {
+   "id": "G06",
+   "rule": "E08b",
+   "net": "GND",
+   "layer": "In2.Cu",
+   "ref": "IC2.1",
+   "xy": [
+    53.875,
+    47.650001
+   ],
+   "original_points": [
+    [
+     54.215001,
+     47.65
+    ],
+    [
+     53.535,
+     47.650001
+    ]
+   ],
+   "depth_mm": [
+    0.3495,
+    0.3495
+   ],
+   "min_measured_angle_deg": 180,
+   "remaining_turns": [],
+   "inside": true,
+   "change_mm2": 4.58779,
+   "status": "đã sửa"
+  },
+  {
+   "id": "G07",
+   "rule": "E08b",
+   "net": "/MOTOR TB6600HG/VMOTOR",
+   "layer": "In2.Cu",
+   "ref": "F1.2",
+   "xy": [
+    113.3,
+    53.9
+   ],
+   "original_points": [
+    [
+     113.3,
+     53.0
+    ],
+    [
+     113.3,
+     54.8
+    ]
+   ],
+   "depth_mm": [
+    0.26385,
+    0.29
+   ],
+   "min_measured_angle_deg": 135.0,
+   "remaining_turns": [],
+   "inside": true,
+   "change_mm2": 0.15381,
+   "status": "đã sửa"
+  },
+  {
+   "id": "G08",
+   "rule": "E08b",
+   "net": "+24",
+   "layer": "B.Cu",
+   "ref": "C9.2",
+   "xy": [
+    97.8,
+    29.3
+   ],
+   "original_points": [
+    [
+     97.8,
+     29.1
+    ],
+    [
+     97.8,
+     29.5
+    ]
+   ],
+   "depth_mm": [
+    0.29,
+    0.29
+   ],
+   "min_measured_angle_deg": 135.0,
+   "remaining_turns": [],
+   "inside": true,
+   "change_mm2": 0.1682,
+   "status": "đã sửa"
+  },
+  {
+   "id": "G09",
+   "rule": "E08c",
+   "net": "Net-(C37-Pad2)",
+   "layer": "F.Cu",
+   "ref": "R62.2",
+   "xy": [
+    48.825,
+    19.219877
+   ],
+   "original_points": [
+    [
+     48.978877,
+     19.219877
+    ],
+    [
+     48.671123,
+     19.219877
+    ]
+   ],
+   "depth_mm": [
+    0.14612,
+    0.14612
+   ],
+   "min_measured_angle_deg": 135.0,
+   "remaining_turns": [],
+   "inside": true,
+   "change_mm2": 0.04874,
+   "via_mm": 0.6,
+   "min_width_before": 0.31925,
+   "min_width_after": 0.59928,
+   "status": "đã sửa"
+  },
+  {
+   "id": "G10",
+   "rule": "E08c",
+   "net": "Net-(U4-RTS#)",
+   "layer": "F.Cu",
+   "ref": "U4.4",
+   "xy": [
+    73.6,
+    21.541813
+   ],
+   "original_points": [
+    [
+     73.6,
+     21.541813
+    ]
+   ],
+   "depth_mm": [
+    0.6087
+   ],
+   "min_measured_angle_deg": 180,
+   "remaining_turns": [],
+   "inside": false,
+   "change_mm2": 0.0,
+   "status": "kiểm lại"
+  },
+  {
+   "id": "G11",
+   "rule": "E08c",
+   "net": "Net-(C39-Pad2)",
+   "layer": "F.Cu",
+   "ref": "R68.1",
+   "xy": [
+    43.623877,
+    22.9125
+   ],
+   "original_points": [
+    [
+     43.623754,
+     22.7625
+    ],
+    [
+     43.624,
+     23.0625
+    ]
+   ],
+   "depth_mm": [
+    0.15,
+    0.15
+   ],
+   "min_measured_angle_deg": 135.0,
+   "remaining_turns": [],
+   "inside": true,
+   "change_mm2": 0.04897,
+   "via_mm": 0.6,
+   "min_width_before": 0.30126,
+   "min_width_after": 0.59928,
+   "status": "đã sửa"
+  },
+  {
+   "id": "G12",
+   "rule": "E08c",
+   "net": "/W5500_IRQ",
+   "layer": "F.Cu",
+   "ref": "R81.2",
+   "xy": [
+    62.809374,
+    38.016874
+   ],
+   "original_points": [
+    [
+     62.809374,
+     38.016874
+    ]
+   ],
+   "depth_mm": [
+    0.00313
+   ],
+   "min_measured_angle_deg": 135.0,
+   "remaining_turns": [],
+   "inside": false,
+   "change_mm2": 0.0,
+   "status": "kiểm lại"
+  },
+  {
+   "id": "G13",
+   "rule": "E08c",
+   "net": "/W5500_CS",
+   "layer": "F.Cu",
+   "ref": "M1.22",
+   "xy": [
+    39.628425,
+    42.195
+   ],
+   "original_points": [
+    [
+     39.628425,
+     42.195
+    ]
+   ],
+   "depth_mm": [
+    0.07099
+   ],
+   "min_measured_angle_deg": 135.0,
+   "remaining_turns": [],
+   "inside": true,
+   "change_mm2": 0.00513,
+   "status": "đã sửa"
+  },
+  {
+   "id": "G14",
+   "rule": "E08c",
+   "net": "/W5500_RST",
+   "layer": "F.Cu",
+   "ref": "R63.2",
+   "xy": [
+    59.791813,
+    44.9
+   ],
+   "original_points": [
+    [
+     59.791813,
+     44.9
+    ]
+   ],
+   "depth_mm": [
+    1.675
+   ],
+   "min_measured_angle_deg": 180,
+   "remaining_turns": [],
+   "inside": false,
+   "change_mm2": 0.93768,
+   "status": "kiểm lại"
+  },
+  {
+   "id": "G15",
+   "rule": "E08c",
+   "net": "/SCL",
+   "layer": "F.Cu",
+   "ref": "M1.10",
+   "xy": [
+    30.899376,
+    51.684376
+   ],
+   "original_points": [
+    [
+     30.899376,
+     51.684376
+    ]
+   ],
+   "depth_mm": [
+    0.12138
+   ],
+   "min_measured_angle_deg": 135.0,
+   "remaining_turns": [],
+   "inside": true,
+   "change_mm2": 0.01473,
+   "status": "đã sửa"
+  },
+  {
+   "id": "G16",
+   "rule": "E08c",
+   "net": "+3.3",
+   "layer": "F.Cu",
+   "ref": "R95.1",
+   "xy": [
+    44.5,
+    58.643955
+   ],
+   "original_points": [
+    [
+     44.726045,
+     58.643955
+    ],
+    [
+     44.273955,
+     58.643955
+    ]
+   ],
+   "depth_mm": [
+    0.07395,
+    0.07395
+   ],
+   "min_measured_angle_deg": 135.0,
+   "remaining_turns": [],
+   "inside": true,
+   "change_mm2": 0.01209,
+   "via_mm": 0.6,
+   "min_width_before": 0.45643,
+   "min_width_after": 0.59928,
+   "status": "đã sửa"
+  },
+  {
+   "id": "G17",
+   "rule": "E08c",
+   "net": "+3.3",
+   "layer": "F.Cu",
+   "ref": "R96.1",
+   "xy": [
+    48.5,
+    58.793955
+   ],
+   "original_points": [
+    [
+     48.726045,
+     58.793955
+    ],
+    [
+     48.273955,
+     58.793955
+    ]
+   ],
+   "depth_mm": [
+    0.07395,
+    0.07395
+   ],
+   "min_measured_angle_deg": 135.0,
+   "remaining_turns": [],
+   "inside": true,
+   "change_mm2": 0.01228,
+   "via_mm": 0.6,
+   "min_width_before": 0.45643,
+   "min_width_after": 0.59928,
+   "status": "đã sửa"
+  },
+  {
+   "id": "G18",
+   "rule": "E08c",
+   "net": "/EN",
+   "layer": "F.Cu",
+   "ref": "S2.1",
+   "xy": [
+    30.958187,
+    60.1
+   ],
+   "original_points": [
+    [
+     30.958187,
+     60.1
+    ]
+   ],
+   "depth_mm": [
+    0.2947
+   ],
+   "min_measured_angle_deg": 180,
+   "remaining_turns": [],
+   "inside": false,
+   "change_mm2": 0.51352,
+   "status": "kiểm lại"
+  },
+  {
+   "id": "G19",
+   "rule": "E08c",
+   "net": "GND",
+   "layer": "F.Cu",
+   "ref": "C24.2",
+   "xy": [
+    103.904441,
+    61.1
+   ],
+   "original_points": [
+    [
+     103.903882,
+     60.925
+    ],
+    [
+     103.905,
+     61.275
+    ]
+   ],
+   "depth_mm": [
+    0.125,
+    0.125
+   ],
+   "min_measured_angle_deg": 135.0,
+   "remaining_turns": [],
+   "inside": true,
+   "change_mm2": 0.03275,
+   "via_mm": 0.6,
+   "min_width_before": 0.36026,
+   "min_width_after": 0.59928,
+   "status": "đã sửa"
+  },
+  {
+   "id": "G20",
+   "rule": "E08c",
+   "net": "/MOTOR_TQ",
+   "layer": "F.Cu",
+   "ref": "R123.1",
+   "xy": [
+    92.041813,
+    61.15
+   ],
+   "original_points": [
+    [
+     92.041813,
+     61.15
+    ]
+   ],
+   "depth_mm": [
+    0.1922
+   ],
+   "min_measured_angle_deg": 135.0,
+   "remaining_turns": [],
+   "inside": true,
+   "change_mm2": 0.03621,
+   "status": "đã sửa"
+  },
+  {
+   "id": "G21",
+   "rule": "E08c",
+   "net": "GND",
+   "layer": "F.Cu",
+   "ref": "C68.2",
+   "xy": [
+    53.25,
+    62.760376
+   ],
+   "original_points": [
+    [
+     53.363376,
+     62.760376
+    ],
+    [
+     53.136624,
+     62.760376
+    ]
+   ],
+   "depth_mm": [
+    0.18662,
+    0.18662
+   ],
+   "min_measured_angle_deg": 135.0,
+   "remaining_turns": [],
+   "inside": true,
+   "change_mm2": 0.54492,
+   "via_mm": 0.6,
+   "min_width_before": 0.2385,
+   "min_width_after": 0.59928,
+   "status": "đã sửa"
+  },
+  {
+   "id": "G22",
+   "rule": "E08c",
+   "net": "GND",
+   "layer": "F.Cu",
+   "ref": "C69.2",
+   "xy": [
+    53.25,
+    67.427854
+   ],
+   "original_points": [
+    [
+     53.350146,
+     67.427854
+    ],
+    [
+     53.149854,
+     67.427854
+    ]
+   ],
+   "depth_mm": [
+    0.19985,
+    0.19985
+   ],
+   "min_measured_angle_deg": 135.0,
+   "remaining_turns": [],
+   "inside": true,
+   "change_mm2": 0.0805,
+   "via_mm": 0.6,
+   "min_width_before": 0.20225,
+   "min_width_after": 0.59928,
+   "status": "đã sửa"
+  },
+  {
+   "id": "G23",
+   "rule": "E08c",
+   "net": "/M0",
+   "layer": "F.Cu",
+   "ref": "R92.2",
+   "xy": [
+    55.998124,
+    69.5875
+   ],
+   "original_points": [
+    [
+     55.998124,
+     69.465623
+    ],
+    [
+     55.998124,
+     69.709376
+    ]
+   ],
+   "depth_mm": [
+    0.17812,
+    0.17812
+   ],
+   "min_measured_angle_deg": 135.0,
+   "remaining_turns": [],
+   "inside": true,
+   "change_mm2": 0.06735,
+   "via_mm": 0.6,
+   "min_width_before": 0.2575,
+   "min_width_after": 0.59928,
+   "status": "đã sửa"
+  },
+  {
+   "id": "G24",
+   "rule": "E08c",
+   "net": "/MOTOR_TQ",
+   "layer": "F.Cu",
+   "ref": "R123.1",
+   "xy": [
+    95.998123,
+    71.9125
+   ],
+   "original_points": [
+    [
+     95.998123,
+     71.790624
+    ],
+    [
+     95.998123,
+     72.034377
+    ]
+   ],
+   "depth_mm": [
+    0.17812,
+    0.17812
+   ],
+   "min_measured_angle_deg": 135.0,
+   "remaining_turns": [],
+   "inside": true,
+   "change_mm2": 0.06735,
+   "via_mm": 0.6,
+   "min_width_before": 0.2575,
+   "min_width_after": 0.59928,
+   "status": "đã sửa"
+  },
+  {
+   "id": "G25",
+   "rule": "E08c",
+   "net": "+3.3",
+   "layer": "F.Cu",
+   "ref": "R132.1",
+   "xy": [
+    63.85,
+    74.243955
+   ],
+   "original_points": [
+    [
+     64.076045,
+     74.243955
+    ],
+    [
+     63.623955,
+     74.243955
+    ]
+   ],
+   "depth_mm": [
+    0.07396,
+    0.07396
+   ],
+   "min_measured_angle_deg": 135.0,
+   "remaining_turns": [],
+   "inside": true,
+   "change_mm2": 0.01209,
+   "via_mm": 0.6,
+   "min_width_before": 0.45643,
+   "min_width_after": 0.59928,
+   "status": "đã sửa"
+  },
+  {
+   "id": "G26",
+   "rule": "E08c",
+   "net": "+3.3",
+   "layer": "F.Cu",
+   "ref": "R133.1",
+   "xy": [
+    66.45,
+    74.243955
+   ],
+   "original_points": [
+    [
+     66.676045,
+     74.243955
+    ],
+    [
+     66.223954,
+     74.243955
+    ]
+   ],
+   "depth_mm": [
+    0.07395,
+    0.07395
+   ],
+   "min_measured_angle_deg": 135.0,
+   "remaining_turns": [],
+   "inside": true,
+   "change_mm2": 0.01209,
+   "via_mm": 0.6,
+   "min_width_before": 0.45643,
+   "min_width_after": 0.59928,
+   "status": "đã sửa"
+  },
+  {
+   "id": "G27",
+   "rule": "E08c",
+   "net": "/IO8",
+   "layer": "F.Cu",
+   "ref": "U8.6",
+   "xy": [
+    89.873756,
+    80.365
+   ],
+   "original_points": [
+    [
+     89.873,
+     80.265
+    ],
+    [
+     89.874513,
+     80.465
+    ]
+   ],
+   "depth_mm": [
+    0.10041,
+    0.20867
+   ],
+   "min_measured_angle_deg": 135.0,
+   "remaining_turns": [],
+   "inside": true,
+   "change_mm2": 0.14593,
+   "via_mm": 0.6,
+   "min_width_before": 0.21225,
+   "min_width_after": 0.59113,
+   "status": "đã sửa"
+  },
+  {
+   "id": "G28",
+   "rule": "E08c",
+   "net": "/IO6",
+   "layer": "F.Cu",
+   "ref": "U8.4",
+   "xy": [
+    87.426243,
+    82.905
+   ],
+   "original_points": [
+    [
+     87.425487,
+     82.805
+    ],
+    [
+     87.427,
+     83.005
+    ]
+   ],
+   "depth_mm": [
+    0.11061,
+    0.20824
+   ],
+   "min_measured_angle_deg": 135.0,
+   "remaining_turns": [],
+   "inside": true,
+   "change_mm2": 0.19783,
+   "via_mm": 0.6,
+   "min_width_before": 0.21225,
+   "min_width_after": 0.59928,
+   "status": "đã sửa"
+  },
+  {
+   "id": "G29",
+   "rule": "E08c",
+   "net": "/W5500_CS",
+   "layer": "In2.Cu",
+   "ref": "U12.32",
+   "xy": [
+    53.708187,
+    32.1
+   ],
+   "original_points": [
+    [
+     53.708187,
+     32.1
+    ]
+   ],
+   "depth_mm": [
+    0.1922
+   ],
+   "min_measured_angle_deg": 135.0,
+   "remaining_turns": [],
+   "inside": true,
+   "change_mm2": 0.21658,
+   "status": "đã sửa"
+  },
+  {
+   "id": "G30",
+   "rule": "E08c",
+   "net": "/W5500_CS",
+   "layer": "B.Cu",
+   "ref": "U12.32",
+   "xy": [
+    54.444711,
+    31.946711
+   ],
+   "original_points": [
+    [
+     54.444711,
+     31.946711
+    ]
+   ],
+   "depth_mm": [
+    0.2
+   ],
+   "min_measured_angle_deg": 180,
+   "remaining_turns": [],
+   "inside": true,
+   "change_mm2": 0.03605,
+   "status": "đã sửa"
+  },
+  {
+   "id": "G31",
+   "rule": "E08c",
+   "net": "/W5500_RST",
+   "layer": "B.Cu",
+   "ref": "M1.24",
+   "xy": [
+    40.708187,
+    39.35
+   ],
+   "original_points": [
+    [
+     40.708187,
+     39.35
+    ]
+   ],
+   "depth_mm": [
+    9.73936
+   ],
+   "min_measured_angle_deg": 180,
+   "remaining_turns": [],
+   "inside": false,
+   "change_mm2": 0.0,
+   "status": "kiểm lại"
+  },
+  {
+   "id": "G32",
+   "rule": "E08d",
+   "net": "/ETH_CHASSIS",
+   "layer": "F.Cu",
+   "ref": "C73.1",
+   "xy": [
+    45.34569,
+    13.77469
+   ],
+   "original_points": [
+    [
+     45.34569,
+     13.77469
+    ]
+   ],
+   "depth_mm": [
+    0.17802
+   ],
+   "min_measured_angle_deg": 135.0,
+   "remaining_turns": [],
+   "inside": true,
+   "change_mm2": 0.03169,
+   "status": "đã sửa"
+  },
+  {
+   "id": "G33",
+   "rule": "E08d",
+   "net": "+5",
+   "layer": "F.Cu",
+   "ref": "D9.2",
+   "xy": [
+    78.0,
+    16.0
+   ],
+   "original_points": [
+    [
+     78.1,
+     16.0
+    ],
+    [
+     77.9,
+     16.0
+    ]
+   ],
+   "depth_mm": [
+    0.06974,
+    0.06974
+   ],
+   "min_measured_angle_deg": 135.0,
+   "remaining_turns": [],
+   "inside": true,
+   "change_mm2": 0.00982,
+   "status": "đã sửa"
+  },
+  {
+   "id": "G34",
+   "rule": "E08d",
+   "net": "+5",
+   "layer": "F.Cu",
+   "ref": "D14.2",
+   "xy": [
+    10.7,
+    19.5
+   ],
+   "original_points": [
+    [
+     10.8,
+     19.5
+    ],
+    [
+     10.6,
+     19.5
+    ]
+   ],
+   "depth_mm": [
+    0.06974,
+    0.06974
+   ],
+   "min_measured_angle_deg": 135.0,
+   "remaining_turns": [],
+   "inside": true,
+   "change_mm2": 0.00982,
+   "status": "đã sửa"
+  },
+  {
+   "id": "G35",
+   "rule": "E08d",
+   "net": "Net-(D1-BOT)",
+   "layer": "F.Cu",
+   "ref": "C1.2",
+   "xy": [
+    93.25,
+    19.5
+   ],
+   "original_points": [
+    [
+     93.25,
+     19.35
+    ],
+    [
+     93.25,
+     19.65
+    ]
+   ],
+   "depth_mm": [
+    0.17253,
+    0.08135
+   ],
+   "min_measured_angle_deg": 135.0,
+   "remaining_turns": [],
+   "inside": true,
+   "change_mm2": 0.20474,
+   "status": "đã sửa"
+  },
+  {
+   "id": "G36",
+   "rule": "E08d",
+   "net": "Net-(U1-BOOT)",
+   "layer": "F.Cu",
+   "ref": "C1.1",
+   "xy": [
+    90.85,
+    20.225
+   ],
+   "original_points": [
+    [
+     91.0,
+     20.225
+    ],
+    [
+     90.7,
+     20.225
+    ]
+   ],
+   "depth_mm": [
+    0.13769,
+    0.13769
+   ],
+   "min_measured_angle_deg": 135.0,
+   "remaining_turns": [],
+   "inside": true,
+   "change_mm2": 0.109,
+   "status": "đã sửa"
+  },
+  {
+   "id": "G37",
+   "rule": "E08d",
+   "net": "+5",
+   "layer": "F.Cu",
+   "ref": "D3.2",
+   "xy": [
+    4.5,
+    20.4
+   ],
+   "original_points": [
+    [
+     4.8,
+     20.4
+    ],
+    [
+     4.2,
+     20.4
+    ]
+   ],
+   "depth_mm": [
+    0.31,
+    0.31
+   ],
+   "min_measured_angle_deg": 135.0,
+   "remaining_turns": [],
+   "inside": true,
+   "change_mm2": 0.1922,
+   "status": "đã sửa"
+  },
+  {
+   "id": "G38",
+   "rule": "E08d",
+   "net": "Net-(U1-BOOT)",
+   "layer": "F.Cu",
+   "ref": "U1.1",
+   "xy": [
+    90.3,
+    21.795
+   ],
+   "original_points": [
+    [
+     90.45,
+     21.795
+    ],
+    [
+     90.15,
+     21.795
+    ]
+   ],
+   "depth_mm": [
+    0.186,
+    0.186
+   ],
+   "min_measured_angle_deg": 135.0,
+   "remaining_turns": [],
+   "inside": true,
+   "change_mm2": 0.109,
+   "status": "đã sửa"
+  },
+  {
+   "id": "G39",
+   "rule": "E08d",
+   "net": "Net-(D1-BOT)",
+   "layer": "F.Cu",
+   "ref": "U1.8",
+   "xy": [
+    95.1,
+    21.795
+   ],
+   "original_points": [
+    [
+     95.1,
+     21.795
+    ]
+   ],
+   "depth_mm": [
+    0.10619
+   ],
+   "min_measured_angle_deg": 135.0,
+   "remaining_turns": [],
+   "inside": true,
+   "change_mm2": 0.17948,
+   "status": "đã sửa"
+  },
+  {
+   "id": "G40",
+   "rule": "E08d",
+   "net": "/RX-",
+   "layer": "F.Cu",
+   "ref": "C30.2",
+   "xy": [
+    55.982264,
+    22.559764
+   ],
+   "original_points": [
+    [
+     55.982264,
+     22.559764
+    ]
+   ],
+   "depth_mm": [
+    0.06576
+   ],
+   "min_measured_angle_deg": 135.0,
+   "remaining_turns": [],
+   "inside": true,
+   "change_mm2": 0.00432,
+   "status": "đã sửa"
+  },
+  {
+   "id": "G41",
+   "rule": "E08d",
+   "net": "+3.3",
+   "layer": "F.Cu",
+   "ref": "C45.2",
+   "xy": [
+    21.75,
+    24.05
+   ],
+   "original_points": [
+    [
+     22.05,
+     24.05
+    ],
+    [
+     21.45,
+     24.05
+    ]
+   ],
+   "depth_mm": [
+    0.19049,
+    0.19049
+   ],
+   "min_measured_angle_deg": 135.0,
+   "remaining_turns": [],
+   "inside": true,
+   "change_mm2": 0.07444,
+   "status": "đã sửa"
+  },
+  {
+   "id": "G42",
+   "rule": "E08d",
+   "net": "3.3VA",
+   "layer": "F.Cu",
+   "ref": "C19.2",
+   "xy": [
+    48.95,
+    26.5
+   ],
+   "original_points": [
+    [
+     48.95,
+     26.2
+    ],
+    [
+     48.95,
+     26.8
+    ]
+   ],
+   "depth_mm": [
+    0.19049,
+    0.19049
+   ],
+   "min_measured_angle_deg": 135.0,
+   "remaining_turns": [],
+   "inside": true,
+   "change_mm2": 0.07444,
+   "status": "đã sửa"
+  },
+  {
+   "id": "G43",
+   "rule": "E08d",
+   "net": "+3.3",
+   "layer": "F.Cu",
+   "ref": "C56.2",
+   "xy": [
+    71.384988,
+    27.043566
+   ],
+   "original_points": [
+    [
+     71.384988,
+     27.043566
+    ]
+   ],
+   "depth_mm": [
+    0.1922
+   ],
+   "min_measured_angle_deg": 135.0,
+   "remaining_turns": [],
+   "inside": true,
+   "change_mm2": 0.04169,
+   "status": "đã sửa"
+  },
+  {
+   "id": "G44",
+   "rule": "E08d",
+   "net": "+3.3",
+   "layer": "F.Cu",
+   "ref": "C11.2",
+   "xy": [
+    29.0,
+    28.55
+   ],
+   "original_points": [
+    [
+     29.3,
+     28.55
+    ],
+    [
+     28.7,
+     28.55
+    ]
+   ],
+   "depth_mm": [
+    0.19049,
+    0.19049
+   ],
+   "min_measured_angle_deg": 135.0,
+   "remaining_turns": [],
+   "inside": true,
+   "change_mm2": 0.07444,
+   "status": "đã sửa"
+  },
+  {
+   "id": "G45",
+   "rule": "E08d",
+   "net": "+24",
+   "layer": "F.Cu",
+   "ref": "R82.2",
+   "xy": [
+    88.425,
+    29.0
+   ],
+   "original_points": [
+    [
+     88.425,
+     28.7
+    ],
+    [
+     88.425,
+     29.3
+    ]
+   ],
+   "depth_mm": [
+    0.17281,
+    0.17281
+   ],
+   "min_measured_angle_deg": 135.0,
+   "remaining_turns": [],
+   "inside": true,
+   "change_mm2": 0.0616,
+   "status": "đã sửa"
+  },
+  {
+   "id": "G46",
+   "rule": "E08d",
+   "net": "3.3VA",
+   "layer": "F.Cu",
+   "ref": "L4.1",
+   "xy": [
+    44.0,
+    37.0
+   ],
+   "original_points": [
+    [
+     44.3,
+     37.0
+    ],
+    [
+     43.7,
+     37.0
+    ]
+   ],
+   "depth_mm": [
+    0.25513,
+    0.11705
+   ],
+   "min_measured_angle_deg": 135.0,
+   "remaining_turns": [],
+   "inside": true,
+   "change_mm2": 0.18537,
+   "status": "đã sửa"
+  },
+  {
+   "id": "G47",
+   "rule": "E08d",
+   "net": "+3.3",
+   "layer": "F.Cu",
+   "ref": "R17.1",
+   "xy": [
+    14.0,
+    37.425
+   ],
+   "original_points": [
+    [
+     13.7,
+     37.425
+    ],
+    [
+     14.3,
+     37.425
+    ]
+   ],
+   "depth_mm": [
+    0.17281,
+    0.17281
+   ],
+   "min_measured_angle_deg": 135.0,
+   "remaining_turns": [],
+   "inside": true,
+   "change_mm2": 0.0616,
+   "status": "đã sửa"
+  },
+  {
+   "id": "G48",
+   "rule": "E08d",
+   "net": "3.3VA",
+   "layer": "F.Cu",
+   "ref": "L4.1",
+   "xy": [
+    44.763954,
+    37.639296
+   ],
+   "original_points": [
+    [
+     44.763954,
+     37.639296
+    ]
+   ],
+   "depth_mm": [
+    0.1922
+   ],
+   "min_measured_angle_deg": 135.0,
+   "remaining_turns": [],
+   "inside": true,
+   "change_mm2": 0.27075,
+   "status": "đã sửa"
+  },
+  {
+   "id": "G49",
+   "rule": "E08d",
+   "net": "3.3VA",
+   "layer": "F.Cu",
+   "ref": "C74.2",
+   "xy": [
+    45.376796,
+    37.686453
+   ],
+   "original_points": [
+    [
+     45.376796,
+     37.686453
+    ]
+   ],
+   "depth_mm": [
+    0.1922
+   ],
+   "min_measured_angle_deg": 135.0,
+   "remaining_turns": [],
+   "inside": true,
+   "change_mm2": 0.81452,
+   "status": "đã sửa"
+  },
+  {
+   "id": "G50",
+   "rule": "E08d",
+   "net": "+3.3_MCU_Ex",
+   "layer": "F.Cu",
+   "ref": "L4.2",
+   "xy": [
+    44.0,
+    40.0
+   ],
+   "original_points": [
+    [
+     44.3,
+     40.0
+    ],
+    [
+     43.7,
+     40.0
+    ]
+   ],
+   "depth_mm": [
+    0.11705,
+    0.11705
+   ],
+   "min_measured_angle_deg": 135.0,
+   "remaining_turns": [],
+   "inside": true,
+   "change_mm2": 0.1701,
+   "status": "đã sửa"
+  },
+  {
+   "id": "G51",
+   "rule": "E08d",
+   "net": "+5",
+   "layer": "F.Cu",
+   "ref": "IC1.3",
+   "xy": [
+    77.85,
+    41.3
+   ],
+   "original_points": [
+    [
+     77.85,
+     41.0
+    ],
+    [
+     77.85,
+     41.6
+    ]
+   ],
+   "depth_mm": [
+    0.15678,
+    0.15678
+   ],
+   "min_measured_angle_deg": 135.0,
+   "remaining_turns": [],
+   "inside": true,
+   "change_mm2": 0.05492,
+   "status": "đã sửa"
+  },
+  {
+   "id": "G52",
+   "rule": "E08d",
+   "net": "+5",
+   "layer": "F.Cu",
+   "ref": "D11.2",
+   "xy": [
+    102.0,
+    46.9
+   ],
+   "original_points": [
+    [
+     102.3,
+     46.9
+    ],
+    [
+     101.7,
+     46.9
+    ]
+   ],
+   "depth_mm": [
+    0.31,
+    0.31
+   ],
+   "min_measured_angle_deg": 135.0,
+   "remaining_turns": [],
+   "inside": true,
+   "change_mm2": 0.1922,
+   "status": "đã sửa"
+  },
+  {
+   "id": "G53",
+   "rule": "E08d",
+   "net": "+3.3_MCU_Ex",
+   "layer": "F.Cu",
+   "ref": "IC2.4",
+   "xy": [
+    56.15,
+    47.0
+   ],
+   "original_points": [
+    [
+     56.15,
+     46.6
+    ],
+    [
+     56.15,
+     47.4
+    ]
+   ],
+   "depth_mm": [
+    0.31,
+    0.31
+   ],
+   "min_measured_angle_deg": 135.0,
+   "remaining_turns": [],
+   "inside": true,
+   "change_mm2": 0.1922,
+   "status": "đã sửa"
+  },
+  {
+   "id": "G54",
+   "rule": "E08d",
+   "net": "+3.3_MCU_Ex",
+   "layer": "F.Cu",
+   "ref": "C43.2",
+   "xy": [
+    48.45,
+    47.4
+   ],
+   "original_points": [
+    [
+     48.45,
+     47.4
+    ]
+   ],
+   "depth_mm": [
+    0.11705
+   ],
+   "min_measured_angle_deg": 135.0,
+   "remaining_turns": [],
+   "inside": true,
+   "change_mm2": 0.06874,
+   "status": "đã sửa"
+  },
+  {
+   "id": "G55",
+   "rule": "E08d",
+   "net": "+5",
+   "layer": "F.Cu",
+   "ref": "IC2.3",
+   "xy": [
+    49.851156,
+    49.7
+   ],
+   "original_points": [
+    [
+     49.851156,
+     49.7
+    ]
+   ],
+   "depth_mm": [
+    0.31
+   ],
+   "min_measured_angle_deg": 135.0,
+   "remaining_turns": [],
+   "inside": true,
+   "change_mm2": 0.09561,
+   "status": "đã sửa"
+  },
+  {
+   "id": "G56",
+   "rule": "E08d",
+   "net": "+3.3",
+   "layer": "F.Cu",
+   "ref": "M1.2",
+   "xy": [
+    20.635,
+    53.5
+   ],
+   "original_points": [
+    [
+     20.335,
+     53.5
+    ],
+    [
+     20.935,
+     53.5
+    ]
+   ],
+   "depth_mm": [
+    0.09634,
+    0.09634
+   ],
+   "min_measured_angle_deg": 135.0,
+   "remaining_turns": [],
+   "inside": true,
+   "change_mm2": 0.01954,
+   "status": "đã sửa"
+  },
+  {
+   "id": "G57",
+   "rule": "E08d",
+   "net": "+3.3",
+   "layer": "F.Cu",
+   "ref": "R8.1",
+   "xy": [
+    80.5,
+    56.925
+   ],
+   "original_points": [
+    [
+     80.2,
+     56.925
+    ],
+    [
+     80.8,
+     56.925
+    ]
+   ],
+   "depth_mm": [
+    0.17281,
+    0.17281
+   ],
+   "min_measured_angle_deg": 135.0,
+   "remaining_turns": [],
+   "inside": true,
+   "change_mm2": 0.0616,
+   "status": "đã sửa"
+  },
+  {
+   "id": "G58",
+   "rule": "E08d",
+   "net": "/MOTOR TB6600HG/VREG_5V",
+   "layer": "F.Cu",
+   "ref": "R5.2",
+   "xy": [
+    105.425,
+    57.0
+   ],
+   "original_points": [
+    [
+     105.425,
+     56.7
+    ],
+    [
+     105.425,
+     57.3
+    ]
+   ],
+   "depth_mm": [
+    0.17281,
+    0.17281
+   ],
+   "min_measured_angle_deg": 135.0,
+   "remaining_turns": [],
+   "inside": true,
+   "change_mm2": 0.0616,
+   "status": "đã sửa"
+  },
+  {
+   "id": "G59",
+   "rule": "E08d",
+   "net": "+5",
+   "layer": "F.Cu",
+   "ref": "P1.1",
+   "xy": [
+    8.76,
+    58.6
+   ],
+   "original_points": [
+    [
+     8.985,
+     58.6
+    ],
+    [
+     8.535,
+     58.6
+    ]
+   ],
+   "depth_mm": [
+    0.0,
+    0.0
+   ],
+   "min_measured_angle_deg": 180,
+   "remaining_turns": [],
+   "inside": true,
+   "change_mm2": 2.41779,
+   "status": "kiểm lại"
+  },
+  {
+   "id": "G60",
+   "rule": "E08d",
+   "net": "+5",
+   "layer": "F.Cu",
+   "ref": "D4.1",
+   "xy": [
+    30.9,
+    64.0
+   ],
+   "original_points": [
+    [
+     30.9,
+     63.7
+    ],
+    [
+     30.9,
+     64.3
+    ]
+   ],
+   "depth_mm": [
+    0.28123,
+    0.28123
+   ],
+   "min_measured_angle_deg": 135.0,
+   "remaining_turns": [],
+   "inside": true,
+   "change_mm2": 1.08357,
+   "status": "đã sửa"
+  },
+  {
+   "id": "G61",
+   "rule": "E08d",
+   "net": "/M2",
+   "layer": "F.Cu",
+   "ref": "U9.4",
+   "xy": [
+    62.034211,
+    64.732211
+   ],
+   "original_points": [
+    [
+     62.034211,
+     64.732211
+    ]
+   ],
+   "depth_mm": [
+    0.08934
+   ],
+   "min_measured_angle_deg": 135.0,
+   "remaining_turns": [],
+   "inside": true,
+   "change_mm2": 0.00798,
+   "status": "đã sửa"
+  },
+  {
+   "id": "G62",
+   "rule": "E08d",
+   "net": "+3.3",
+   "layer": "F.Cu",
+   "ref": "C69.1",
+   "xy": [
+    55.15,
+    65.85
+   ],
+   "original_points": [
+    [
+     55.3,
+     65.85
+    ],
+    [
+     55.0,
+     65.85
+    ]
+   ],
+   "depth_mm": [
+    0.13769,
+    0.13769
+   ],
+   "min_measured_angle_deg": 135.0,
+   "remaining_turns": [],
+   "inside": true,
+   "change_mm2": 0.07583,
+   "status": "đã sửa"
+  },
+  {
+   "id": "G63",
+   "rule": "E08d",
+   "net": "/MOTOR TB6600HG/VREF",
+   "layer": "F.Cu",
+   "ref": "TP1.1",
+   "xy": [
+    92.274112,
+    66.125888
+   ],
+   "original_points": [
+    [
+     92.274112,
+     66.125888
+    ]
+   ],
+   "depth_mm": [
+    0.1922
+   ],
+   "min_measured_angle_deg": 135.0,
+   "remaining_turns": [],
+   "inside": true,
+   "change_mm2": 0.06863,
+   "status": "đã sửa"
+  },
+  {
+   "id": "G64",
+   "rule": "E08d",
+   "net": "/MOTOR TB6600HG/VREF",
+   "layer": "F.Cu",
+   "ref": "R6.1",
+   "xy": [
+    93.375888,
+    66.874112
+   ],
+   "original_points": [
+    [
+     93.375888,
+     66.874112
+    ]
+   ],
+   "depth_mm": [
+    0.17803
+   ],
+   "min_measured_angle_deg": 135.0,
+   "remaining_turns": [],
+   "inside": true,
+   "change_mm2": 0.06863,
+   "status": "đã sửa"
+  },
+  {
+   "id": "G65",
+   "rule": "E08d",
+   "net": "Net-(U3-NFB)",
+   "layer": "F.Cu",
+   "ref": "R12.1",
+   "xy": [
+    105.253518,
+    68.850036
+   ],
+   "original_points": [
+    [
+     105.253518,
+     68.850036
+    ]
+   ],
+   "depth_mm": [
+    0.1922
+   ],
+   "min_measured_angle_deg": 135.0,
+   "remaining_turns": [],
+   "inside": true,
+   "change_mm2": 0.03694,
+   "status": "đã sửa"
+  },
+  {
+   "id": "G66",
+   "rule": "E08d",
+   "net": "+5",
+   "layer": "F.Cu",
+   "ref": "R76.1",
+   "xy": [
+    74.575,
+    71.3
+   ],
+   "original_points": [
+    [
+     74.575,
+     71.0
+    ],
+    [
+     74.575,
+     71.6
+    ]
+   ],
+   "depth_mm": [
+    0.17281,
+    0.17281
+   ],
+   "min_measured_angle_deg": 135.0,
+   "remaining_turns": [],
+   "inside": true,
+   "change_mm2": 0.0616,
+   "status": "đã sửa"
+  },
+  {
+   "id": "G67",
+   "rule": "E08d",
+   "net": "+3.3",
+   "layer": "F.Cu",
+   "ref": "R92.1",
+   "xy": [
+    55.0,
+    71.925
+   ],
+   "original_points": [
+    [
+     54.7,
+     71.925
+    ],
+    [
+     55.3,
+     71.925
+    ]
+   ],
+   "depth_mm": [
+    0.17281,
+    0.17281
+   ],
+   "min_measured_angle_deg": 135.0,
+   "remaining_turns": [],
+   "inside": true,
+   "change_mm2": 0.0616,
+   "status": "đã sửa"
+  },
+  {
+   "id": "G68",
+   "rule": "E08d",
+   "net": "+3.3",
+   "layer": "F.Cu",
+   "ref": "R93.1",
+   "xy": [
+    58.0,
+    71.925
+   ],
+   "original_points": [
+    [
+     57.7,
+     71.925
+    ],
+    [
+     58.3,
+     71.925
+    ]
+   ],
+   "depth_mm": [
+    0.17281,
+    0.17281
+   ],
+   "min_measured_angle_deg": 135.0,
+   "remaining_turns": [],
+   "inside": true,
+   "change_mm2": 0.0616,
+   "status": "đã sửa"
+  },
+  {
+   "id": "G69",
+   "rule": "E08d",
+   "net": "+3.3",
+   "layer": "F.Cu",
+   "ref": "R94.1",
+   "xy": [
+    61.0,
+    71.925
+   ],
+   "original_points": [
+    [
+     61.3,
+     71.925
+    ],
+    [
+     60.7,
+     71.925
+    ]
+   ],
+   "depth_mm": [
+    0.17281,
+    0.17281
+   ],
+   "min_measured_angle_deg": 135.0,
+   "remaining_turns": [],
+   "inside": true,
+   "change_mm2": 0.0616,
+   "status": "đã sửa"
+  },
+  {
+   "id": "G70",
+   "rule": "E08d",
+   "net": "+3.3",
+   "layer": "F.Cu",
+   "ref": "R24.1",
+   "xy": [
+    16.0,
+    75.425
+   ],
+   "original_points": [
+    [
+     15.7,
+     75.425
+    ],
+    [
+     16.3,
+     75.425
+    ]
+   ],
+   "depth_mm": [
+    0.17281,
+    0.17281
+   ],
+   "min_measured_angle_deg": 135.0,
+   "remaining_turns": [],
+   "inside": true,
+   "change_mm2": 0.0616,
+   "status": "đã sửa"
+  },
+  {
+   "id": "G71",
+   "rule": "E08d",
+   "net": "+3.3",
+   "layer": "F.Cu",
+   "ref": "C67.1",
+   "xy": [
+    25.478934,
+    79.641066
+   ],
+   "original_points": [
+    [
+     25.478934,
+     79.641066
+    ]
+   ],
+   "depth_mm": [
+    0.1922
+   ],
+   "min_measured_angle_deg": 135.0,
+   "remaining_turns": [],
+   "inside": true,
+   "change_mm2": 0.04589,
+   "status": "đã sửa"
+  },
+  {
+   "id": "G72",
+   "rule": "E08d",
+   "net": "+3.3",
+   "layer": "F.Cu",
+   "ref": "C66.1",
+   "xy": [
+    47.478934,
+    79.641066
+   ],
+   "original_points": [
+    [
+     47.478934,
+     79.641066
+    ]
+   ],
+   "depth_mm": [
+    0.1922
+   ],
+   "min_measured_angle_deg": 135.0,
+   "remaining_turns": [],
+   "inside": true,
+   "change_mm2": 0.04589,
+   "status": "đã sửa"
+  },
+  {
+   "id": "G73",
+   "rule": "E08d",
+   "net": "+3.3",
+   "layer": "F.Cu",
+   "ref": "C65.1",
+   "xy": [
+    69.478934,
+    79.641066
+   ],
+   "original_points": [
+    [
+     69.478934,
+     79.641066
+    ]
+   ],
+   "depth_mm": [
+    0.1922
+   ],
+   "min_measured_angle_deg": 135.0,
+   "remaining_turns": [],
+   "inside": true,
+   "change_mm2": 0.04589,
+   "status": "đã sửa"
+  },
+  {
+   "id": "G74",
+   "rule": "E08d",
+   "net": "+3.3",
+   "layer": "F.Cu",
+   "ref": "Q2.2",
+   "xy": [
+    13.0625,
+    81.25
+   ],
+   "original_points": [
+    [
+     13.2875,
+     81.25
+    ],
+    [
+     12.8375,
+     81.25
+    ]
+   ],
+   "depth_mm": [
+    0.279,
+    0.279
+   ],
+   "min_measured_angle_deg": 135.0,
+   "remaining_turns": [],
+   "inside": true,
+   "change_mm2": 0.15579,
+   "status": "đã sửa"
+  },
+  {
+   "id": "G75",
+   "rule": "E08d",
+   "net": "/MOTOR TB6600HG/VREG_5V",
+   "layer": "F.Cu",
+   "ref": "C51.1",
+   "xy": [
+    117.275,
+    82.2
+   ],
+   "original_points": [
+    [
+     117.275,
+     82.2
+    ]
+   ],
+   "depth_mm": [
+    0.13423
+   ],
+   "min_measured_angle_deg": 135.0,
+   "remaining_turns": [],
+   "inside": true,
+   "change_mm2": 0.02409,
+   "status": "đã sửa"
+  },
+  {
+   "id": "G76",
+   "rule": "E08d",
+   "net": "+3.3",
+   "layer": "F.Cu",
+   "ref": "Q4.2",
+   "xy": [
+    13.0625,
+    86.25
+   ],
+   "original_points": [
+    [
+     13.2875,
+     86.25
+    ],
+    [
+     12.8375,
+     86.25
+    ]
+   ],
+   "depth_mm": [
+    0.279,
+    0.279
+   ],
+   "min_measured_angle_deg": 135.0,
+   "remaining_turns": [],
+   "inside": true,
+   "change_mm2": 0.15579,
+   "status": "đã sửa"
+  },
+  {
+   "id": "G77",
+   "rule": "E08d",
+   "net": "+5",
+   "layer": "F.Cu",
+   "ref": "C61.1",
+   "xy": [
+    76.75,
+    86.95
+   ],
+   "original_points": [
+    [
+     76.45,
+     86.95
+    ],
+    [
+     77.05,
+     86.95
+    ]
+   ],
+   "depth_mm": [
+    0.19049,
+    0.23146
+   ],
+   "min_measured_angle_deg": 135.0,
+   "remaining_turns": [],
+   "inside": true,
+   "change_mm2": 0.18375,
+   "status": "đã sửa"
+  },
+  {
+   "id": "G78",
+   "rule": "E08d",
+   "net": "/MOTOR TB6600HG/VREG_5V",
+   "layer": "F.Cu",
+   "ref": "R7.2",
+   "xy": [
+    105.425,
+    87.0
+   ],
+   "original_points": [
+    [
+     105.425,
+     86.7
+    ],
+    [
+     105.425,
+     87.3
+    ]
+   ],
+   "depth_mm": [
+    0.17281,
+    0.17281
+   ],
+   "min_measured_angle_deg": 135.0,
+   "remaining_turns": [],
+   "inside": true,
+   "change_mm2": 0.0616,
+   "status": "đã sửa"
+  },
+  {
+   "id": "G79",
+   "rule": "E08d",
+   "net": "+5",
+   "layer": "F.Cu",
+   "ref": "U8.1",
+   "xy": [
+    88.65,
+    87.015
+   ],
+   "original_points": [
+    [
+     88.875,
+     87.015
+    ],
+    [
+     88.425,
+     87.015
+    ]
+   ],
+   "depth_mm": [
+    0.279,
+    0.279
+   ],
+   "min_measured_angle_deg": 135.0,
+   "remaining_turns": [],
+   "inside": true,
+   "change_mm2": 0.15568,
+   "status": "đã sửa"
+  },
+  {
+   "id": "G80",
+   "rule": "E08d",
+   "net": "Net-(U3-MO)",
+   "layer": "F.Cu",
+   "ref": "TP3.1",
+   "xy": [
+    105.199112,
+    90.125888
+   ],
+   "original_points": [
+    [
+     105.199112,
+     90.125888
+    ]
+   ],
+   "depth_mm": [
+    0.1922
+   ],
+   "min_measured_angle_deg": 135.0,
+   "remaining_turns": [],
+   "inside": true,
+   "change_mm2": 0.03694,
+   "status": "đã sửa"
+  },
+  {
+   "id": "G81",
+   "rule": "E08d",
+   "net": "+24",
+   "layer": "F.Cu",
+   "ref": "D2.1",
+   "xy": [
+    98.6,
+    96.0
+   ],
+   "original_points": [
+    [
+     98.6,
+     95.7
+    ],
+    [
+     98.6,
+     96.3
+    ]
+   ],
+   "depth_mm": [
+    0.20998,
+    0.20998
+   ],
+   "min_measured_angle_deg": 135.0,
+   "remaining_turns": [],
+   "inside": true,
+   "change_mm2": 0.08818,
+   "status": "đã sửa"
+  },
+  {
+   "id": "G82",
+   "rule": "E08d",
+   "net": "+24",
+   "layer": "F.Cu",
+   "ref": "R42.2",
+   "xy": [
+    102.425,
+    99.0
+   ],
+   "original_points": [
+    [
+     102.425,
+     98.7
+    ],
+    [
+     102.425,
+     99.3
+    ]
+   ],
+   "depth_mm": [
+    0.17281,
+    0.17281
+   ],
+   "min_measured_angle_deg": 135.0,
+   "remaining_turns": [],
+   "inside": true,
+   "change_mm2": 0.2298,
+   "status": "đã sửa"
+  },
+  {
+   "id": "G83",
+   "rule": "E08d",
+   "net": "Net-(D10-A)",
+   "layer": "In2.Cu",
+   "ref": "C2.1",
+   "xy": [
+    105.25,
+    34.7
+   ],
+   "original_points": [
+    [
+     105.5,
+     34.7
+    ],
+    [
+     105.0,
+     34.7
+    ]
+   ],
+   "depth_mm": [
+    0.28123,
+    0.28123
+   ],
+   "min_measured_angle_deg": 135.0,
+   "remaining_turns": [],
+   "inside": true,
+   "change_mm2": 0.16033,
+   "status": "đã sửa"
+  },
+  {
+   "id": "G84",
+   "rule": "E08d",
+   "net": "/MOTOR TB6600HG/VREF",
+   "layer": "In2.Cu",
+   "ref": "RV7.2",
+   "xy": [
+    86.680888,
+    64.004112
+   ],
+   "original_points": [
+    [
+     86.680888,
+     64.004112
+    ]
+   ],
+   "depth_mm": [
+    0.1922
+   ],
+   "min_measured_angle_deg": 135.0,
+   "remaining_turns": [],
+   "inside": true,
+   "change_mm2": 0.03694,
+   "status": "đã sửa"
+  },
+  {
+   "id": "G85",
+   "rule": "E08d",
+   "net": "/M1",
+   "layer": "B.Cu",
+   "ref": "U3.8",
+   "xy": [
+    113.214112,
+    65.894466
+   ],
+   "original_points": [
+    [
+     113.214112,
+     65.894466
+    ]
+   ],
+   "depth_mm": [
+    0.1922
+   ],
+   "min_measured_angle_deg": 135.0,
+   "remaining_turns": [],
+   "inside": true,
+   "change_mm2": 0.03694,
+   "status": "đã sửa"
+  },
+  {
+   "id": "G86",
+   "rule": "E08e",
+   "net": "Net-(D2-A)",
+   "layer": "F.Cu",
+   "ref": "D2.2",
+   "xy": [
+    102.75,
+    96.0
+   ],
+   "status": "đã sửa",
+   "old_bends": 3,
+   "new_bends": 1,
+   "remaining_turns": []
+  },
+  {
+   "id": "G87",
+   "rule": "E08e",
+   "net": "/MOTOR TB6600HG/B2",
+   "layer": "In2.Cu",
+   "ref": "P2.1",
+   "xy": [
+    110.0,
+    108.0
+   ],
+   "status": "đã sửa",
+   "old_bends": 3,
+   "new_bends": 1,
+   "remaining_turns": []
+  }
+ ]
+}

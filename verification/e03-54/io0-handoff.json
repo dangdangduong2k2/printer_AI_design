@@ -1,0 +1,11 @@
+{
+ "sha": "0a611efa3a77e224599736ee4d545352f4941795f3d8a476132bf82843a98a05",
+ "net": "/IO0",
+ "confirmed": true,
+ "centerline_bridge_mm": 2.5569867811865463,
+ "full_copper_area_supplement_mm2": 0.8397260071254466,
+ "source": [
+  "e03/io0-center.json",
+  "e03/io0-width.json"
+ ]
+}

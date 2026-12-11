@@ -1,0 +1,317 @@
+{
+ "sha": "5a3c3224321f1bf6e69c495bffa2cb1a286af222a8e15f3cd6d60c326950789f",
+ "options": [
+  {
+   "net": "/ONE16-BIT IO EXPANDER/SPARE7",
+   "other": "/MOTOR_EN",
+   "layer": "F.Cu",
+   "span": [
+    [
+     67.5,
+     62.375
+    ],
+    [
+     67.5,
+     58.0
+    ],
+    [
+     67.875,
+     57.625
+    ]
+   ],
+   "offsets_tested": 6,
+   "blockers": 1,
+   "displacement_candidate": false
+  },
+  {
+   "net": "Net-(U3-ALERT)",
+   "other": "/IO38",
+   "layer": "F.Cu",
+   "span": [
+    [
+     91.5,
+     57.0
+    ],
+    [
+     90.0,
+     55.5
+    ]
+   ],
+   "offsets_tested": 12,
+   "blockers": 1,
+   "displacement_candidate": false
+  },
+  {
+   "net": "Net-(U3-ALERT)",
+   "other": "/IO38",
+   "layer": "F.Cu",
+   "span": [
+    [
+     91.5,
+     57.0
+    ],
+    [
+     90.0,
+     55.5
+    ]
+   ],
+   "offsets_tested": 12,
+   "blockers": 1,
+   "displacement_candidate": false
+  },
+  {
+   "net": "Net-(R119-Pad2)",
+   "other": "/IO7",
+   "layer": "F.Cu",
+   "span": [
+    [
+     86.5,
+     68.0
+    ],
+    [
+     84.5,
+     68.0
+    ]
+   ],
+   "offsets_tested": 12,
+   "blockers": 1,
+   "displacement_candidate": false
+  },
+  {
+   "net": "Net-(R119-Pad2)",
+   "other": "/IO7",
+   "layer": "F.Cu",
+   "span": [
+    [
+     86.5,
+     68.0
+    ],
+    [
+     84.5,
+     68.0
+    ]
+   ],
+   "offsets_tested": 12,
+   "blockers": 1,
+   "displacement_candidate": false
+  },
+  {
+   "net": "/DO2",
+   "other": "/STB4",
+   "layer": "F.Cu",
+   "span": [
+    [
+     94.375,
+     110.0
+    ],
+    [
+     94.875,
+     109.5
+    ],
+    [
+     95.875,
+     109.5
+    ]
+   ],
+   "offsets_tested": 4,
+   "blockers": 1,
+   "displacement_candidate": false
+  },
+  {
+   "net": "/DO2",
+   "other": "/STB4",
+   "layer": "F.Cu",
+   "span": [
+    [
+     94.375,
+     110.0
+    ],
+    [
+     95.375,
+     110.0
+    ],
+    [
+     95.875,
+     109.5
+    ]
+   ],
+   "offsets_tested": 0,
+   "blockers": 3,
+   "displacement_candidate": false
+  },
+  {
+   "net": "/ONE16-BIT IO EXPANDER/SPARE3",
+   "other": "/EN",
+   "layer": "B.Cu",
+   "span": [
+    [
+     65.25,
+     55.875
+    ],
+    [
+     62.0,
+     59.125
+    ],
+    [
+     61.5,
+     59.125
+    ]
+   ],
+   "offsets_tested": 12,
+   "blockers": 1,
+   "displacement_candidate": false
+  },
+  {
+   "net": "/ONE16-BIT IO EXPANDER/SPARE3",
+   "other": "/EN",
+   "layer": "B.Cu",
+   "span": [
+    [
+     65.25,
+     55.875
+    ],
+    [
+     64.75,
+     55.875
+    ],
+    [
+     61.5,
+     59.125
+    ]
+   ],
+   "offsets_tested": 12,
+   "blockers": 1,
+   "displacement_candidate": false
+  },
+  {
+   "net": "Net-(U2-R2IN)",
+   "other": "Net-(U2-T2OUT)",
+   "layer": "F.Cu",
+   "span": [
+    [
+     36.125,
+     24.25
+    ],
+    [
+     34.25,
+     26.125
+    ]
+   ],
+   "offsets_tested": 6,
+   "blockers": 1,
+   "displacement_candidate": false
+  },
+  {
+   "net": "Net-(U2-R2IN)",
+   "other": "Net-(U2-T2OUT)",
+   "layer": "F.Cu",
+   "span": [
+    [
+     36.125,
+     24.25
+    ],
+    [
+     34.25,
+     26.125
+    ]
+   ],
+   "offsets_tested": 6,
+   "blockers": 1,
+   "displacement_candidate": false
+  },
+  {
+   "net": "/OPTICAL DIGITAL SENSORS/RB_SENSE",
+   "other": "Net-(U15-OUT)",
+   "layer": "F.Cu",
+   "span": [
+    [
+     70.0,
+     82.75
+    ],
+    [
+     68.1375,
+     80.8875
+    ],
+    [
+     68.1375,
+     80.1
+    ]
+   ],
+   "offsets_tested": 6,
+   "blockers": 1,
+   "displacement_candidate": false
+  },
+  {
+   "net": "/IO7",
+   "other": "/STB_5V",
+   "layer": "F.Cu",
+   "span": [
+    [
+     85.125,
+     74.0
+    ],
+    [
+     85.125,
+     79.625
+    ]
+   ],
+   "offsets_tested": 0,
+   "blockers": 2,
+   "displacement_candidate": false
+  },
+  {
+   "net": "/IO7",
+   "other": "/STB_5V",
+   "layer": "F.Cu",
+   "span": [
+    [
+     85.125,
+     74.0
+    ],
+    [
+     85.125,
+     79.625
+    ]
+   ],
+   "offsets_tested": 0,
+   "blockers": 2,
+   "displacement_candidate": false
+  },
+  {
+   "net": "/IO41",
+   "other": "/STB_5V",
+   "layer": "F.Cu",
+   "span": [
+    [
+     82.5,
+     76.25
+    ],
+    [
+     82.5,
+     80.75
+    ]
+   ],
+   "offsets_tested": 12,
+   "blockers": 1,
+   "displacement_candidate": false
+  },
+  {
+   "net": "/IO41",
+   "other": "/STB_5V",
+   "layer": "F.Cu",
+   "span": [
+    [
+     82.5,
+     76.25
+    ],
+    [
+     82.5,
+     80.75
+    ]
+   ],
+   "offsets_tested": 12,
+   "blockers": 1,
+   "displacement_candidate": false
+  }
+ ]
+}

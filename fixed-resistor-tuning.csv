@@ -1,0 +1,12 @@
+﻿Channel,Pot_To_Remove,Fixed_Resistor,Function,Measure_Pins_Off_Circuit,Measured_Ohm,Selected_Ohm,Selected_MPN,Package,Tolerance,Current_Assembly,Notes
+G1,RV1,R109,UPPER_DIVIDER,1-2,,,,0805,1%,DNP,Remove pot before fitting; retain fixed 100R LED limiter. Recheck both media states.
+G1,RV1,R110,LOWER_DIVIDER,2-3,,,,0805,1%,DNP,Remove pot before fitting; retain fixed 100R LED limiter. Recheck both media states.
+G1,RV4,R111,LED_SERIES_ADJUST,1 to tied 2+3,,,,0805,1%,DNP,Remove pot before fitting; retain fixed 100R LED limiter. Recheck both media states.
+G2,RV2,R112,UPPER_DIVIDER,1-2,,,,0805,1%,DNP,Remove pot before fitting; retain fixed 100R LED limiter. Recheck both media states.
+G2,RV2,R113,LOWER_DIVIDER,2-3,,,,0805,1%,DNP,Remove pot before fitting; retain fixed 100R LED limiter. Recheck both media states.
+G2,RV5,R114,LED_SERIES_ADJUST,1 to tied 2+3,,,,0805,1%,DNP,Remove pot before fitting; retain fixed 100R LED limiter. Recheck both media states.
+RB,RV3,R115,UPPER_DIVIDER,1-2,,,,0805,1%,DNP,Remove pot before fitting; retain fixed 100R LED limiter. Recheck both media states.
+RB,RV3,R116,LOWER_DIVIDER,2-3,,,,0805,1%,DNP,Remove pot before fitting; retain fixed 100R LED limiter. Recheck both media states.
+RB,RV6,R117,LED_SERIES_ADJUST,1 to tied 2+3,,,,0805,1%,DNP,Remove pot before fitting; retain fixed 100R LED limiter. Recheck both media states.
+MOTOR,RV7,R118,UPPER_DIVIDER,1-2,,,,0805,1%,DNP,"Remove RV7, populate both R118/R119; retain R8/R9. Recheck VREF before enabling motor."
+MOTOR,RV7,R119,LOWER_DIVIDER,2-3,,,,0805,1%,DNP,"Remove RV7, populate both R118/R119; retain R8/R9. Recheck VREF before enabling motor."

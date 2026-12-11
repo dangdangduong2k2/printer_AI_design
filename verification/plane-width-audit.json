@@ -1,0 +1,96 @@
+{
+  "method": "Filled polygon erosion test on trunk corridors, excluding component pad thermals, vias and terminal fanouts. A pass proves a continuous corridor of the specified width between these anchors, not overall current/thermal certification.",
+  "cases": [
+    {
+      "net": "+24",
+      "layer": "B.Cu",
+      "minimum_corridor_mm": 2,
+      "from": [
+        108,
+        12
+      ],
+      "to": [
+        100,
+        94
+      ],
+      "continuous_after_half_width_erosion": true,
+      "filled_area_mm2": 710.52
+    },
+    {
+      "net": "/VH",
+      "layer": "B.Cu",
+      "minimum_corridor_mm": 2,
+      "from": [
+        115.8,
+        98.5
+      ],
+      "to": [
+        83,
+        103
+      ],
+      "continuous_after_half_width_erosion": true,
+      "filled_area_mm2": 182.76
+    },
+    {
+      "net": "/MOTOR TB6600HG/VMOTOR",
+      "layer": "In2.Cu",
+      "minimum_corridor_mm": 1.2,
+      "from": [
+        110.3,
+        55.5
+      ],
+      "to": [
+        110.3,
+        77
+      ],
+      "continuous_after_half_width_erosion": true,
+      "filled_area_mm2": 128.78
+    },
+    {
+      "net": "+5",
+      "layer": "In2.Cu",
+      "minimum_corridor_mm": 5,
+      "from": [
+        100,
+        45
+      ],
+      "to": [
+        71,
+        52
+      ],
+      "continuous_after_half_width_erosion": true,
+      "filled_area_mm2": 3492.39
+    },
+    {
+      "net": "+5",
+      "layer": "In2.Cu",
+      "minimum_corridor_mm": 3,
+      "from": [
+        71,
+        52
+      ],
+      "to": [
+        12,
+        52
+      ],
+      "continuous_after_half_width_erosion": true,
+      "filled_area_mm2": 3492.39
+    },
+    {
+      "net": "+3.3",
+      "layer": "B.Cu",
+      "minimum_corridor_mm": 1,
+      "from": [
+        84.5,
+        38.5
+      ],
+      "to": [
+        16.45,
+        55.5
+      ],
+      "continuous_after_half_width_erosion": true,
+      "filled_area_mm2": 5749.73
+    }
+  ],
+  "board_sha256": "892cf1acbe08bc189cffe26fcd5eddddcb1226ac20fc81972cd11ea235aebd30"
+}

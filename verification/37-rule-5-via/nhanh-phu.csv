@@ -1,0 +1,121 @@
+﻿Tuyến liên quan,Loại nhánh,Chân đầu,Chân cuối,Via trên nhánh,Đường đi,Tọa độ via (mm)
+BOOT.AUTO,shunt_capacitor,U4.6,C15.2,12,"/CH340_DTR (U4.6 → R134.1, 2 via) | /IO0 (R134.2 → C15.2, 10 via)","(81.25, 26.25) | (72.25, 19.75) | (28, 58) | (20.5, 60.75) | (19.5, 46.875) | (21.125, 45.25) | (33.25, 41.5) | (38.5, 36.25) | (61.75, 46) | (67.5, 46) | (72.25, 41.25) | (79.75, 27)"
+BOOT.AUTO,bias_branch,U4.6,R39.2,12,"/CH340_DTR (U4.6 → R134.1, 2 via) | /IO0 (R134.2 → R39.2, 10 via)","(81.25, 26.25) | (72.25, 19.75) | (79.75, 27) | (72.25, 41.25) | (67.5, 46) | (61.75, 46) | (38.5, 36.25) | (33.25, 41.5) | (21.125, 45.25) | (19.5, 46.875) | (20.5, 60.75) | (28, 58)"
+PRINT.STB.IN,bias_branch,M1.12,R65.1,9,"/IO8 (M1.12 → R65.1, 9 via)","(34.125, 50.125) | (37, 53) | (44.625, 62.25) | (40.125, 65.5) | (42, 69.125) | (41.375, 70.25) | (62, 86.125) | (67.875, 88.875) | (69.5, 89)"
+PANEL.KEY,bias_branch,P3.2,R87.2,7,"Net-(P3-Pad2) (P3.2 → R23.1, 1 via) | /KEY (R23.2 → R87.2, 6 via)","(17.5, 73.25) | (31, 78) | (62.5, 79.75) | (73.25, 68.25) | (74.25, 53.5) | (65.75, 54.25) | (65, 60.5)"
+PANEL.GREEN.DRIVE,bias_branch,U9.7,R91.2,7,"Net-(U9-P03) (U9.7 → R124.1, 5 via) | /Green (R124.2 → R91.2, 2 via)","(47.5, 65.9625) | (55.875, 70.5) | (63.875, 67.125) | (64.125, 63.5) | (64.1625, 62.825) | (47.5, 62) | (53.39, 68.56)"
+ETH.RESET,bias_branch,M1.24,R63.2,6,"/W5500_RST (M1.24 → R63.2, 6 via)","(39.5, 39.25) | (41, 39.5) | (55.625, 45.875) | (59.5, 44.75) | (62.5, 45) | (66.25, 41.25)"
+PRINT.HEAT.EN,bias_branch,M1.31,R50.1,6,"/IO38 (M1.31 → R48.2, 6 via) | Net-(Q5-B) (R48.1 → R50.1, 0 via)","(30.5, 36.75) | (61.125, 28.25) | (65.375, 28.5) | (67.75, 25) | (92, 64.75) | (95.75, 97)"
+PANEL.COVER,bias_to_receiver,R17.2,U9.10,6,"Net-(P4-Pad2) (R17.2 → R19.1, 0 via) | /CL (R19.2 → U9.10, 6 via)","(12.5, 31.75) | (51.5, 60.625) | (52.375, 64.75) | (65.125, 73.375) | (63.25, 68.75) | (64.75, 64.125)"
+PANEL.KEY,bias_to_receiver,R24.2,U9.11,6,"Net-(P3-Pad2) (R24.2 → R23.1, 0 via) | /KEY (R23.2 → U9.11, 6 via)","(31, 78) | (62.5, 79.75) | (73.25, 68.25) | (74.25, 53.5) | (65.75, 54.25) | (65, 60.5)"
+BOOT.AUTO,bias_to_receiver,R39.2,M1.27,6,"/IO0 (R39.2 → M1.27, 6 via)","(38.5, 36.25) | (33.25, 41.5) | (21.125, 45.25) | (19.5, 46.875) | (20.5, 60.75) | (28, 58)"
+RESET.AUTO,bias_branch,U4.4,R40.2,6,"Net-(U4-RTS#) (U4.4 → D6.2, 2 via) | /EN (D6.1 → R40.2, 4 via)","(75.75, 22) | (73.75, 21.25) | (79.75, 25.75) | (40.25, 58.25) | (34.625, 60) | (31.25, 60.25)"
+PANEL.BUZZ.DRIVE,bias_branch,U9.9,R22.2,6,"/BZ (U9.9 → R18.2, 6 via) | Net-(Q3-B) (R18.1 → R22.2, 0 via)","(39.125, 68) | (46.375, 64) | (46, 61) | (51.25, 55.625) | (62.875, 56.25) | (60.8625, 60.225)"
+MODE3,bias_to_receiver,R94.2,U3.9,5,"/M2 (R94.2 → U3.9, 5 via)","(62.45, 69.5875) | (70.25, 70.25) | (80, 60.5) | (83.5, 57) | (95.75, 53.25)"
+MOTOR.EN,bias_branch,U9.13,R121.1,5,"/MOTOR_EN (U9.13 → R121.1, 5 via)","(88.125, 73.75) | (83.375, 75.375) | (77.25, 75.375) | (64, 76.75) | (55.875, 67.75)"
+MOTOR.TQ,bias_branch,U9.15,R123.1,5,"/MOTOR_TQ (U9.15 → R123.1, 5 via)","(96.3, 71.9125) | (86.5, 61) | (74.75, 61.75) | (70.75, 65.75) | (61.5, 61.75)"
+I2C.SDA,bias_branch,M1.25,R96.2,4,"/SDA (M1.25 → R96.2, 4 via)","(39, 38) | (39.75, 47.25) | (62.5, 54.25) | (47, 56)"
+ETH.IRQ,bias_to_receiver,R81.2,M1.23,4,"/W5500_IRQ (R81.2 → M1.23, 4 via)","(41.75, 41.125) | (47.625, 38) | (52.25, 40.625) | (62.75, 38.5)"
+PANEL.COVER,bias_to_receiver,R88.2,U9.10,4,"/CL (R88.2 → U9.10, 4 via)","(52.375, 64.75) | (65.125, 73.375) | (63.25, 68.75) | (64.75, 64.125)"
+PANEL.BUZZ.DRIVE,bias_to_receiver,R89.1,Q3.1,4,"/BZ (R89.1 → R18.2, 2 via) | Net-(Q3-B) (R18.1 → Q3.1, 2 via)","(39.125, 68) | (46.375, 64) | (31.25, 66) | (35.25, 66)"
+PANEL.GREEN.DRIVE,bias_to_receiver,R91.2,Q2.1,4,"/Green (R91.2 → Q2.1, 4 via)","(18.25, 78.125) | (37.625, 64.75) | (47.5, 62) | (53.39, 68.56)"
+MODE1,bias_to_receiver,R92.2,U3.7,4,"/M0 (R92.2 → U3.7, 4 via)","(56.3, 69.5875) | (58.75, 66.75) | (66.25, 55.75) | (75.5, 55.75)"
+MODE2,bias_to_receiver,R93.2,U3.8,4,"/M1 (R93.2 → U3.8, 4 via)","(60.8625, 63.975) | (61.75, 56.25) | (77.5, 38) | (114.75, 51.75)"
+I2C.SDA,bias_to_receiver,R96.2,M1.25,4,"/SDA (R96.2 → M1.25, 4 via)","(39, 38) | (39.75, 47.25) | (62.5, 54.25) | (47, 56)"
+RESET.AUTO,shunt_capacitor,U4.4,C16.2,4,"Net-(U4-RTS#) (U4.4 → D6.2, 2 via) | /EN (D6.1 → C16.2, 2 via)","(75.75, 22) | (73.75, 21.25) | (40.25, 58.25) | (79.75, 25.75)"
+MOTOR.RESET,bias_branch,U9.14,R122.1,4,"/MOTOR_RESET (U9.14 → R122.1, 4 via)","(92.75, 73.75) | (77.25, 76.75) | (67.25, 76.75) | (54.3875, 60.825)"
+PANEL.BUZZ.DRIVE,bias_branch,U9.9,R89.1,4,"/BZ (U9.9 → R89.1, 4 via)","(46, 61) | (51.25, 55.625) | (62.875, 56.25) | (60.8625, 60.225)"
+PANEL.COVER,bias_branch,P4.2,R88.2,3,"Net-(P4-Pad2) (P4.2 → R19.1, 1 via) | /CL (R19.2 → R88.2, 2 via)","(9.75, 32.75) | (12.5, 31.75) | (51.5, 60.625)"
+GAP2.COLLECTOR,shunt_capacitor,P5.3,C71.1,3,"/OPTICAL DIGITAL SENSORS/G2_RAW (P5.3 → R103.1, 1 via) | /OPTICAL DIGITAL SENSORS/G2_SENSE (R103.2 → C71.1, 2 via)","(50.75, 86.25) | (46.75, 83.75) | (55, 87)"
+GAP1.COLLECTOR,shunt_capacitor,P8.2,C70.1,3,"/OPTICAL DIGITAL SENSORS/G1_RAW (P8.2 → R100.1, 1 via) | /OPTICAL DIGITAL SENSORS/G1_SENSE (R100.2 → C70.1, 2 via)","(28.75, 86.25) | (24.75, 84) | (33, 87)"
+MOTOR.EN,bias_to_receiver,R121.1,U3.18,3,"/MOTOR_EN (R121.1 → U3.18, 3 via)","(88.125, 73.75) | (90.5, 77.25) | (105.875, 87.875)"
+PRINT.TEMPERATURE,bias_to_receiver,R43.2,M1.5,3,"/TM1 (R43.2 → R45.1, 0 via) | /IO5 (R45.2 → M1.5, 3 via)","(24, 58) | (26.625, 60.625) | (26.625, 63.5)"
+MOTOR.VREF,alternative_DNP_pad,RV7.2,R119.1,3,"/MOTOR TB6600HG/VREF (RV7.2 → R119.1, 3 via)","(86.5, 72) | (89.5, 69) | (88.5, 66)"
+MODE1,bias_branch,U9.6,R92.2,3,"/M0 (U9.6 → R92.2, 3 via)","(56.3, 69.5875) | (58.75, 66.75) | (61.2125, 62.775)"
+I2C.SCL,bias_branch,M1.10,R95.2,2,"/SCL (M1.10 → R95.2, 2 via)","(31, 51.25) | (37.25, 52)"
+PRINT.BUF.EN,bias_branch,M1.8,R85.1,2,"/IO15 (M1.8 → R78.2, 2 via) | Net-(Q6-B) (R78.1 → R85.1, 0 via)","(30, 57.8) | (33.6, 60.9)"
+PRINT.STB1,bias_to_receiver,R10.1,H1.18,2,"/STB1 (R10.1 → H1.18, 2 via)","(98.04, 105.11) | (97.05, 83.75)"
+MOTOR.RESET,bias_to_receiver,R122.1,U3.19,2,"/MOTOR_RESET (R122.1 → U3.19, 2 via)","(92.75, 73.75) | (103.25, 79)"
+MOTOR.TQ,bias_to_receiver,R123.1,U3.3,2,"/MOTOR_TQ (R123.1 → U3.3, 2 via)","(96.3, 71.9125) | (91.75, 61)"
+PANEL.BUZZ.DRIVE,bias_to_receiver,R22.2,Q3.1,2,"Net-(Q3-B) (R22.2 → Q3.1, 2 via)","(31.25, 66) | (35.25, 66)"
+RIBBON.COLLECTOR,bias_to_receiver,R33.2,U15.4,2,"/OPTICAL DIGITAL SENSORS/RB_RAW (R33.2 → R106.1, 0 via) | /OPTICAL DIGITAL SENSORS/RB_SENSE (R106.2 → U15.4, 2 via)","(70, 82.75) | (68.1375, 80.1)"
+GAP1.COLLECTOR,bias_to_receiver,R34.2,U13.4,2,"/OPTICAL DIGITAL SENSORS/G1_RAW (R34.2 → R100.1, 0 via) | /OPTICAL DIGITAL SENSORS/G1_SENSE (R100.2 → U13.4, 2 via)","(33, 87) | (24.75, 84)"
+GAP2.COLLECTOR,bias_to_receiver,R35.2,U14.4,2,"/OPTICAL DIGITAL SENSORS/G2_RAW (R35.2 → R103.1, 0 via) | /OPTICAL DIGITAL SENSORS/G2_SENSE (R103.2 → U14.4, 2 via)","(55, 87) | (46.75, 83.75)"
+MOTOR.ALERT,bias_to_receiver,R5.1,TP2.1,2,"Net-(U3-ALERT) (R5.1 → TP2.1, 2 via)","(91.5, 57) | (90, 55.5)"
+MOTOR.VREF,bias_to_receiver,R6.1,U3.5,2,"/MOTOR TB6600HG/VREF (R6.1 → U3.5, 2 via)","(88.5, 66) | (91.5, 63)"
+PRINT.STB.IN,bias_to_receiver,R65.1,U8.6,2,"/IO8 (R65.1 → U8.6, 2 via)","(81.36, 85.58) | (90.3, 80.365)"
+MOTOR.MO,bias_to_receiver,R7.1,TP3.1,2,"Net-(U3-MO) (R7.1 → TP3.1, 2 via)","(102.138, 86.8) | (105.95, 90.7)"
+PANEL.RED.DRIVE,bias_to_receiver,R90.2,Q4.1,2,"/Red (R90.2 → Q4.1, 2 via)","(14.75, 83.75) | (43.25, 70)"
+I2C.SCL,bias_to_receiver,R95.2,U9.22,2,"/SCL (R95.2 → U9.22, 2 via)","(47.25, 57.5) | (58.6375, 65.275)"
+I2C.SDA,bias_to_receiver,R96.2,U9.23,2,"/SDA (R96.2 → U9.23, 2 via)","(50.25, 55.75) | (59.3375, 65.925)"
+BOOT.BUTTON,shunt_capacitor,S1.1,C15.2,2,"/IO0 (S1.1 → C15.2, 2 via)","(28, 58) | (20.5, 60.75)"
+BOOT.BUTTON,bias_branch,S1.1,R39.2,2,"/IO0 (S1.1 → R39.2, 2 via)","(28, 58) | (20.5, 60.75)"
+RESET.BUTTON,shunt_capacitor,S2.1,C16.2,2,"/EN (S2.1 → C16.2, 2 via)","(34.625, 60) | (31.25, 60.25)"
+ETH.IRQ,bias_branch,U12.36,R81.2,2,"/W5500_IRQ (U12.36 → R81.2, 2 via)","(62, 36.125) | (58.5, 34)"
+I2C.SDA,bias_branch,U9.23,R96.2,2,"/SDA (U9.23 → R96.2, 2 via)","(50.25, 55.75) | (59.3375, 65.925)"
+PANEL.RED.DRIVE,bias_branch,U9.8,R90.2,2,"Net-(U9-P04) (U9.8 → R125.1, 2 via) | /Red (R125.2 → R90.2, 0 via)","(48.75, 69.25) | (64.0625, 62.075)"
+PRINT.TEMPERATURE,shunt_capacitor,H1.13,C35.2,1,"/TM1 (H1.13 → C35.2, 1 via)","(86.25, 110)"
+PRINT.TEMPERATURE,shunt_capacitor,H1.13,C58.2,1,"/TM1 (H1.13 → C58.2, 1 via)","(86.25, 110)"
+PRINT.TEMPERATURE,bias_branch,H1.13,R43.2,1,"/TM1 (H1.13 → R43.2, 1 via)","(86.25, 110)"
+PANEL.KEY,bias_branch,P3.2,R24.2,1,"Net-(P3-Pad2) (P3.2 → R24.2, 1 via)","(17.5, 73.25)"
+PANEL.COVER,bias_branch,P4.2,R17.2,1,"Net-(P4-Pad2) (P4.2 → R17.2, 1 via)","(9.75, 32.75)"
+GAP2.COLLECTOR,bias_branch,P5.3,R35.2,1,"/OPTICAL DIGITAL SENSORS/G2_RAW (P5.3 → R35.2, 1 via)","(50.75, 86.25)"
+RIBBON.COLLECTOR,shunt_capacitor,P6.2,C72.1,1,"/OPTICAL DIGITAL SENSORS/RB_RAW (P6.2 → R106.1, 1 via) | /OPTICAL DIGITAL SENSORS/RB_SENSE (R106.2 → C72.1, 0 via)","(74.5, 82)"
+RIBBON.COLLECTOR,bias_branch,P6.2,R33.2,1,"/OPTICAL DIGITAL SENSORS/RB_RAW (P6.2 → R33.2, 1 via)","(74.5, 82)"
+GAP1.COLLECTOR,bias_branch,P8.2,R34.2,1,"/OPTICAL DIGITAL SENSORS/G1_RAW (P8.2 → R34.2, 1 via)","(28.75, 86.25)"
+PRINT.STB2,bias_to_receiver,R47.1,H1.20,1,"/STB2 (R47.1 → H1.20, 1 via)","(96.4, 83.1)"
+PRINT.STB3,bias_to_receiver,R51.1,H1.21,1,"/STB3 (R51.1 → H1.21, 1 via)","(107.5, 107.5)"
+GAP2.THRESHOLD,alternative_DNP_pad,RV2.2,R112.2,1,"/OPTICAL DIGITAL SENSORS/G2_SET (RV2.2 → R112.2, 1 via)","(43.25, 88.5)"
+GAP2.THRESHOLD,alternative_DNP_pad,RV2.2,R113.1,1,"/OPTICAL DIGITAL SENSORS/G2_SET (RV2.2 → R113.1, 1 via)","(43.25, 88.5)"
+MOTOR.VREF,shunt_capacitor,RV7.2,C24.1,1,"/MOTOR TB6600HG/VREF (RV7.2 → C24.1, 1 via)","(91.5, 63)"
+MOTOR.VREF,alternative_DNP_pad,RV7.2,R118.2,1,"/MOTOR TB6600HG/VREF (RV7.2 → R118.2, 1 via)","(80.3, 68.1375)"
+MOTOR.VREF,bias_branch,RV7.2,R6.1,1,"/MOTOR TB6600HG/VREF (RV7.2 → R6.1, 1 via)","(88.5, 66)"
+MOTOR.VREF,probe,RV7.2,TP1.1,1,"/MOTOR TB6600HG/VREF (RV7.2 → TP1.1, 1 via)","(88.5, 66)"
+MOTOR.MO,bias_branch,U3.25,R7.1,1,"Net-(U3-MO) (U3.25 → R7.1, 1 via)","(102.138, 86.8)"
+RS232.PHY.RX,shunt_protection,J2.3,D7.1,0,"Net-(D7-Pad1) (J2.3 → D7.1, 0 via)",
+USB.NATIVE.D-,shunt_protection,J3.2,D15.2,0,"Net-(J3-D-) (J3.2 → D15.2, 0 via)",
+USB.NATIVE.D+,shunt_protection,J3.3,D16.2,0,"Net-(J3-D+) (J3.3 → D16.2, 0 via)",
+ETH.RX+,termination,J4.3,R62.1,0,"Net-(J4-RD+) (J4.3 → C36.1, 0 via) | /RX+ (C36.2 → R62.1, 0 via)",
+ETH.RX-,termination,J4.6,R60.2,0,"Net-(J4-RD-) (J4.6 → C30.1, 0 via) | /RX- (C30.2 → R60.2, 0 via)",
+USB.NATIVE.D-,shunt_protection,M1.13,D15.2,0,"/D_N (M1.13 → R84.1, 0 via) | Net-(J3-D-) (R84.2 → D15.2, 0 via)",
+USB.NATIVE.D+,shunt_protection,M1.14,D16.2,0,"/D_P (M1.14 → R86.1, 0 via) | Net-(J3-D+) (R86.2 → D16.2, 0 via)",
+USB.BRIDGE.D-,shunt_protection,PUSB1.2,D12.2,0,"/CH340_D- (PUSB1.2 → D12.2, 0 via)",
+USB.BRIDGE.D+,shunt_protection,PUSB1.3,D13.2,0,"/CH340_D+ (PUSB1.3 → D13.2, 0 via)",
+PRINT.HEAT.GATE,bias_branch,Q5.3,R42.1,0,"Net-(Q5-C) (Q5.3 → R46.1, 0 via) | Net-(D2-A) (R46.2 → R42.1, 0 via)",
+PRINT.BUF.OE,bias_branch,Q6.3,R76.2,0,"Net-(Q6-C) (Q6.3 → R76.2, 0 via)",
+BUCK.FB,bias_to_receiver,R1.2,U1.4,0,"Net-(U1-VSENSE) (R1.2 → U1.4, 0 via)",
+BUCK.FB,bias_branch,R2.1,R1.2,0,"Net-(U1-VSENSE) (R2.1 → R1.2, 0 via)",
+RESET.AUTO,bias_to_receiver,R40.2,M1.3,0,"/EN (R40.2 → M1.3, 0 via)",
+PRINT.HEAT.GATE,bias_to_receiver,R42.1,Q1.1,0,"Net-(D2-A) (R42.1 → Q1.1, 0 via)",
+PRINT.HEAT.EN,bias_to_receiver,R50.1,Q5.1,0,"Net-(Q5-B) (R50.1 → Q5.1, 0 via)",
+PRINT.STB4,bias_to_receiver,R53.1,H1.19,0,"/STB4 (R53.1 → H1.19, 0 via)",
+MOTOR.VREF.TEST,bias_to_receiver,R6.1,TP1.1,0,"/MOTOR TB6600HG/VREF (R6.1 → TP1.1, 0 via)",
+ETH.RESET,bias_to_receiver,R63.2,U12.37,0,"/W5500_RST (R63.2 → U12.37, 0 via)",
+PRINT.DI1,bias_to_receiver,R73.1,H1.10,0,"/DI1 (R73.1 → H1.10, 0 via)",
+PRINT.DI2,bias_to_receiver,R75.1,H1.9,0,"/DI2 (R75.1 → H1.9, 0 via)",
+PRINT.BUF.OE,bias_to_receiver,R76.2,U8.19,0,"Net-(Q6-C) (R76.2 → U8.19, 0 via)",
+PRINT.CLK,bias_to_receiver,R77.1,H1.16,0,"/CLK (R77.1 → H1.16, 0 via)",
+PRINT.LAT,bias_to_receiver,R79.1,H1.14,0,"/LAT (R79.1 → H1.14, 0 via)",
+PRINT.BUF.EN,bias_to_receiver,R85.1,Q6.1,0,"Net-(Q6-B) (R85.1 → Q6.1, 0 via)",
+PANEL.KEY,bias_to_receiver,R87.2,U9.11,0,"/KEY (R87.2 → U9.11, 0 via)",
+GAP1.THRESHOLD,alternative_DNP_pad,RV1.2,R109.2,0,"/OPTICAL DIGITAL SENSORS/G1_SET (RV1.2 → R109.2, 0 via)",
+GAP1.THRESHOLD,alternative_DNP_pad,RV1.2,R110.1,0,"/OPTICAL DIGITAL SENSORS/G1_SET (RV1.2 → R110.1, 0 via)",
+RIBBON.THRESHOLD,alternative_DNP_pad,RV3.2,R115.2,0,"/OPTICAL DIGITAL SENSORS/RB_SET (RV3.2 → R115.2, 0 via)",
+RIBBON.THRESHOLD,alternative_DNP_pad,RV3.2,R116.1,0,"/OPTICAL DIGITAL SENSORS/RB_SET (RV3.2 → R116.1, 0 via)",
+RESET.BUTTON,bias_branch,S2.1,R40.2,0,"/EN (S2.1 → R40.2, 0 via)",
+ETH.TX-,termination,U12.1,R67.2,0,"/TX- (U12.1 → R67.2, 0 via)",
+ETH.TX+,termination,U12.2,R71.1,0,"/TX+ (U12.2 → R71.1, 0 via)",
+RS232.PHY.TX,shunt_protection,U2.7,D8.2,0,"Net-(U2-T2OUT) (U2.7 → R14.1, 0 via) | Net-(D8-Pad2) (R14.2 → D8.2, 0 via)",
+MOTOR.ALERT,bias_branch,U3.1,R5.1,0,"Net-(U3-ALERT) (U3.1 → R5.1, 0 via)",
+USB.BRIDGE.D+,shunt_protection,U4.1,D13.2,0,"/CH340_D+ (U4.1 → D13.2, 0 via)",
+USB.BRIDGE.D-,shunt_protection,U4.2,D12.2,0,"/CH340_D- (U4.2 → D12.2, 0 via)",
+PRINT.STB1,bias_branch,U8.14,R10.1,0,"/STB_5V (U8.14 → R4.2, 0 via) | /STB1 (R4.1 → R10.1, 0 via)",
+PRINT.STB2,bias_branch,U8.14,R47.1,0,"/STB_5V (U8.14 → R44.2, 0 via) | /STB2 (R44.1 → R47.1, 0 via)",
+PRINT.STB3,bias_branch,U8.14,R51.1,0,"/STB_5V (U8.14 → R49.2, 0 via) | /STB3 (R49.1 → R51.1, 0 via)",
+PRINT.STB4,bias_branch,U8.14,R53.1,0,"/STB_5V (U8.14 → R52.2, 0 via) | /STB4 (R52.1 → R53.1, 0 via)",
+PRINT.LAT,bias_branch,U8.15,R79.1,0,"Net-(U8-B3) (U8.15 → R74.2, 0 via) | /LAT (R74.1 → R79.1, 0 via)",
+PRINT.CLK,bias_branch,U8.16,R77.1,0,"Net-(U8-B2) (U8.16 → R70.2, 0 via) | /CLK (R70.1 → R77.1, 0 via)",
+PRINT.DI2,bias_branch,U8.17,R75.1,0,"Net-(U8-B1) (U8.17 → R64.2, 0 via) | /DI2 (R64.1 → R75.1, 0 via)",
+PRINT.DI1,bias_branch,U8.18,R73.1,0,"Net-(U8-B0) (U8.18 → R59.2, 0 via) | /DI1 (R59.1 → R73.1, 0 via)",
+MODE3,bias_branch,U9.4,R94.2,0,"/M2 (U9.4 → R94.2, 0 via)",
+MODE2,bias_branch,U9.5,R93.2,0,"/M1 (U9.5 → R93.2, 0 via)",

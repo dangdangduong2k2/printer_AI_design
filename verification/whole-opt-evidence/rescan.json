@@ -1,0 +1,4446 @@
+{
+ "native_sha": "d9e67cb2939c9e0dfa2257b710ecffb029e551fc5edef436eb04489b9847ff0b",
+ "old_traced_pad_shoulder_groups": 40,
+ "current_traced_pad_shoulder_groups": 0,
+ "current_traced_pad_shoulder_sites": [],
+ "old_geometric_90_candidates": 283,
+ "new_geometric_90_candidates_total": 144,
+ "added_raw_candidates": [
+  {
+   "rule": "right_angle_candidate",
+   "layer": "F.Cu",
+   "net": "GND",
+   "xy": [
+    91.85,
+    26.25
+   ],
+   "owners": [
+    [
+     "pad",
+     "U1.9"
+    ],
+    [
+     "zone",
+     "R37 U1 local input / catch diode return"
+    ]
+   ]
+  },
+  {
+   "rule": "right_angle_candidate",
+   "layer": "F.Cu",
+   "net": "GND",
+   "xy": [
+    91.85,
+    21.75
+   ],
+   "owners": [
+    [
+     "pad",
+     "U1.9"
+    ],
+    [
+     "zone",
+     "R37 U1 local input / catch diode return"
+    ]
+   ]
+  },
+  {
+   "rule": "right_angle_candidate",
+   "layer": "F.Cu",
+   "net": "GND",
+   "xy": [
+    94.5,
+    26.45
+   ],
+   "owners": [
+    [
+     "zone",
+     "R37 U1 local input / catch diode return"
+    ]
+   ]
+  },
+  {
+   "rule": "right_angle_candidate",
+   "layer": "F.Cu",
+   "net": "+3.3",
+   "xy": [
+    50.06894,
+    70.25894
+   ],
+   "owners": [
+    [
+     "zone",
+     "R37 U9 pullups power landing"
+    ],
+    [
+     "segment",
+     "be601335-0043-56b1-95b0-31018d736bca"
+    ]
+   ]
+  },
+  {
+   "rule": "right_angle_candidate",
+   "layer": "F.Cu",
+   "net": "3.3VA",
+   "xy": [
+    48.15,
+    36.6
+   ],
+   "owners": [
+    [
+     "segment",
+     "ad1e66bb-63a5-52ce-afb4-0ff35b7c4395"
+    ],
+    [
+     "segment",
+     "9f097fd8-90ca-5d0a-bb04-04fe9b131e39"
+    ]
+   ]
+  },
+  {
+   "rule": "right_angle_candidate",
+   "layer": "F.Cu",
+   "net": "/EN",
+   "xy": [
+    39.878425,
+    58.05
+   ],
+   "owners": [
+    [
+     "pad",
+     "C16.2"
+    ],
+    [
+     "drawing",
+     "f9268897-9cf7-5c7d-b922-4e2dba7c4b65"
+    ]
+   ]
+  },
+  {
+   "rule": "right_angle_candidate",
+   "layer": "F.Cu",
+   "net": "/IO8",
+   "xy": [
+    33.454711,
+    51.686711
+   ],
+   "owners": [
+    [
+     "segment",
+     "fff3f93e-88eb-54d1-8721-e86b2e0888a5"
+    ],
+    [
+     "drawing",
+     "23e04db5-d059-5f86-820a-4e391b217f7f"
+    ]
+   ]
+  },
+  {
+   "rule": "right_angle_candidate",
+   "layer": "In1.Cu",
+   "net": "GND",
+   "xy": [
+    64.499999,
+    18.905
+   ],
+   "owners": [
+    [
+     "zone",
+     "R37 reference In1.Cu"
+    ]
+   ]
+  },
+  {
+   "rule": "right_angle_candidate",
+   "layer": "In1.Cu",
+   "net": "GND",
+   "xy": [
+    46.5,
+    18.905
+   ],
+   "owners": [
+    [
+     "zone",
+     "R37 reference In1.Cu"
+    ]
+   ]
+  },
+  {
+   "rule": "right_angle_candidate",
+   "layer": "In2.Cu",
+   "net": "GND",
+   "xy": [
+    108.5155,
+    87.17
+   ],
+   "owners": [
+    [
+     "zone",
+     "E03 TB6600 return In2.Cu 12"
+    ],
+    [
+     "zone",
+     "R37 reference In2.Cu"
+    ]
+   ]
+  },
+  {
+   "rule": "right_angle_candidate",
+   "layer": "In2.Cu",
+   "net": "GND",
+   "xy": [
+    15.265956,
+    43.255956
+   ],
+   "owners": [
+    [
+     "zone",
+     "E03 TB6600 return In2.Cu 3"
+    ],
+    [
+     "zone",
+     "R37 reference In2.Cu"
+    ]
+   ]
+  },
+  {
+   "rule": "right_angle_candidate",
+   "layer": "In2.Cu",
+   "net": "GND",
+   "xy": [
+    7.203456,
+    45.193456
+   ],
+   "owners": [
+    [
+     "zone",
+     "R37 reference In2.Cu"
+    ],
+    [
+     "zone",
+     "E03 TB6600 return In2.Cu 4"
+    ]
+   ]
+  },
+  {
+   "rule": "right_angle_candidate",
+   "layer": "In2.Cu",
+   "net": "GND",
+   "xy": [
+    8.193456,
+    44.203456
+   ],
+   "owners": [
+    [
+     "zone",
+     "R37 reference In2.Cu"
+    ],
+    [
+     "zone",
+     "E03 TB6600 return In2.Cu 4"
+    ]
+   ]
+  },
+  {
+   "rule": "right_angle_candidate",
+   "layer": "In2.Cu",
+   "net": "GND",
+   "xy": [
+    22.976619,
+    72.704705
+   ],
+   "owners": [
+    [
+     "zone",
+     "R37 reference In2.Cu"
+    ],
+    [
+     "zone",
+     "E03 TB6600 return In2.Cu 5"
+    ]
+   ]
+  },
+  {
+   "rule": "right_angle_candidate",
+   "layer": "In2.Cu",
+   "net": "GND",
+   "xy": [
+    36.797769,
+    38.508555
+   ],
+   "owners": [
+    [
+     "zone",
+     "IO0 sector return In2.Cu 2"
+    ],
+    [
+     "zone",
+     "R37 reference In2.Cu"
+    ]
+   ]
+  },
+  {
+   "rule": "right_angle_candidate",
+   "layer": "In2.Cu",
+   "net": "GND",
+   "xy": [
+    35.1845,
+    40.125
+   ],
+   "owners": [
+    [
+     "zone",
+     "IO0 sector return In2.Cu 2"
+    ],
+    [
+     "zone",
+     "R37 reference In2.Cu"
+    ]
+   ]
+  },
+  {
+   "rule": "right_angle_candidate",
+   "layer": "In2.Cu",
+   "net": "GND",
+   "xy": [
+    32.228941,
+    38.064727
+   ],
+   "owners": [
+    [
+     "zone",
+     "IO0 sector return In2.Cu 2"
+    ],
+    [
+     "zone",
+     "R37 reference In2.Cu"
+    ]
+   ]
+  },
+  {
+   "rule": "right_angle_candidate",
+   "layer": "In2.Cu",
+   "net": "GND",
+   "xy": [
+    38.3845,
+    40.6
+   ],
+   "owners": [
+    [
+     "zone",
+     "Ethernet SPI adjacent reference 1"
+    ],
+    [
+     "zone",
+     "R37 reference In2.Cu"
+    ]
+   ]
+  },
+  {
+   "rule": "right_angle_candidate",
+   "layer": "In2.Cu",
+   "net": "GND",
+   "xy": [
+    35.5,
+    43.6345
+   ],
+   "owners": [
+    [
+     "zone",
+     "IO0 sector return In2.Cu 2"
+    ],
+    [
+     "zone",
+     "R37 reference In2.Cu"
+    ]
+   ]
+  },
+  {
+   "rule": "right_angle_candidate",
+   "layer": "In2.Cu",
+   "net": "GND",
+   "xy": [
+    37.2595,
+    48.785
+   ],
+   "owners": [
+    [
+     "zone",
+     "UART return beneath TX and RX"
+    ],
+    [
+     "zone",
+     "R37 reference In2.Cu"
+    ]
+   ]
+  },
+  {
+   "rule": "right_angle_candidate",
+   "layer": "In2.Cu",
+   "net": "GND",
+   "xy": [
+    47.2,
+    49.125
+   ],
+   "owners": [
+    [
+     "zone",
+     "IO0 sector return In2.Cu 2"
+    ],
+    [
+     "zone",
+     "UART return beneath TX and RX"
+    ]
+   ]
+  },
+  {
+   "rule": "right_angle_candidate",
+   "layer": "In2.Cu",
+   "net": "GND",
+   "xy": [
+    34.086713,
+    49.906957
+   ],
+   "owners": [
+    [
+     "zone",
+     "E03 TB6600 return In2.Cu 7"
+    ],
+    [
+     "zone",
+     "R37 reference In2.Cu"
+    ]
+   ]
+  },
+  {
+   "rule": "right_angle_candidate",
+   "layer": "In2.Cu",
+   "net": "GND",
+   "xy": [
+    62.918212,
+    47.986884
+   ],
+   "owners": [
+    [
+     "zone",
+     "UART return beneath TX and RX"
+    ],
+    [
+     "zone",
+     "R37 reference In2.Cu"
+    ]
+   ]
+  },
+  {
+   "rule": "right_angle_candidate",
+   "layer": "In2.Cu",
+   "net": "GND",
+   "xy": [
+    76.892207,
+    75.710879
+   ],
+   "owners": [
+    [
+     "zone",
+     "E03 TB6600 return In2.Cu 9"
+    ],
+    [
+     "zone",
+     "R37 reference In2.Cu"
+    ]
+   ]
+  },
+  {
+   "rule": "right_angle_candidate",
+   "layer": "In2.Cu",
+   "net": "GND",
+   "xy": [
+    64.499999,
+    18.905
+   ],
+   "owners": [
+    [
+     "zone",
+     "R37 reference In2.Cu"
+    ]
+   ]
+  },
+  {
+   "rule": "right_angle_candidate",
+   "layer": "In2.Cu",
+   "net": "GND",
+   "xy": [
+    62.368,
+    39.6
+   ],
+   "owners": [
+    [
+     "zone",
+     "Ethernet SPI adjacent reference 1"
+    ]
+   ]
+  },
+  {
+   "rule": "right_angle_candidate",
+   "layer": "In2.Cu",
+   "net": "GND",
+   "xy": [
+    81.804348,
+    70.22
+   ],
+   "owners": [
+    [
+     "zone",
+     "E03 TB6600 return In2.Cu 9"
+    ],
+    [
+     "zone",
+     "R37 reference In2.Cu"
+    ]
+   ]
+  },
+  {
+   "rule": "right_angle_candidate",
+   "layer": "In2.Cu",
+   "net": "GND",
+   "xy": [
+    83.195649,
+    70.22
+   ],
+   "owners": [
+    [
+     "zone",
+     "E03 TB6600 return In2.Cu 9"
+    ],
+    [
+     "zone",
+     "R37 reference In2.Cu"
+    ]
+   ]
+  },
+  {
+   "rule": "right_angle_candidate",
+   "layer": "In2.Cu",
+   "net": "GND",
+   "xy": [
+    80.454707,
+    72.148379
+   ],
+   "owners": [
+    [
+     "zone",
+     "E03 TB6600 return In2.Cu 9"
+    ],
+    [
+     "zone",
+     "R37 reference In2.Cu"
+    ]
+   ]
+  },
+  {
+   "rule": "right_angle_candidate",
+   "layer": "In2.Cu",
+   "net": "GND",
+   "xy": [
+    73.595,
+    92.9905
+   ],
+   "owners": [
+    [
+     "zone",
+     "E03 TB6600 return In2.Cu 13"
+    ],
+    [
+     "zone",
+     "R37 reference In2.Cu"
+    ]
+   ]
+  },
+  {
+   "rule": "right_angle_candidate",
+   "layer": "In2.Cu",
+   "net": "+5",
+   "xy": [
+    4.799999,
+    42.537258
+   ],
+   "owners": [
+    [
+     "zone",
+     "5V distribution1"
+    ],
+    [
+     "zone",
+     "E03 supply restoration 3 +5 In2.Cu"
+    ]
+   ]
+  },
+  {
+   "rule": "right_angle_candidate",
+   "layer": "In2.Cu",
+   "net": "+5",
+   "xy": [
+    31.0,
+    57.0
+   ],
+   "owners": [
+    [
+     "zone",
+     "5V distribution1"
+    ]
+   ]
+  },
+  {
+   "rule": "right_angle_candidate",
+   "layer": "In2.Cu",
+   "net": "+5",
+   "xy": [
+    82.0,
+    85.0
+   ],
+   "owners": [
+    [
+     "zone",
+     "5V distribution1"
+    ]
+   ]
+  },
+  {
+   "rule": "right_angle_candidate",
+   "layer": "B.Cu",
+   "net": "GND",
+   "xy": [
+    46.5,
+    18.905
+   ],
+   "owners": [
+    [
+     "zone",
+     "R37 reference B.Cu"
+    ]
+   ]
+  },
+  {
+   "rule": "right_angle_candidate",
+   "layer": "B.Cu",
+   "net": "GND",
+   "xy": [
+    64.499999,
+    18.905
+   ],
+   "owners": [
+    [
+     "zone",
+     "R37 reference B.Cu"
+    ]
+   ]
+  },
+  {
+   "rule": "right_angle_candidate",
+   "layer": "B.Cu",
+   "net": "+3.3",
+   "xy": [
+    81.875,
+    31.5
+   ],
+   "owners": [
+    [
+     "drawing",
+     "9615fa10-67c3-55fd-b3c1-5853bdff9154"
+    ],
+    [
+     "zone",
+     "3V3 logic distributionR1"
+    ]
+   ]
+  },
+  {
+   "rule": "right_angle_candidate",
+   "layer": "B.Cu",
+   "net": "+3.3",
+   "xy": [
+    82.875,
+    31.5
+   ],
+   "owners": [
+    [
+     "drawing",
+     "9615fa10-67c3-55fd-b3c1-5853bdff9154"
+    ],
+    [
+     "zone",
+     "3V3 logic distributionR1"
+    ]
+   ]
+  },
+  {
+   "rule": "right_angle_candidate",
+   "layer": "B.Cu",
+   "net": "+3.3",
+   "xy": [
+    68.7,
+    104.5
+   ],
+   "owners": [
+    [
+     "zone",
+     "E03 supply restoration 2 +3.3 B.Cu"
+    ],
+    [
+     "zone",
+     "3V3 logic distributionR1"
+    ]
+   ]
+  },
+  {
+   "rule": "right_angle_candidate",
+   "layer": "B.Cu",
+   "net": "+3.3",
+   "xy": [
+    61.3,
+    104.5
+   ],
+   "owners": [
+    [
+     "zone",
+     "E03 supply restoration 2 +3.3 B.Cu"
+    ],
+    [
+     "zone",
+     "3V3 logic distributionR1"
+    ]
+   ]
+  },
+  {
+   "rule": "right_angle_candidate",
+   "layer": "B.Cu",
+   "net": "+3.3",
+   "xy": [
+    50.699999,
+    104.5
+   ],
+   "owners": [
+    [
+     "zone",
+     "3V3 logic distributionR1"
+    ],
+    [
+     "zone",
+     "E03 supply restoration 1 +3.3 B.Cu"
+    ]
+   ]
+  },
+  {
+   "rule": "right_angle_candidate",
+   "layer": "B.Cu",
+   "net": "+3.3",
+   "xy": [
+    41.3,
+    104.5
+   ],
+   "owners": [
+    [
+     "zone",
+     "3V3 logic distributionR1"
+    ],
+    [
+     "zone",
+     "E03 supply restoration 1 +3.3 B.Cu"
+    ]
+   ]
+  },
+  {
+   "rule": "right_angle_candidate",
+   "layer": "B.Cu",
+   "net": "+3.3",
+   "xy": [
+    10.13,
+    54.2
+   ],
+   "owners": [
+    [
+     "zone",
+     "Compact USB R37 restored trunk +3.3 0"
+    ],
+    [
+     "zone",
+     "3V3 logic distributionL1"
+    ]
+   ]
+  },
+  {
+   "rule": "right_angle_candidate",
+   "layer": "B.Cu",
+   "net": "+3.3",
+   "xy": [
+    13.5,
+    29.93
+   ],
+   "owners": [
+    [
+     "zone",
+     "R37 restored trunk +3.3 0"
+    ],
+    [
+     "zone",
+     "3V3 logic distributionL1"
+    ]
+   ]
+  },
+  {
+   "rule": "right_angle_candidate",
+   "layer": "B.Cu",
+   "net": "+3.3",
+   "xy": [
+    13.5,
+    31.27
+   ],
+   "owners": [
+    [
+     "zone",
+     "R37 restored trunk +3.3 0"
+    ],
+    [
+     "zone",
+     "3V3 logic distributionL1"
+    ]
+   ]
+  },
+  {
+   "rule": "right_angle_candidate",
+   "layer": "B.Cu",
+   "net": "+3.3",
+   "xy": [
+    11.4745,
+    55.39
+   ],
+   "owners": [
+    [
+     "zone",
+     "R37 restored trunk +3.3 0"
+    ],
+    [
+     "zone",
+     "3V3 logic distributionL1"
+    ]
+   ]
+  },
+  {
+   "rule": "right_angle_candidate",
+   "layer": "B.Cu",
+   "net": "+3.3",
+   "xy": [
+    50.1,
+    104.5
+   ],
+   "owners": [
+    [
+     "zone",
+     "3V3 logic distributionR1"
+    ],
+    [
+     "zone",
+     "E03 supply restoration 1 +3.3 B.Cu"
+    ]
+   ]
+  },
+  {
+   "rule": "right_angle_candidate",
+   "layer": "B.Cu",
+   "net": "+3.3",
+   "xy": [
+    68.1,
+    104.5
+   ],
+   "owners": [
+    [
+     "zone",
+     "E03 supply restoration 2 +3.3 B.Cu"
+    ],
+    [
+     "zone",
+     "3V3 logic distributionR1"
+    ]
+   ]
+  },
+  {
+   "rule": "right_angle_candidate",
+   "layer": "B.Cu",
+   "net": "/W5500_MOSI",
+   "xy": [
+    65.1972,
+    41.069222
+   ],
+   "owners": [
+    [
+     "drawing",
+     "9e6a230a-1016-5cf8-8520-bbc00c7c22f8"
+    ],
+    [
+     "segment",
+     "a5805742-fb88-5987-887e-c846440e176e"
+    ]
+   ]
+  }
+ ],
+ "removed_raw_candidates": [
+  {
+   "rule": "right_angle_candidate",
+   "layer": "F.Cu",
+   "net": "GND",
+   "xy": [
+    53.363376,
+    62.760376
+   ],
+   "owners": [
+    [
+     "drawing",
+     "7b951dbd-9d5f-5ac4-bee1-b0038b2bcc40"
+    ],
+    [
+     "drawing",
+     "b8b4ccb8-92b0-574c-87ec-dfae10af9dd5"
+    ]
+   ]
+  },
+  {
+   "rule": "right_angle_candidate",
+   "layer": "F.Cu",
+   "net": "GND",
+   "xy": [
+    53.136624,
+    62.760376
+   ],
+   "owners": [
+    [
+     "drawing",
+     "899b8fe8-3207-5374-b6fc-7468de9f1639"
+    ],
+    [
+     "drawing",
+     "b8b4ccb8-92b0-574c-87ec-dfae10af9dd5"
+    ]
+   ]
+  },
+  {
+   "rule": "right_angle_candidate",
+   "layer": "F.Cu",
+   "net": "GND",
+   "xy": [
+    53.350146,
+    67.427854
+   ],
+   "owners": [
+    [
+     "drawing",
+     "ce473494-f76f-5aa4-852c-1605963420f2"
+    ],
+    [
+     "segment",
+     "88a0b52c-5cb4-5c30-b10b-aa38e3854706"
+    ],
+    [
+     "drawing",
+     "41dda470-fc11-5e53-9f55-a7f49ae99f2f"
+    ]
+   ]
+  },
+  {
+   "rule": "right_angle_candidate",
+   "layer": "F.Cu",
+   "net": "GND",
+   "xy": [
+    53.149854,
+    67.427854
+   ],
+   "owners": [
+    [
+     "drawing",
+     "ce473494-f76f-5aa4-852c-1605963420f2"
+    ],
+    [
+     "segment",
+     "88a0b52c-5cb4-5c30-b10b-aa38e3854706"
+    ],
+    [
+     "drawing",
+     "41dda470-fc11-5e53-9f55-a7f49ae99f2f"
+    ]
+   ]
+  },
+  {
+   "rule": "right_angle_candidate",
+   "layer": "F.Cu",
+   "net": "GND",
+   "xy": [
+    103.903882,
+    60.925
+   ],
+   "owners": [
+    [
+     "drawing",
+     "deb6c673-f7d4-551c-9fea-fd50fd97de67"
+    ],
+    [
+     "segment",
+     "85eb67b1-5fcd-593c-9a8e-963bca4eb3dc"
+    ],
+    [
+     "drawing",
+     "6ccc3f4a-cec3-5b9a-bbf7-9fbafe5846af"
+    ]
+   ]
+  },
+  {
+   "rule": "right_angle_candidate",
+   "layer": "F.Cu",
+   "net": "GND",
+   "xy": [
+    103.905,
+    61.275
+   ],
+   "owners": [
+    [
+     "drawing",
+     "deb6c673-f7d4-551c-9fea-fd50fd97de67"
+    ],
+    [
+     "segment",
+     "85eb67b1-5fcd-593c-9a8e-963bca4eb3dc"
+    ],
+    [
+     "drawing",
+     "6ccc3f4a-cec3-5b9a-bbf7-9fbafe5846af"
+    ]
+   ]
+  },
+  {
+   "rule": "right_angle_candidate",
+   "layer": "F.Cu",
+   "net": "+5",
+   "xy": [
+    10.8,
+    19.5
+   ],
+   "owners": [
+    [
+     "segment",
+     "eeb6b526-d3d6-5491-b0b6-544a92372b47"
+    ],
+    [
+     "pad",
+     "D14.2"
+    ]
+   ]
+  },
+  {
+   "rule": "right_angle_candidate",
+   "layer": "F.Cu",
+   "net": "+5",
+   "xy": [
+    10.6,
+    19.5
+   ],
+   "owners": [
+    [
+     "segment",
+     "eeb6b526-d3d6-5491-b0b6-544a92372b47"
+    ],
+    [
+     "pad",
+     "D14.2"
+    ]
+   ]
+  },
+  {
+   "rule": "right_angle_candidate",
+   "layer": "F.Cu",
+   "net": "+5",
+   "xy": [
+    4.8,
+    20.4
+   ],
+   "owners": [
+    [
+     "pad",
+     "D3.2"
+    ],
+    [
+     "segment",
+     "950dd46e-0a94-5632-9a7b-a032d3ac78e8"
+    ]
+   ]
+  },
+  {
+   "rule": "right_angle_candidate",
+   "layer": "F.Cu",
+   "net": "+5",
+   "xy": [
+    4.2,
+    20.4
+   ],
+   "owners": [
+    [
+     "pad",
+     "D3.2"
+    ],
+    [
+     "segment",
+     "950dd46e-0a94-5632-9a7b-a032d3ac78e8"
+    ]
+   ]
+  },
+  {
+   "rule": "right_angle_candidate",
+   "layer": "F.Cu",
+   "net": "+5",
+   "xy": [
+    49.851156,
+    49.7
+   ],
+   "owners": [
+    [
+     "pad",
+     "IC2.3"
+    ],
+    [
+     "segment",
+     "2c30b63a-8b25-5a57-86e6-a739ed9c484d"
+    ]
+   ]
+  },
+  {
+   "rule": "right_angle_candidate",
+   "layer": "F.Cu",
+   "net": "+5",
+   "xy": [
+    8.985,
+    58.6
+   ],
+   "owners": [
+    [
+     "segment",
+     "6402dd0b-d3d0-5088-83dc-74593d2ce27f"
+    ],
+    [
+     "pad",
+     "P1.1"
+    ]
+   ]
+  },
+  {
+   "rule": "right_angle_candidate",
+   "layer": "F.Cu",
+   "net": "+5",
+   "xy": [
+    8.535,
+    58.6
+   ],
+   "owners": [
+    [
+     "segment",
+     "6402dd0b-d3d0-5088-83dc-74593d2ce27f"
+    ],
+    [
+     "pad",
+     "P1.1"
+    ]
+   ]
+  },
+  {
+   "rule": "right_angle_candidate",
+   "layer": "F.Cu",
+   "net": "+5",
+   "xy": [
+    30.9,
+    63.7
+   ],
+   "owners": [
+    [
+     "segment",
+     "5d8ed46c-ff88-5a95-9107-d07552d665c8"
+    ],
+    [
+     "pad",
+     "D4.1"
+    ]
+   ]
+  },
+  {
+   "rule": "right_angle_candidate",
+   "layer": "F.Cu",
+   "net": "+5",
+   "xy": [
+    30.9,
+    64.3
+   ],
+   "owners": [
+    [
+     "segment",
+     "5d8ed46c-ff88-5a95-9107-d07552d665c8"
+    ],
+    [
+     "pad",
+     "D4.1"
+    ]
+   ]
+  },
+  {
+   "rule": "right_angle_candidate",
+   "layer": "F.Cu",
+   "net": "+5",
+   "xy": [
+    77.85,
+    41.0
+   ],
+   "owners": [
+    [
+     "pad",
+     "IC1.3"
+    ],
+    [
+     "segment",
+     "be6ab6fb-dd76-5e9e-b037-d08e453a72a0"
+    ]
+   ]
+  },
+  {
+   "rule": "right_angle_candidate",
+   "layer": "F.Cu",
+   "net": "+5",
+   "xy": [
+    77.85,
+    41.6
+   ],
+   "owners": [
+    [
+     "pad",
+     "IC1.3"
+    ],
+    [
+     "segment",
+     "be6ab6fb-dd76-5e9e-b037-d08e453a72a0"
+    ]
+   ]
+  },
+  {
+   "rule": "right_angle_candidate",
+   "layer": "F.Cu",
+   "net": "+5",
+   "xy": [
+    74.575,
+    71.0
+   ],
+   "owners": [
+    [
+     "pad",
+     "R76.1"
+    ],
+    [
+     "segment",
+     "368eddef-36ce-5cb7-8188-b60116e46185"
+    ]
+   ]
+  },
+  {
+   "rule": "right_angle_candidate",
+   "layer": "F.Cu",
+   "net": "+5",
+   "xy": [
+    74.575,
+    71.6
+   ],
+   "owners": [
+    [
+     "pad",
+     "R76.1"
+    ],
+    [
+     "segment",
+     "368eddef-36ce-5cb7-8188-b60116e46185"
+    ]
+   ]
+  },
+  {
+   "rule": "right_angle_candidate",
+   "layer": "F.Cu",
+   "net": "+5",
+   "xy": [
+    76.45,
+    86.95
+   ],
+   "owners": [
+    [
+     "pad",
+     "C61.1"
+    ],
+    [
+     "segment",
+     "9458158b-8e8c-5236-979d-c998c8498080"
+    ]
+   ]
+  },
+  {
+   "rule": "right_angle_candidate",
+   "layer": "F.Cu",
+   "net": "+5",
+   "xy": [
+    77.05,
+    86.95
+   ],
+   "owners": [
+    [
+     "pad",
+     "C61.1"
+    ],
+    [
+     "segment",
+     "9458158b-8e8c-5236-979d-c998c8498080"
+    ]
+   ]
+  },
+  {
+   "rule": "right_angle_candidate",
+   "layer": "F.Cu",
+   "net": "+5",
+   "xy": [
+    78.1,
+    16.0
+   ],
+   "owners": [
+    [
+     "segment",
+     "44fc286b-e3b5-55f6-9a25-183cddc3614a"
+    ],
+    [
+     "pad",
+     "D9.2"
+    ]
+   ]
+  },
+  {
+   "rule": "right_angle_candidate",
+   "layer": "F.Cu",
+   "net": "+5",
+   "xy": [
+    77.9,
+    16.0
+   ],
+   "owners": [
+    [
+     "segment",
+     "44fc286b-e3b5-55f6-9a25-183cddc3614a"
+    ],
+    [
+     "pad",
+     "D9.2"
+    ]
+   ]
+  },
+  {
+   "rule": "right_angle_candidate",
+   "layer": "F.Cu",
+   "net": "+5",
+   "xy": [
+    88.875,
+    87.015
+   ],
+   "owners": [
+    [
+     "pad",
+     "U8.1"
+    ],
+    [
+     "segment",
+     "66851d9b-2e7a-5aab-a454-160f957a4355"
+    ]
+   ]
+  },
+  {
+   "rule": "right_angle_candidate",
+   "layer": "F.Cu",
+   "net": "+5",
+   "xy": [
+    88.425,
+    87.015
+   ],
+   "owners": [
+    [
+     "pad",
+     "U8.1"
+    ],
+    [
+     "segment",
+     "66851d9b-2e7a-5aab-a454-160f957a4355"
+    ]
+   ]
+  },
+  {
+   "rule": "right_angle_candidate",
+   "layer": "F.Cu",
+   "net": "+5",
+   "xy": [
+    102.3,
+    46.9
+   ],
+   "owners": [
+    [
+     "pad",
+     "D11.2"
+    ],
+    [
+     "segment",
+     "3bf9dc24-4952-5135-9493-cbd5bc597475"
+    ]
+   ]
+  },
+  {
+   "rule": "right_angle_candidate",
+   "layer": "F.Cu",
+   "net": "+5",
+   "xy": [
+    101.7,
+    46.9
+   ],
+   "owners": [
+    [
+     "pad",
+     "D11.2"
+    ],
+    [
+     "segment",
+     "3bf9dc24-4952-5135-9493-cbd5bc597475"
+    ]
+   ]
+  },
+  {
+   "rule": "right_angle_candidate",
+   "layer": "F.Cu",
+   "net": "+3.3",
+   "xy": [
+    22.05,
+    24.05
+   ],
+   "owners": [
+    [
+     "segment",
+     "c5a2182a-fae4-59b7-aa30-0792ffd4c07e"
+    ],
+    [
+     "pad",
+     "C45.2"
+    ]
+   ]
+  },
+  {
+   "rule": "right_angle_candidate",
+   "layer": "F.Cu",
+   "net": "+3.3",
+   "xy": [
+    21.45,
+    24.05
+   ],
+   "owners": [
+    [
+     "segment",
+     "c5a2182a-fae4-59b7-aa30-0792ffd4c07e"
+    ],
+    [
+     "pad",
+     "C45.2"
+    ]
+   ]
+  },
+  {
+   "rule": "right_angle_candidate",
+   "layer": "F.Cu",
+   "net": "+3.3",
+   "xy": [
+    13.7,
+    37.425
+   ],
+   "owners": [
+    [
+     "pad",
+     "R17.1"
+    ],
+    [
+     "segment",
+     "b3f376f5-ebf3-5bbc-909f-53813de9af18"
+    ]
+   ]
+  },
+  {
+   "rule": "right_angle_candidate",
+   "layer": "F.Cu",
+   "net": "+3.3",
+   "xy": [
+    14.3,
+    37.425
+   ],
+   "owners": [
+    [
+     "pad",
+     "R17.1"
+    ],
+    [
+     "segment",
+     "b3f376f5-ebf3-5bbc-909f-53813de9af18"
+    ]
+   ]
+  },
+  {
+   "rule": "right_angle_candidate",
+   "layer": "F.Cu",
+   "net": "+3.3",
+   "xy": [
+    20.335,
+    53.5
+   ],
+   "owners": [
+    [
+     "pad",
+     "M1.2"
+    ],
+    [
+     "segment",
+     "628b471a-d971-536a-ae90-f1ab8eda84ab"
+    ]
+   ]
+  },
+  {
+   "rule": "right_angle_candidate",
+   "layer": "F.Cu",
+   "net": "+3.3",
+   "xy": [
+    20.935,
+    53.5
+   ],
+   "owners": [
+    [
+     "pad",
+     "M1.2"
+    ],
+    [
+     "segment",
+     "628b471a-d971-536a-ae90-f1ab8eda84ab"
+    ]
+   ]
+  },
+  {
+   "rule": "right_angle_candidate",
+   "layer": "F.Cu",
+   "net": "+3.3",
+   "xy": [
+    15.7,
+    75.425
+   ],
+   "owners": [
+    [
+     "pad",
+     "R24.1"
+    ],
+    [
+     "segment",
+     "e3306b15-583b-5b1c-be10-b7c8957b305f"
+    ]
+   ]
+  },
+  {
+   "rule": "right_angle_candidate",
+   "layer": "F.Cu",
+   "net": "+3.3",
+   "xy": [
+    16.3,
+    75.425
+   ],
+   "owners": [
+    [
+     "pad",
+     "R24.1"
+    ],
+    [
+     "segment",
+     "e3306b15-583b-5b1c-be10-b7c8957b305f"
+    ]
+   ]
+  },
+  {
+   "rule": "right_angle_candidate",
+   "layer": "F.Cu",
+   "net": "+3.3",
+   "xy": [
+    25.478934,
+    79.641066
+   ],
+   "owners": [
+    [
+     "segment",
+     "a36c8caa-9469-5c5b-b098-b4e2a6d22e56"
+    ],
+    [
+     "zone",
+     "Pad exit C67.1 left"
+    ]
+   ]
+  },
+  {
+   "rule": "right_angle_candidate",
+   "layer": "F.Cu",
+   "net": "+3.3",
+   "xy": [
+    13.2875,
+    81.25
+   ],
+   "owners": [
+    [
+     "pad",
+     "Q2.2"
+    ],
+    [
+     "segment",
+     "01574cc5-119d-516d-90ab-a84b073e2056"
+    ]
+   ]
+  },
+  {
+   "rule": "right_angle_candidate",
+   "layer": "F.Cu",
+   "net": "+3.3",
+   "xy": [
+    12.8375,
+    81.25
+   ],
+   "owners": [
+    [
+     "pad",
+     "Q2.2"
+    ],
+    [
+     "segment",
+     "01574cc5-119d-516d-90ab-a84b073e2056"
+    ]
+   ]
+  },
+  {
+   "rule": "right_angle_candidate",
+   "layer": "F.Cu",
+   "net": "+3.3",
+   "xy": [
+    13.2875,
+    86.25
+   ],
+   "owners": [
+    [
+     "pad",
+     "Q4.2"
+    ],
+    [
+     "segment",
+     "5c441305-2877-5085-8b24-2963fb660a24"
+    ]
+   ]
+  },
+  {
+   "rule": "right_angle_candidate",
+   "layer": "F.Cu",
+   "net": "+3.3",
+   "xy": [
+    12.8375,
+    86.25
+   ],
+   "owners": [
+    [
+     "pad",
+     "Q4.2"
+    ],
+    [
+     "segment",
+     "5c441305-2877-5085-8b24-2963fb660a24"
+    ]
+   ]
+  },
+  {
+   "rule": "right_angle_candidate",
+   "layer": "F.Cu",
+   "net": "+3.3",
+   "xy": [
+    29.3,
+    28.55
+   ],
+   "owners": [
+    [
+     "segment",
+     "853d5225-1ffc-5a39-a030-1a8a8d9046b4"
+    ],
+    [
+     "pad",
+     "C11.2"
+    ]
+   ]
+  },
+  {
+   "rule": "right_angle_candidate",
+   "layer": "F.Cu",
+   "net": "+3.3",
+   "xy": [
+    28.7,
+    28.55
+   ],
+   "owners": [
+    [
+     "segment",
+     "853d5225-1ffc-5a39-a030-1a8a8d9046b4"
+    ],
+    [
+     "pad",
+     "C11.2"
+    ]
+   ]
+  },
+  {
+   "rule": "right_angle_candidate",
+   "layer": "F.Cu",
+   "net": "+3.3",
+   "xy": [
+    44.726045,
+    58.643955
+   ],
+   "owners": [
+    [
+     "drawing",
+     "2e348ee8-644f-51e6-9608-d3449c0f4923"
+    ],
+    [
+     "segment",
+     "a3daf3a5-b0d7-50ec-8873-7aaeb931fcf4"
+    ],
+    [
+     "drawing",
+     "8674ace9-1ec6-56e4-adcb-216ea9e5235b"
+    ]
+   ]
+  },
+  {
+   "rule": "right_angle_candidate",
+   "layer": "F.Cu",
+   "net": "+3.3",
+   "xy": [
+    44.273955,
+    58.643955
+   ],
+   "owners": [
+    [
+     "drawing",
+     "2e348ee8-644f-51e6-9608-d3449c0f4923"
+    ],
+    [
+     "segment",
+     "a3daf3a5-b0d7-50ec-8873-7aaeb931fcf4"
+    ],
+    [
+     "drawing",
+     "8674ace9-1ec6-56e4-adcb-216ea9e5235b"
+    ]
+   ]
+  },
+  {
+   "rule": "right_angle_candidate",
+   "layer": "F.Cu",
+   "net": "+3.3",
+   "xy": [
+    48.726045,
+    58.793955
+   ],
+   "owners": [
+    [
+     "drawing",
+     "943ca06c-7e0e-5557-ae0b-48b2d57537d2"
+    ],
+    [
+     "segment",
+     "41829369-cb8c-5f69-8a48-d8817f4d12ce"
+    ],
+    [
+     "drawing",
+     "591d1312-4cd1-59da-b41b-04407104e1ff"
+    ]
+   ]
+  },
+  {
+   "rule": "right_angle_candidate",
+   "layer": "F.Cu",
+   "net": "+3.3",
+   "xy": [
+    48.273955,
+    58.793955
+   ],
+   "owners": [
+    [
+     "drawing",
+     "943ca06c-7e0e-5557-ae0b-48b2d57537d2"
+    ],
+    [
+     "segment",
+     "41829369-cb8c-5f69-8a48-d8817f4d12ce"
+    ],
+    [
+     "drawing",
+     "591d1312-4cd1-59da-b41b-04407104e1ff"
+    ]
+   ]
+  },
+  {
+   "rule": "right_angle_candidate",
+   "layer": "F.Cu",
+   "net": "+3.3",
+   "xy": [
+    55.3,
+    65.85
+   ],
+   "owners": [
+    [
+     "segment",
+     "904c7876-814e-5626-b5a3-783accd87ee0"
+    ],
+    [
+     "pad",
+     "C69.1"
+    ]
+   ]
+  },
+  {
+   "rule": "right_angle_candidate",
+   "layer": "F.Cu",
+   "net": "+3.3",
+   "xy": [
+    55.0,
+    65.85
+   ],
+   "owners": [
+    [
+     "segment",
+     "904c7876-814e-5626-b5a3-783accd87ee0"
+    ],
+    [
+     "pad",
+     "C69.1"
+    ]
+   ]
+  },
+  {
+   "rule": "right_angle_candidate",
+   "layer": "F.Cu",
+   "net": "+3.3",
+   "xy": [
+    54.7,
+    71.925
+   ],
+   "owners": [
+    [
+     "pad",
+     "R92.1"
+    ],
+    [
+     "segment",
+     "d62b7a7d-7405-5e81-9d8b-6ba7bdf5baf1"
+    ]
+   ]
+  },
+  {
+   "rule": "right_angle_candidate",
+   "layer": "F.Cu",
+   "net": "+3.3",
+   "xy": [
+    55.3,
+    71.925
+   ],
+   "owners": [
+    [
+     "pad",
+     "R92.1"
+    ],
+    [
+     "segment",
+     "d62b7a7d-7405-5e81-9d8b-6ba7bdf5baf1"
+    ]
+   ]
+  },
+  {
+   "rule": "right_angle_candidate",
+   "layer": "F.Cu",
+   "net": "+3.3",
+   "xy": [
+    47.478934,
+    79.641066
+   ],
+   "owners": [
+    [
+     "segment",
+     "ca207ca7-aba8-5381-ab77-01d0ceee74cd"
+    ],
+    [
+     "zone",
+     "Pad exit C66.1 left"
+    ]
+   ]
+  },
+  {
+   "rule": "right_angle_candidate",
+   "layer": "F.Cu",
+   "net": "+3.3",
+   "xy": [
+    71.384988,
+    27.043566
+   ],
+   "owners": [
+    [
+     "drawing",
+     "d3135429-caab-593f-9d29-9179152374fe"
+    ],
+    [
+     "segment",
+     "780fc9f6-4ea0-58cc-9585-e9857538e398"
+    ]
+   ]
+  },
+  {
+   "rule": "right_angle_candidate",
+   "layer": "F.Cu",
+   "net": "+3.3",
+   "xy": [
+    57.7,
+    71.925
+   ],
+   "owners": [
+    [
+     "pad",
+     "R93.1"
+    ],
+    [
+     "segment",
+     "5cd43f10-3e75-5290-8ff1-28ba335012cf"
+    ]
+   ]
+  },
+  {
+   "rule": "right_angle_candidate",
+   "layer": "F.Cu",
+   "net": "+3.3",
+   "xy": [
+    58.3,
+    71.925
+   ],
+   "owners": [
+    [
+     "pad",
+     "R93.1"
+    ],
+    [
+     "segment",
+     "5cd43f10-3e75-5290-8ff1-28ba335012cf"
+    ]
+   ]
+  },
+  {
+   "rule": "right_angle_candidate",
+   "layer": "F.Cu",
+   "net": "+3.3",
+   "xy": [
+    61.3,
+    71.925
+   ],
+   "owners": [
+    [
+     "pad",
+     "R94.1"
+    ],
+    [
+     "segment",
+     "c75e9240-8669-5529-87cc-97f45360681d"
+    ]
+   ]
+  },
+  {
+   "rule": "right_angle_candidate",
+   "layer": "F.Cu",
+   "net": "+3.3",
+   "xy": [
+    60.7,
+    71.925
+   ],
+   "owners": [
+    [
+     "pad",
+     "R94.1"
+    ],
+    [
+     "segment",
+     "c75e9240-8669-5529-87cc-97f45360681d"
+    ]
+   ]
+  },
+  {
+   "rule": "right_angle_candidate",
+   "layer": "F.Cu",
+   "net": "+3.3",
+   "xy": [
+    66.676045,
+    74.243955
+   ],
+   "owners": [
+    [
+     "drawing",
+     "b493cf53-eb66-5e01-a69f-f53a7e4d6999"
+    ],
+    [
+     "segment",
+     "be7be34b-3336-5b29-b0c3-7bdc970f5be7"
+    ],
+    [
+     "drawing",
+     "2c809747-0d3c-5ece-b619-f193173b9a05"
+    ]
+   ]
+  },
+  {
+   "rule": "right_angle_candidate",
+   "layer": "F.Cu",
+   "net": "+3.3",
+   "xy": [
+    66.223954,
+    74.243955
+   ],
+   "owners": [
+    [
+     "drawing",
+     "b493cf53-eb66-5e01-a69f-f53a7e4d6999"
+    ],
+    [
+     "segment",
+     "be7be34b-3336-5b29-b0c3-7bdc970f5be7"
+    ],
+    [
+     "drawing",
+     "2c809747-0d3c-5ece-b619-f193173b9a05"
+    ]
+   ]
+  },
+  {
+   "rule": "right_angle_candidate",
+   "layer": "F.Cu",
+   "net": "+3.3",
+   "xy": [
+    64.076045,
+    74.243955
+   ],
+   "owners": [
+    [
+     "drawing",
+     "e88fa7f1-5d1a-59b5-8c66-a1441d48cf50"
+    ],
+    [
+     "segment",
+     "baa49f9a-5b33-51a0-a179-09733a7330c2"
+    ],
+    [
+     "drawing",
+     "5d39deba-5402-5f21-8e0a-d6bd4fe87647"
+    ]
+   ]
+  },
+  {
+   "rule": "right_angle_candidate",
+   "layer": "F.Cu",
+   "net": "+3.3",
+   "xy": [
+    63.623955,
+    74.243955
+   ],
+   "owners": [
+    [
+     "drawing",
+     "e88fa7f1-5d1a-59b5-8c66-a1441d48cf50"
+    ],
+    [
+     "segment",
+     "baa49f9a-5b33-51a0-a179-09733a7330c2"
+    ],
+    [
+     "drawing",
+     "5d39deba-5402-5f21-8e0a-d6bd4fe87647"
+    ]
+   ]
+  },
+  {
+   "rule": "right_angle_candidate",
+   "layer": "F.Cu",
+   "net": "+3.3",
+   "xy": [
+    69.478934,
+    79.641066
+   ],
+   "owners": [
+    [
+     "segment",
+     "fc9d9800-e93f-53cf-9fd9-5a36ae2dcf39"
+    ],
+    [
+     "zone",
+     "Pad exit C65.1 left"
+    ]
+   ]
+  },
+  {
+   "rule": "right_angle_candidate",
+   "layer": "F.Cu",
+   "net": "+3.3",
+   "xy": [
+    80.2,
+    56.925
+   ],
+   "owners": [
+    [
+     "pad",
+     "R8.1"
+    ],
+    [
+     "segment",
+     "3eaea4e7-21fc-500b-914c-4b95143bdeaf"
+    ]
+   ]
+  },
+  {
+   "rule": "right_angle_candidate",
+   "layer": "F.Cu",
+   "net": "+3.3",
+   "xy": [
+    80.8,
+    56.925
+   ],
+   "owners": [
+    [
+     "pad",
+     "R8.1"
+    ],
+    [
+     "segment",
+     "3eaea4e7-21fc-500b-914c-4b95143bdeaf"
+    ]
+   ]
+  },
+  {
+   "rule": "right_angle_candidate",
+   "layer": "F.Cu",
+   "net": "Net-(U4-RTS#)",
+   "xy": [
+    73.6,
+    21.541813
+   ],
+   "owners": [
+    [
+     "drawing",
+     "558266ba-7071-5b9a-8178-769051dd0283"
+    ],
+    [
+     "segment",
+     "104e0829-19d7-5f44-be8d-58849188b661"
+    ],
+    [
+     "segment",
+     "e956df7b-118a-5f2f-8c0d-44fc7d0da982"
+    ]
+   ]
+  },
+  {
+   "rule": "right_angle_candidate",
+   "layer": "F.Cu",
+   "net": "+24",
+   "xy": [
+    88.425,
+    28.7
+   ],
+   "owners": [
+    [
+     "segment",
+     "8536a0e2-f250-5aa2-b2df-8f2d1977702e"
+    ],
+    [
+     "pad",
+     "R82.2"
+    ]
+   ]
+  },
+  {
+   "rule": "right_angle_candidate",
+   "layer": "F.Cu",
+   "net": "+24",
+   "xy": [
+    88.425,
+    29.3
+   ],
+   "owners": [
+    [
+     "segment",
+     "8536a0e2-f250-5aa2-b2df-8f2d1977702e"
+    ],
+    [
+     "pad",
+     "R82.2"
+    ]
+   ]
+  },
+  {
+   "rule": "right_angle_candidate",
+   "layer": "F.Cu",
+   "net": "+24",
+   "xy": [
+    98.6,
+    95.7
+   ],
+   "owners": [
+    [
+     "segment",
+     "1847e3f2-f5b0-5d14-86d7-8a46c1161588"
+    ],
+    [
+     "pad",
+     "D2.1"
+    ]
+   ]
+  },
+  {
+   "rule": "right_angle_candidate",
+   "layer": "F.Cu",
+   "net": "+24",
+   "xy": [
+    98.6,
+    96.3
+   ],
+   "owners": [
+    [
+     "segment",
+     "1847e3f2-f5b0-5d14-86d7-8a46c1161588"
+    ],
+    [
+     "pad",
+     "D2.1"
+    ]
+   ]
+  },
+  {
+   "rule": "right_angle_candidate",
+   "layer": "F.Cu",
+   "net": "+24",
+   "xy": [
+    102.425,
+    98.7
+   ],
+   "owners": [
+    [
+     "pad",
+     "R42.2"
+    ],
+    [
+     "segment",
+     "b9b622fd-9794-5b5c-ae10-0490eef7a265"
+    ]
+   ]
+  },
+  {
+   "rule": "right_angle_candidate",
+   "layer": "F.Cu",
+   "net": "+24",
+   "xy": [
+    103.1,
+    98.7
+   ],
+   "owners": [
+    [
+     "zone",
+     "Q1 source - +24 V"
+    ],
+    [
+     "via",
+     "0893bd8c-f5ae-5e21-94a0-dc92ee6292ab"
+    ],
+    [
+     "segment",
+     "b9b622fd-9794-5b5c-ae10-0490eef7a265"
+    ]
+   ]
+  },
+  {
+   "rule": "right_angle_candidate",
+   "layer": "F.Cu",
+   "net": "+24",
+   "xy": [
+    103.1,
+    99.3
+   ],
+   "owners": [
+    [
+     "zone",
+     "Q1 source - +24 V"
+    ],
+    [
+     "via",
+     "0893bd8c-f5ae-5e21-94a0-dc92ee6292ab"
+    ],
+    [
+     "segment",
+     "b9b622fd-9794-5b5c-ae10-0490eef7a265"
+    ]
+   ]
+  },
+  {
+   "rule": "right_angle_candidate",
+   "layer": "F.Cu",
+   "net": "+24",
+   "xy": [
+    102.425,
+    99.3
+   ],
+   "owners": [
+    [
+     "pad",
+     "R42.2"
+    ],
+    [
+     "segment",
+     "b9b622fd-9794-5b5c-ae10-0490eef7a265"
+    ]
+   ]
+  },
+  {
+   "rule": "right_angle_candidate",
+   "layer": "F.Cu",
+   "net": "/MOTOR TB6600HG/VREF",
+   "xy": [
+    93.375888,
+    66.874112
+   ],
+   "owners": [
+    [
+     "segment",
+     "2e8ef96f-41c9-5ba6-9544-e5c0f8e7eab5"
+    ],
+    [
+     "segment",
+     "1f5dc2d0-59a8-5fb3-b3c9-72e931a6b63c"
+    ],
+    [
+     "drawing",
+     "c426b302-18d9-5687-967b-fd1bb86767eb"
+    ]
+   ]
+  },
+  {
+   "rule": "right_angle_candidate",
+   "layer": "F.Cu",
+   "net": "/MOTOR TB6600HG/VREF",
+   "xy": [
+    92.274112,
+    66.125888
+   ],
+   "owners": [
+    [
+     "drawing",
+     "e1ccfad2-1517-5828-b2d2-8e15f878911a"
+    ],
+    [
+     "segment",
+     "fcce7414-0a6f-535d-938e-282f5e9c78c0"
+    ],
+    [
+     "segment",
+     "2e8ef96f-41c9-5ba6-9544-e5c0f8e7eab5"
+    ]
+   ]
+  },
+  {
+   "rule": "right_angle_candidate",
+   "layer": "F.Cu",
+   "net": "3.3VA",
+   "xy": [
+    48.95,
+    26.2
+   ],
+   "owners": [
+    [
+     "segment",
+     "c1b0d2e2-11a4-5a30-b2b2-0afa04c79de7"
+    ],
+    [
+     "pad",
+     "C19.2"
+    ]
+   ]
+  },
+  {
+   "rule": "right_angle_candidate",
+   "layer": "F.Cu",
+   "net": "3.3VA",
+   "xy": [
+    48.95,
+    26.8
+   ],
+   "owners": [
+    [
+     "segment",
+     "c1b0d2e2-11a4-5a30-b2b2-0afa04c79de7"
+    ],
+    [
+     "pad",
+     "C19.2"
+    ]
+   ]
+  },
+  {
+   "rule": "right_angle_candidate",
+   "layer": "F.Cu",
+   "net": "3.3VA",
+   "xy": [
+    44.3,
+    37.0
+   ],
+   "owners": [
+    [
+     "segment",
+     "8ede8623-41e6-552d-bfae-9cf8646d2315"
+    ],
+    [
+     "pad",
+     "L4.1"
+    ]
+   ]
+  },
+  {
+   "rule": "right_angle_candidate",
+   "layer": "F.Cu",
+   "net": "3.3VA",
+   "xy": [
+    45.376796,
+    37.686453
+   ],
+   "owners": [
+    [
+     "segment",
+     "6eeeb80b-ff62-5fba-a187-7162e0a351b7"
+    ],
+    [
+     "segment",
+     "a4773738-2583-5787-8372-2cf1fd4398e8"
+    ],
+    [
+     "drawing",
+     "e3e85d60-ed06-5d8c-9450-0e83aed36423"
+    ]
+   ]
+  },
+  {
+   "rule": "right_angle_candidate",
+   "layer": "F.Cu",
+   "net": "3.3VA",
+   "xy": [
+    44.763954,
+    37.639296
+   ],
+   "owners": [
+    [
+     "segment",
+     "11f668c7-6d08-5926-a6aa-ac5f79685b36"
+    ],
+    [
+     "drawing",
+     "2756c731-96f1-592d-9320-53c5a5e5fc1b"
+    ],
+    [
+     "segment",
+     "6eeeb80b-ff62-5fba-a187-7162e0a351b7"
+    ]
+   ]
+  },
+  {
+   "rule": "right_angle_candidate",
+   "layer": "F.Cu",
+   "net": "3.3VA",
+   "xy": [
+    43.7,
+    37.0
+   ],
+   "owners": [
+    [
+     "segment",
+     "8ede8623-41e6-552d-bfae-9cf8646d2315"
+    ],
+    [
+     "pad",
+     "L4.1"
+    ]
+   ]
+  },
+  {
+   "rule": "right_angle_candidate",
+   "layer": "F.Cu",
+   "net": "Net-(U3-MO)",
+   "xy": [
+    105.199112,
+    90.125888
+   ],
+   "owners": [
+    [
+     "drawing",
+     "4d0e4e9d-31ff-558d-ba68-307425984566"
+    ],
+    [
+     "segment",
+     "f8cd134f-9a94-5806-810c-bf7ff37450bb"
+    ],
+    [
+     "segment",
+     "ca7ae1da-7a02-5b67-9b16-850df7db7fae"
+    ]
+   ]
+  },
+  {
+   "rule": "right_angle_candidate",
+   "layer": "F.Cu",
+   "net": "/MOTOR TB6600HG/VREG_5V",
+   "xy": [
+    105.425,
+    56.7
+   ],
+   "owners": [
+    [
+     "segment",
+     "99a61cb8-24f8-539d-a0bd-bf628166f8e1"
+    ],
+    [
+     "pad",
+     "R5.2"
+    ]
+   ]
+  },
+  {
+   "rule": "right_angle_candidate",
+   "layer": "F.Cu",
+   "net": "/MOTOR TB6600HG/VREG_5V",
+   "xy": [
+    105.425,
+    57.3
+   ],
+   "owners": [
+    [
+     "segment",
+     "99a61cb8-24f8-539d-a0bd-bf628166f8e1"
+    ],
+    [
+     "pad",
+     "R5.2"
+    ]
+   ]
+  },
+  {
+   "rule": "right_angle_candidate",
+   "layer": "F.Cu",
+   "net": "/MOTOR TB6600HG/VREG_5V",
+   "xy": [
+    117.275,
+    82.2
+   ],
+   "owners": [
+    [
+     "segment",
+     "31c328ed-6098-5ef0-b57d-9b2ac9ca3014"
+    ],
+    [
+     "pad",
+     "C51.1"
+    ]
+   ]
+  },
+  {
+   "rule": "right_angle_candidate",
+   "layer": "F.Cu",
+   "net": "/MOTOR TB6600HG/VREG_5V",
+   "xy": [
+    105.425,
+    86.7
+   ],
+   "owners": [
+    [
+     "segment",
+     "c533a6d2-9864-5db4-87db-88d4a1ce84fb"
+    ],
+    [
+     "pad",
+     "R7.2"
+    ]
+   ]
+  },
+  {
+   "rule": "right_angle_candidate",
+   "layer": "F.Cu",
+   "net": "/MOTOR TB6600HG/VREG_5V",
+   "xy": [
+    105.425,
+    87.3
+   ],
+   "owners": [
+    [
+     "segment",
+     "c533a6d2-9864-5db4-87db-88d4a1ce84fb"
+    ],
+    [
+     "pad",
+     "R7.2"
+    ]
+   ]
+  },
+  {
+   "rule": "right_angle_candidate",
+   "layer": "F.Cu",
+   "net": "Net-(C37-Pad2)",
+   "xy": [
+    48.978877,
+    19.219877
+   ],
+   "owners": [
+    [
+     "drawing",
+     "89fb422e-9e91-5f85-8a52-e5c016386f34"
+    ],
+    [
+     "drawing",
+     "d0981c66-c7f4-5aa6-99b0-0c5a61f309a1"
+    ]
+   ]
+  },
+  {
+   "rule": "right_angle_candidate",
+   "layer": "F.Cu",
+   "net": "Net-(C37-Pad2)",
+   "xy": [
+    48.671123,
+    19.219877
+   ],
+   "owners": [
+    [
+     "drawing",
+     "89fb422e-9e91-5f85-8a52-e5c016386f34"
+    ],
+    [
+     "drawing",
+     "d0981c66-c7f4-5aa6-99b0-0c5a61f309a1"
+    ]
+   ]
+  },
+  {
+   "rule": "right_angle_candidate",
+   "layer": "F.Cu",
+   "net": "/RX-",
+   "xy": [
+    55.982264,
+    22.559764
+   ],
+   "owners": [
+    [
+     "drawing",
+     "a3cb19ba-b98c-5031-a236-63a3cb279481"
+    ],
+    [
+     "segment",
+     "149c845a-947d-56b2-af09-baec29bb2941"
+    ]
+   ]
+  },
+  {
+   "rule": "right_angle_candidate",
+   "layer": "F.Cu",
+   "net": "/SCL",
+   "xy": [
+    30.899376,
+    51.684376
+   ],
+   "owners": [
+    [
+     "drawing",
+     "073b5067-2080-52b3-9952-84834f327568"
+    ],
+    [
+     "drawing",
+     "3b9c54e1-e876-5197-9239-5bd727065a61"
+    ]
+   ]
+  },
+  {
+   "rule": "right_angle_candidate",
+   "layer": "F.Cu",
+   "net": "Net-(D1-BOT)",
+   "xy": [
+    93.25,
+    19.35
+   ],
+   "owners": [
+    [
+     "pad",
+     "C1.2"
+    ],
+    [
+     "segment",
+     "03608b6a-04b6-5db3-9c64-17f65b1758df"
+    ]
+   ]
+  },
+  {
+   "rule": "right_angle_candidate",
+   "layer": "F.Cu",
+   "net": "Net-(D1-BOT)",
+   "xy": [
+    95.1,
+    20.505
+   ],
+   "owners": [
+    [
+     "segment",
+     "21776c30-77fa-5019-87df-e91ed984a397"
+    ],
+    [
+     "segment",
+     "a4971026-c31a-5e81-b0df-5c7cad91266c"
+    ]
+   ]
+  },
+  {
+   "rule": "right_angle_candidate",
+   "layer": "F.Cu",
+   "net": "Net-(D1-BOT)",
+   "xy": [
+    95.1,
+    21.795
+   ],
+   "owners": [
+    [
+     "segment",
+     "a4971026-c31a-5e81-b0df-5c7cad91266c"
+    ],
+    [
+     "pad",
+     "U1.8"
+    ]
+   ]
+  },
+  {
+   "rule": "right_angle_candidate",
+   "layer": "F.Cu",
+   "net": "Net-(D1-BOT)",
+   "xy": [
+    95.1,
+    20.805
+   ],
+   "owners": [
+    [
+     "segment",
+     "21776c30-77fa-5019-87df-e91ed984a397"
+    ],
+    [
+     "segment",
+     "a4971026-c31a-5e81-b0df-5c7cad91266c"
+    ]
+   ]
+  },
+  {
+   "rule": "right_angle_candidate",
+   "layer": "F.Cu",
+   "net": "Net-(D1-BOT)",
+   "xy": [
+    93.25,
+    19.65
+   ],
+   "owners": [
+    [
+     "pad",
+     "C1.2"
+    ],
+    [
+     "segment",
+     "03608b6a-04b6-5db3-9c64-17f65b1758df"
+    ]
+   ]
+  },
+  {
+   "rule": "right_angle_candidate",
+   "layer": "F.Cu",
+   "net": "/EN",
+   "xy": [
+    30.958187,
+    60.1
+   ],
+   "owners": [
+    [
+     "segment",
+     "bb7ed156-3f55-5fec-aa95-38543346868f"
+    ],
+    [
+     "segment",
+     "3bb78e42-b3f5-52f6-a6e1-259594a2db50"
+    ],
+    [
+     "drawing",
+     "bf36c866-4e45-5bbc-80db-4568d05dfd59"
+    ]
+   ]
+  },
+  {
+   "rule": "right_angle_candidate",
+   "layer": "F.Cu",
+   "net": "/M2",
+   "xy": [
+    62.034211,
+    64.732211
+   ],
+   "owners": [
+    [
+     "drawing",
+     "81d92a75-5a19-5035-b014-4cd3d08fcf14"
+    ],
+    [
+     "segment",
+     "81af0210-375f-50bb-a64a-31bbe4f16ded"
+    ]
+   ]
+  },
+  {
+   "rule": "right_angle_candidate",
+   "layer": "F.Cu",
+   "net": "/M0",
+   "xy": [
+    55.998124,
+    69.465623
+   ],
+   "owners": [
+    [
+     "drawing",
+     "90bf0056-ac67-5c7b-9141-cf9e72bf4860"
+    ],
+    [
+     "drawing",
+     "7240e3b0-c6cc-5691-bbe7-87cca8fe746d"
+    ]
+   ]
+  },
+  {
+   "rule": "right_angle_candidate",
+   "layer": "F.Cu",
+   "net": "/M0",
+   "xy": [
+    55.998124,
+    69.709376
+   ],
+   "owners": [
+    [
+     "drawing",
+     "7240e3b0-c6cc-5691-bbe7-87cca8fe746d"
+    ],
+    [
+     "drawing",
+     "7720b748-19e1-5b58-994c-0d152a9c14f3"
+    ]
+   ]
+  },
+  {
+   "rule": "right_angle_candidate",
+   "layer": "F.Cu",
+   "net": "/MOTOR_TQ",
+   "xy": [
+    92.041813,
+    61.15
+   ],
+   "owners": [
+    [
+     "segment",
+     "cab38a4a-f191-55c1-80c0-d5f0ebb2eb92"
+    ],
+    [
+     "drawing",
+     "b200264d-c6bb-5da5-971e-4dafb415799e"
+    ],
+    [
+     "segment",
+     "460c314d-2a72-5b88-b3c8-f2f7e80c46b8"
+    ]
+   ]
+  },
+  {
+   "rule": "right_angle_candidate",
+   "layer": "F.Cu",
+   "net": "/MOTOR_TQ",
+   "xy": [
+    95.998123,
+    71.790624
+   ],
+   "owners": [
+    [
+     "drawing",
+     "c5ac3393-f8a5-5461-ac73-bdca7f7601f5"
+    ],
+    [
+     "drawing",
+     "8b80df30-45bb-5bb6-a6f7-717db2ef2f50"
+    ]
+   ]
+  },
+  {
+   "rule": "right_angle_candidate",
+   "layer": "F.Cu",
+   "net": "/MOTOR_TQ",
+   "xy": [
+    95.998123,
+    72.034377
+   ],
+   "owners": [
+    [
+     "drawing",
+     "8b80df30-45bb-5bb6-a6f7-717db2ef2f50"
+    ],
+    [
+     "drawing",
+     "1bbb46b9-67b7-5237-91c1-059225659686"
+    ]
+   ]
+  },
+  {
+   "rule": "right_angle_candidate",
+   "layer": "F.Cu",
+   "net": "Net-(U3-NFB)",
+   "xy": [
+    105.253518,
+    68.850036
+   ],
+   "owners": [
+    [
+     "drawing",
+     "bc95ebff-656b-5ea6-8463-f05a7fbd68e4"
+    ],
+    [
+     "segment",
+     "02696276-2dc1-506e-bd85-98ae9b0c66ee"
+    ]
+   ]
+  },
+  {
+   "rule": "right_angle_candidate",
+   "layer": "F.Cu",
+   "net": "+3.3_MCU_Ex",
+   "xy": [
+    44.3,
+    40.0
+   ],
+   "owners": [
+    [
+     "pad",
+     "L4.2"
+    ],
+    [
+     "segment",
+     "f445f0c9-f864-550a-8f0f-93442781b78f"
+    ]
+   ]
+  },
+  {
+   "rule": "right_angle_candidate",
+   "layer": "F.Cu",
+   "net": "+3.3_MCU_Ex",
+   "xy": [
+    43.7,
+    40.0
+   ],
+   "owners": [
+    [
+     "pad",
+     "L4.2"
+    ],
+    [
+     "segment",
+     "f445f0c9-f864-550a-8f0f-93442781b78f"
+    ]
+   ]
+  },
+  {
+   "rule": "right_angle_candidate",
+   "layer": "F.Cu",
+   "net": "+3.3_MCU_Ex",
+   "xy": [
+    56.15,
+    46.6
+   ],
+   "owners": [
+    [
+     "segment",
+     "695a7aa5-bf21-578e-a165-96a5da755b5e"
+    ],
+    [
+     "pad",
+     "IC2.4"
+    ]
+   ]
+  },
+  {
+   "rule": "right_angle_candidate",
+   "layer": "F.Cu",
+   "net": "+3.3_MCU_Ex",
+   "xy": [
+    56.15,
+    47.4
+   ],
+   "owners": [
+    [
+     "segment",
+     "695a7aa5-bf21-578e-a165-96a5da755b5e"
+    ],
+    [
+     "pad",
+     "IC2.4"
+    ]
+   ]
+  },
+  {
+   "rule": "right_angle_candidate",
+   "layer": "F.Cu",
+   "net": "+3.3_MCU_Ex",
+   "xy": [
+    48.45,
+    47.4
+   ],
+   "owners": [
+    [
+     "segment",
+     "f60f2c2a-f17e-5d15-99d2-4d230d37080a"
+    ],
+    [
+     "pad",
+     "C43.2"
+    ]
+   ]
+  },
+  {
+   "rule": "right_angle_candidate",
+   "layer": "F.Cu",
+   "net": "/ETH_CHASSIS",
+   "xy": [
+    45.34569,
+    13.77469
+   ],
+   "owners": [
+    [
+     "segment",
+     "36695178-2860-554f-8518-28ba18074fa6"
+    ],
+    [
+     "drawing",
+     "463f99ca-f0da-5206-ba7e-303fd502b640"
+    ],
+    [
+     "segment",
+     "cb7cb9ee-6fcb-5426-8617-1f7378a69489"
+    ]
+   ]
+  },
+  {
+   "rule": "right_angle_candidate",
+   "layer": "F.Cu",
+   "net": "Net-(C39-Pad2)",
+   "xy": [
+    43.623754,
+    22.7625
+   ],
+   "owners": [
+    [
+     "drawing",
+     "a7fe1445-089b-5b91-a6d6-73adba547d12"
+    ],
+    [
+     "drawing",
+     "4e746f28-42bd-59cc-ba9f-8b6ad351119b"
+    ],
+    [
+     "segment",
+     "705a7a52-6c88-5d2d-b949-adc0c1217c2e"
+    ]
+   ]
+  },
+  {
+   "rule": "right_angle_candidate",
+   "layer": "F.Cu",
+   "net": "Net-(C39-Pad2)",
+   "xy": [
+    43.624,
+    23.0625
+   ],
+   "owners": [
+    [
+     "drawing",
+     "a7fe1445-089b-5b91-a6d6-73adba547d12"
+    ],
+    [
+     "drawing",
+     "4e746f28-42bd-59cc-ba9f-8b6ad351119b"
+    ],
+    [
+     "segment",
+     "705a7a52-6c88-5d2d-b949-adc0c1217c2e"
+    ]
+   ]
+  },
+  {
+   "rule": "right_angle_candidate",
+   "layer": "F.Cu",
+   "net": "/W5500_RST",
+   "xy": [
+    59.791813,
+    44.9
+   ],
+   "owners": [
+    [
+     "segment",
+     "65404aca-ceeb-5a6c-ad51-de891d263556"
+    ],
+    [
+     "zone",
+     "Ethernet host via(59.500,44.750) F.Cu 0.707,0.707"
+    ],
+    [
+     "segment",
+     "112d7666-2c39-5969-8b7b-c03fd099e923"
+    ]
+   ]
+  },
+  {
+   "rule": "right_angle_candidate",
+   "layer": "F.Cu",
+   "net": "Net-(U1-BOOT)",
+   "xy": [
+    91.0,
+    20.225
+   ],
+   "owners": [
+    [
+     "pad",
+     "C1.1"
+    ],
+    [
+     "segment",
+     "e6e9f1c9-0ea1-5833-9c89-3ca53bfd55ce"
+    ]
+   ]
+  },
+  {
+   "rule": "right_angle_candidate",
+   "layer": "F.Cu",
+   "net": "Net-(U1-BOOT)",
+   "xy": [
+    90.45,
+    21.795
+   ],
+   "owners": [
+    [
+     "segment",
+     "a10ddaa2-9ad9-5531-ab9a-ad50abf37875"
+    ],
+    [
+     "pad",
+     "U1.1"
+    ]
+   ]
+  },
+  {
+   "rule": "right_angle_candidate",
+   "layer": "F.Cu",
+   "net": "Net-(U1-BOOT)",
+   "xy": [
+    90.15,
+    21.795
+   ],
+   "owners": [
+    [
+     "segment",
+     "a10ddaa2-9ad9-5531-ab9a-ad50abf37875"
+    ],
+    [
+     "pad",
+     "U1.1"
+    ]
+   ]
+  },
+  {
+   "rule": "right_angle_candidate",
+   "layer": "F.Cu",
+   "net": "Net-(U1-BOOT)",
+   "xy": [
+    90.7,
+    20.225
+   ],
+   "owners": [
+    [
+     "pad",
+     "C1.1"
+    ],
+    [
+     "segment",
+     "e6e9f1c9-0ea1-5833-9c89-3ca53bfd55ce"
+    ]
+   ]
+  },
+  {
+   "rule": "right_angle_candidate",
+   "layer": "F.Cu",
+   "net": "/W5500_IRQ",
+   "xy": [
+    62.809374,
+    38.016874
+   ],
+   "owners": [
+    [
+     "drawing",
+     "86798d6c-b239-59f0-9a95-43dbc8f2aa5c"
+    ],
+    [
+     "zone",
+     "Ethernet host R81.2 F.Cu 0.000,1.000"
+    ]
+   ]
+  },
+  {
+   "rule": "right_angle_candidate",
+   "layer": "F.Cu",
+   "net": "/W5500_CS",
+   "xy": [
+    39.628425,
+    42.195
+   ],
+   "owners": [
+    [
+     "segment",
+     "5bd4b44e-bb36-55f0-a323-d4cdc9b38262"
+    ],
+    [
+     "zone",
+     "Ethernet host via(40.000,42.250) F.Cu -0.707,-0.707"
+    ]
+   ]
+  },
+  {
+   "rule": "right_angle_candidate",
+   "layer": "F.Cu",
+   "net": "/IO6",
+   "xy": [
+    87.425487,
+    82.805
+   ],
+   "owners": [
+    [
+     "segment",
+     "27c7b19e-bb9c-5d58-9400-2189646aaa9a"
+    ],
+    [
+     "zone",
+     "Printer pad exit via(87.000,82.905) F.Cu 1.000,0.000"
+    ],
+    [
+     "zone",
+     "Printer pad exit U8.4 F.Cu -1.000,0.000"
+    ]
+   ]
+  },
+  {
+   "rule": "right_angle_candidate",
+   "layer": "F.Cu",
+   "net": "/IO6",
+   "xy": [
+    87.427,
+    83.005
+   ],
+   "owners": [
+    [
+     "segment",
+     "27c7b19e-bb9c-5d58-9400-2189646aaa9a"
+    ],
+    [
+     "zone",
+     "Printer pad exit via(87.000,82.905) F.Cu 1.000,0.000"
+    ],
+    [
+     "zone",
+     "Printer pad exit U8.4 F.Cu -1.000,0.000"
+    ]
+   ]
+  },
+  {
+   "rule": "right_angle_candidate",
+   "layer": "F.Cu",
+   "net": "/IO8",
+   "xy": [
+    89.873,
+    80.265
+   ],
+   "owners": [
+    [
+     "zone",
+     "Printer pad exit U8.6 F.Cu 1.000,0.000"
+    ],
+    [
+     "segment",
+     "8fa7a6d4-fff5-5d1e-aad5-9a191a9d85c2"
+    ],
+    [
+     "zone",
+     "Printer pad exit via(90.300,80.365) F.Cu -1.000,0.000"
+    ]
+   ]
+  },
+  {
+   "rule": "right_angle_candidate",
+   "layer": "F.Cu",
+   "net": "/IO8",
+   "xy": [
+    89.874513,
+    80.465
+   ],
+   "owners": [
+    [
+     "zone",
+     "Printer pad exit U8.6 F.Cu 1.000,0.000"
+    ],
+    [
+     "segment",
+     "8fa7a6d4-fff5-5d1e-aad5-9a191a9d85c2"
+    ],
+    [
+     "zone",
+     "Printer pad exit via(90.300,80.365) F.Cu -1.000,0.000"
+    ]
+   ]
+  },
+  {
+   "rule": "right_angle_candidate",
+   "layer": "In1.Cu",
+   "net": "GND",
+   "xy": [
+    24.0,
+    62.3
+   ],
+   "owners": [
+    [
+     "zone",
+     "CH340X USB and ESP32 local ground reference"
+    ],
+    [
+     "zone",
+     "Motor logic and I2C ground reference"
+    ]
+   ]
+  },
+  {
+   "rule": "right_angle_candidate",
+   "layer": "In1.Cu",
+   "net": "GND",
+   "xy": [
+    38.4,
+    26.8
+   ],
+   "owners": [
+    [
+     "zone",
+     "W5500 local GND reference"
+    ],
+    [
+     "zone",
+     "CH340X USB and ESP32 local ground reference"
+    ]
+   ]
+  },
+  {
+   "rule": "right_angle_candidate",
+   "layer": "In1.Cu",
+   "net": "GND",
+   "xy": [
+    48.0,
+    19.2
+   ],
+   "owners": [
+    [
+     "zone",
+     "PHY reference at magnetics exit"
+    ],
+    [
+     "zone",
+     "W5500 local GND reference"
+    ]
+   ]
+  },
+  {
+   "rule": "right_angle_candidate",
+   "layer": "In1.Cu",
+   "net": "GND",
+   "xy": [
+    63.3,
+    19.2
+   ],
+   "owners": [
+    [
+     "zone",
+     "PHY reference at magnetics exit"
+    ],
+    [
+     "zone",
+     "W5500 local GND reference"
+    ]
+   ]
+  },
+  {
+   "rule": "right_angle_candidate",
+   "layer": "In2.Cu",
+   "net": "GND",
+   "xy": [
+    39.943132,
+    41.137868
+   ],
+   "owners": [
+    [
+     "drawing",
+     "8684acb5-a7e6-57c2-baf4-397aa7ff1f80"
+    ],
+    [
+     "zone",
+     "Ethernet SPI adjacent reference 1"
+    ]
+   ]
+  },
+  {
+   "rule": "right_angle_candidate",
+   "layer": "In2.Cu",
+   "net": "GND",
+   "xy": [
+    40.831,
+    40.25
+   ],
+   "owners": [
+    [
+     "zone",
+     "Ethernet SPI adjacent reference 1"
+    ]
+   ]
+  },
+  {
+   "rule": "right_angle_candidate",
+   "layer": "In2.Cu",
+   "net": "GND",
+   "xy": [
+    41.75,
+    39.331
+   ],
+   "owners": [
+    [
+     "zone",
+     "Ethernet SPI adjacent reference 1"
+    ]
+   ]
+  },
+  {
+   "rule": "right_angle_candidate",
+   "layer": "In2.Cu",
+   "net": "GND",
+   "xy": [
+    41.4,
+    40.3
+   ],
+   "owners": [
+    [
+     "zone",
+     "Ethernet SPI adjacent reference 1"
+    ]
+   ]
+  },
+  {
+   "rule": "right_angle_candidate",
+   "layer": "In2.Cu",
+   "net": "GND",
+   "xy": [
+    39.400001,
+    42.9
+   ],
+   "owners": [
+    [
+     "zone",
+     "Ethernet SPI adjacent reference 1"
+    ]
+   ]
+  },
+  {
+   "rule": "right_angle_candidate",
+   "layer": "In2.Cu",
+   "net": "GND",
+   "xy": [
+    39.4,
+    43.1
+   ],
+   "owners": [
+    [
+     "zone",
+     "Ethernet SPI adjacent reference 1"
+    ]
+   ]
+  },
+  {
+   "rule": "right_angle_candidate",
+   "layer": "In2.Cu",
+   "net": "GND",
+   "xy": [
+    47.15,
+    46.4
+   ],
+   "owners": [
+    [
+     "zone",
+     "Ethernet SPI adjacent reference 1"
+    ]
+   ]
+  },
+  {
+   "rule": "right_angle_candidate",
+   "layer": "In2.Cu",
+   "net": "GND",
+   "xy": [
+    48.749999,
+    46.4
+   ],
+   "owners": [
+    [
+     "zone",
+     "Ethernet SPI adjacent reference 1"
+    ]
+   ]
+  },
+  {
+   "rule": "right_angle_candidate",
+   "layer": "In2.Cu",
+   "net": "GND",
+   "xy": [
+    63.5,
+    40.831
+   ],
+   "owners": [
+    [
+     "zone",
+     "Ethernet SPI adjacent reference 1"
+    ]
+   ]
+  },
+  {
+   "rule": "right_angle_candidate",
+   "layer": "In2.Cu",
+   "net": "GND",
+   "xy": [
+    64.999999,
+    39.6
+   ],
+   "owners": [
+    [
+     "zone",
+     "Ethernet SPI adjacent reference 1"
+    ]
+   ]
+  },
+  {
+   "rule": "right_angle_candidate",
+   "layer": "In2.Cu",
+   "net": "GND",
+   "xy": [
+    65.687999,
+    39.0
+   ],
+   "owners": [
+    [
+     "zone",
+     "Ethernet SPI adjacent reference 1"
+    ]
+   ]
+  },
+  {
+   "rule": "right_angle_candidate",
+   "layer": "In2.Cu",
+   "net": "GND",
+   "xy": [
+    67.099999,
+    36.15
+   ],
+   "owners": [
+    [
+     "zone",
+     "Ethernet SPI adjacent reference 1"
+    ]
+   ]
+  },
+  {
+   "rule": "right_angle_candidate",
+   "layer": "In2.Cu",
+   "net": "GND",
+   "xy": [
+    64.0,
+    43.667893
+   ],
+   "owners": [
+    [
+     "zone",
+     "UART return beneath TX and RX"
+    ],
+    [
+     "zone",
+     "Ethernet SPI adjacent reference 1"
+    ]
+   ]
+  },
+  {
+   "rule": "right_angle_candidate",
+   "layer": "In2.Cu",
+   "net": "GND",
+   "xy": [
+    54.215001,
+    47.65
+   ],
+   "owners": [
+    [
+     "zone",
+     "Ethernet SPI adjacent reference 1"
+    ],
+    [
+     "zone",
+     "SPI return stitch In2.Cu [53.875, 48.0]"
+    ]
+   ]
+  },
+  {
+   "rule": "right_angle_candidate",
+   "layer": "In2.Cu",
+   "net": "GND",
+   "xy": [
+    53.535,
+    47.650001
+   ],
+   "owners": [
+    [
+     "zone",
+     "Ethernet SPI adjacent reference 1"
+    ],
+    [
+     "zone",
+     "SPI return stitch In2.Cu [53.875, 48.0]"
+    ]
+   ]
+  },
+  {
+   "rule": "right_angle_candidate",
+   "layer": "In2.Cu",
+   "net": "GND",
+   "xy": [
+    50.125001,
+    47.65
+   ],
+   "owners": [
+    [
+     "zone",
+     "UART return beneath TX and RX"
+    ],
+    [
+     "zone",
+     "Ethernet SPI adjacent reference 1"
+    ]
+   ]
+  },
+  {
+   "rule": "right_angle_candidate",
+   "layer": "In2.Cu",
+   "net": "GND",
+   "xy": [
+    49.125,
+    47.65
+   ],
+   "owners": [
+    [
+     "zone",
+     "UART return beneath TX and RX"
+    ],
+    [
+     "zone",
+     "Ethernet SPI adjacent reference 1"
+    ]
+   ]
+  },
+  {
+   "rule": "right_angle_candidate",
+   "layer": "In2.Cu",
+   "net": "GND",
+   "xy": [
+    38.35,
+    44.150001
+   ],
+   "owners": [
+    [
+     "zone",
+     "Ethernet SPI adjacent reference 1"
+    ]
+   ]
+  },
+  {
+   "rule": "right_angle_candidate",
+   "layer": "In2.Cu",
+   "net": "GND",
+   "xy": [
+    53.81448,
+    33.58
+   ],
+   "owners": [
+    [
+     "zone",
+     "Ethernet SPI adjacent reference 4"
+    ],
+    [
+     "drawing",
+     "7ef58046-1481-5363-b91e-df5a8694d6de"
+    ]
+   ]
+  },
+  {
+   "rule": "right_angle_candidate",
+   "layer": "In2.Cu",
+   "net": "GND",
+   "xy": [
+    76.39,
+    30.5
+   ],
+   "owners": [
+    [
+     "zone",
+     "UART return beneath TX and RX"
+    ]
+   ]
+  },
+  {
+   "rule": "right_angle_candidate",
+   "layer": "In2.Cu",
+   "net": "GND",
+   "xy": [
+    76.39,
+    31.5
+   ],
+   "owners": [
+    [
+     "zone",
+     "UART return beneath TX and RX"
+    ]
+   ]
+  },
+  {
+   "rule": "right_angle_candidate",
+   "layer": "In2.Cu",
+   "net": "GND",
+   "xy": [
+    63.293898,
+    45.176005
+   ],
+   "owners": [
+    [
+     "zone",
+     "UART return beneath TX and RX"
+    ]
+   ]
+  },
+  {
+   "rule": "right_angle_candidate",
+   "layer": "In2.Cu",
+   "net": "GND",
+   "xy": [
+    64.401005,
+    44.068898
+   ],
+   "owners": [
+    [
+     "zone",
+     "UART return beneath TX and RX"
+    ]
+   ]
+  },
+  {
+   "rule": "right_angle_candidate",
+   "layer": "In2.Cu",
+   "net": "/MOTOR TB6600HG/VREF",
+   "xy": [
+    86.680888,
+    64.004112
+   ],
+   "owners": [
+    [
+     "drawing",
+     "cd1b2466-0ef2-5619-8c51-3a504e72403c"
+    ],
+    [
+     "segment",
+     "5cc5f480-a5b1-5a60-ab15-1b547c50a872"
+    ],
+    [
+     "segment",
+     "7d3c3105-23a5-53a6-bebd-cadbbd046e82"
+    ]
+   ]
+  },
+  {
+   "rule": "right_angle_candidate",
+   "layer": "In2.Cu",
+   "net": "+5",
+   "xy": [
+    70.0,
+    57.0
+   ],
+   "owners": [
+    [
+     "zone",
+     "5V distribution1"
+    ]
+   ]
+  },
+  {
+   "rule": "right_angle_candidate",
+   "layer": "In2.Cu",
+   "net": "+5",
+   "xy": [
+    28.0,
+    71.0
+   ],
+   "owners": [
+    [
+     "zone",
+     "5V distribution1"
+    ]
+   ]
+  },
+  {
+   "rule": "right_angle_candidate",
+   "layer": "In2.Cu",
+   "net": "+5",
+   "xy": [
+    6.0,
+    57.0
+   ],
+   "owners": [
+    [
+     "zone",
+     "5V distribution1"
+    ]
+   ]
+  },
+  {
+   "rule": "right_angle_candidate",
+   "layer": "In2.Cu",
+   "net": "+5",
+   "xy": [
+    19.8,
+    67.6
+   ],
+   "owners": [
+    [
+     "zone",
+     "5V distribution1"
+    ]
+   ]
+  },
+  {
+   "rule": "right_angle_candidate",
+   "layer": "In2.Cu",
+   "net": "+5",
+   "xy": [
+    20.1,
+    67.6
+   ],
+   "owners": [
+    [
+     "zone",
+     "5V distribution1"
+    ],
+    [
+     "pad",
+     "B1.1"
+    ]
+   ]
+  },
+  {
+   "rule": "right_angle_candidate",
+   "layer": "In2.Cu",
+   "net": "+5",
+   "xy": [
+    20.6,
+    67.1
+   ],
+   "owners": [
+    [
+     "zone",
+     "5V distribution1"
+    ],
+    [
+     "pad",
+     "B1.1"
+    ]
+   ]
+  },
+  {
+   "rule": "right_angle_candidate",
+   "layer": "In2.Cu",
+   "net": "+5",
+   "xy": [
+    20.6,
+    66.8
+   ],
+   "owners": [
+    [
+     "zone",
+     "5V distribution1"
+    ]
+   ]
+  },
+  {
+   "rule": "right_angle_candidate",
+   "layer": "In2.Cu",
+   "net": "+5",
+   "xy": [
+    21.4,
+    66.8
+   ],
+   "owners": [
+    [
+     "zone",
+     "5V distribution1"
+    ]
+   ]
+  },
+  {
+   "rule": "right_angle_candidate",
+   "layer": "In2.Cu",
+   "net": "+5",
+   "xy": [
+    21.4,
+    67.1
+   ],
+   "owners": [
+    [
+     "zone",
+     "5V distribution1"
+    ],
+    [
+     "pad",
+     "B1.1"
+    ]
+   ]
+  },
+  {
+   "rule": "right_angle_candidate",
+   "layer": "In2.Cu",
+   "net": "+5",
+   "xy": [
+    21.9,
+    67.6
+   ],
+   "owners": [
+    [
+     "zone",
+     "5V distribution1"
+    ],
+    [
+     "pad",
+     "B1.1"
+    ]
+   ]
+  },
+  {
+   "rule": "right_angle_candidate",
+   "layer": "In2.Cu",
+   "net": "+5",
+   "xy": [
+    22.199999,
+    67.6
+   ],
+   "owners": [
+    [
+     "zone",
+     "5V distribution1"
+    ]
+   ]
+  },
+  {
+   "rule": "right_angle_candidate",
+   "layer": "In2.Cu",
+   "net": "+5",
+   "xy": [
+    22.2,
+    68.4
+   ],
+   "owners": [
+    [
+     "zone",
+     "5V distribution1"
+    ]
+   ]
+  },
+  {
+   "rule": "right_angle_candidate",
+   "layer": "In2.Cu",
+   "net": "+5",
+   "xy": [
+    21.9,
+    68.4
+   ],
+   "owners": [
+    [
+     "zone",
+     "5V distribution1"
+    ],
+    [
+     "pad",
+     "B1.1"
+    ]
+   ]
+  },
+  {
+   "rule": "right_angle_candidate",
+   "layer": "In2.Cu",
+   "net": "+5",
+   "xy": [
+    21.4,
+    68.9
+   ],
+   "owners": [
+    [
+     "zone",
+     "5V distribution1"
+    ],
+    [
+     "pad",
+     "B1.1"
+    ]
+   ]
+  },
+  {
+   "rule": "right_angle_candidate",
+   "layer": "In2.Cu",
+   "net": "+5",
+   "xy": [
+    21.4,
+    69.199999
+   ],
+   "owners": [
+    [
+     "zone",
+     "5V distribution1"
+    ]
+   ]
+  },
+  {
+   "rule": "right_angle_candidate",
+   "layer": "In2.Cu",
+   "net": "+5",
+   "xy": [
+    20.6,
+    69.199999
+   ],
+   "owners": [
+    [
+     "zone",
+     "5V distribution1"
+    ]
+   ]
+  },
+  {
+   "rule": "right_angle_candidate",
+   "layer": "In2.Cu",
+   "net": "+5",
+   "xy": [
+    20.6,
+    68.9
+   ],
+   "owners": [
+    [
+     "zone",
+     "5V distribution1"
+    ],
+    [
+     "pad",
+     "B1.1"
+    ]
+   ]
+  },
+  {
+   "rule": "right_angle_candidate",
+   "layer": "In2.Cu",
+   "net": "+5",
+   "xy": [
+    20.1,
+    68.4
+   ],
+   "owners": [
+    [
+     "zone",
+     "5V distribution1"
+    ],
+    [
+     "pad",
+     "B1.1"
+    ]
+   ]
+  },
+  {
+   "rule": "right_angle_candidate",
+   "layer": "In2.Cu",
+   "net": "+5",
+   "xy": [
+    19.800001,
+    68.4
+   ],
+   "owners": [
+    [
+     "zone",
+     "5V distribution1"
+    ]
+   ]
+  },
+  {
+   "rule": "right_angle_candidate",
+   "layer": "In2.Cu",
+   "net": "Net-(D10-A)",
+   "xy": [
+    105.5,
+    34.7
+   ],
+   "owners": [
+    [
+     "segment",
+     "c6130890-f7ba-5cf3-9610-9d8f63e72abf"
+    ],
+    [
+     "pad",
+     "C2.1"
+    ]
+   ]
+  },
+  {
+   "rule": "right_angle_candidate",
+   "layer": "In2.Cu",
+   "net": "Net-(D10-A)",
+   "xy": [
+    105.0,
+    34.7
+   ],
+   "owners": [
+    [
+     "segment",
+     "c6130890-f7ba-5cf3-9610-9d8f63e72abf"
+    ],
+    [
+     "pad",
+     "C2.1"
+    ]
+   ]
+  },
+  {
+   "rule": "right_angle_candidate",
+   "layer": "In2.Cu",
+   "net": "/MOTOR TB6600HG/VMOTOR",
+   "xy": [
+    113.3,
+    53.0
+   ],
+   "owners": [
+    [
+     "zone",
+     "Motor fused upper and lower capacitor feed"
+    ],
+    [
+     "zone",
+     "Fused motor supply1"
+    ]
+   ]
+  },
+  {
+   "rule": "right_angle_candidate",
+   "layer": "In2.Cu",
+   "net": "/MOTOR TB6600HG/VMOTOR",
+   "xy": [
+    113.3,
+    54.8
+   ],
+   "owners": [
+    [
+     "zone",
+     "Motor fused upper and lower capacitor feed"
+    ],
+    [
+     "zone",
+     "Fused motor supply1"
+    ]
+   ]
+  },
+  {
+   "rule": "right_angle_candidate",
+   "layer": "In2.Cu",
+   "net": "3.3VA",
+   "xy": [
+    46.5,
+    3.36
+   ],
+   "owners": [
+    [
+     "segment",
+     "df3cfd8f-921b-5b28-90b5-9195fb964e7a"
+    ],
+    [
+     "zone",
+     "Ethernet analog after bead1"
+    ]
+   ]
+  },
+  {
+   "rule": "right_angle_candidate",
+   "layer": "In2.Cu",
+   "net": "3.3VA",
+   "xy": [
+    45.8,
+    3.36
+   ],
+   "owners": [
+    [
+     "segment",
+     "df3cfd8f-921b-5b28-90b5-9195fb964e7a"
+    ],
+    [
+     "zone",
+     "Ethernet analog after bead1"
+    ]
+   ]
+  },
+  {
+   "rule": "right_angle_candidate",
+   "layer": "In2.Cu",
+   "net": "3.3VA",
+   "xy": [
+    60.0,
+    23.29
+   ],
+   "owners": [
+    [
+     "drawing",
+     "cc1d17f7-79ee-5a6f-b36b-328ba12ae1b9"
+    ],
+    [
+     "zone",
+     "Ethernet analog after bead1"
+    ]
+   ]
+  },
+  {
+   "rule": "right_angle_candidate",
+   "layer": "In2.Cu",
+   "net": "/W5500_CS",
+   "xy": [
+    53.708187,
+    32.1
+   ],
+   "owners": [
+    [
+     "segment",
+     "3c2eadf4-b810-5f73-9872-b508983d0fef"
+    ],
+    [
+     "zone",
+     "Ethernet host via(54.000,32.250) In2.Cu -0.707,-0.707"
+    ],
+    [
+     "segment",
+     "05c83ecd-c5b4-563e-939a-12a088c16c4a"
+    ]
+   ]
+  },
+  {
+   "rule": "right_angle_candidate",
+   "layer": "B.Cu",
+   "net": "GND",
+   "xy": [
+    105.3,
+    77.55
+   ],
+   "owners": [
+    [
+     "zone",
+     "TB6600 STEP-DIR local return 3"
+    ]
+   ]
+  },
+  {
+   "rule": "right_angle_candidate",
+   "layer": "B.Cu",
+   "net": "+24",
+   "xy": [
+    97.8,
+    29.1
+   ],
+   "owners": [
+    [
+     "segment",
+     "f6a183d3-5e09-56b8-9139-89409a6eaced"
+    ],
+    [
+     "zone",
+     "24V power domain1"
+    ]
+   ]
+  },
+  {
+   "rule": "right_angle_candidate",
+   "layer": "B.Cu",
+   "net": "+24",
+   "xy": [
+    108.5,
+    51.0
+   ],
+   "owners": [
+    [
+     "zone",
+     "24V power domain1"
+    ]
+   ]
+  },
+  {
+   "rule": "right_angle_candidate",
+   "layer": "B.Cu",
+   "net": "+24",
+   "xy": [
+    97.8,
+    29.5
+   ],
+   "owners": [
+    [
+     "segment",
+     "f6a183d3-5e09-56b8-9139-89409a6eaced"
+    ],
+    [
+     "zone",
+     "24V power domain1"
+    ]
+   ]
+  },
+  {
+   "rule": "right_angle_candidate",
+   "layer": "B.Cu",
+   "net": "+3.3",
+   "xy": [
+    39.0,
+    33.2
+   ],
+   "owners": [
+    [
+     "zone",
+     "3V3 logic distributionR1"
+    ]
+   ]
+  },
+  {
+   "rule": "right_angle_candidate",
+   "layer": "B.Cu",
+   "net": "+3.3",
+   "xy": [
+    39.0,
+    54.2
+   ],
+   "owners": [
+    [
+     "zone",
+     "3V3 logic distributionR1"
+    ]
+   ]
+  },
+  {
+   "rule": "right_angle_candidate",
+   "layer": "B.Cu",
+   "net": "/M1",
+   "xy": [
+    113.214112,
+    65.894466
+   ],
+   "owners": [
+    [
+     "segment",
+     "8d4b73d2-3062-5c8e-9de2-6444de1c319f"
+    ],
+    [
+     "drawing",
+     "6e2df44a-8223-5c97-950f-4b09e004694a"
+    ]
+   ]
+  },
+  {
+   "rule": "right_angle_candidate",
+   "layer": "B.Cu",
+   "net": "/VH",
+   "xy": [
+    82.0,
+    105.565686
+   ],
+   "owners": [
+    [
+     "zone",
+     "Switched printhead supply1"
+    ]
+   ]
+  },
+  {
+   "rule": "right_angle_candidate",
+   "layer": "B.Cu",
+   "net": "/W5500_RST",
+   "xy": [
+    40.708187,
+    39.35
+   ],
+   "owners": [
+    [
+     "segment",
+     "5c048efa-a838-5e33-832a-1e02af7298b9"
+    ],
+    [
+     "segment",
+     "670fbddd-7463-5d35-abd0-bddc37e770c4"
+    ],
+    [
+     "zone",
+     "Ethernet host via(41.000,39.500) B.Cu -0.707,-0.707"
+    ]
+   ]
+  },
+  {
+   "rule": "right_angle_candidate",
+   "layer": "B.Cu",
+   "net": "/W5500_CS",
+   "xy": [
+    54.444711,
+    31.946711
+   ],
+   "owners": [
+    [
+     "drawing",
+     "93395dac-559f-550d-893e-bd38df607b8d"
+    ],
+    [
+     "segment",
+     "db409834-faf6-5a17-866b-87cdedc3372c"
+    ]
+   ]
+  }
+ ],
+ "method": "Bốn lớp. Ứng viên biên 90° gồm cả lỗ rỗng, mép keepout, biên plane và vùng không phải vai pad; danh sách ứng viên không phải số lỗi đã xác nhận."
+}

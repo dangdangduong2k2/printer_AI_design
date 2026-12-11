@@ -1,0 +1,42 @@
+{
+  "bom_rows": 70,
+  "bom_qty": 212,
+  "unique_references": 212,
+  "matched_components": 211,
+  "differences": [
+    {
+      "ref": "SW1",
+      "bom_row": 14,
+      "differences": {
+        "symbol": [
+          "601-10211BB-W",
+          "KCD1-104B"
+        ],
+        "footprint": [
+          "SW-TH_601-10211BB-W",
+          "KCD1_104B_4PIN_RA_VISUAL_REF"
+        ],
+        "value": [
+          "601-10211BB-W",
+          "HR911105A_C12074"
+        ]
+      }
+    }
+  ],
+  "missing_supplier_fields": [
+    "LCSC Part",
+    "Reference Link"
+  ],
+  "source_document": "pcb1.PcbDoc",
+  "resolutions": [
+    {
+      "reference": "SW1",
+      "status": "RESOLVED_USER_SELECTION",
+      "part": "601-10211BB-W",
+      "jlcpcb_part": "C61030",
+      "url": "https://jlcpcb.com/partdetail/Made_inChina-601_10211BBW/C61030",
+      "date": "2026-12-08",
+      "original_bom_row": 14
+    }
+  ]
+}

@@ -1,0 +1,92 @@
+{
+  "sha": "336052884683435f764c97cef3a7d893c0a6c15a2b7728004f5ae23b1b3d9d59",
+  "baseline_and_after_same_threshold_results": true,
+  "paths": [
+    {
+      "net": "+24",
+      "layer": "B.Cu",
+      "width_mm": 2,
+      "from": [
+        108,
+        12
+      ],
+      "to": [
+        100,
+        94
+      ],
+      "continuous": false,
+      "measured_width_mm": 0.601
+    },
+    {
+      "net": "/VH",
+      "layer": "B.Cu",
+      "width_mm": 2,
+      "from": [
+        115.8,
+        98.5
+      ],
+      "to": [
+        83,
+        103
+      ],
+      "continuous": true
+    },
+    {
+      "net": "/MOTOR TB6600HG/VMOTOR",
+      "layer": "In2.Cu",
+      "width_mm": 1.2,
+      "from": [
+        110.3,
+        55.5
+      ],
+      "to": [
+        110.3,
+        77
+      ],
+      "continuous": true
+    },
+    {
+      "net": "+5",
+      "layer": "In2.Cu",
+      "width_mm": 5,
+      "from": [
+        100,
+        45
+      ],
+      "to": [
+        71,
+        52
+      ],
+      "continuous": false,
+      "measured_width_mm": 4.422
+    },
+    {
+      "net": "+5",
+      "layer": "In2.Cu",
+      "width_mm": 3,
+      "from": [
+        71,
+        52
+      ],
+      "to": [
+        12,
+        52
+      ],
+      "continuous": true
+    },
+    {
+      "net": "+3.3",
+      "layer": "B.Cu",
+      "width_mm": 1,
+      "from": [
+        84.5,
+        38.5
+      ],
+      "to": [
+        16.45,
+        55.5
+      ],
+      "continuous": true
+    }
+  ]
+}

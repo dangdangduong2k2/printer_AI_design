@@ -1,0 +1,497 @@
+{
+  "board_sha256": "892cf1acbe08bc189cffe26fcd5eddddcb1226ac20fc81972cd11ea235aebd30",
+  "baseline_sha256": "7fd33774c2a6fd0fe55a08cb7eb7d6bcc22ef03149848c2c5ec1c0837a9c0432",
+  "q1": {
+    "+24": {
+      "power_pin": "Q1.3",
+      "bottom_pad_probe": "SW1.2",
+      "additional_auxiliary_vias_in_front_polygon": [
+        {
+          "center_mm": [
+            103.1125,
+            99.0
+          ],
+          "uuid": "0893bd8c-f5ae-5e21-94a0-dc92ee6292ab",
+          "drill_mm": 0.3,
+          "land_mm": 0.6,
+          "annulus_in_filled_polygon_fraction": {
+            "F.Cu": 0.5176999780114153,
+            "B.Cu": 1.0000000000000009
+          },
+          "clearance_via_copper_to_Q1_land_mm": 1.324836
+        }
+      ],
+      "field_via_count": 12,
+      "via_field": [
+        {
+          "center_mm": [
+            103.75,
+            97.55
+          ],
+          "uuid": "1a044343-64d0-5abe-8336-d9280b29abd1",
+          "drill_mm": 0.4,
+          "land_mm": 0.8,
+          "annulus_in_filled_polygon_fraction": {
+            "F.Cu": 0.9999999999999997,
+            "B.Cu": 0.9999999999999997
+          },
+          "clearance_via_copper_to_Q1_land_mm": 0.608881
+        },
+        {
+          "center_mm": [
+            103.75,
+            98.6
+          ],
+          "uuid": "ab59d548-e8db-5936-9ba2-88af7502c0a2",
+          "drill_mm": 0.4,
+          "land_mm": 0.8,
+          "annulus_in_filled_polygon_fraction": {
+            "F.Cu": 0.9999999999999991,
+            "B.Cu": 0.9999999999999991
+          },
+          "clearance_via_copper_to_Q1_land_mm": 0.550381
+        },
+        {
+          "center_mm": [
+            103.75,
+            99.65
+          ],
+          "uuid": "67914cb9-d138-5308-8bd9-97901727f886",
+          "drill_mm": 0.4,
+          "land_mm": 0.8,
+          "annulus_in_filled_polygon_fraction": {
+            "F.Cu": 1.0,
+            "B.Cu": 1.0
+          },
+          "clearance_via_copper_to_Q1_land_mm": 0.925355
+        },
+        {
+          "center_mm": [
+            104.5,
+            95.45
+          ],
+          "uuid": "37de2fce-79c0-5943-af0c-06f533e4f998",
+          "drill_mm": 0.4,
+          "land_mm": 0.8,
+          "annulus_in_filled_polygon_fraction": {
+            "F.Cu": 0.9999999999999997,
+            "B.Cu": 0.9999999999999997
+          },
+          "clearance_via_copper_to_Q1_land_mm": 1.871157
+        },
+        {
+          "center_mm": [
+            104.5,
+            96.55
+          ],
+          "uuid": "95e801a9-83be-5f12-a1df-1c4282b7b78e",
+          "drill_mm": 0.4,
+          "land_mm": 0.8,
+          "annulus_in_filled_polygon_fraction": {
+            "F.Cu": 0.9999999999999997,
+            "B.Cu": 0.9999999999999997
+          },
+          "clearance_via_copper_to_Q1_land_mm": 0.801594
+        },
+        {
+          "center_mm": [
+            104.65,
+            100.0
+          ],
+          "uuid": "30bc5b5e-2a86-5a85-a3b5-e2c96c06a95c",
+          "drill_mm": 0.4,
+          "land_mm": 0.8,
+          "annulus_in_filled_polygon_fraction": {
+            "F.Cu": 1.0000000000000002,
+            "B.Cu": 1.0000000000000002
+          },
+          "clearance_via_copper_to_Q1_land_mm": 0.752481
+        },
+        {
+          "center_mm": [
+            105.55,
+            95.45
+          ],
+          "uuid": "b766bd19-a02e-5b32-b564-3c28dac8e1b6",
+          "drill_mm": 0.4,
+          "land_mm": 0.8,
+          "annulus_in_filled_polygon_fraction": {
+            "F.Cu": 0.9999999999999997,
+            "B.Cu": 0.9999999999999997
+          },
+          "clearance_via_copper_to_Q1_land_mm": 1.830381
+        },
+        {
+          "center_mm": [
+            105.55,
+            96.55
+          ],
+          "uuid": "2b3799b5-30e6-520a-9bfc-11c0abdf1107",
+          "drill_mm": 0.4,
+          "land_mm": 0.8,
+          "annulus_in_filled_polygon_fraction": {
+            "F.Cu": 0.9999999999999997,
+            "B.Cu": 0.9999999999999997
+          },
+          "clearance_via_copper_to_Q1_land_mm": 0.730381
+        },
+        {
+          "center_mm": [
+            105.7,
+            100.0
+          ],
+          "uuid": "f5ed3ad8-885f-5934-88eb-d178acdf6125",
+          "drill_mm": 0.4,
+          "land_mm": 0.8,
+          "annulus_in_filled_polygon_fraction": {
+            "F.Cu": 1.0000000000000002,
+            "B.Cu": 1.0000000000000002
+          },
+          "clearance_via_copper_to_Q1_land_mm": 0.720381
+        },
+        {
+          "center_mm": [
+            106.6,
+            95.45
+          ],
+          "uuid": "67e3723d-fc8d-5f1f-bcd4-378dffc5e80d",
+          "drill_mm": 0.4,
+          "land_mm": 0.8,
+          "annulus_in_filled_polygon_fraction": {
+            "F.Cu": 0.9999999999999994,
+            "B.Cu": 0.9999999999999994
+          },
+          "clearance_via_copper_to_Q1_land_mm": 1.830381
+        },
+        {
+          "center_mm": [
+            106.6,
+            96.55
+          ],
+          "uuid": "76940499-7974-5836-b9d6-6a342fd30cd8",
+          "drill_mm": 0.4,
+          "land_mm": 0.8,
+          "annulus_in_filled_polygon_fraction": {
+            "F.Cu": 0.9999999999999997,
+            "B.Cu": 0.9999999999999997
+          },
+          "clearance_via_copper_to_Q1_land_mm": 0.730381
+        },
+        {
+          "center_mm": [
+            106.75,
+            100.0
+          ],
+          "uuid": "e5dd2750-363c-5638-bd2f-dc5889a6c203",
+          "drill_mm": 0.4,
+          "land_mm": 0.8,
+          "annulus_in_filled_polygon_fraction": {
+            "F.Cu": 0.9999999999999994,
+            "B.Cu": 0.9999999999999994
+          },
+          "clearance_via_copper_to_Q1_land_mm": 0.724012
+        }
+      ],
+      "separate_top_pad_overlap_mm2": 2.585938,
+      "bottom_pad_overlap_mm2": 0.774291,
+      "native_connected_pad_group": [
+        "C10.2",
+        "C28.1",
+        "C6.1",
+        "C9.2",
+        "D2.1",
+        "F1.1",
+        "Q1.3",
+        "R42.2",
+        "R82.2",
+        "SW1.2",
+        "U1.7"
+      ],
+      "minimum_drill_edge_spacing_mm": 0.56566,
+      "added_via_count_in_field": 10,
+      "relocated_existing_vias_in_field": 2
+    },
+    "/VH": {
+      "power_pin": "Q1.2",
+      "bottom_pad_probe": "H1.8",
+      "additional_auxiliary_vias_in_front_polygon": [],
+      "field_via_count": 12,
+      "via_field": [
+        {
+          "center_mm": [
+            116.0,
+            95.0
+          ],
+          "uuid": "c880856f-cd41-51e2-b6a0-f242d59b035e",
+          "drill_mm": 0.4,
+          "land_mm": 0.8,
+          "annulus_in_filled_polygon_fraction": {
+            "F.Cu": 0.9999999999999994,
+            "B.Cu": 0.9999999999999994
+          },
+          "clearance_via_copper_to_Q1_land_mm": 0.300382
+        },
+        {
+          "center_mm": [
+            116.0,
+            96.0
+          ],
+          "uuid": "000fb903-c08b-536e-92a5-c9731993dc43",
+          "drill_mm": 0.4,
+          "land_mm": 0.8,
+          "annulus_in_filled_polygon_fraction": {
+            "F.Cu": 0.9999999999999994,
+            "B.Cu": 0.9999999999999994
+          },
+          "clearance_via_copper_to_Q1_land_mm": 0.300381
+        },
+        {
+          "center_mm": [
+            116.0,
+            97.0
+          ],
+          "uuid": "55d72743-d9bd-5af3-96b6-15efbe3dc1a7",
+          "drill_mm": 0.4,
+          "land_mm": 0.8,
+          "annulus_in_filled_polygon_fraction": {
+            "F.Cu": 0.9999999999999994,
+            "B.Cu": 0.9999999999999994
+          },
+          "clearance_via_copper_to_Q1_land_mm": 0.300381
+        },
+        {
+          "center_mm": [
+            116.0,
+            98.0
+          ],
+          "uuid": "8f82510c-cf37-5a89-b4ed-76d73064a8c8",
+          "drill_mm": 0.4,
+          "land_mm": 0.8,
+          "annulus_in_filled_polygon_fraction": {
+            "F.Cu": 0.9999999999999994,
+            "B.Cu": 0.9999999999999994
+          },
+          "clearance_via_copper_to_Q1_land_mm": 0.300381
+        },
+        {
+          "center_mm": [
+            116.0,
+            99.0
+          ],
+          "uuid": "860da5a1-9b61-58d4-bd5e-52fed242c74d",
+          "drill_mm": 0.4,
+          "land_mm": 0.8,
+          "annulus_in_filled_polygon_fraction": {
+            "F.Cu": 0.9999999999999994,
+            "B.Cu": 0.9999999999999994
+          },
+          "clearance_via_copper_to_Q1_land_mm": 0.362814
+        },
+        {
+          "center_mm": [
+            116.0,
+            100.0
+          ],
+          "uuid": "89627a39-15b7-5eb1-a509-8297d922a9fe",
+          "drill_mm": 0.4,
+          "land_mm": 0.8,
+          "annulus_in_filled_polygon_fraction": {
+            "F.Cu": 0.9999999999999994,
+            "B.Cu": 0.9999999999999994
+          },
+          "clearance_via_copper_to_Q1_land_mm": 1.001443
+        },
+        {
+          "center_mm": [
+            117.05,
+            94.5
+          ],
+          "uuid": "744805ae-79b0-5831-a1c2-6c4ef673db2b",
+          "drill_mm": 0.4,
+          "land_mm": 0.8,
+          "annulus_in_filled_polygon_fraction": {
+            "F.Cu": 0.9999999999999991,
+            "B.Cu": 0.9999999999999991
+          },
+          "clearance_via_copper_to_Q1_land_mm": 1.350382
+        },
+        {
+          "center_mm": [
+            117.05,
+            95.5
+          ],
+          "uuid": "bf23248a-4e58-5537-a19c-ae37be02c0ae",
+          "drill_mm": 0.4,
+          "land_mm": 0.8,
+          "annulus_in_filled_polygon_fraction": {
+            "F.Cu": 0.9999999999999991,
+            "B.Cu": 0.9999999999999991
+          },
+          "clearance_via_copper_to_Q1_land_mm": 1.350382
+        },
+        {
+          "center_mm": [
+            117.05,
+            96.5
+          ],
+          "uuid": "3ab21c1e-72b2-5584-993b-ae852381ec12",
+          "drill_mm": 0.4,
+          "land_mm": 0.8,
+          "annulus_in_filled_polygon_fraction": {
+            "F.Cu": 0.9999999999999991,
+            "B.Cu": 0.9999999999999991
+          },
+          "clearance_via_copper_to_Q1_land_mm": 1.350381
+        },
+        {
+          "center_mm": [
+            117.05,
+            97.5
+          ],
+          "uuid": "6bf965a7-af87-5c1a-ac56-1bb7a18e2367",
+          "drill_mm": 0.4,
+          "land_mm": 0.8,
+          "annulus_in_filled_polygon_fraction": {
+            "F.Cu": 0.9999999999999991,
+            "B.Cu": 0.9999999999999991
+          },
+          "clearance_via_copper_to_Q1_land_mm": 1.350381
+        },
+        {
+          "center_mm": [
+            117.05,
+            98.5
+          ],
+          "uuid": "10648eaa-1cb9-5664-a220-55c00a70df53",
+          "drill_mm": 0.4,
+          "land_mm": 0.8,
+          "annulus_in_filled_polygon_fraction": {
+            "F.Cu": 0.9999999999999991,
+            "B.Cu": 0.9999999999999991
+          },
+          "clearance_via_copper_to_Q1_land_mm": 1.350381
+        },
+        {
+          "center_mm": [
+            117.05,
+            99.5
+          ],
+          "uuid": "2733b6c8-7fcd-5574-8db0-7ff6520d9d73",
+          "drill_mm": 0.4,
+          "land_mm": 0.8,
+          "annulus_in_filled_polygon_fraction": {
+            "F.Cu": 0.9999999999999991,
+            "B.Cu": 0.9999999999999991
+          },
+          "clearance_via_copper_to_Q1_land_mm": 1.523443
+        }
+      ],
+      "separate_top_pad_overlap_mm2": 18.531558,
+      "bottom_pad_overlap_mm2": 1.168256,
+      "native_connected_pad_group": [
+        "H1.1",
+        "H1.2",
+        "H1.3",
+        "H1.4",
+        "H1.5",
+        "H1.6",
+        "H1.7",
+        "H1.8",
+        "Q1.2"
+      ],
+      "minimum_drill_edge_spacing_mm": 0.6,
+      "front_section_before_first_via_at_x_115_45_mm": 7.15,
+      "b_cu_main_trunk_width_min_mm": 2.0995,
+      "b_cu_trunk_section_x_measurements_mm": [
+        88,
+        89,
+        90,
+        91,
+        92,
+        93,
+        94,
+        95,
+        96,
+        97,
+        98,
+        99,
+        100,
+        101,
+        102,
+        103,
+        104,
+        105
+      ],
+      "b_cu_continuous_trunk_width_mm": 2,
+      "b_cu_trunk_clearance_probe_centers_mm": [
+        [
+          114.65,
+          99.0
+        ],
+        [
+          83,
+          103
+        ]
+      ],
+      "h1_land_overlap_with_single_back_polygon_mm2": {
+        "H1.1": 1.16826,
+        "H1.2": 1.16826,
+        "H1.3": 1.16826,
+        "H1.4": 1.16826,
+        "H1.5": 1.16826,
+        "H1.6": 1.16826,
+        "H1.7": 1.16826,
+        "H1.8": 1.16826
+      },
+      "added_via_count_in_field": 10,
+      "relocated_existing_vias_in_field": 0
+    }
+  },
+  "distinct_existing_U1_C9_C10_24V_via_centers_mm": [
+    [
+      99.4,
+      28.3
+    ],
+    [
+      99.4,
+      29.3
+    ],
+    [
+      99.4,
+      30.3
+    ],
+    [
+      99.4,
+      31.3
+    ],
+    [
+      100.4,
+      28.65
+    ],
+    [
+      100.4,
+      29.65
+    ],
+    [
+      100.4,
+      30.65
+    ],
+    [
+      101.4,
+      28.65
+    ],
+    [
+      101.4,
+      29.65
+    ],
+    [
+      101.4,
+      30.65
+    ]
+  ],
+  "preview_sha256": {
+    "q1-power-vias.pdf": "40a4fb4eaa6097e81f665d0d7764d32d20fbeaf06df2d434889ae0a0e9669dec",
+    "q1-power-vias.png": "561a1fe40326e0bbc1e5b22b3b1bce6ca3a3054aed3a68e6761efaeaa7633ee5"
+  },
+  "method": "KiCad native filled polygons and pad connectivity. Each counted via annulus is individually intersected with the same solid front copper island as the MOSFET land and the same back island as the specified remote pad. B.Cu clearance probes use filled copper with Q1 plated hole drill areas subtracted. Geometry only; current sharing and temperatures are unmeasured."
+}

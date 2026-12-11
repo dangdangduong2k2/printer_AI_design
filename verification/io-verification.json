@@ -1,0 +1,195 @@
+{
+  "result": "PASS: single16-bit expander, native netlist, pinout/footprint and preservation checks. Hardware not tested.",
+  "total_components": 265,
+  "expander_count": 1,
+  "expander": "U9 TCA9535PWR",
+  "address_7bit": "0x26",
+  "used_io": 11,
+  "spare_io": 5,
+  "designed_pins_verified": 142,
+  "io_parts": 23,
+  "motor_parts": 26,
+  "unaffected_components": 242,
+  "unchanged_root_objects": 1262,
+  "native_erc_before": {
+    "error": 33,
+    "warning": 1074
+  },
+  "native_erc_after": {
+    "error": 33,
+    "warning": 967
+  },
+  "child_sheets_erc": {
+    "/OPTICAL DIGITAL SENSORS/": {
+      "errors": 0,
+      "warnings": 0
+    },
+    "/MOTOR TB6600HG/": {
+      "errors": 0,
+      "warnings": 0
+    },
+    "/ONE16-BIT IO EXPANDER/": {
+      "errors": 0,
+      "warnings": 0
+    }
+  },
+  "io_pinmap": {
+    "24": "VCC",
+    "12": "GND",
+    "22": "SCL",
+    "23": "SDA",
+    "21": "A0",
+    "2": "A1",
+    "3": "A2",
+    "1": "INT",
+    "13": "P10",
+    "14": "P11",
+    "15": "P12",
+    "16": "P13",
+    "17": "P14",
+    "18": "P15",
+    "19": "P16",
+    "20": "P17",
+    "4": "P00",
+    "5": "P01",
+    "6": "P02",
+    "7": "P03",
+    "8": "P04",
+    "9": "P05",
+    "10": "P06",
+    "11": "P07"
+  },
+  "pad_checks": {
+    "project_motor:HZIP25-P-1.00F_Vertical": [
+      "1",
+      "10",
+      "11",
+      "12",
+      "13",
+      "14",
+      "15",
+      "16",
+      "17",
+      "18",
+      "19",
+      "2",
+      "20",
+      "21",
+      "22",
+      "23",
+      "24",
+      "25",
+      "3",
+      "4",
+      "5",
+      "6",
+      "7",
+      "8",
+      "9"
+    ],
+    "Fuse:Fuse_Littelfuse-NANO2-451_453": [
+      "1",
+      "2"
+    ],
+    "Capacitor_THT:CP_Radial_D8.0mm_P3.50mm": [
+      "1",
+      "2"
+    ],
+    "Capacitor_SMD:C_0805_2012Metric": [
+      "1",
+      "2"
+    ],
+    "Resistor_SMD:R_2512_6332Metric": [
+      "1",
+      "2"
+    ],
+    "Resistor_SMD:R_0805_2012Metric": [
+      "1",
+      "2"
+    ],
+    "TestPoint:TestPoint_Pad_D2.0mm": [
+      "1"
+    ],
+    "Potentiometer_THT:Potentiometer_Bourns_3386P_Vertical": [
+      "1",
+      "2",
+      "3"
+    ],
+    "Package_SO:TSSOP-24_4.4x7.8mm_P0.65mm": [
+      "1",
+      "10",
+      "11",
+      "12",
+      "13",
+      "14",
+      "15",
+      "16",
+      "17",
+      "18",
+      "19",
+      "2",
+      "20",
+      "21",
+      "22",
+      "23",
+      "24",
+      "3",
+      "4",
+      "5",
+      "6",
+      "7",
+      "8",
+      "9"
+    ]
+  },
+  "safe_init": {
+    "Output0": "0x1F",
+    "Output1": "0x00",
+    "Config0": "0xC0",
+    "Config1": "0xF8"
+  },
+  "changes": [
+    "ReplaceU9 PCF8574 and removeU18 TCA9534",
+    "Add1k series base resistorsR124/R125 for Q2/Q4",
+    "ChangeR89 buzzer bias to pulldown for defaultOFF",
+    "Replace direct address straps with independent10k R131(A0-GND), R132(A1-3V3), R133(A2-3V3); preserve0x26",
+    "Add100k biasesR126-R130 for5 spare inputs",
+    "RemoveC73; local U9 bypassC68/C69",
+    "KeepPULSE/DIR direct ESP32 and all external connector pinouts"
+  ],
+  "limitations": [
+    "Actual motor phase current remains unknown",
+    "Whole project inherited33ERCerrors/967warnings",
+    "MotorP2 and other unresolved original mechanical footprints unchanged",
+    "No PCB or hardware test"
+  ],
+  "hashes": {
+    "schematic.kicad_sch": "78115c2c3d44587e2fa53b8f540f807389be5eedc6ceb445928f42c4a3f3fc2e",
+    "motor-tb6600.kicad_sch": "9dc3082b0b7ef310a02cf682bce66c9526713a8021b47084f54b9c7e0fb2affc",
+    "io-expander.kicad_sch": "feb51ef901aaa3dd8619697200e3590dc7e2acf10dca2aa93617508a70e5eb8b",
+    "optical-digital.kicad_sch": "88d23f90feef02e6a61e5515488bf2237bb6ae772dc86ac9d1d73f4b6aef077d"
+  },
+  "address_pulls": {
+    "A0": "pin21 -> R13110k -> GND",
+    "A1": "pin2 -> R13210k -> +3.3",
+    "A2": "pin3 -> R13310k -> +3.3",
+    "address_7bit": "0x26"
+  },
+  "address_change_preservation": {
+    "other_schematic_and_library_files_byte_identical": [
+      "schematic.kicad_sch",
+      "motor-tb6600.kicad_sch",
+      "optical-digital.kicad_sch",
+      "schematic.kicad_pro",
+      "project_io16.kicad_sym",
+      "project_motor.kicad_sym",
+      "project_optical.kicad_sym",
+      "project_rfid.kicad_sym",
+      "sym-lib-table",
+      "fp-lib-table"
+    ],
+    "unchanged_io_sheet_objects": 133,
+    "other_pin_net_memberships": "identical to immediately previous revision",
+    "backup": "C:\\Users\\Duong\\Documents\\Codex\\2026-12-08\\https-github-com-aklofas-kicad-happy\\work\\io16\\before-address-pulls"
+  }
+}

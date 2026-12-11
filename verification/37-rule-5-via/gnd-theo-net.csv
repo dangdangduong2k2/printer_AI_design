@@ -1,0 +1,132 @@
+﻿Net,Kết quả hình học E03,Chiều dài tim còn cần xác minh (mm),Diện tích theo bề rộng cần xác minh (mm²),Lần chuyển lớp cần xác minh,Tổng lần chuyển lớp,Đoạn dùng plane thay thế còn cần kiểm hai đầu
+/ACT,Cần xác minh,1.38729,0.302013,1,2,0
+/BZ,Đạt trong phép kiểm,0,0,0,6,0
+/CH340_D+,Đạt trong phép kiểm,0,0,0,0,0
+/CH340_D-,Cần xác minh,0,0.015113,0,0,0
+/CH340_DTR,Cần xác minh,9.87128,1.981529,2,2,0
+/CL,Cần xác minh,56.758551,11.361779,6,6,1
+/CLK,Đạt trong phép kiểm,0,0,0,0,0
+/DI1,Cần xác minh,6.004757,1.201877,2,2,0
+/DI2,Đạt trong phép kiểm,0,0,0,0,0
+/DIR,Đạt trong phép kiểm,0,0,0,13,0
+/DO2,Đạt trong phép kiểm,0,0,0,2,0
+/D_N,Đạt trong phép kiểm,0,0,0,0,0
+/D_P,Đạt trong phép kiểm,0,0,0,0,0
+/EN,Cần xác minh,57.276058,11.505053,1,4,0
+/Gap1,Cần xác minh,17.452758,3.491311,3,4,1
+/Gap2,Cần xác minh,7.443996,1.496132,1,4,1
+/Green,Đạt trong phép kiểm,0,1e-06,0,4,0
+/IO0,Cần xác minh,8.416081,1.929623,3,10,2
+/IO1,Cần xác minh,15.063986,3.013469,1,3,1
+/IO15,Cần xác minh,2.636165,0.528159,2,2,0
+/IO2,Đạt trong phép kiểm,0,0,0,2,0
+/IO38,Cần xác minh,1.38728,0.282749,1,6,0
+/IO41,Đạt trong phép kiểm,0,0,0,2,0
+/IO42,Cần xác minh,4.41097,0.88309,3,6,1
+/IO5,Cần xác minh,2.771095,0.555577,2,3,1
+/IO6,Cần xác minh,0,8e-06,1,8,0
+/IO7,Cần xác minh,0,0.019461,1,10,0
+/IO8,Cần xác minh,1.71106,0.358285,6,11,1
+/KEY,Cần xác minh,14.143594,2.831612,4,6,3
+/LAT,Đạt trong phép kiểm,0,0,0,0,0
+/LINK,Đạt trong phép kiểm,0,8e-06,0,2,0
+/M0,Cần xác minh,10.98393,2.199712,4,5,3
+/M1,Cần xác minh,26.723168,5.348433,2,4,2
+/M2,Cần xác minh,12.747297,2.550698,2,5,1
+/MOTOR TB6600HG/VREF,Cần xác minh,0,0,0,5,3
+/MOTOR_EN,Cần xác minh,14.007944,2.802479,1,7,1
+/MOTOR_RESET,Đạt trong phép kiểm,0,0,0,5,0
+/MOTOR_TQ,Cần xác minh,6.144277,1.231246,3,6,2
+/ONE16-BIT IO EXPANDER/SPARE3,Cần xác minh,5.480321,1.089756,4,4,2
+/ONE16-BIT IO EXPANDER/SPARE4,Cần xác minh,18.631537,3.729436,4,6,2
+/ONE16-BIT IO EXPANDER/SPARE5,Cần xác minh,11.757485,2.401259,4,4,1
+/ONE16-BIT IO EXPANDER/SPARE6,Cần xác minh,2.639146,0.537309,2,2,0
+/ONE16-BIT IO EXPANDER/SPARE7,Cần xác minh,0,0.001626,0,4,0
+/OPTICAL DIGITAL SENSORS/G1_RAW,Cần xác minh,2.10712,0.422039,1,1,0
+/OPTICAL DIGITAL SENSORS/G1_SENSE,Đạt trong phép kiểm,0,0,0,2,0
+/OPTICAL DIGITAL SENSORS/G1_SET,Đạt trong phép kiểm,0,0,0,0,0
+/OPTICAL DIGITAL SENSORS/G2_RAW,Cần xác minh,1.030495,0.206732,1,1,0
+/OPTICAL DIGITAL SENSORS/G2_SENSE,Đạt trong phép kiểm,0,0,0,2,0
+/OPTICAL DIGITAL SENSORS/G2_SET,Cần xác minh,0,0,0,1,1
+/OPTICAL DIGITAL SENSORS/RB_RAW,Cần xác minh,23.314147,4.663304,1,1,0
+/OPTICAL DIGITAL SENSORS/RB_SENSE,Cần xác minh,0,0,1,2,1
+/OPTICAL DIGITAL SENSORS/RB_SET,Đạt trong phép kiểm,0,0,0,0,0
+/PULSE,Đạt trong phép kiểm,0,0,0,10,0
+/RB,Cần xác minh,8.760784,1.760797,2,3,1
+/RX,Cần xác minh,2.100916,0.420184,0,2,0
+/RX+,Đạt trong phép kiểm,0,0,0,0,0
+/RX-,Đạt trong phép kiểm,0,0,0,0,0
+/RX2,Cần xác minh,14.524081,2.905728,3,5,0
+/Red,Đạt trong phép kiểm,0,0,0,2,0
+/SCL,Đạt trong phép kiểm,0,0,0,4,0
+/SDA,Cần xác minh,15.183591,3.044162,2,6,0
+/STB1,Cần xác minh,3.75061,0.75009,0,2,0
+/STB2,Cần xác minh,0,0,0,1,1
+/STB3,Đạt trong phép kiểm,0,0,0,1,0
+/STB4,Đạt trong phép kiểm,0,0,0,0,0
+/STB_5V,Đạt trong phép kiểm,0,0,0,0,0
+/TM1,Cần xác minh,0,0.006226,0,1,0
+/TX,Cần xác minh,2.100916,0.420184,0,2,0
+/TX+,Đạt trong phép kiểm,0,0,0,0,0
+/TX-,Đạt trong phép kiểm,0,0,0,0,0
+/TX2,Cần xác minh,7.843253,1.571863,3,5,0
+/W5500_CLK,Cần xác minh,0,0.002985,0,2,0
+/W5500_CS,Đạt trong phép kiểm,0,0,0,5,0
+/W5500_IRQ,Cần xác minh,0,0.0097,1,6,0
+/W5500_MISO,Đạt trong phép kiểm,0,0,0,4,0
+/W5500_MOSI,Cần xác minh,0,0.001319,0,3,0
+/W5500_RST,Cần xác minh,0,0.012941,0,6,0
+/XI,Đạt trong phép kiểm,0,0,0,0,0
+/XO,Đạt trong phép kiểm,0,0,0,0,0
+Net-(C37-Pad2),Cần xác minh,16.143,4.695535,2,3,0
+Net-(C39-Pad2),Cần xác minh,13.359842,4.01368,2,2,0
+Net-(D2-A),Đạt trong phép kiểm,0,0,0,0,0
+Net-(D7-Pad1),Đạt trong phép kiểm,0,0,0,0,0
+Net-(D8-Pad2),Đạt trong phép kiểm,0,0,0,1,0
+Net-(J3-D+),Đạt trong phép kiểm,0,0,0,0,0
+Net-(J3-D-),Cần xác minh,0,0.002027,0,0,0
+Net-(J4-Pad10),Cần xác minh,10.852636,2.171547,0,0,0
+Net-(J4-Pad11),Cần xác minh,5.23859,1.048209,0,0,0
+Net-(J4-RD+),Cần xác minh,0.688577,0.147781,0,0,0
+Net-(J4-RD-),Cần xác minh,0,0.012563,0,0,0
+Net-(P1-EN),Đạt trong phép kiểm,0,1e-05,0,2,0
+Net-(P1-RXD),Cần xác minh,0,0,2,2,1
+Net-(P1-TXD),Đạt trong phép kiểm,0,0,0,2,0
+Net-(P3-Pad2),Cần xác minh,0,0,0,1,1
+Net-(P4-Pad2),Đạt trong phép kiểm,0,0,0,1,0
+Net-(Q3-B),Đạt trong phép kiểm,0,0,0,2,0
+Net-(Q5-B),Đạt trong phép kiểm,0,0,0,0,0
+Net-(Q5-C),Đạt trong phép kiểm,0,0,0,0,0
+Net-(Q6-B),Đạt trong phép kiểm,0,0,0,0,0
+Net-(Q6-C),Đạt trong phép kiểm,0,0,0,0,0
+Net-(R118-Pad1),Cần xác minh,11.980041,2.995821,2,3,1
+Net-(R119-Pad2),Cần xác minh,0,0,2,4,1
+Net-(R72-Pad1),Đạt trong phép kiểm,0,0,0,0,0
+Net-(U1-ENA),Đạt trong phép kiểm,0,0,0,0,0
+Net-(U1-VSENSE),Đạt trong phép kiểm,0,0,0,0,0
+Net-(U12-EXRES1),Đạt trong phép kiểm,0,0,0,0,0
+Net-(U12-PMODE0),Đạt trong phép kiểm,0,0,0,0,0
+Net-(U12-PMODE1),Đạt trong phép kiểm,0,0,0,0,0
+Net-(U12-PMODE2),Đạt trong phép kiểm,0,0,0,0,0
+Net-(U13-IN+),Đạt trong phép kiểm,0,0,0,0,0
+Net-(U13-OUT),Đạt trong phép kiểm,0,0,0,0,0
+Net-(U14-IN+),Đạt trong phép kiểm,0,0,0,0,0
+Net-(U14-OUT),Đạt trong phép kiểm,0,0,0,0,0
+Net-(U15-IN+),Đạt trong phép kiểm,0,0,0,0,0
+Net-(U15-OUT),Đạt trong phép kiểm,0,0,0,0,0
+Net-(U2-R2IN),Cần xác minh,0,0.006888,1,2,1
+Net-(U2-T2OUT),Đạt trong phép kiểm,0,0,0,0,0
+Net-(U3-ALERT),Đạt trong phép kiểm,0,0,0,2,0
+Net-(U3-MO),Cần xác minh,0,0.009243,0,2,1
+Net-(U3-OSC),Đạt trong phép kiểm,0,0,0,0,0
+Net-(U4-CTS#),Đạt trong phép kiểm,0,0,0,2,0
+Net-(U4-RTS#),Đạt trong phép kiểm,0,0,0,2,0
+Net-(U8-B0),Đạt trong phép kiểm,0,0,0,0,0
+Net-(U8-B1),Đạt trong phép kiểm,0,0,0,0,0
+Net-(U8-B2),Đạt trong phép kiểm,0,0,0,0,0
+Net-(U8-B3),Đạt trong phép kiểm,0,0,0,0,0
+Net-(U9-A0),Đạt trong phép kiểm,0,0,0,0,0
+Net-(U9-A1),Đạt trong phép kiểm,0,0,0,0,0
+Net-(U9-A2),Đạt trong phép kiểm,0,0,0,0,0
+Net-(U9-P03),Cần xác minh,2.28215,0.472942,5,5,0
+Net-(U9-P04),Cần xác minh,11.811821,2.390361,2,2,0

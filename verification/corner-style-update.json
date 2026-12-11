@@ -1,0 +1,156 @@
+{
+  "rules": [
+    "E08a",
+    "E08b",
+    "E08c"
+  ],
+  "preserved_user_routing": true,
+  "edits": [
+    {
+      "kind": "constant_width_45_turn",
+      "net": "+3.3",
+      "layer": "F.Cu",
+      "old_corner": [
+        73,
+        21.95
+      ],
+      "width": 0.2,
+      "path": [
+        [
+          73,
+          22.9
+        ],
+        [
+          73.0,
+          22.19
+        ],
+        [
+          72.76,
+          21.95
+        ],
+        [
+          72,
+          21.95
+        ]
+      ]
+    },
+    {
+      "kind": "constant_width_45_turn",
+      "net": "+3.3",
+      "layer": "F.Cu",
+      "old_corner": [
+        74.5,
+        21
+      ],
+      "width": 0.2,
+      "path": [
+        [
+          74.5,
+          22.9
+        ],
+        [
+          74.5,
+          21.24
+        ],
+        [
+          74.74,
+          21.0
+        ],
+        [
+          76.75,
+          21
+        ]
+      ]
+    },
+    {
+      "kind": "constant_width_45_turn",
+      "net": "+24",
+      "layer": "F.Cu",
+      "old_corner": [
+        99.4,
+        24.15
+      ],
+      "width": 0.6,
+      "path": [
+        [
+          99.4,
+          29.3
+        ],
+        [
+          99.4,
+          24.87
+        ],
+        [
+          98.68,
+          24.15
+        ],
+        [
+          98,
+          24.15
+        ]
+      ]
+    },
+    {
+      "kind": "constant_width_45_turn",
+      "net": "Net-(D10-A)",
+      "layer": "In2.Cu",
+      "old_corner": [
+        105.25,
+        26.7
+      ],
+      "width": 0.5,
+      "path": [
+        [
+          86.0875,
+          26.7
+        ],
+        [
+          104.65,
+          26.7
+        ],
+        [
+          105.25,
+          27.3
+        ],
+        [
+          105.25,
+          35.5
+        ]
+      ]
+    },
+    {
+      "kind": "T_junction_two_filled_45_corners",
+      "net": "Net-(D10-A)",
+      "layer": "F.Cu",
+      "junction": [
+        110.2,
+        29.5
+      ],
+      "width": 1.5,
+      "gussets": [
+        [
+          [
+            108.4,
+            29.5
+          ],
+          [
+            110.2,
+            27.7
+          ]
+        ],
+        [
+          [
+            108.4,
+            29.5
+          ],
+          [
+            110.2,
+            31.3
+          ]
+        ]
+      ],
+      "lower_trunk_jog_moved_below_junction": true
+    }
+  ],
+  "board_sha256": "74af643d89392c5db3f72f944c6cb94c16ca9415bd58431e78958e8b59af172a"
+}

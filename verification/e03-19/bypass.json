@@ -1,0 +1,153 @@
+{
+  "sha": "b7985701d4d6e5f44555d2b2abba7a8387dd2499321f8341e43dae207c86b7f8",
+  "path": {
+    "C9": {
+      "radius_mm": 0.75,
+      "barrels": [],
+      "start": "C9.1",
+      "end": "U1.6",
+      "start_xy": [
+        98.0,
+        29.75
+      ],
+      "end_xy": [
+        95.7,
+        24.635
+      ]
+    },
+    "C10": {
+      "radius_mm": 0.75,
+      "barrels": [],
+      "start": "C10.1",
+      "end": "U1.6",
+      "start_xy": [
+        98.0,
+        26.05
+      ],
+      "end_xy": [
+        95.7,
+        24.635
+      ]
+    },
+    "C26": {
+      "radius_mm": 0.75,
+      "barrels": [
+        "1499fe0f-dacf-5fde-9792-bdfa211767f7",
+        "U3.4"
+      ],
+      "start": "C26.2",
+      "end": "U3.4",
+      "start_xy": [
+        118.0,
+        63.0
+      ],
+      "end_xy": [
+        112.0,
+        62.0
+      ]
+    },
+    "C50": {
+      "radius_mm": 1.0,
+      "barrels": [
+        "321be87b-b16e-55fe-803e-6e5b9f4235c1",
+        "U3.4"
+      ],
+      "start": "C50.2",
+      "end": "U3.4",
+      "start_xy": [
+        118.0,
+        79.0
+      ],
+      "end_xy": [
+        112.0,
+        62.0
+      ]
+    },
+    "C40": {
+      "radius_mm": 2.0,
+      "barrels": [
+        "a79f4d84-f41e-55c9-af4c-5dc2ea3e42b2",
+        "b3fb3d79-b9e3-5a3c-9a54-b2d3baf76050"
+      ],
+      "start": "C40.1",
+      "end": "U12.19",
+      "start_xy": [
+        45.85,
+        33.0
+      ],
+      "end_xy": [
+        50.8375,
+        30.25
+      ]
+    },
+    "C41": {
+      "radius_mm": 2.0,
+      "barrels": [
+        "a79f4d84-f41e-55c9-af4c-5dc2ea3e42b2",
+        "b3fb3d79-b9e3-5a3c-9a54-b2d3baf76050"
+      ],
+      "start": "C41.1",
+      "end": "U12.19",
+      "start_xy": [
+        46.55,
+        30.85
+      ],
+      "end_xy": [
+        50.8375,
+        30.25
+      ]
+    },
+    "C74": {
+      "radius_mm": 1.0,
+      "barrels": [
+        "7183f4f6-198e-5e45-8116-96227841f245",
+        "4accb987-45f2-507b-8d52-5c2b5752ed48"
+      ],
+      "start": "C74.1",
+      "end": "U12.29",
+      "start_xy": [
+        46.275,
+        39.7875
+      ],
+      "end_xy": [
+        54.25,
+        34.1625
+      ]
+    },
+    "C56": {
+      "radius_mm": 1.0,
+      "barrels": [
+        "d9fe2844-7899-5b23-992f-68339e46c15b",
+        "221ede3b-cc28-5a69-bea8-65b02d44211e"
+      ],
+      "start": "C56.1",
+      "end": "U4.3",
+      "start_xy": [
+        71.15,
+        24.3
+      ],
+      "end_xy": [
+        74.0,
+        22.9
+      ]
+    },
+    "C57": {
+      "radius_mm": 1.5,
+      "barrels": [
+        "07f09dd8-032e-5374-9129-b901329a9a21",
+        "221ede3b-cc28-5a69-bea8-65b02d44211e"
+      ],
+      "start": "C57.1",
+      "end": "U4.3",
+      "start_xy": [
+        76.9,
+        29.7
+      ],
+      "end_xy": [
+        74.0,
+        22.9
+      ]
+    }
+  },
+  "method": "Continuous grounded full-thickness on same layer or physically intersecting plated annuli. The search clips a corridor between capacitor and IC ground pads, erodes copper by 0.025 mm and requires a positive contact area over 0.001 mm2. Reported radius is a search distance, not a fabrication tolerance or an inductance measurement."
+}

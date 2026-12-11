@@ -1,0 +1,149 @@
+{
+  "board_sha256": "1c736fee2771e13dbfbab61308368a14bf50ce2dd5f1d79209652caca6a90da9",
+  "status": "APPROVED_POWER_WITH_REQUESTED_VIN_POLYGON",
+  "size_mm": [
+    120,
+    115
+  ],
+  "copper_layers": [
+    "F.Cu",
+    "In1.Cu",
+    "In2.Cu",
+    "B.Cu"
+  ],
+  "footprints_top": 263,
+  "footprints_bottom": 0,
+  "tracks": 203,
+  "vias": 120,
+  "zones": 28,
+  "tracks_by_layer": {
+    "F.Cu": 193,
+    "B.Cu": 7,
+    "In2.Cu": 3
+  },
+  "power_nets": [
+    "+24",
+    "+3.3",
+    "+3.3_MCU_Ex",
+    "+5",
+    "/MOTOR TB6600HG/VMOTOR",
+    "/MOTOR TB6600HG/VREG_5V",
+    "/VH",
+    "3.3VA",
+    "Net-(D1-BOT)",
+    "Net-(D10-A)",
+    "Net-(JDC1-T)",
+    "Net-(U1-BOOT)"
+  ],
+  "native_unconnected_power": 0,
+  "native_unconnected_other": 436,
+  "native_drc_existing": {
+    "annular_width": 2,
+    "clearance": 20,
+    "drill_out_of_range": 12,
+    "padstack": 2
+  },
+  "native_drc_new": 0,
+  "native_schematic_parity_warnings": [
+    {
+      "description": "Footprint attributes don't match symbol: 'Exclude from bill of materials' settings differ",
+      "items": [
+        {
+          "description": "Footprint TP1",
+          "pos": {
+            "x": 91.0,
+            "y": 66.0
+          },
+          "uuid": "271308da-106c-539b-b9d4-89c5c36b46cd"
+        }
+      ],
+      "severity": "warning",
+      "type": "footprint_symbol_mismatch"
+    },
+    {
+      "description": "Footprint attributes don't match symbol: 'Exclude from bill of materials' settings differ",
+      "items": [
+        {
+          "description": "Footprint TP2",
+          "pos": {
+            "x": 89.0,
+            "y": 53.0
+          },
+          "uuid": "17ebc8ab-4b05-5f13-8188-0c55c86f5e61"
+        }
+      ],
+      "severity": "warning",
+      "type": "footprint_symbol_mismatch"
+    },
+    {
+      "description": "Footprint attributes don't match symbol: 'Exclude from bill of materials' settings differ",
+      "items": [
+        {
+          "description": "Footprint TP3",
+          "pos": {
+            "x": 104.0,
+            "y": 90.0
+          },
+          "uuid": "1ffe8a61-fe32-547e-898f-8792f0c0f7ad"
+        }
+      ],
+      "severity": "warning",
+      "type": "footprint_symbol_mismatch"
+    },
+    {
+      "description": "Footprint attributes don't match symbol: 'Exclude from bill of materials' settings differ",
+      "items": [
+        {
+          "description": "Footprint TP4",
+          "pos": {
+            "x": 115.0,
+            "y": 90.0
+          },
+          "uuid": "158fc239-d91a-5d8d-b87d-66abeb45c4ff"
+        }
+      ],
+      "severity": "warning",
+      "type": "footprint_symbol_mismatch"
+    }
+  ],
+  "silkscreen_violations": 0,
+  "pad_net_mapping_preserved": 844,
+  "ground_tracks_vias_zones": 0,
+  "signal_tracks": 0,
+  "model_instances_checked": 257,
+  "modeled_body_aabb_overlaps": 0,
+  "courtyard_overlaps": [],
+  "input_24v_max_a": 2,
+  "decoupling_feed_order_verified": true,
+  "short_ground_escape_dry_runs": 27,
+  "limits": [
+    "Power review only; signals and GND pending.",
+    "36 existing footprint DRC violations and 4 pre-existing testpoint BOM parity warnings remain.",
+    "Polygon trunk-width audit excludes pad thermals, vias and terminal fanouts; it is not thermal/current signoff.",
+    "Some 3D models are illustrative. No fabrication release."
+  ],
+  "rules_document": "PCB_RULES.md",
+  "corners_constant_width_45_updated": 4,
+  "T_junction_45_corners_added": 2,
+  "user_manual_routing_preserved": true,
+  "pad_exits_updated": [
+    "C31.2",
+    "U12.28",
+    "C2.1",
+    "C56.2",
+    "C61.1",
+    "C44.1",
+    "C57.2",
+    "C65.1",
+    "C66.1",
+    "C67.1",
+    "C69.1",
+    "C13.2",
+    "C14.2",
+    "C4.2",
+    "C42.2"
+  ],
+  "power_approval_date": "2026-12-08",
+  "approved_power_board_sha256": "da7f79594765716be4acc65102cc543ac2188e7f147c61bb70c7b5a4669dc6ee",
+  "change_reference": "buck-vin-polygon.json"
+}

@@ -1,0 +1,136 @@
+{
+  "board_sha256": "334195c81583a48ac7a7eb776cfb8b78cd8b51b3d781bd674129821599dc26a5",
+  "replacement_only": [
+    {
+      "net": "/IO7",
+      "signal_layer": "F.Cu",
+      "path_mm": 27.0962,
+      "adjacent_uncovered_outside_antipads_mm": 0.0,
+      "adjacent_longest_mm": 0,
+      "In1_uncovered_outside_antipads_mm": 0.0,
+      "In1_separated_by_other_copper_if_B": false,
+      "gaps": []
+    },
+    {
+      "net": "/IO7",
+      "signal_layer": "B.Cu",
+      "path_mm": 5.25,
+      "adjacent_uncovered_outside_antipads_mm": 0.344,
+      "adjacent_longest_mm": 0.1742,
+      "In1_uncovered_outside_antipads_mm": 0.0,
+      "In1_separated_by_other_copper_if_B": true,
+      "gaps": [
+        {
+          "mm": 0.1698,
+          "from_xy": [
+            42.25,
+            33.620669
+          ],
+          "to_xy": [
+            42.25,
+            33.7905
+          ]
+        },
+        {
+          "mm": 0.1742,
+          "from_xy": [
+            42.25,
+            37.7051372274905
+          ],
+          "to_xy": [
+            42.25,
+            37.879331
+          ]
+        }
+      ]
+    },
+    {
+      "net": "/IO7",
+      "signal_layer": "In2.Cu",
+      "path_mm": 18.3462,
+      "adjacent_uncovered_outside_antipads_mm": 2.4166,
+      "adjacent_longest_mm": 1.4156,
+      "In1_uncovered_outside_antipads_mm": 0.0,
+      "In1_separated_by_other_copper_if_B": false,
+      "gaps": [
+        {
+          "mm": 1.001,
+          "from_xy": [
+            42.75,
+            41.4995
+          ],
+          "to_xy": [
+            42.75,
+            42.5005
+          ]
+        },
+        {
+          "mm": 1.4156,
+          "from_xy": [
+            48.09218150320248,
+            43.75
+          ],
+          "to_xy": [
+            49.50781327276401,
+            43.75
+          ]
+        }
+      ]
+    },
+    {
+      "net": "/IO38",
+      "signal_layer": "F.Cu",
+      "path_mm": 7.7123,
+      "adjacent_uncovered_outside_antipads_mm": 0.0,
+      "adjacent_longest_mm": 0,
+      "In1_uncovered_outside_antipads_mm": 0.0,
+      "In1_separated_by_other_copper_if_B": false,
+      "gaps": []
+    },
+    {
+      "net": "/IO38",
+      "signal_layer": "In2.Cu",
+      "path_mm": 25.2907,
+      "adjacent_uncovered_outside_antipads_mm": 1.0011,
+      "adjacent_longest_mm": 1.0011,
+      "In1_uncovered_outside_antipads_mm": 0.0,
+      "In1_separated_by_other_copper_if_B": false,
+      "gaps": [
+        {
+          "mm": 1.0011,
+          "from_xy": [
+            51.9148425,
+            27.1648425
+          ],
+          "to_xy": [
+            52.622735693555455,
+            27.87273569355546
+          ]
+        }
+      ]
+    }
+  ],
+  "power_bridges": [
+    {
+      "net": "+3.3_MCU_Ex",
+      "layer": "B.Cu",
+      "width": 0.6,
+      "length_mm": 2.2627,
+      "pads_net_groups": 1
+    },
+    {
+      "net": "+3.3_MCU_Ex",
+      "layer": "B.Cu",
+      "width": 0.6,
+      "length_mm": 2.3728,
+      "pads_net_groups": 1
+    },
+    {
+      "net": "3.3VA",
+      "layer": "B.Cu",
+      "width": 0.6,
+      "length_mm": 1.5076,
+      "pads_net_groups": 1
+    }
+  ]
+}

@@ -1,0 +1,74 @@
+﻿Net,Lớp,X đầu,Y đầu,X cuối,Y cuối,Nội dung
+Net-(C37-Pad2),B.Cu,54.87,14.45,54.87,15.816667,Chưa lần được đồng GND dọc đoạn
+Net-(C37-Pad2),B.Cu,54.87,15.816667,54.87,17.183333,Chưa lần được đồng GND dọc đoạn
+Net-(C37-Pad2),B.Cu,54.87,17.183333,54.87,18.55,Chưa lần được đồng GND dọc đoạn
+Net-(C37-Pad2),B.Cu,54.87,15.47063,54.47,18.95,Khoảng chưa chứng minh trên hình chiếu
+Net-(C37-Pad2),B.Cu,59.27952,20.10452,60.36902,21.19402,Khoảng chưa chứng minh trên hình chiếu
+Net-(C37-Pad2),B.Cu,61.19502,22.02002,64.47936,24.3,Khoảng chưa chứng minh trên hình chiếu
+Net-(C37-Pad2),B.Cu,54.321019,19.396019,54.454891,19.529891,Khung bao phần bề rộng đồng tín hiệu chưa xác minh
+Net-(C37-Pad2),B.Cu,49.323564,18.8,54.619679,19.1,Khung bao phần bề rộng đồng tín hiệu chưa xác minh
+Net-(C37-Pad2),B.Cu,55.248564,19.675,55.270009,19.975,Khung bao phần bề rộng đồng tín hiệu chưa xác minh
+Net-(C37-Pad2),B.Cu,54.320321,18.400321,55.019679,19.099679,Khung bao phần bề rộng đồng tín hiệu chưa xác minh
+Net-(C37-Pad2),B.Cu,54.32,18.800321,54.61994,19.531416,Khung bao phần bề rộng đồng tín hiệu chưa xác minh
+Net-(C37-Pad2),B.Cu,63.325321,24.15,64.501436,24.45,Khung bao phần bề rộng đồng tín hiệu chưa xác minh
+Net-(C37-Pad2),B.Cu,54.72,15.459826,55.02,18.699679,Khung bao phần bề rộng đồng tín hiệu chưa xác minh
+Net-(C37-Pad2),B.Cu,59.067388,20.10452,63.624679,24.449679,Khung bao phần bề rộng đồng tín hiệu chưa xác minh
+Net-(C39-Pad2),In2.Cu,56.14,16.99,55.53,16.38,Chưa lần được đồng GND dọc đoạn
+Net-(C39-Pad2),In2.Cu,55.53,16.38,54.92,15.77,Chưa lần được đồng GND dọc đoạn
+Net-(C39-Pad2),In2.Cu,54.92,15.77,53.688333,15.77,Chưa lần được đồng GND dọc đoạn
+Net-(C39-Pad2),In2.Cu,53.688333,15.77,52.456667,15.77,Chưa lần được đồng GND dọc đoạn
+Net-(C39-Pad2),In2.Cu,52.456667,15.77,51.225,15.77,Chưa lần được đồng GND dọc đoạn
+Net-(C39-Pad2),In2.Cu,51.225,15.77,49.993333,15.77,Chưa lần được đồng GND dọc đoạn
+Net-(C39-Pad2),In2.Cu,49.993333,15.77,48.761667,15.77,Chưa lần được đồng GND dọc đoạn
+Net-(C39-Pad2),In2.Cu,48.761667,15.77,47.53,15.77,Chưa lần được đồng GND dọc đoạn
+Net-(C39-Pad2),via,46.25,17.05,46.25,17.05,"Đổi lớp, chưa chứng minh chuyển tiếp GND"
+Net-(C39-Pad2),In2.Cu,55.4183,16.2683,46.61815,16.68185,Khoảng chưa chứng minh trên hình chiếu
+Net-(C39-Pad2),B.Cu,43.200321,17.296472,46.003528,20.099679,Khung bao phần bề rộng đồng tín hiệu chưa xác minh
+Net-(C39-Pad2),B.Cu,43.2,19.800321,43.5,22.413936,Khung bao phần bề rộng đồng tín hiệu chưa xác minh
+Net-(C39-Pad2),In2.Cu,54.770321,15.620321,55.532011,16.382011,Khung bao phần bề rộng đồng tín hiệu chưa xác minh
+Net-(C39-Pad2),In2.Cu,46.496472,15.620321,47.679679,16.803528,Khung bao phần bề rộng đồng tín hiệu chưa xác minh
+Net-(C39-Pad2),In2.Cu,47.380321,15.62,55.069679,15.92,Khung bao phần bề rộng đồng tín hiệu chưa xác minh
+Net-(J4-Pad10),F.Cu,59.59,3.21,59.59,4.25,Chưa lần được đồng GND dọc đoạn
+Net-(J4-Pad10),F.Cu,59.59,4.25,60.215,4.875,Chưa lần được đồng GND dọc đoạn
+Net-(J4-Pad10),F.Cu,60.215,4.875,60.84,5.5,Chưa lần được đồng GND dọc đoạn
+Net-(J4-Pad10),F.Cu,60.84,5.5,62.06,5.5,Chưa lần được đồng GND dọc đoạn
+Net-(J4-Pad10),F.Cu,62.06,5.5,63.28,5.5,Chưa lần được đồng GND dọc đoạn
+Net-(J4-Pad10),F.Cu,63.28,5.5,64.5,5.5,Chưa lần được đồng GND dọc đoạn
+Net-(J4-Pad10),F.Cu,59.66803,4.32803,64.49998,5.5,Khoảng chưa chứng minh trên hình chiếu
+Net-(J4-Pad10),F.Cu,66.0,9.35792,66.0,12.94207,Khoảng chưa chứng minh trên hình chiếu
+Net-(J4-Pad10),F.Cu,59.529118,4.328993,59.650882,4.349692,Khung bao phần bề rộng đồng tín hiệu chưa xác minh
+Net-(J4-Pad10),F.Cu,59.527478,4.312123,60.939692,5.599692,Khung bao phần bề rộng đồng tín hiệu chưa xác minh
+Net-(J4-Pad10),F.Cu,60.740308,5.4,64.49998,5.6,Khung bao phần bề rộng đồng tín hiệu chưa xác minh
+Net-(J4-Pad10),F.Cu,65.9,9.208263,66.1,13.091736,Khung bao phần bề rộng đồng tín hiệu chưa xác minh
+Net-(J4-Pad11),F.Cu,51.41,4.2375,50.86,4.7875,Chưa lần được đồng GND dọc đoạn
+Net-(J4-Pad11),F.Cu,50.86,4.7875,50.31,5.3375,Chưa lần được đồng GND dọc đoạn
+Net-(J4-Pad11),F.Cu,51.41,3.21,51.41,4.2375,Chưa lần được đồng GND dọc đoạn
+Net-(J4-Pad11),F.Cu,50.31,5.3375,48.9325,5.3375,Chưa lần được đồng GND dọc đoạn
+Net-(J4-Pad11),F.Cu,48.9325,5.3375,47.555,5.3375,Chưa lần được đồng GND dọc đoạn
+Net-(J4-Pad11),F.Cu,47.555,5.3375,46.1775,5.3375,Chưa lần được đồng GND dọc đoạn
+Net-(J4-Pad11),F.Cu,51.32018,4.32732,46.50002,5.3375,Khoảng chưa chứng minh trên hình chiếu
+Net-(J4-Pad11),F.Cu,50.210308,4.310268,51.459278,5.437192,Khung bao phần bề rộng đồng tín hiệu chưa xác minh
+Net-(J4-Pad11),F.Cu,51.373054,4.330318,51.446946,4.337192,Khung bao phần bề rộng đồng tín hiệu chưa xác minh
+Net-(J4-Pad11),F.Cu,46.50002,5.2375,50.409692,5.4375,Khung bao phần bề rộng đồng tín hiệu chưa xác minh
+Net-(J4-RD+),F.Cu,52.19,16.399999,53.01,15.58,Chưa lần được đồng GND dọc đoạn
+Net-(J4-RD+),F.Cu,52.19,19.49,52.19,18.46,Chưa lần được đồng GND dọc đoạn
+Net-(J4-RD+),F.Cu,52.19,18.46,52.19,17.429999,Chưa lần được đồng GND dọc đoạn
+Net-(J4-RD+),F.Cu,52.19,17.429999,52.19,16.399999,Chưa lần được đồng GND dọc đoạn
+Net-(J4-RD+),F.Cu,53.01,15.58,54.1,15.58,Chưa lần được đồng GND dọc đoạn
+Net-(J4-RD+),F.Cu,54.1,15.58,55.19,15.58,Chưa lần được đồng GND dọc đoạn
+Net-(J4-RD+),F.Cu,55.19,15.58,56.28,15.58,Chưa lần được đồng GND dọc đoạn
+Net-(J4-RD+),F.Cu,56.28,15.58,56.845,15.015,Chưa lần được đồng GND dọc đoạn
+Net-(J4-RD+),F.Cu,56.845,15.015,57.41,14.45,Chưa lần được đồng GND dọc đoạn
+Net-(J4-RD+),F.Cu,52.26324,19.56324,52.19,18.905,Khoảng chưa chứng minh trên hình chiếu
+Net-(J4-RD+),F.Cu,52.0825,18.905,52.2975,19.597169,Khung bao phần bề rộng đồng tín hiệu chưa xác minh
+Net-(J4-RD+),F.Cu,52.082831,19.382831,52.365856,19.612659,Khung bao phần bề rộng đồng tín hiệu chưa xác minh
+Net-(J4-RD-),F.Cu,54.89217,16.395,54.89217,16.7,Chưa lần được đồng GND dọc đoạn
+Net-(J4-RD-),F.Cu,54.60217,16.99,53.6,16.99,Chưa lần được đồng GND dọc đoạn
+Net-(J4-RD-),F.Cu,52.605,16.572,53.182,15.995,Chưa lần được đồng GND dọc đoạn
+Net-(J4-RD-),F.Cu,54.49217,15.995,54.89217,16.395,Chưa lần được đồng GND dọc đoạn
+Net-(J4-RD-),F.Cu,53.182,15.995,54.49217,15.995,Chưa lần được đồng GND dọc đoạn
+Net-(J4-RD-),F.Cu,52.605,18.61,52.605,17.591,Chưa lần được đồng GND dọc đoạn
+Net-(J4-RD-),F.Cu,52.605,17.591,52.605,16.572,Chưa lần được đồng GND dọc đoạn
+Net-(J4-RD-),F.Cu,54.89217,16.7,54.60217,16.99,Chưa lần được đồng GND dọc đoạn
+Net-(J4-RD-),F.Cu,52.747972,18.905,53.110221,18.980573,Khung bao phần bề rộng đồng tín hiệu chưa xác minh
+Net-(J4-RD-),F.Cu,52.947831,18.9525,53.126686,19.107912,Khung bao phần bề rộng đồng tín hiệu chưa xác minh

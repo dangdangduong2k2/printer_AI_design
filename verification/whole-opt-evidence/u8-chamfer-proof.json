@@ -1,0 +1,45 @@
+{
+  "sha": "186c9b1d7a6322378d779c54c8b743c7f0bca50aa70d4c7882cbdd4a099ceedc",
+  "evidence": {
+    "G27": {
+      "net": "/IO8",
+      "pad": "U8.6",
+      "minimum_angles_before": [
+        107.03543508339091,
+        107.03543508338095,
+        107.03543508338457
+      ],
+      "minimum_angles_after": [
+        135.0,
+        135.0,
+        135.0
+      ],
+      "minimum_fixed_clearance_mm": [
+        0.5499999999999972,
+        "GND",
+        "afed0252-9691-50f2-879e-65892418f660"
+      ],
+      "delta_copper_mm2": 0.0854638430685078
+    },
+    "G28": {
+      "net": "/IO6",
+      "pad": "U8.4",
+      "minimum_angles_before": [
+        110.22383254730535,
+        110.22383254729803,
+        110.22383254730069
+      ],
+      "minimum_angles_after": [
+        135.0,
+        135.0,
+        135.0
+      ],
+      "minimum_fixed_clearance_mm": [
+        0.34634518838003453,
+        "GND",
+        "95e39382-23a3-577a-afa2-dc8b8974b082"
+      ],
+      "delta_copper_mm2": 0.14542118631633655
+    }
+  }
+}

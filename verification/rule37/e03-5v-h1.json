@@ -1,0 +1,71 @@
+{
+ "board_sha256": "334195c81583a48ac7a7eb776cfb8b78cd8b51b3d781bd674129821599dc26a5",
+ "net": "+5",
+ "name": "E03 +5 V local bridge to U8 and H1.17",
+ "signal_load": "H1.17 and buffer U8 logic supply",
+ "connected_5V_pads": 31,
+ "layer": "F.Cu",
+ "centerline_mm": 3.78033,
+ "routing_width_mm": 0.8,
+ "measured_midspan_contiguous_width_mm": 0.79999,
+ "width_test_positions": [
+  [
+   72.4446699141101,
+   77.875
+  ],
+  [
+   75.025,
+   77.875
+  ]
+ ],
+ "via_banks": [
+  {
+   "xy": [
+    72.0,
+    77.5
+   ],
+   "diameter_mm": 0.6,
+   "drill_mm": 0.3,
+   "plated_contact_sqmm": {
+    "F.Cu": 0.211632,
+    "In2.Cu": 0.211632
+   }
+  },
+  {
+   "xy": [
+    71.25,
+    77.5
+   ],
+   "diameter_mm": 0.6,
+   "drill_mm": 0.3,
+   "plated_contact_sqmm": {
+    "F.Cu": 0.211632,
+    "In2.Cu": 0.211632
+   }
+  },
+  {
+   "xy": [
+    75.625,
+    77.875
+   ],
+   "diameter_mm": 0.6,
+   "drill_mm": 0.3,
+   "plated_contact_sqmm": {
+    "F.Cu": 0.211632,
+    "In2.Cu": 0.211632
+   }
+  },
+  {
+   "xy": [
+    76.375,
+    77.625
+   ],
+   "diameter_mm": 0.6,
+   "drill_mm": 0.3,
+   "plated_contact_sqmm": {
+    "F.Cu": 0.211632,
+    "In2.Cu": 0.211632
+   }
+  }
+ ]
+}

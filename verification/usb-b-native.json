@@ -1,0 +1,32 @@
+{
+  "board_sha256": "f03b64325be02114f2ddd94293810642f82b7361d114ea1621d863ebb1078f66",
+  "paths": {
+    "/CH340_D+": {
+      "pin_path": [
+        "PUSB1.3",
+        "D13.2",
+        "U4.1"
+      ],
+      "length_mm": 13.845656,
+      "via_count": 0,
+      "longest_change_degrees": 45.0,
+      "uncovered_in1_including_pad_antipad_mm": 1.0255,
+      "uncovered_outside_own_connector_antipad_mm": 0.0,
+      "grounded_signal_protection": true
+    },
+    "/CH340_D-": {
+      "pin_path": [
+        "PUSB1.2",
+        "D12.2",
+        "U4.2"
+      ],
+      "length_mm": 11.638549,
+      "via_count": 0,
+      "longest_change_degrees": 45.0,
+      "uncovered_in1_including_pad_antipad_mm": 1.0255,
+      "uncovered_outside_own_connector_antipad_mm": 0.0,
+      "grounded_signal_protection": true
+    }
+  },
+  "intrapair_skew_mm": 2.207107
+}

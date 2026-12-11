@@ -1,0 +1,93 @@
+{
+  "components_source": 212,
+  "components_kicad": 212,
+  "pins_checked": 681,
+  "differences": [
+    [
+      "value",
+      "PUSB1",
+      "=VALUE",
+      "${ALTIUM_VALUE}"
+    ],
+    [
+      "pin_name",
+      "J4",
+      "8",
+      "CHS GND",
+      "CHS_GND"
+    ]
+  ],
+  "geometry": {
+    "junction": {
+      "source": 195,
+      "kicad": 195,
+      "missing": [],
+      "extra": []
+    },
+    "no_connect": {
+      "source": 19,
+      "kicad": 19,
+      "missing": [],
+      "extra": []
+    },
+    "labels": {
+      "source": 148,
+      "kicad": 148,
+      "missing": [],
+      "extra": []
+    },
+    "power": {
+      "source": 136,
+      "kicad": 136,
+      "missing": [],
+      "extra": []
+    },
+    "wire_segments": {
+      "source": 822,
+      "kicad": 822,
+      "missing": [],
+      "extra": []
+    }
+  },
+  "pin_type_mapping": [
+    [
+      "4",
+      "passive",
+      635
+    ],
+    [
+      "7",
+      "power_in",
+      10
+    ],
+    [
+      "2",
+      "output",
+      5
+    ],
+    [
+      "0",
+      "input",
+      13
+    ],
+    [
+      "3",
+      "open_collector",
+      2
+    ],
+    [
+      "1",
+      "bidirectional",
+      16
+    ]
+  ],
+  "net_connectivity": {
+    "source_groups": 186,
+    "kicad_groups": 186,
+    "source_multi_pin_nets": 142,
+    "kicad_multi_pin_nets": 142,
+    "missing_multi_pin_groups": [],
+    "extra_multi_pin_groups": [],
+    "source_only_singletons": []
+  }
+}

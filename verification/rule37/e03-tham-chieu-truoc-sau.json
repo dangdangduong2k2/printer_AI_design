@@ -1,0 +1,9 @@
+{
+ "baseline": "11574c6dc1389f0780f0de33fb9c5bc8ed36a9be4d440cb30c8677d8740ab47c",
+ "board_sha256": "334195c81583a48ac7a7eb776cfb8b78cd8b51b3d781bd674129821599dc26a5",
+ "unchanged_signal_segments_checked": 2040,
+ "signals_changed_outside_motor": [],
+ "different_connectivity_groups": [],
+ "new_uncovered_centerlines_on_unchanged_traces": [],
+ "by_net_layer": {}
+}

@@ -1,0 +1,704 @@
+﻿Net,Layer,X mm,Y mm,Chord angle,Geometric class,Actual boundary distance mm,Ring,Zones,Nearest same-net pad/via,Distance mm,Other net,Distance mm
+GND,F.Cu,9.737,62.2,89.7,zone boundary near same-net land,0.0,outside,Ground return F.Cu 84 | P1 RFID GND return,P1.4,0.027,Net-(P1-EN),0.4009
+GND,F.Cu,94.5,26.45,90.0,zone boundary near same-net land,0.0,outside,R37 U1 local input / catch diode return,U1.9,0.2016,Net-(U1-ENA),0.4906
+GND,F.Cu,91.85,26.25,90.0,zone boundary near same-net land,0.0,outside,R37 U1 local input / catch diode return,U1.9,0.0,Net-(U1-VSENSE),0.7763
+GND,F.Cu,91.85,21.75,90.0,zone boundary near same-net land,0.0,outside,R37 U1 local input / catch diode return,U1.9,0.0,Net-(U1-BOOT),0.7763
+GND,F.Cu,12.08,61.539,96.6,zone boundary near same-net land,0.0,outside,Ground return F.Cu 84 | P1 RFID GND return,424f7c26-47b9-5ac6-939b-eddf0b583c4f,0.0846,/IO1,0.4337
+GND,In1.Cu,53.103,18.999,0.0,zone clearance or keepout boundary,0.0,outside,PHY reference at magnetics exit | R37 reference In1.Cu,,9,,0.094
+GND,In1.Cu,99.04,55.869,0.0,zone clearance or keepout boundary,0.0002,outside,Motor PGND shunts and local SGND | TB6600 quiet VREF return,,9,+24,0.2274
+GND,In1.Cu,98.029,53.928,0.0,zone clearance or keepout boundary,0.0005,outside,Motor PGND shunts and local SGND | TB6600 quiet VREF return,,9,+24,0.2057
+GND,In1.Cu,111.737,53.0,24.5,zone clearance or keepout boundary,0.0,outside,Motor PGND shunts and local SGND | R37 reference In1.Cu,,9,/MOTOR TB6600HG/VMOTOR,0.2211
+GND,In1.Cu,110.787,53.0,24.5,zone clearance or keepout boundary,0.0,outside,Motor PGND shunts and local SGND | R37 reference In1.Cu,,9,/MOTOR TB6600HG/VMOTOR,0.2211
+GND,In1.Cu,109.837,53.0,24.5,zone clearance or keepout boundary,0.0,outside,Motor PGND shunts and local SGND | R37 reference In1.Cu,,9,/MOTOR TB6600HG/VMOTOR,0.2211
+GND,In1.Cu,108.887,53.0,24.5,zone clearance or keepout boundary,0.0,outside,Motor PGND shunts and local SGND | R37 reference In1.Cu,c0955764-07db-5a65-ac76-009ef85e9839,1.4874,/MOTOR TB6600HG/VMOTOR,0.2211
+GND,In1.Cu,110.964,53.0,29.1,zone clearance or keepout boundary,0.0,outside,Motor PGND shunts and local SGND | R37 reference In1.Cu,,9,/MOTOR TB6600HG/VMOTOR,0.2204
+GND,In1.Cu,110.014,53.0,29.1,zone clearance or keepout boundary,0.0,outside,Motor PGND shunts and local SGND | R37 reference In1.Cu,,9,/MOTOR TB6600HG/VMOTOR,0.2204
+GND,In1.Cu,109.064,53.0,29.1,zone clearance or keepout boundary,0.0,outside,Motor PGND shunts and local SGND | R37 reference In1.Cu,,9,/MOTOR TB6600HG/VMOTOR,0.2204
+GND,In1.Cu,111.914,53.0,29.1,zone clearance or keepout boundary,0.0,outside,Motor PGND shunts and local SGND | R37 reference In1.Cu,,9,/MOTOR TB6600HG/VMOTOR,0.2204
+GND,In1.Cu,46.5,18.905,90.0,zone clearance or keepout boundary,0.0,outside,R37 reference In1.Cu,2edf7745-599f-59dc-8911-15e1a4a14df1,1.4969,,0.0
+GND,In1.Cu,64.5,18.905,90.0,zone clearance or keepout boundary,0.0,outside,R37 reference In1.Cu,,9,,0.0
+GND,In2.Cu,26.044,40.486,0.0,zone clearance or keepout boundary,0.0004,outside,Ground return In2.Cu 69 | UART return beneath TX and RX,,9,/DIR,0.2604
+GND,In2.Cu,34.815,48.994,0.0,zone clearance or keepout boundary,0.0,outside,E03 TB6600 return In2.Cu 7 | Ground return In2.Cu 56 | UART return beneath TX and RX,,9,/Gap2,0.2599
+GND,In2.Cu,64.401,44.069,0.0,zone boundary near same-net land,0.0001,outside,R37 reference In2.Cu | UART return beneath TX and RX,9b6b1180-b869-5575-832a-a4be530ab3fa,0.2547,/IO0,0.8051
+GND,In2.Cu,16.256,42.266,0.0,zone boundary near same-net land,0.0001,outside,E03 TB6600 return In2.Cu 3 | R37 reference In2.Cu,95972803-b974-573e-89fe-4cefb669b4ee,0.4185,/IO1,0.4459
+GND,In2.Cu,112.18,83.868,0.0,zone boundary away from trace or polygon junction,0.0002,outside,Ground return In2.Cu 2 | R37 reference In2.Cu,,9,/MOTOR TB6600HG/B2,0.96
+GND,In2.Cu,37.689,60.199,0.0,zone boundary away from trace or polygon junction,0.0,outside,Ground return In2.Cu 59 | R37 reference In2.Cu,,9,/Gap2,0.461
+GND,In2.Cu,47.85,33.231,0.0,zone boundary away from trace or polygon junction,0.0,outside,Ethernet SPI adjacent reference 4 | R37 reference In2.Cu,a79f4d84-f41e-55c9-af4c-5dc2ea3e42b2,0.9231,3.3VA,0.4188
+GND,In2.Cu,32.837,50.972,0.0,zone clearance or keepout boundary,0.0005,outside,Ground return In2.Cu 56 | R37 adjacent ground 2 In2.Cu 0,,9,/Gap2,0.2599
+GND,In2.Cu,28.792,91.998,0.0,zone boundary away from trace or polygon junction,0.0003,outside,Ground return In2.Cu 73 | R37 reference In2.Cu,ac0fbb57-0b77-5aeb-8a9c-e5cd9c2c8f77,0.9569,/OPTICAL DIGITAL SENSORS/G1_LED_A,0.6162
+GND,In2.Cu,105.239,91.408,0.0,zone boundary away from trace or polygon junction,0.0001,outside,E03 TB6600 return In2.Cu 12 | R37 reference In2.Cu,29e8a473-5c13-5d92-8b86-4f8267ed570c,0.7941,Net-(U3-MO),0.7037
+GND,In2.Cu,96.976,103.628,0.0,zone boundary away from trace or polygon junction,0.0004,outside,Ground return In2.Cu 4 | R37 reference In2.Cu,,9,/STB2,0.4618
+GND,In2.Cu,18.662,80.591,0.0,zone boundary away from trace or polygon junction,0.0002,outside,Ground return In2.Cu 81 | R37 reference In2.Cu,,9,/Red,0.4325
+GND,In2.Cu,21.591,77.662,0.0,zone boundary away from trace or polygon junction,0.0002,outside,Ground return In2.Cu 81 | R37 reference In2.Cu,,9,/Red,0.4325
+GND,In2.Cu,67.1,37.231,0.0,zone boundary away from trace or polygon junction,0.0,outside,Ethernet SPI adjacent reference 1 | R37 reference In2.Cu,,9,+3.3_MCU_Ex,1.1
+GND,In2.Cu,91.168,76.126,0.0,zone boundary away from trace or polygon junction,0.0002,outside,Ground return In2.Cu 7 | R37 reference In2.Cu,b63091df-d062-55ac-b2e2-77db6954a861,1.0247,/MOTOR_RESET,0.4614
+GND,In2.Cu,55.75,80.1,0.0,zone boundary away from trace or polygon junction,0.0002,outside,Ground return In2.Cu 44 | R37 reference In2.Cu,83bf805f-cb93-5e23-8158-4f554d7131f8,1.375,/IO6,0.625
+GND,In2.Cu,90.809,78.537,0.0,zone boundary away from trace or polygon junction,0.0001,outside,Ground return In2.Cu 9 | R37 reference In2.Cu,cfb56afc-43ac-5eea-b927-679246683726,0.5676,/MOTOR_EN,0.9927
+GND,In2.Cu,24.234,75.312,0.0,zone boundary away from trace or polygon junction,0.0002,outside,Ground return In2.Cu 77 | R37 reference In2.Cu,12e4f8e5-f31e-53d7-b1b6-2c14e31ee1dc,1.2356,/Red,0.6396
+GND,In2.Cu,15.266,43.256,0.0,zone boundary near same-net land,0.0001,outside,E03 TB6600 return In2.Cu 3 | R37 reference In2.Cu,95972803-b974-573e-89fe-4cefb669b4ee,0.4185,/IO1,0.4459
+GND,In2.Cu,67.591,66.303,0.0,zone boundary away from trace or polygon junction,0.0,outside,Ground return In2.Cu 25 | R37 reference In2.Cu,079c6b8e-de18-52e0-9d99-b27527417a3c,1.4467,/MOTOR_TQ,0.453
+GND,In2.Cu,65.904,66.311,0.0,zone boundary away from trace or polygon junction,0.0005,outside,Ground return In2.Cu 32 | R37 reference In2.Cu,8941e11e-b4cc-57ea-af48-0c7c02170e8d,0.8941,/MOTOR_TQ,0.461
+GND,In2.Cu,19.055,72.586,0.0,zone boundary away from trace or polygon junction,0.0003,outside,Ground return In2.Cu 80 | R37 reference In2.Cu,,9,/Gap1,0.445
+GND,In2.Cu,20.145,72.586,0.0,zone boundary away from trace or polygon junction,0.0003,outside,Ground return In2.Cu 80 | R37 reference In2.Cu,,9,/Gap1,0.445
+GND,In2.Cu,67.481,32.6,0.0,zone boundary away from trace or polygon junction,0.0,outside,Ethernet SPI adjacent reference 1 | R37 reference In2.Cu,8c741d1c-b6e7-510f-8176-07fb3ca8fe45,0.8607,+5,0.6947
+GND,In2.Cu,44.173,37.204,0.0,zone boundary away from trace or polygon junction,0.0005,outside,Ethernet SPI adjacent reference 1 | R37 local return channel In2.Cu 6 | R37 reference In2.Cu,,9,3.3VA,0.4446
+GND,In2.Cu,8.193,44.203,0.0,zone boundary near same-net land,0.0,outside,E03 TB6600 return In2.Cu 4 | R37 reference In2.Cu,a3f52216-30d1-51ec-9996-d9b1dc4f863b,0.4042,+5,0.4472
+GND,In2.Cu,67.142,34.535,0.0,zone boundary near same-net land,0.0005,outside,"Ethernet SPI adjacent reference 1 | SPI return stitch In2.Cu [67.125, 34.875]",c5a5e03a-3868-5b68-b379-1b3d43e69b8e,0.0904,/W5500_MISO,0.2462
+GND,In2.Cu,26.745,84.763,0.0,zone boundary away from trace or polygon junction,0.0002,outside,Ground return In2.Cu 71 | R37 reference In2.Cu,9a84f27f-1b9c-54de-8ea5-eeecd0cba532,0.9981,/OPTICAL DIGITAL SENSORS/G1_SENSE,0.7712
+GND,In2.Cu,80.177,70.22,0.0,zone boundary away from trace or polygon junction,0.0001,outside,E03 TB6600 return In2.Cu 9 | R37 reference In2.Cu,,9,/IO42,0.5767
+GND,In2.Cu,35.817,57.446,0.0,zone boundary away from trace or polygon junction,0.0006,outside,Ground return In2.Cu 60 | R37 reference In2.Cu,,9,+5,0.446
+GND,In2.Cu,56.279,31.212,0.0,zone boundary away from trace or polygon junction,0.0001,outside,"Ethernet SPI adjacent reference 4 | SPI return stitch In2.Cu [57.625, 30.875]",ba99a19f-9f8b-5a2a-a478-7400a4a1c032,1.1377,/W5500_CLK,0.3437
+GND,In2.Cu,48.745,84.763,0.0,zone boundary away from trace or polygon junction,0.0001,outside,Ground return In2.Cu 46 | R37 reference In2.Cu,0e889c67-c13a-5da5-866a-143aacd502f7,0.9981,/OPTICAL DIGITAL SENSORS/G2_SENSE,0.5944
+GND,In2.Cu,97.484,103.787,0.0,zone boundary away from trace or polygon junction,0.0006,outside,Ground return In2.Cu 4 | R37 reference In2.Cu,H1.22,1.4653,/STB1,0.456
+GND,In2.Cu,64.5,22.985,0.0,zone boundary away from trace or polygon junction,0.0005,outside,Ground return In2.Cu 33 | R37 reference In2.Cu,,9,3.3VA,0.4844
+GND,In2.Cu,69.303,63.716,0.0,zone boundary away from trace or polygon junction,0.0001,outside,Ground return In2.Cu 28 | R37 reference In2.Cu,,9,/KEY,0.4438
+GND,In2.Cu,63.897,40.434,0.0,zone boundary away from trace or polygon junction,0.0,outside,Ethernet SPI adjacent reference 1 | R37 reference In2.Cu,b410b73f-29dc-5ad6-b7d9-6e0f8e4477c9,1.2426,+3.3_MCU_Ex,0.4564
+GND,In2.Cu,90.87,90.776,0.0,zone boundary near same-net land,0.0006,hole,E03 DIR paired via landing reference | E03 TB6600 return In2.Cu 13 | R37 reference In2.Cu,b311bfb9-3238-5ba1-a764-ae3e2ec92b85,0.2392,+5,0.4567
+GND,In2.Cu,40.288,23.871,0.0,zone boundary away from trace or polygon junction,0.0005,hole,Ground return In2.Cu 52 | R37 reference In2.Cu,ee975534-d0d3-550d-8445-5b13471a031e,0.7453,/ACT,0.4223
+GND,In2.Cu,62.582,45.885,0.0,zone boundary away from trace or polygon junction,0.0004,hole,IO0 sector return In2.Cu 2 | R37 reference In2.Cu | UART return beneath TX and RX,0f74c1cc-ff80-5a97-94b3-74baf16330d3,1.4958,/IO0,0.39
+GND,In2.Cu,106.794,86.637,0.0,zone boundary away from trace or polygon junction,0.0003,outside,Ground return In2.Cu 3 | R37 reference In2.Cu,,9,/MOTOR TB6600HG/VREG_5V,0.4725
+GND,In2.Cu,34.347,68.786,0.0,zone boundary away from trace or polygon junction,0.0005,outside,Ground return In2.Cu 63 | R37 reference In2.Cu,,9,/Green,0.436
+GND,In2.Cu,90.316,63.57,0.0,zone boundary away from trace or polygon junction,0.0005,outside,Ground return In2.Cu 12 | R37 reference In2.Cu,,9,/MOTOR TB6600HG/VREF,0.42
+GND,In2.Cu,107.414,86.449,0.0,zone boundary away from trace or polygon junction,0.0,outside,Ground return In2.Cu 3 | R37 reference In2.Cu,,9,Net-(U3-MO),0.461
+GND,In2.Cu,45.9,35.478,0.0,zone boundary near same-net land,0.0002,hole,Ethernet SPI adjacent reference 4 | R37 local return channel In2.Cu 6,6ffa2b02-7bda-50d0-a319-9d53484936e1,0.1765,3.3VA,0.5555
+GND,In2.Cu,45.74,35.385,0.0,zone boundary near same-net land,0.0005,outside,"Ethernet SPI adjacent reference 4 | SPI return stitch In2.Cu [45.5, 35.625]",6ffa2b02-7bda-50d0-a319-9d53484936e1,0.0898,3.3VA,0.4065
+GND,In2.Cu,22.945,36.5,0.0,zone boundary away from trace or polygon junction,0.0001,hole,IO0 sector return In2.Cu 2 | R37 reference In2.Cu | UART return beneath TX and RX,74cbef18-7c3d-5db7-907b-08acf11ab907,0.712,/TX,0.4132
+GND,In2.Cu,81.761,73.497,0.0,zone boundary away from trace or polygon junction,0.0004,outside,Ground return In2.Cu 21 | R37 reference In2.Cu,,9,/IO42,0.4204
+GND,In2.Cu,62.258,79.302,0.0,zone boundary away from trace or polygon junction,0.0001,outside,Ground return In2.Cu 36 | R37 reference In2.Cu,,9,/IO8,0.4614
+GND,In2.Cu,60.227,68.933,0.0,zone boundary away from trace or polygon junction,0.0001,outside,Ground return In2.Cu 35 | R37 reference In2.Cu,,9,/MOTOR_RESET,0.4614
+GND,In2.Cu,83.477,82.183,0.0,zone boundary away from trace or polygon junction,0.0001,outside,Ground return In2.Cu 18 | R37 reference In2.Cu,,9,/MOTOR_RESET,0.4614
+GND,In2.Cu,59.44,69.72,0.0,zone boundary away from trace or polygon junction,0.0002,outside,Ground return In2.Cu 38 | R37 reference In2.Cu,,9,/MOTOR_RESET,0.4515
+GND,In2.Cu,27.461,93.484,0.0,zone boundary away from trace or polygon junction,0.0006,outside,Ground return In2.Cu 74 | R37 reference In2.Cu,,9,/OPTICAL DIGITAL SENSORS/G1_LED_ADJ,0.4466
+GND,In2.Cu,62.344,68.865,0.0,zone boundary away from trace or polygon junction,0.0002,outside,Ground return In2.Cu 34 | R37 reference In2.Cu,,9,/M2,0.4302
+GND,In2.Cu,16.975,77.311,0.0,zone boundary away from trace or polygon junction,0.0004,outside,Ground return In2.Cu 82 | R37 reference In2.Cu,,9,Net-(P3-Pad2),0.425
+GND,In2.Cu,45.749,35.629,0.0,zone boundary near same-net land,0.0011,hole,"R37 local return channel In2.Cu 6 | SPI return stitch In2.Cu [45.5, 35.625]",6ffa2b02-7bda-50d0-a319-9d53484936e1,0.0,3.3VA,0.646
+GND,In2.Cu,28.564,77.708,0.0,zone boundary near same-net land,0.0009,outside,E03 TB6600 return In2.Cu 11 | R37 reference In2.Cu,929bef0e-7190-5cd5-ac54-677b6c102776,0.0,/IO6,0.7089
+GND,In2.Cu,66.897,34.623,0.0,zone boundary near same-net land,0.0,outside,"R37 reference In2.Cu | SPI return stitch In2.Cu [67.125, 34.875]",c5a5e03a-3868-5b68-b379-1b3d43e69b8e,0.0899,/W5500_MISO,0.4162
+GND,In2.Cu,45.504,35.874,0.0,zone boundary near same-net land,0.0011,outside,"R37 local return channel In2.Cu 6 | SPI return stitch In2.Cu [45.5, 35.625]",6ffa2b02-7bda-50d0-a319-9d53484936e1,0.0,3.3VA,0.6306
+GND,In2.Cu,91.244,68.384,0.0,zone boundary away from trace or polygon junction,0.0002,outside,Ground return In2.Cu 6 | R37 reference In2.Cu,574ae53b-ce94-5fae-8d02-0cea5a57ffed,1.366,/DIR,0.4197
+GND,In2.Cu,113.741,51.476,0.0,zone boundary away from trace or polygon junction,0.0004,outside,Ground return In2.Cu 1 | R37 reference In2.Cu,,9,/M1,0.4197
+GND,In2.Cu,27.869,92.384,0.0,zone boundary away from trace or polygon junction,0.0002,outside,Ground return In2.Cu 73 | R37 reference In2.Cu,ac0fbb57-0b77-5aeb-8a9c-e5cd9c2c8f77,1.1037,/OPTICAL DIGITAL SENSORS/G1_LED_ADJ,0.4197
+GND,In2.Cu,45.26,35.865,0.0,zone boundary near same-net land,0.0005,outside,"Ethernet SPI adjacent reference 4 | SPI return stitch In2.Cu [45.5, 35.625]",6ffa2b02-7bda-50d0-a319-9d53484936e1,0.0898,3.3VA,0.3877
+GND,In2.Cu,53.449,75.684,0.0,zone boundary away from trace or polygon junction,0.0001,outside,Ground return In2.Cu 45 | R37 reference In2.Cu,d142b04d-8c0e-5cba-a199-e4e0fc913448,1.2824,/IO8,0.4197
+GND,In2.Cu,7.203,45.193,1.1,zone boundary near same-net land,0.0,outside,E03 TB6600 return In2.Cu 4 | R37 reference In2.Cu,a3f52216-30d1-51ec-9996-d9b1dc4f863b,0.4042,+5,0.3988
+GND,In2.Cu,26.64,41.528,2.1,zone boundary away from trace or polygon junction,0.0002,outside,Ground return In2.Cu 69 | UART return beneath TX and RX,,9,+5,0.36
+GND,In2.Cu,85.834,74.114,4.7,zone boundary away from trace or polygon junction,0.0004,outside,Ground return In2.Cu 16 | R37 reference In2.Cu,,9,/IO7,0.4181
+GND,In2.Cu,60.16,32.875,6.0,zone boundary near same-net land,0.0,outside,"Ethernet SPI adjacent reference 3 | SPI return stitch In2.Cu [60.5, 32.875]",962e8612-5e33-5f8a-978f-c6d731a6196a,0.0904,/W5500_MISO,0.2783
+GND,In2.Cu,48.319,86.048,11.2,zone boundary away from trace or polygon junction,0.0002,outside,Ground return In2.Cu 47 | R37 reference In2.Cu,,9,/OPTICAL DIGITAL SENSORS/G2_SENSE,0.4155
+GND,In2.Cu,24.185,36.5,12.8,zone boundary away from trace or polygon junction,0.0001,hole,IO0 sector return In2.Cu 2 | R37 reference In2.Cu | UART return beneath TX and RX,69d88640-c40a-5a11-b40e-d3e897582746,1.1717,/RX,0.3958
+GND,In2.Cu,52.854,87.514,13.6,zone boundary away from trace or polygon junction,0.0006,outside,Ground return In2.Cu 47 | R37 reference In2.Cu,,9,/OPTICAL DIGITAL SENSORS/G2_SENSE,0.414
+GND,In2.Cu,30.854,87.514,13.6,zone boundary away from trace or polygon junction,0.0006,outside,Ground return In2.Cu 72 | R37 reference In2.Cu,,9,/OPTICAL DIGITAL SENSORS/G1_SENSE,0.414
+GND,In2.Cu,18.153,72.966,19.4,zone boundary away from trace or polygon junction,0.0,outside,Ground return In2.Cu 80 | R37 reference In2.Cu,,9,Net-(P3-Pad2),0.4123
+GND,In2.Cu,38.85,45.515,22.5,zone boundary away from trace or polygon junction,0.0,hole,Ethernet SPI adjacent reference 1 | R37 reference In2.Cu,d6ecf295-a984-5f7f-90ae-cf134a8e60d6,0.7727,/W5500_MOSI,0.3912
+GND,In2.Cu,23.444,36.539,22.5,zone boundary away from trace or polygon junction,0.0002,hole,R37 reference In2.Cu | UART return beneath TX and RX,74cbef18-7c3d-5db7-907b-08acf11ab907,1.1002,/TX,0.3909
+GND,In2.Cu,39.735,46.4,22.5,zone boundary near same-net land,0.0,hole,Ethernet SPI adjacent reference 1 | R37 reference In2.Cu,d6ecf295-a984-5f7f-90ae-cf134a8e60d6,0.3681,/W5500_MOSI,0.3912
+GND,In2.Cu,38.85,44.735,22.5,zone boundary away from trace or polygon junction,0.0,hole,Ethernet SPI adjacent reference 1 | R37 reference In2.Cu,6ca90dbc-9cb3-5fe9-90cf-df0236d407df,1.0834,/W5500_MISO,0.3912
+GND,In2.Cu,74.636,28.769,22.5,zone boundary away from trace or polygon junction,0.0002,outside,R37 reference In2.Cu | UART return beneath TX and RX,,9,/RX,0.3909
+GND,In2.Cu,74.269,29.136,22.5,zone boundary away from trace or polygon junction,0.0002,outside,R37 reference In2.Cu | UART return beneath TX and RX,,9,/RX,0.3909
+GND,In2.Cu,49.184,72.615,22.8,zone boundary away from trace or polygon junction,0.0001,hole,Ground return In2.Cu 48 | R37 reference In2.Cu,,9,+3.3,0.4129
+GND,In2.Cu,37.739,69.087,25.7,zone boundary away from trace or polygon junction,0.0004,outside,Ground return In2.Cu 61 | R37 reference In2.Cu,eb7cfe53-2ab6-5796-8ddb-d0868cd84a8c,1.3724,/Gap2,0.411
+GND,In2.Cu,22.011,75.085,27.4,zone boundary away from trace or polygon junction,0.0003,outside,Ground return In2.Cu 79 | R37 reference In2.Cu,12e4f8e5-f31e-53d7-b1b6-2c14e31ee1dc,1.0922,/Green,0.4098
+GND,In2.Cu,26.334,86.305,29.7,zone boundary away from trace or polygon junction,0.0001,outside,Ground return In2.Cu 72 | R37 reference In2.Cu,,9,/OPTICAL DIGITAL SENSORS/G1_SENSE,0.4098
+GND,In2.Cu,23.667,36.675,29.9,zone boundary away from trace or polygon junction,0.0004,hole,R37 reference In2.Cu | UART return beneath TX and RX,74cbef18-7c3d-5db7-907b-08acf11ab907,1.2512,/TX,0.4018
+GND,In2.Cu,90.865,69.459,36.3,zone boundary away from trace or polygon junction,0.0003,outside,Ground return In2.Cu 8 | R37 reference In2.Cu,aad9ac7a-0fda-529a-b69e-110e3bf085ea,0.5796,/DIR,0.4084
+GND,In2.Cu,48.5,58.294,36.7,zone boundary away from trace or polygon junction,0.0004,outside,R37 reference In2.Cu,,9,+3.3,0.5389
+GND,In2.Cu,35.219,46.564,38.8,zone boundary near same-net land,0.0004,outside,Ground return In2.Cu 66 | R37 reference In2.Cu,e2681b35-b040-5cf1-9415-749fd7367107,0.0001,/Gap2,0.3874
+GND,In2.Cu,58.771,78.946,41.5,zone boundary away from trace or polygon junction,0.0001,outside,Ground return In2.Cu 41 | R37 reference In2.Cu,,9,/IO6,0.4074
+GND,In2.Cu,39.765,74.201,42.1,zone boundary away from trace or polygon junction,0.0003,outside,Ground return In2.Cu 53 | R37 reference In2.Cu,b697990c-6a42-526b-9f41-7b79f6c1b2f2,1.156,/Red,0.4063
+GND,In2.Cu,40.252,40.333,43.6,zone boundary near same-net land,0.0,outside,Ethernet SPI adjacent reference 1 | R37 reference In2.Cu,df577846-cf3b-5996-b587-36fd68e4bd2d,0.0002,/IO7,0.4932
+GND,In2.Cu,40.582,40.002,43.9,zone boundary near same-net land,0.0001,outside,Ethernet SPI adjacent reference 1 | R37 reference In2.Cu,df577846-cf3b-5996-b587-36fd68e4bd2d,0.0001,/IO7,0.4925
+GND,In2.Cu,84.646,69.72,45.0,zone clearance or keepout boundary,0.0,outside,E03 TB6600 return In2.Cu 9 | Ground return In2.Cu 17,,9,/DIR,0.2599
+GND,In2.Cu,62.711,84.28,45.0,zone boundary away from trace or polygon junction,0.0003,outside,E03 TB6600 return In2.Cu 9 | R37 reference In2.Cu,,9,/IO6,0.3907
+GND,In2.Cu,67.336,84.28,45.0,zone boundary away from trace or polygon junction,0.0003,outside,E03 TB6600 return In2.Cu 9 | R37 reference In2.Cu,,9,/IO8,0.3907
+GND,In2.Cu,62.539,82.72,45.0,zone boundary away from trace or polygon junction,0.0003,outside,E03 TB6600 return In2.Cu 9 | R37 reference In2.Cu,,9,/IO6,0.3907
+GND,In2.Cu,67.164,82.72,45.0,zone boundary away from trace or polygon junction,0.0003,outside,E03 TB6600 return In2.Cu 9 | R37 reference In2.Cu,,9,/IO8,0.3907
+GND,In2.Cu,57.794,45.4,45.0,zone boundary away from trace or polygon junction,0.0003,outside,Ethernet SPI adjacent reference 1 | R37 reference In2.Cu,,9,/IO7,0.3907
+GND,In2.Cu,66.431,33.9,45.0,zone boundary away from trace or polygon junction,0.0,outside,Ethernet SPI adjacent reference 1,c5a5e03a-3868-5b68-b379-1b3d43e69b8e,0.9468,/W5500_MISO,0.5252
+GND,In2.Cu,38.871,48.785,45.0,zone boundary near same-net land,0.0002,outside,IO0 sector return In2.Cu 2 | UART return beneath TX and RX,32126d81-cfdf-5cdd-a9da-e61eacbbcefe,0.1117,/PULSE,0.365
+GND,In2.Cu,37.5,40.569,45.0,zone boundary away from trace or polygon junction,0.0003,outside,IO0 sector return In2.Cu 2 | R37 reference In2.Cu,,9,/SDA,0.3907
+GND,In2.Cu,38.85,45.936,45.0,zone boundary near same-net land,0.0002,hole,Ethernet SPI adjacent reference 1 | IO0 sector return In2.Cu 2,d6ecf295-a984-5f7f-90ae-cf134a8e60d6,0.3779,/W5500_MOSI,0.3764
+GND,In2.Cu,38.809,44.478,45.0,zone boundary away from trace or polygon junction,0.0007,hole,Ethernet SPI adjacent reference 1 | R37 reference In2.Cu,6ca90dbc-9cb3-5fe9-90cf-df0236d407df,1.2168,/W5500_MISO,0.3914
+GND,In2.Cu,27.84,39.635,45.0,zone boundary away from trace or polygon junction,0.0001,outside,R37 reference In2.Cu | UART return beneath TX and RX,,9,/DIR,0.39
+GND,In2.Cu,22.698,37.675,45.0,zone boundary near same-net land,0.0005,outside,R37 reference In2.Cu | UART return beneath TX and RX,74cbef18-7c3d-5db7-907b-08acf11ab907,0.4134,/TX,0.3912
+GND,In2.Cu,22.698,36.675,45.0,zone boundary near same-net land,0.0005,hole,R37 reference In2.Cu | UART return beneath TX and RX,74cbef18-7c3d-5db7-907b-08acf11ab907,0.4134,/TX,0.3912
+GND,In2.Cu,32.47,44.265,45.0,zone clearance or keepout boundary,0.0001,outside,Ground return In2.Cu 69 | UART return beneath TX and RX,,9,/PULSE,0.26
+GND,In2.Cu,36.167,66.924,46.7,zone boundary away from trace or polygon junction,0.0005,outside,Ground return In2.Cu 63 | R37 reference In2.Cu,,9,/Green,0.4063
+GND,In2.Cu,67.155,74.566,50.8,zone boundary away from trace or polygon junction,0.0003,outside,Ground return In2.Cu 29 | R37 reference In2.Cu,,9,+3.3,0.4054
+GND,In2.Cu,41.738,39.319,54.3,zone boundary near same-net land,0.0,outside,Ethernet SPI adjacent reference 1 | R37 reference In2.Cu,aa77edae-70bf-5509-8734-6a978a1c6a22,0.3813,/W5500_CS,0.39
+GND,In2.Cu,65.364,70.754,56.0,zone boundary away from trace or polygon junction,0.0002,outside,Ground return In2.Cu 26 | R37 reference In2.Cu,,9,/M2,0.404
+GND,In2.Cu,48.5,58.152,59.3,zone boundary away from trace or polygon junction,0.0004,outside,R37 reference In2.Cu,,9,/SCL,0.552
+GND,In2.Cu,40.338,42.9,63.0,zone boundary away from trace or polygon junction,0.0,outside,Ethernet SPI adjacent reference 1 | R37 reference In2.Cu,a862aeed-0f7c-5c84-965c-db6bdb60af8b,0.5934,/W5500_CS,0.4329
+GND,In2.Cu,72.32,92.205,63.2,zone boundary away from trace or polygon junction,0.0004,outside,Ground return In2.Cu 23,,9,/IO8,0.4374
+GND,In2.Cu,68.845,38.65,69.0,zone boundary away from trace or polygon junction,0.0004,outside,Ethernet SPI adjacent reference 1 | R37 reference In2.Cu,,9,+5,0.391
+GND,In2.Cu,40.331,43.1,69.0,zone boundary away from trace or polygon junction,0.0004,outside,Ethernet SPI adjacent reference 1 | R37 reference In2.Cu,a862aeed-0f7c-5c84-965c-db6bdb60af8b,0.7595,/IO7,0.4169
+GND,In2.Cu,56.426,33.07,69.0,zone boundary away from trace or polygon junction,0.0,outside,Ethernet SPI adjacent reference 4 | R37 reference In2.Cu,5e785927-aff4-5194-8203-a1616363ecde,1.2439,/W5500_MISO,0.4262
+GND,In2.Cu,53.508,67.599,71.0,zone boundary near same-net land,0.0009,outside,R37 reference In2.Cu,ca160e36-939e-582c-8b8a-d2475c422011,0.0,/MOTOR_RESET,0.499
+GND,In2.Cu,19.75,37.147,74.2,zone boundary near same-net land,0.0,outside,IO0 sector return In2.Cu 2 | R37 reference In2.Cu,d01bdefb-159e-576b-afb0-42565fe45e73,0.2054,/IO1,0.4028
+GND,In2.Cu,53.52,67.878,74.9,zone boundary near same-net land,0.0012,outside,R37 reference In2.Cu,ca160e36-939e-582c-8b8a-d2475c422011,0.0,/Green,0.4444
+GND,In2.Cu,74.717,28.312,75.4,zone boundary away from trace or polygon junction,0.0005,outside,R37 reference In2.Cu | UART return beneath TX and RX,,9,/RX,0.4413
+GND,In2.Cu,30.062,45.546,78.7,zone boundary near same-net land,0.0004,outside,R37 adjacent ground 2 In2.Cu 0 | R37 reference In2.Cu,7e5e1213-d8ab-51c4-aa73-8478915070bd,0.2779,/PULSE,0.3928
+GND,In2.Cu,31.519,81.03,78.7,zone boundary away from trace or polygon junction,0.0003,hole,E03 TB6600 return In2.Cu 11 | R37 reference In2.Cu,,9,+3.3,0.3912
+GND,In2.Cu,32.881,81.03,78.8,zone boundary away from trace or polygon junction,0.0003,hole,E03 TB6600 return In2.Cu 11 | R37 reference In2.Cu,,9,+3.3,0.3912
+GND,In2.Cu,85.98,83.253,81.4,zone boundary away from trace or polygon junction,0.0002,outside,R37 coplanar return IO6 In2.Cu 2-1 | R37 reference In2.Cu,95e39382-23a3-577a-afa2-dc8b8974b082,0.6656,/MOTOR_RESET,0.397
+GND,In2.Cu,108.519,84.655,84.0,zone boundary away from trace or polygon junction,0.0001,outside,E03 TB6600 return In2.Cu 10 | R37 reference In2.Cu,8c656aff-984e-5107-814d-dc5a56c07ddb,1.2355,Net-(U3-MO),0.394
+GND,In2.Cu,22.095,69.617,87.2,zone boundary near same-net land,0.0004,outside,E03 TB6600 return In2.Cu 5 | R37 reference In2.Cu,565f97ab-9f3f-5364-b8fb-55afb7ff425c,0.4343,+5,0.4049
+GND,In2.Cu,30.247,45.152,90.0,zone boundary near same-net land,0.0001,outside,R37 reference In2.Cu | UART return beneath TX and RX,7e5e1213-d8ab-51c4-aa73-8478915070bd,0.3797,/PULSE,0.3906
+GND,In2.Cu,32.229,38.065,90.0,zone boundary near same-net land,0.0003,outside,IO0 sector return In2.Cu 2 | R37 reference In2.Cu,abd3749e-da37-55ed-aee7-4ba5932f9f59,0.1392,/RX2,0.3907
+GND,In2.Cu,76.892,75.711,90.0,zone boundary away from trace or polygon junction,0.0002,outside,E03 TB6600 return In2.Cu 9 | R37 reference In2.Cu,,9,/MOTOR_EN,0.3907
+GND,In2.Cu,80.455,72.148,90.0,zone boundary away from trace or polygon junction,0.0001,outside,E03 TB6600 return In2.Cu 9 | R37 reference In2.Cu,,9,/IO42,0.39
+GND,In2.Cu,36.798,38.509,90.0,zone boundary away from trace or polygon junction,0.0002,outside,IO0 sector return In2.Cu 2 | R37 reference In2.Cu,,9,/IO7,0.39
+GND,In2.Cu,22.977,72.705,90.0,zone boundary near same-net land,0.0001,outside,E03 TB6600 return In2.Cu 5 | R37 reference In2.Cu,3dd01700-8379-50c8-8054-36a2079659dc,0.0942,/Green,0.39
+GND,In2.Cu,23.795,36.89,90.0,zone boundary away from trace or polygon junction,0.0001,hole,UART return beneath TX and RX,74cbef18-7c3d-5db7-907b-08acf11ab907,1.3208,/TX,0.3824
+GND,In2.Cu,18.727,42.001,90.0,zone boundary away from trace or polygon junction,0.0001,outside,E03 TB6600 return In2.Cu 3 | R37 reference In2.Cu,a0b14aaf-b730-5ac5-9489-8b12d90f216a,0.6012,/IO2,0.3905
+GND,In2.Cu,108.516,87.17,90.0,zone boundary away from trace or polygon junction,0.0005,outside,E03 TB6600 return In2.Cu 12 | R37 reference In2.Cu,dfa06271-8b32-54f7-bcd0-94267e621fc5,1.1725,Net-(U3-MO),0.391
+GND,In2.Cu,35.184,40.125,90.0,zone boundary near same-net land,0.0005,outside,IO0 sector return In2.Cu 2 | R37 reference In2.Cu,3c95b4ab-8d87-5791-b653-13b71e70982b,0.0797,/IO7,0.3914
+GND,In2.Cu,54.22,84.222,90.0,zone boundary away from trace or polygon junction,0.0,hole,E03 TB6600 return In2.Cu 9 | R37 reference In2.Cu,54738438-224c-50a6-8abf-c1395a6720b6,0.8555,+3.3,0.3909
+GND,In2.Cu,62.368,39.6,90.0,zone boundary near same-net land,0.0,outside,Ethernet SPI adjacent reference 1,b410b73f-29dc-5ad6-b7d9-6e0f8e4477c9,0.1992,+3.3_MCU_Ex,0.3972
+GND,In2.Cu,64.5,18.905,90.0,zone clearance or keepout boundary,0.0,outside,R37 reference In2.Cu,,9,,0.0
+GND,In2.Cu,37.26,48.785,90.0,zone boundary away from trace or polygon junction,0.0,outside,R37 reference In2.Cu | UART return beneath TX and RX,,9,/PULSE,0.39
+GND,In2.Cu,47.2,49.125,90.0,zone boundary away from trace or polygon junction,0.0,outside,IO0 sector return In2.Cu 2 | UART return beneath TX and RX,6d468319-3377-5f3e-a2f0-26bb6118674d,0.6754,/PULSE,0.395
+GND,In2.Cu,38.385,40.6,90.0,zone boundary away from trace or polygon junction,0.0,outside,Ethernet SPI adjacent reference 1 | R37 reference In2.Cu,,9,/IO7,0.39
+GND,In2.Cu,35.5,43.635,90.0,zone boundary near same-net land,0.0,outside,IO0 sector return In2.Cu 2 | R37 reference In2.Cu,bb3a29d6-e1ad-551c-8a79-bc4a95b41115,0.061,/DIR,0.39
+GND,In2.Cu,39.465,46.441,90.0,zone boundary near same-net land,0.0005,hole,"R37 reference In2.Cu | SPI return stitch In2.Cu [39.125, 46.5]",d6ecf295-a984-5f7f-90ae-cf134a8e60d6,0.0951,/W5500_MOSI,0.3919
+GND,In2.Cu,47.5,43.32,90.0,zone boundary away from trace or polygon junction,0.0,outside,Ethernet SPI adjacent reference 4,,9,+3.3_MCU_Ex,0.4988
+GND,In2.Cu,15.227,43.217,90.0,zone boundary near same-net land,0.0,outside,E03 TB6600 return In2.Cu 3 | R37 reference In2.Cu,95972803-b974-573e-89fe-4cefb669b4ee,0.4331,/IO1,0.3907
+GND,In2.Cu,49.948,37.0,90.0,zone boundary away from trace or polygon junction,0.0,outside,Ethernet SPI adjacent reference 4,6cb57df1-b55a-54a7-9867-c59bd77e7b5d,0.8757,/W5500_IRQ,0.3052
+GND,In2.Cu,16.217,42.227,90.0,zone boundary near same-net land,0.0002,outside,E03 TB6600 return In2.Cu 3 | R37 reference In2.Cu,95972803-b974-573e-89fe-4cefb669b4ee,0.4331,/IO1,0.3907
+GND,In2.Cu,41.012,41.907,90.0,zone boundary near same-net land,0.0006,outside,"Ethernet SPI adjacent reference 1 | SPI return stitch In2.Cu [40.875, 42.25]",a862aeed-0f7c-5c84-965c-db6bdb60af8b,0.1194,+3.3_MCU_Ex,0.338
+GND,In2.Cu,73.694,25.401,90.0,zone boundary away from trace or polygon junction,0.0001,outside,UART return beneath TX and RX,221ede3b-cc28-5a69-bea8-65b02d44211e,0.9394,+5,0.3873
+GND,In2.Cu,83.196,70.22,90.4,zone boundary away from trace or polygon junction,0.0003,outside,E03 TB6600 return In2.Cu 9 | R37 reference In2.Cu,,9,Net-(R118-Pad1),0.3967
+GND,In2.Cu,60.309,72.595,90.5,zone boundary away from trace or polygon junction,0.0006,hole,Ground return In2.Cu 38 | R37 reference In2.Cu,,9,+3.3,0.3914
+GND,In2.Cu,85.432,69.953,90.7,zone clearance or keepout boundary,0.0,outside,E03 TB6600 return In2.Cu 9 | Ground return In2.Cu 15,,9,/DIR,0.2606
+GND,In2.Cu,67.939,76.672,90.8,zone boundary away from trace or polygon junction,0.0006,outside,Ground return In2.Cu 29 | R37 reference In2.Cu,,9,/MOTOR_RESET,0.3937
+GND,In2.Cu,54.725,81.364,90.9,zone boundary away from trace or polygon junction,0.0,outside,Ground return In2.Cu 44 | R37 reference In2.Cu,,9,+3.3,0.3926
+GND,In2.Cu,61.46,73.129,91.8,zone boundary away from trace or polygon junction,0.0,hole,Ground return In2.Cu 38 | R37 reference In2.Cu,,9,+3.3,0.3917
+GND,In2.Cu,45.801,45.85,92.1,zone boundary near same-net land,0.0006,outside,Ethernet SPI adjacent reference 1,6f2a1f61-8a25-5d3a-8404-661f3a92a4ad,0.0,+3.3_MCU_Ex,0.3926
+GND,In2.Cu,46.299,45.85,92.1,zone boundary near same-net land,0.0006,outside,Ethernet SPI adjacent reference 1,6f2a1f61-8a25-5d3a-8404-661f3a92a4ad,0.0,+3.3_MCU_Ex,0.388
+GND,In2.Cu,84.812,73.382,92.1,zone boundary away from trace or polygon junction,0.0004,outside,Ground return In2.Cu 19 | R37 reference In2.Cu,,9,/IO7,0.3929
+GND,In2.Cu,81.804,70.22,92.8,zone boundary away from trace or polygon junction,0.0003,outside,E03 TB6600 return In2.Cu 9 | R37 reference In2.Cu,,9,Net-(R118-Pad1),0.3967
+GND,In2.Cu,62.162,65.518,93.0,zone boundary away from trace or polygon junction,0.0003,outside,Ground return In2.Cu 32 | R37 reference In2.Cu,,9,/M0,0.3915
+GND,In2.Cu,50.416,88.69,94.9,zone boundary away from trace or polygon junction,0.0002,hole,Ground return In2.Cu 47 | R37 reference In2.Cu,,9,/OPTICAL DIGITAL SENSORS/G2_LED_ADJ,0.3928
+GND,In2.Cu,30.687,39.825,95.3,zone boundary away from trace or polygon junction,0.0002,outside,Ground return In2.Cu 70 | R37 reference In2.Cu,,9,/RX2,0.3964
+GND,In2.Cu,49.059,88.449,95.5,zone boundary away from trace or polygon junction,0.0005,hole,Ground return In2.Cu 47 | R37 reference In2.Cu,,9,/OPTICAL DIGITAL SENSORS/G2_LED_ADJ,0.393
+GND,In2.Cu,38.646,29.673,95.6,zone boundary away from trace or polygon junction,0.0002,outside,Ground return In2.Cu 57 | R37 reference In2.Cu,,9,/IO38,0.3907
+GND,In2.Cu,48.726,59.786,95.9,zone boundary away from trace or polygon junction,0.0003,outside,Ground return In2.Cu 49 | R37 reference In2.Cu,d8782143-690c-548b-8342-3c0405463695,1.0268,+3.3,0.3915
+GND,In2.Cu,35.446,19.759,97.5,zone boundary away from trace or polygon junction,0.0002,outside,Ground return In2.Cu 65 | R37 reference In2.Cu,,9,Net-(U2-V-),0.391
+GND,In2.Cu,37.76,59.656,97.5,zone boundary away from trace or polygon junction,0.0004,outside,Ground return In2.Cu 60 | R37 reference In2.Cu,,9,/Gap2,0.39
+GND,In2.Cu,68.344,65.26,97.5,zone boundary away from trace or polygon junction,0.0004,outside,Ground return In2.Cu 28 | R37 reference In2.Cu,,9,/MOTOR_TQ,0.39
+GND,In2.Cu,80.969,74.885,97.5,zone boundary away from trace or polygon junction,0.0004,outside,Ground return In2.Cu 21 | R37 reference In2.Cu,,9,/MOTOR_EN,0.39
+GND,In2.Cu,90.446,75.36,97.8,zone boundary near same-net land,0.0002,outside,Ground return In2.Cu 11 | R37 reference In2.Cu,b63091df-d062-55ac-b2e2-77db6954a861,0.0102,/MOTOR_RESET,0.3907
+GND,In2.Cu,40.896,71.66,97.8,zone boundary away from trace or polygon junction,0.0002,outside,Ground return In2.Cu 54 | R37 reference In2.Cu,,9,/Red,0.3907
+GND,In2.Cu,85.615,76.673,97.8,zone boundary near same-net land,0.0001,outside,Ground return In2.Cu 16 | R37 reference In2.Cu,ec4b9fa2-89ab-5e2f-bb35-0fc43b3f0871,0.4001,/IO7,0.39
+GND,In2.Cu,64.146,81.09,97.8,zone boundary away from trace or polygon junction,0.0002,outside,Ground return In2.Cu 36 | R37 reference In2.Cu,,9,/IO8,0.3907
+GND,In2.Cu,67.385,59.551,97.8,zone boundary away from trace or polygon junction,0.0005,outside,Ground return In2.Cu 30 | R37 reference In2.Cu,,9,/ONE16-BIT IO EXPANDER/SPARE7,0.39
+GND,In2.Cu,45.206,40.086,98.4,zone boundary near same-net land,0.0,outside,R37 reference In2.Cu,7183f4f6-198e-5e45-8116-96227841f245,0.0005,+3.3_MCU_Ex,0.3955
+GND,In2.Cu,48.898,38.55,99.0,zone boundary away from trace or polygon junction,0.0004,outside,Ethernet SPI adjacent reference 4 | R37 reference In2.Cu,,9,+3.3_MCU_Ex,0.4521
+GND,In2.Cu,47.927,71.882,100.3,zone boundary away from trace or polygon junction,0.0003,hole,Ground return In2.Cu 48 | R37 reference In2.Cu,,9,+3.3,0.3924
+GND,In2.Cu,49.677,35.08,100.6,zone boundary away from trace or polygon junction,0.0001,outside,Ethernet SPI adjacent reference 4 | R37 reference In2.Cu,9083caf3-f1a9-58ce-9a17-a4bfde255966,1.419,3.3VA,0.3956
+GND,In2.Cu,35.317,39.856,100.6,zone boundary near same-net land,0.0002,outside,IO0 sector return In2.Cu 2,32aa97e1-4ca0-5b76-8dc6-152435d93095,0.0007,/IO7,0.3195
+GND,In2.Cu,32.498,41.661,100.7,zone boundary away from trace or polygon junction,0.0003,outside,Ground return In2.Cu 70 | R37 reference In2.Cu,db341854-d3cc-5af5-b38f-c8865649bd90,0.6614,/SDA,0.3907
+GND,In2.Cu,40.878,23.07,100.8,zone boundary away from trace or polygon junction,0.0002,hole,Ground return In2.Cu 52 | R37 reference In2.Cu,3470ab28-b6e1-57f0-9815-6f4c56ab7a9d,1.0766,/ACT,0.3911
+GND,In2.Cu,75.11,30.388,101.2,zone boundary away from trace or polygon junction,0.0,hole,R37 reference In2.Cu | UART return beneath TX and RX,,9,+3.3,0.3909
+GND,In2.Cu,53.527,81.07,101.2,zone boundary away from trace or polygon junction,0.0003,outside,Ground return In2.Cu 44 | R37 reference In2.Cu,,9,+3.3,0.3912
+GND,In2.Cu,91.596,90.993,101.2,zone boundary near same-net land,0.0006,outside,E03 TB6600 return In2.Cu 13,b311bfb9-3238-5ba1-a764-ae3e2ec92b85,0.0,+5,0.3782
+GND,In2.Cu,30.418,36.254,101.2,zone boundary away from trace or polygon junction,0.0002,outside,IO0 sector return In2.Cu 2 | R37 reference In2.Cu,a746fadf-91f5-5a2d-a713-0731459dbf67,1.4079,/IO38,0.3904
+GND,In2.Cu,75.11,31.752,101.3,zone boundary away from trace or polygon junction,0.0,hole,R37 reference In2.Cu | UART return beneath TX and RX,,9,+3.3,0.3909
+GND,In2.Cu,13.82,37.444,101.3,zone boundary away from trace or polygon junction,0.0003,outside,Ground return In2.Cu 83 | R37 reference In2.Cu,,9,+3.3,0.3924
+GND,In2.Cu,91.21,90.607,101.3,zone boundary near same-net land,0.0001,outside,E03 TB6600 return In2.Cu 13,b311bfb9-3238-5ba1-a764-ae3e2ec92b85,0.0005,+5,0.3463
+GND,In2.Cu,88.02,74.433,101.3,zone boundary away from trace or polygon junction,0.0,hole,R37 coplanar return IO6 In2.Cu 2-1 | R37 reference In2.Cu,c942393a-201d-595e-b609-a7272707c546,1.355,/MOTOR_EN,0.391
+GND,In2.Cu,82.727,73.033,101.3,zone boundary away from trace or polygon junction,0.0002,outside,Ground return In2.Cu 19 | R37 reference In2.Cu,,9,/IO42,0.3907
+GND,In2.Cu,61.16,66.534,101.3,zone boundary away from trace or polygon junction,0.0003,outside,Ground return In2.Cu 42 | R37 reference In2.Cu,,9,/M0,0.3907
+GND,In2.Cu,89.992,78.149,101.3,zone boundary away from trace or polygon junction,0.0004,outside,Ground return In2.Cu 10 | R37 reference In2.Cu,cfb56afc-43ac-5eea-b927-679246683726,0.6583,/MOTOR_RESET,0.392
+GND,In2.Cu,69.746,91.321,101.6,zone boundary away from trace or polygon junction,0.0001,outside,Ground return In2.Cu 24 | R37 reference In2.Cu,,9,/IO6,0.395
+GND,In2.Cu,38.745,69.571,101.6,zone boundary away from trace or polygon junction,0.0005,outside,Ground return In2.Cu 54 | R37 reference In2.Cu,,9,/Gap2,0.395
+GND,In2.Cu,44.648,40.904,101.7,zone boundary near same-net land,0.0004,outside,Ethernet SPI adjacent reference 4,d04a3483-72bb-5e3b-a4eb-8c9c80be6c1b,0.0,+3.3_MCU_Ex,0.2625
+GND,In2.Cu,45.029,40.523,101.7,zone boundary near same-net land,0.0004,outside,Ethernet SPI adjacent reference 4,d04a3483-72bb-5e3b-a4eb-8c9c80be6c1b,0.0,+3.3_MCU_Ex,0.3487
+GND,In2.Cu,10.591,71.569,102.0,zone boundary away from trace or polygon junction,0.0001,outside,E03 TB6600 return In2.Cu 4 | R37 reference In2.Cu,1972ded0-0197-53cc-bc46-578475387f5e,0.6974,+5,0.4082
+GND,In2.Cu,10.569,17.007,102.0,zone boundary near same-net land,0.001,outside,R37 reference In2.Cu,988d5388-4926-51b9-80ca-0e086b735387,0.0,+5,0.4053
+GND,In2.Cu,93.994,96.105,102.4,zone boundary near same-net land,0.0007,outside,R37 reference In2.Cu,cf7075a2-b736-58e2-a01d-1484b056e77e,0.0,+5,0.4045
+GND,In2.Cu,88.985,67.905,102.6,zone boundary away from trace or polygon junction,0.0,outside,Ground return In2.Cu 14 | R37 reference In2.Cu,,9,/DIR,0.3906
+GND,In2.Cu,35.518,24.01,102.6,zone boundary away from trace or polygon junction,0.0005,outside,Ground return In2.Cu 62 | R37 reference In2.Cu,,9,Net-(U2-R2IN),0.3959
+GND,In2.Cu,36.365,24.857,102.6,zone boundary away from trace or polygon junction,0.0005,outside,Ground return In2.Cu 62 | R37 reference In2.Cu,,9,Net-(U2-R2IN),0.3959
+GND,In2.Cu,41.596,72.353,103.0,zone boundary away from trace or polygon junction,0.0,outside,Ground return In2.Cu 53 | R37 reference In2.Cu,,9,/Red,0.3943
+GND,In2.Cu,17.009,79.081,103.5,zone boundary away from trace or polygon junction,0.0005,outside,Ground return In2.Cu 82 | R37 reference In2.Cu,,9,Net-(P3-Pad2),0.391
+GND,In2.Cu,90.631,77.943,103.6,zone boundary away from trace or polygon junction,0.0001,outside,Ground return In2.Cu 10 | R37 reference In2.Cu,cfb56afc-43ac-5eea-b927-679246683726,0.9507,/MOTOR_EN,0.3954
+GND,In2.Cu,115.148,51.167,103.6,zone boundary away from trace or polygon junction,0.0003,outside,Ground return In2.Cu 1 | R37 reference In2.Cu,,9,/M1,0.396
+GND,In2.Cu,61.803,33.384,103.8,zone boundary near same-net land,0.0,outside,Ethernet SPI adjacent reference 3 | R37 reference In2.Cu,bdb0a0af-e3f6-5b6f-a3b6-8e8fa8cb59f6,0.3379,/W5500_MISO,0.516
+GND,In2.Cu,66.51,103.508,105.0,zone boundary away from trace or polygon junction,0.0005,outside,Ground return In2.Cu 24 | R37 reference In2.Cu,,9,/OPTICAL DIGITAL SENSORS/RB_LED_A,0.39
+GND,In2.Cu,112.749,86.518,105.0,zone boundary away from trace or polygon junction,0.0005,outside,Ground return In2.Cu 2 | R37 reference In2.Cu,,9,/MOTOR TB6600HG/B2,0.391
+GND,In2.Cu,64.572,69.76,105.0,zone boundary away from trace or polygon junction,0.0002,outside,Ground return In2.Cu 34 | R37 reference In2.Cu,,9,/M2,0.39
+GND,In2.Cu,49.942,77.01,105.0,zone boundary away from trace or polygon junction,0.0005,outside,Ground return In2.Cu 45 | R37 reference In2.Cu,,9,/KEY,0.39
+GND,In2.Cu,85.614,83.26,105.0,zone boundary away from trace or polygon junction,0.0002,outside,Ground return In2.Cu 18 | R37 reference In2.Cu,95e39382-23a3-577a-afa2-dc8b8974b082,0.8627,/MOTOR_RESET,0.39
+GND,In2.Cu,60.915,81.096,105.0,zone boundary near same-net land,0.0002,outside,Ground return In2.Cu 41 | R37 reference In2.Cu,8d085653-6970-5e2a-8ad8-3bda79de4e3f,0.2514,/IO6,0.3907
+GND,In2.Cu,93.021,79.465,105.0,zone boundary away from trace or polygon junction,0.0002,outside,Ground return In2.Cu 9 | R37 reference In2.Cu,a5039a8c-5c7f-543c-8dce-c19755f00549,1.4252,/MOTOR_EN,0.3907
+GND,In2.Cu,63.965,72.771,105.0,zone boundary away from trace or polygon junction,0.0002,outside,Ground return In2.Cu 35 | R37 reference In2.Cu,,9,/MOTOR_RESET,0.3907
+GND,In2.Cu,93.021,71.59,105.0,zone boundary away from trace or polygon junction,0.0002,outside,Ground return In2.Cu 8 | R37 reference In2.Cu,6e9c86ef-cb45-5aeb-b7d1-c3b94b8a32e0,0.5848,/DIR,0.3907
+GND,In2.Cu,48.465,61.271,105.0,zone boundary near same-net land,0.0002,outside,Ground return In2.Cu 49 | R37 reference In2.Cu,d8782143-690c-548b-8342-3c0405463695,0.2615,/MOTOR_RESET,0.3907
+GND,In2.Cu,87.473,63.831,105.0,zone boundary away from trace or polygon junction,0.0,outside,Ground return In2.Cu 12 | R37 reference In2.Cu,,9,/MOTOR TB6600HG/VREF,0.3955
+GND,In2.Cu,38.296,28.635,105.0,zone boundary away from trace or polygon junction,0.0002,outside,Ground return In2.Cu 58 | R37 reference In2.Cu,,9,/IO38,0.3907
+GND,In2.Cu,39.915,28.404,105.0,zone boundary near same-net land,0.0002,outside,Ground return In2.Cu 52 | R37 reference In2.Cu,5dbb62b2-9813-5e11-9a50-506ee56d1f31,0.0818,/IO38,0.3907
+GND,In2.Cu,95.924,103.587,105.0,zone boundary away from trace or polygon junction,0.0003,outside,Ground return In2.Cu 5 | R37 reference In2.Cu,,9,/STB2,0.3902
+GND,In2.Cu,88.6,66.684,105.1,zone boundary away from trace or polygon junction,0.0002,outside,Ground return In2.Cu 14 | R37 reference In2.Cu,,9,/MOTOR TB6600HG/VREF,0.3913
+GND,In2.Cu,30.068,38.732,105.1,zone boundary away from trace or polygon junction,0.0002,outside,IO0 sector return In2.Cu 2 | R37 reference In2.Cu,a746fadf-91f5-5a2d-a713-0731459dbf67,1.1792,/RX2,0.3951
+GND,In2.Cu,30.868,39.532,105.1,zone boundary away from trace or polygon junction,0.0002,outside,IO0 sector return In2.Cu 2 | R37 reference In2.Cu,ba028faf-b443-53bb-b91b-813a8e6fcea3,1.3534,/RX2,0.3951
+GND,In2.Cu,28.786,73.51,106.9,zone boundary away from trace or polygon junction,0.0,outside,Ground return In2.Cu 76 | R37 reference In2.Cu,,9,/Red,0.39
+GND,In2.Cu,37.76,72.124,107.1,zone boundary away from trace or polygon junction,0.0005,outside,Ground return In2.Cu 61 | R37 reference In2.Cu,b697990c-6a42-526b-9f41-7b79f6c1b2f2,1.345,/Gap2,0.39
+GND,In2.Cu,34.399,43.635,107.1,zone boundary away from trace or polygon junction,0.0005,outside,Ground return In2.Cu 68 | R37 reference In2.Cu,bb3a29d6-e1ad-551c-8a79-bc4a95b41115,1.0761,/DIR,0.39
+GND,In2.Cu,51.255,62.514,107.1,zone boundary near same-net land,0.0014,outside,R37 reference In2.Cu,41379539-b4db-5e4b-8518-9840b3b061f6,0.0,+3.3,0.3931
+GND,In2.Cu,10.178,17.01,107.9,zone boundary near same-net land,0.001,outside,R37 reference In2.Cu,988d5388-4926-51b9-80ca-0e086b735387,0.0,+5,0.4016
+GND,In2.Cu,82.109,67.912,108.0,zone boundary away from trace or polygon junction,0.0002,outside,Ground return In2.Cu 20 | R37 reference In2.Cu,,9,Net-(R118-Pad1),0.3918
+GND,In2.Cu,50.053,37.395,108.0,zone boundary away from trace or polygon junction,0.0004,outside,Ethernet SPI adjacent reference 4 | R37 reference In2.Cu,6cb57df1-b55a-54a7-9867-c59bd77e7b5d,1.0568,+3.3_MCU_Ex,0.447
+GND,In2.Cu,93.991,95.712,108.3,zone boundary near same-net land,0.0009,outside,R37 reference In2.Cu,cf7075a2-b736-58e2-a01d-1484b056e77e,0.0,+5,0.401
+GND,In2.Cu,55.656,82.72,108.8,zone boundary away from trace or polygon junction,0.0,outside,E03 TB6600 return In2.Cu 9 | R37 reference In2.Cu,54738438-224c-50a6-8abf-c1395a6720b6,1.2558,/OPTICAL DIGITAL SENSORS/G2_LED_ADJ,0.392
+GND,In2.Cu,54.344,82.72,108.8,zone boundary away from trace or polygon junction,0.0,outside,E03 TB6600 return In2.Cu 9 | R37 reference In2.Cu,,9,/OPTICAL DIGITAL SENSORS/G2_LED_ADJ,0.392
+GND,In2.Cu,62.058,69.019,110.3,zone boundary away from trace or polygon junction,0.0002,outside,Ground return In2.Cu 35 | R37 reference In2.Cu,,9,/M2,0.3908
+GND,In2.Cu,106.345,88.381,110.7,zone boundary near same-net land,0.0001,outside,Ground return In2.Cu 3 | R37 reference In2.Cu,b2f4946a-6a42-5a7c-9691-69c318970945,0.0787,/MOTOR_EN,0.3906
+GND,In2.Cu,42.94,34.199,111.0,zone boundary near same-net land,0.0005,outside,R37 reference In2.Cu,9b7b367d-7101-57a5-bae7-7d5ced3a3538,0.0,3.3VA,0.3989
+GND,In2.Cu,65.362,33.457,111.0,zone boundary away from trace or polygon junction,0.0003,outside,Ethernet SPI adjacent reference 2 | R37 reference In2.Cu,14aaf05b-aa93-5768-ab11-778b7217d8a4,0.824,+3.3_MCU_Ex,0.3953
+GND,In2.Cu,73.28,80.287,111.7,zone boundary near same-net land,0.0003,outside,E03 TB6600 return In2.Cu 9,4d9efcbe-0e55-5c1a-b9dd-a50329c66847,0.0,+5,0.3622
+GND,In2.Cu,73.28,79.713,111.7,zone boundary near same-net land,0.0003,outside,E03 TB6600 return In2.Cu 9,4d9efcbe-0e55-5c1a-b9dd-a50329c66847,0.0,+5,0.3723
+GND,In2.Cu,45.157,59.2,111.8,zone boundary away from trace or polygon junction,0.0003,hole,Ground return In2.Cu 50 | R37 reference In2.Cu,,9,+3.3,0.3922
+GND,In2.Cu,62.833,21.884,112.0,zone boundary away from trace or polygon junction,0.0007,outside,Ground return In2.Cu 39 | R37 reference In2.Cu,,9,3.3VA,0.396
+GND,In2.Cu,39.528,60.526,112.2,zone boundary near same-net land,0.0012,outside,Ground return In2.Cu 55 | R37 reference In2.Cu,e7408bac-431c-5909-becd-68cd7a52c276,0.0,/TX2,0.3907
+GND,In2.Cu,60.051,68.858,112.2,zone boundary away from trace or polygon junction,0.0004,outside,Ground return In2.Cu 42 | R37 reference In2.Cu,,9,/MOTOR_RESET,0.39
+GND,In2.Cu,19.879,40.864,112.2,zone boundary near same-net land,0.0006,outside,E03 TB6600 return In2.Cu 3 | R37 reference In2.Cu,a0b14aaf-b730-5ac5-9489-8b12d90f216a,0.4181,+5,0.3937
+GND,In2.Cu,86.53,71.196,112.3,zone boundary away from trace or polygon junction,0.0,outside,E03 TB6600 return In2.Cu 9 | R37 reference In2.Cu,,9,/MOTOR TB6600HG/VREF,0.4147
+GND,In2.Cu,57.401,79.865,112.4,zone boundary away from trace or polygon junction,0.0001,outside,Ground return In2.Cu 43 | R37 reference In2.Cu,83bf805f-cb93-5e23-8158-4f554d7131f8,0.7614,/IO6,0.39
+GND,In2.Cu,93.375,78.431,112.5,zone boundary away from trace or polygon junction,0.0002,outside,Ground return In2.Cu 7 | R37 reference In2.Cu,0cfbbbf7-b677-5654-bb33-ca33f83ca5f3,0.9074,/MOTOR_EN,0.3907
+GND,In2.Cu,30.0,94.556,112.5,zone boundary away from trace or polygon junction,0.0002,outside,Ground return In2.Cu 73 | R37 reference In2.Cu,,9,/OPTICAL DIGITAL SENSORS/G1_LED_ADJ,0.3907
+GND,In2.Cu,28.68,75.986,112.5,zone boundary away from trace or polygon junction,0.0002,outside,Ground return In2.Cu 75 | R37 reference In2.Cu,,9,/IO6,0.3907
+GND,In2.Cu,59.881,81.45,112.5,zone boundary away from trace or polygon junction,0.0002,outside,Ground return In2.Cu 43 | R37 reference In2.Cu,8d085653-6970-5e2a-8ad8-3bda79de4e3f,1.3443,/IO6,0.3907
+GND,In2.Cu,61.806,78.75,112.5,zone boundary away from trace or polygon junction,0.0002,outside,Ground return In2.Cu 40 | R37 reference In2.Cu,,9,/IO8,0.3907
+GND,In2.Cu,62.931,73.125,112.5,zone boundary away from trace or polygon junction,0.0002,outside,Ground return In2.Cu 38 | R37 reference In2.Cu,,9,/MOTOR_RESET,0.3907
+GND,In2.Cu,93.375,70.556,112.5,zone boundary near same-net land,0.0002,outside,Ground return In2.Cu 6 | R37 reference In2.Cu,ff2dd354-13b8-5d35-8807-2b33abe76043,0.185,/DIR,0.3907
+GND,In2.Cu,50.368,72.562,112.5,zone boundary away from trace or polygon junction,0.0004,outside,Ground return In2.Cu 48 | R37 reference In2.Cu,,9,/IO8,0.3907
+GND,In2.Cu,27.986,76.68,112.5,zone boundary away from trace or polygon junction,0.0002,outside,Ground return In2.Cu 77 | R37 reference In2.Cu,929bef0e-7190-5cd5-ac54-677b6c102776,1.1167,/IO6,0.3907
+GND,In2.Cu,39.695,27.236,112.5,zone boundary away from trace or polygon junction,0.0002,outside,Ground return In2.Cu 52 | R37 reference In2.Cu,5dbb62b2-9813-5e11-9a50-506ee56d1f31,0.9493,/IO38,0.3907
+GND,In2.Cu,37.689,30.63,112.5,zone boundary away from trace or polygon junction,0.0002,outside,Ground return In2.Cu 57 | R37 reference In2.Cu,,9,/IO38,0.3907
+GND,In2.Cu,48.7,49.553,112.5,zone boundary away from trace or polygon junction,0.0,outside,IO0 sector return In2.Cu 2 | UART return beneath TX and RX,,9,+5,0.3688
+GND,In2.Cu,69.989,93.361,112.5,zone boundary away from trace or polygon junction,0.0001,hole,Ground return In2.Cu 24 | R37 reference In2.Cu,,9,/OPTICAL DIGITAL SENSORS/RB_LED_ADJ,0.3906
+GND,In2.Cu,52.298,79.865,112.5,zone boundary away from trace or polygon junction,0.0005,outside,Ground return In2.Cu 44 | R37 reference In2.Cu,,9,/IO6,0.39
+GND,In2.Cu,53.208,86.51,112.5,zone boundary away from trace or polygon junction,0.0004,outside,Ground return In2.Cu 46 | R37 reference In2.Cu,,9,/OPTICAL DIGITAL SENSORS/G2_SENSE,0.39
+GND,In2.Cu,31.208,86.51,112.5,zone boundary away from trace or polygon junction,0.0004,outside,Ground return In2.Cu 71 | R37 reference In2.Cu,,9,/OPTICAL DIGITAL SENSORS/G1_SENSE,0.39
+GND,In2.Cu,65.848,69.76,112.5,zone boundary away from trace or polygon junction,0.0005,outside,Ground return In2.Cu 25 | R37 reference In2.Cu,,9,/M2,0.39
+GND,In2.Cu,64.027,70.74,112.5,zone boundary away from trace or polygon junction,0.0005,outside,Ground return In2.Cu 35 | R37 reference In2.Cu,,9,/M2,0.39
+GND,In2.Cu,29.103,74.49,112.5,zone boundary away from trace or polygon junction,0.0005,outside,Ground return In2.Cu 75 | R37 reference In2.Cu,,9,/Red,0.39
+GND,In2.Cu,67.49,103.027,112.5,zone boundary away from trace or polygon junction,0.0005,outside,Ground return In2.Cu 27 | R37 reference In2.Cu,,9,/OPTICAL DIGITAL SENSORS/RB_LED_A,0.39
+GND,In2.Cu,89.01,77.527,112.5,zone boundary away from trace or polygon junction,0.0005,outside,Ground return In2.Cu 11 | R37 reference In2.Cu,,9,/MOTOR_RESET,0.39
+GND,In2.Cu,67.228,63.99,112.5,zone boundary away from trace or polygon junction,0.0005,outside,Ground return In2.Cu 31 | R37 reference In2.Cu,3f925d6e-ae9c-5b1b-bfd2-62f137733299,1.0804,/KEY,0.39
+GND,In2.Cu,89.727,62.459,112.5,zone boundary near same-net land,0.0005,outside,Ground return In2.Cu 13 | R37 reference In2.Cu,f401946b-e5e0-59a9-a8e3-7f1bc504e8cc,0.4599,/MOTOR TB6600HG/VREF,0.391
+GND,In2.Cu,51.214,62.991,112.5,zone boundary near same-net land,0.0009,outside,R37 reference In2.Cu,41379539-b4db-5e4b-8518-9840b3b061f6,0.0,+3.3,0.3908
+GND,In2.Cu,50.423,77.99,112.5,zone boundary away from trace or polygon junction,0.0005,outside,Ground return In2.Cu 40 | R37 reference In2.Cu,,9,/KEY,0.39
+GND,In2.Cu,29.509,21.188,112.7,zone boundary away from trace or polygon junction,0.0006,outside,Ground return In2.Cu 65 | R37 reference In2.Cu,,9,Net-(U2-C2+),0.391
+GND,In2.Cu,38.74,62.803,112.9,zone boundary away from trace or polygon junction,0.0003,outside,Ground return In2.Cu 55 | R37 reference In2.Cu,a236824f-e466-58c4-9b00-711feefcde57,0.9236,/Gap2,0.39
+GND,In2.Cu,37.76,62.803,112.9,zone boundary away from trace or polygon junction,0.0003,outside,Ground return In2.Cu 59 | R37 reference In2.Cu,cae01731-70be-519f-bf66-637940ecd5ce,0.9236,/Gap2,0.39
+GND,In2.Cu,33.675,22.518,112.9,zone boundary away from trace or polygon junction,0.0001,outside,Ground return In2.Cu 64 | R37 reference In2.Cu,,9,Net-(U2-V-),0.39
+GND,In2.Cu,21.801,73.88,113.4,zone boundary away from trace or polygon junction,0.0002,outside,Ground return In2.Cu 80 | R37 reference In2.Cu,12e4f8e5-f31e-53d7-b1b6-2c14e31ee1dc,1.0749,/Green,0.3907
+GND,In2.Cu,81.816,66.663,113.4,zone boundary away from trace or polygon junction,0.0001,outside,Ground return In2.Cu 20 | R37 reference In2.Cu,,9,/MOTOR TB6600HG/VREF,0.3905
+GND,In2.Cu,40.377,74.546,113.5,zone boundary away from trace or polygon junction,0.0,hole,Ground return In2.Cu 53 | R37 reference In2.Cu,,9,+3.3,0.3905
+GND,In2.Cu,24.069,73.738,114.2,zone boundary near same-net land,0.0001,outside,Ground return In2.Cu 76 | R37 reference In2.Cu,2329345b-9d00-5297-a38a-8e4a42392d9c,0.0074,/Red,0.39
+GND,In2.Cu,42.976,30.787,115.6,zone boundary near same-net land,0.0002,outside,R37 reference In2.Cu,cdd3ef0f-0143-5579-8d0c-d419b00b4c93,0.0004,3.3VA,0.3967
+GND,In2.Cu,66.942,65.26,116.1,zone boundary away from trace or polygon junction,0.0001,outside,Ground return In2.Cu 31 | R37 reference In2.Cu,8941e11e-b4cc-57ea-af48-0c7c02170e8d,0.7146,/MOTOR_TQ,0.39
+GND,In2.Cu,98.234,105.775,116.3,zone boundary near same-net land,0.0014,outside,R37 reference In2.Cu,H1.24,0.0,/STB1,0.393
+GND,In2.Cu,41.557,74.23,116.3,zone boundary away from trace or polygon junction,0.0004,hole,Ground return In2.Cu 53 | R37 reference In2.Cu,dbe75250-297c-59a8-94f8-f37b5db8f816,1.1852,+3.3,0.3914
+GND,In2.Cu,90.399,107.03,116.9,zone boundary near same-net land,0.0001,outside,R37 reference In2.Cu,2058e65f-c809-5b6c-a040-c579fa6c8616,0.0009,/CLK,0.3927
+GND,In2.Cu,110.756,82.347,117.0,zone boundary away from trace or polygon junction,0.0001,outside,E03 TB6600 return In2.Cu 10 | R37 reference In2.Cu,,9,/MOTOR TB6600HG/VREG_5V,0.3918
+GND,In2.Cu,83.193,70.105,117.0,zone boundary away from trace or polygon junction,0.0003,outside,Ground return In2.Cu 17 | R37 reference In2.Cu,,9,Net-(R118-Pad1),0.3954
+GND,In2.Cu,42.943,34.603,117.1,zone boundary near same-net land,0.0008,outside,R37 reference In2.Cu,9b7b367d-7101-57a5-bae7-7d5ced3a3538,0.0,3.3VA,0.3958
+GND,In2.Cu,57.191,78.885,117.1,zone boundary away from trace or polygon junction,0.0003,outside,Ground return In2.Cu 40 | R37 reference In2.Cu,,9,/IO6,0.39
+GND,In2.Cu,19.334,42.088,118.5,zone boundary near same-net land,0.0,outside,E03 TB6600 return In2.Cu 3 | R37 reference In2.Cu,a0b14aaf-b730-5ac5-9489-8b12d90f216a,0.4142,+5,0.3905
+GND,In2.Cu,36.778,51.576,118.8,zone clearance or keepout boundary,0.0,outside,Ground return In2.Cu 56 | R37 adjacent ground 2 In2.Cu 0,,9,/SCL,0.262
+GND,In2.Cu,44.709,58.322,119.2,zone boundary away from trace or polygon junction,0.0002,hole,Ground return In2.Cu 50 | R37 reference In2.Cu,,9,+3.3,0.3931
+GND,In2.Cu,98.728,104.856,119.6,zone boundary near same-net land,0.0012,outside,R37 reference In2.Cu,c12aca44-be67-56b6-94f8-4ec5f4c73bf5,0.0,/STB1,0.3944
+GND,In2.Cu,91.651,84.758,119.7,zone boundary near same-net land,0.0014,outside,R37 reference In2.Cu,1a1c26fd-7290-523c-a7b0-e3de538b7ffe,0.0,+5,0.3938
+GND,In2.Cu,91.112,84.758,119.7,zone boundary near same-net land,0.0008,outside,R37 reference In2.Cu,1a1c26fd-7290-523c-a7b0-e3de538b7ffe,0.0,+5,0.3934
+GND,In2.Cu,69.238,82.72,119.9,zone boundary away from trace or polygon junction,0.0004,outside,E03 TB6600 return In2.Cu 9 | R37 reference In2.Cu,,9,/OPTICAL DIGITAL SENSORS/RB_SENSE,0.3959
+GND,In2.Cu,106.985,88.936,120.0,zone boundary near same-net land,0.0002,outside,Ground return In2.Cu 3 | R37 reference In2.Cu,b2f4946a-6a42-5a7c-9691-69c318970945,0.2474,Net-(U3-MO),0.3905
+GND,In2.Cu,41.833,28.553,120.4,zone boundary near same-net land,0.0006,outside,Ground return In2.Cu 52,f991ca31-22aa-52b7-8495-e8e564ddd344,0.0,/W5500_CS,0.3832
+GND,In2.Cu,88.725,73.405,120.6,zone boundary away from trace or polygon junction,0.0001,hole,E03 TB6600 return In2.Cu 9 | R37 reference In2.Cu,c942393a-201d-595e-b609-a7272707c546,0.5734,/MOTOR_EN,0.3922
+GND,In2.Cu,94.361,80.805,120.8,zone boundary near same-net land,0.0004,outside,R37 reference In2.Cu,a5039a8c-5c7f-543c-8dce-c19755f00549,0.0,/MOTOR_EN,0.3907
+GND,In2.Cu,94.045,80.489,120.8,zone boundary near same-net land,0.0004,outside,R37 reference In2.Cu,a5039a8c-5c7f-543c-8dce-c19755f00549,0.0,/MOTOR_EN,0.3907
+GND,In2.Cu,105.385,75.267,120.9,zone boundary near same-net land,0.0005,outside,R37 reference In2.Cu,d13b9778-4fdf-56ca-8a0a-e7762fe5fede,0.0,/PULSE,0.39
+GND,In2.Cu,42.463,79.865,120.9,zone boundary near same-net land,0.0005,outside,R37 reference In2.Cu,495c8627-253e-5def-b59e-94af2b75378d,0.0,/IO6,0.39
+GND,In2.Cu,42.997,79.865,120.9,zone boundary near same-net land,0.0005,outside,R37 reference In2.Cu,495c8627-253e-5def-b59e-94af2b75378d,0.0,/IO6,0.39
+GND,In2.Cu,105.385,77.983,120.9,zone boundary near same-net land,0.0005,outside,R37 reference In2.Cu,7bfa758d-db77-5e13-942b-dec794ed3951,0.0,/PULSE,0.39
+GND,In2.Cu,95.267,73.615,120.9,zone boundary near same-net land,0.0005,outside,R37 reference In2.Cu,d773d504-5c5a-5d80-a8ed-bda4a64027d0,0.0,/DIR,0.39
+GND,In2.Cu,42.979,31.215,121.2,zone boundary near same-net land,0.0,outside,R37 reference In2.Cu,cdd3ef0f-0143-5579-8d0c-d419b00b4c93,0.0,3.3VA,0.3938
+GND,In2.Cu,70.927,93.866,121.3,zone boundary away from trace or polygon junction,0.0,hole,Ground return In2.Cu 24 | R37 reference In2.Cu,,9,/OPTICAL DIGITAL SENSORS/RB_LED_ADJ,0.3905
+GND,In2.Cu,41.058,43.1,122.1,zone boundary away from trace or polygon junction,0.0001,outside,Ethernet SPI adjacent reference 1 | R37 reference In2.Cu,a862aeed-0f7c-5c84-965c-db6bdb60af8b,0.6198,+3.3_MCU_Ex,0.3916
+GND,In2.Cu,26.131,44.257,122.6,zone boundary near same-net land,0.0012,outside,R37 reference In2.Cu,M1.41,0.0,+5,0.3952
+GND,In2.Cu,45.452,51.312,123.2,zone boundary near same-net land,0.0003,outside,R37 reference In2.Cu,dc3a7c29-7e25-5e54-804a-e76fe1ce2912,0.0,+5,0.3953
+GND,In2.Cu,53.452,51.312,123.2,zone boundary near same-net land,0.0003,outside,R37 reference In2.Cu,718dc9b9-2bb0-5f3c-b5d0-824ab2376437,0.0,+5,0.3953
+GND,In2.Cu,63.01,47.895,123.4,zone clearance or keepout boundary,0.0006,outside,Ground return In2.Cu 37 | UART return beneath TX and RX,,9,/DIR,0.2606
+GND,In2.Cu,33.994,49.815,123.4,zone clearance or keepout boundary,0.0,outside,E03 TB6600 return In2.Cu 7 | Ground return In2.Cu 56,,9,/Gap2,0.2599
+GND,In2.Cu,73.595,92.86,123.5,zone clearance or keepout boundary,0.0002,outside,E03 TB6600 return In2.Cu 13 | Ground return In2.Cu 23,0c5c3986-7e94-5925-b15b-a12c073526c7,0.5659,/IO8,0.26
+GND,In2.Cu,89.99,79.351,123.7,zone boundary near same-net land,0.0007,outside,R37 reference In2.Cu,cfb56afc-43ac-5eea-b927-679246683726,0.0,/MOTOR_RESET,0.39
+GND,In2.Cu,112.391,90.432,123.7,zone boundary near same-net land,0.001,outside,R37 reference In2.Cu,eb358c55-fb2f-5a81-a12f-6aebb879f34f,0.0,/MOTOR TB6600HG/B2,0.39
+GND,In2.Cu,112.032,90.791,123.7,zone boundary near same-net land,0.001,outside,R37 reference In2.Cu,eb358c55-fb2f-5a81-a12f-6aebb879f34f,0.0,/MOTOR TB6600HG/B2,0.39
+GND,In2.Cu,100.671,71.365,123.7,zone boundary near same-net land,0.0011,outside,R37 reference In2.Cu,bc69555e-8ff5-558b-8c91-628098d3f497,0.0,/PULSE,0.39
+GND,In2.Cu,101.249,71.365,123.7,zone boundary near same-net land,0.0011,outside,R37 reference In2.Cu,bc69555e-8ff5-558b-8c91-628098d3f497,0.0,/PULSE,0.39
+GND,In2.Cu,101.521,71.365,123.7,zone boundary near same-net land,0.0011,outside,R37 reference In2.Cu,e34ba3ad-89f2-5e72-b720-683092dae192,0.0,/PULSE,0.39
+GND,In2.Cu,89.99,78.839,123.8,zone boundary near same-net land,0.0007,outside,R37 reference In2.Cu,cfb56afc-43ac-5eea-b927-679246683726,0.0,/MOTOR_RESET,0.39
+GND,In2.Cu,26.677,46.835,123.8,zone boundary near same-net land,0.0006,outside,R37 reference In2.Cu,M1.41,0.0,+5,0.3924
+GND,In2.Cu,27.493,44.165,123.8,zone boundary near same-net land,0.0006,outside,R37 reference In2.Cu,M1.41,0.0,+5,0.3924
+GND,In2.Cu,32.707,37.587,123.8,zone boundary near same-net land,0.0003,outside,R37 reference In2.Cu,abd3749e-da37-55ed-aee7-4ba5932f9f59,0.0,/RX2,0.3907
+GND,In2.Cu,32.337,37.957,123.8,zone boundary near same-net land,0.0003,outside,R37 reference In2.Cu,abd3749e-da37-55ed-aee7-4ba5932f9f59,0.0,/RX2,0.3907
+GND,In2.Cu,105.084,78.498,123.9,zone boundary near same-net land,0.0012,outside,R37 reference In2.Cu,7bfa758d-db77-5e13-942b-dec794ed3951,0.0,/PULSE,0.3913
+GND,In2.Cu,62.518,39.45,124.4,zone boundary near same-net land,0.0008,outside,R37 reference In2.Cu,b410b73f-29dc-5ad6-b7d9-6e0f8e4477c9,0.0,+3.3_MCU_Ex,0.3925
+GND,In2.Cu,23.146,70.668,124.5,zone boundary near same-net land,0.0001,outside,E03 TB6600 return In2.Cu 5 | R37 reference In2.Cu,565f97ab-9f3f-5364-b8fb-55afb7ff425c,0.4527,+5,0.3947
+GND,In2.Cu,97.756,105.74,124.7,zone boundary near same-net land,0.0005,outside,R37 reference In2.Cu,H1.22,0.0,/STB1,0.3911
+GND,In2.Cu,34.871,45.613,124.8,zone boundary near same-net land,0.0001,outside,Ground return In2.Cu 67 | R37 reference In2.Cu,e2681b35-b040-5cf1-9415-749fd7367107,0.5319,/PULSE,0.4247
+GND,In2.Cu,27.494,46.833,125.1,zone boundary near same-net land,0.0012,outside,R37 reference In2.Cu,M1.41,0.0,+5,0.3956
+GND,In2.Cu,27.969,43.864,125.3,zone boundary near same-net land,0.0005,outside,R37 reference In2.Cu,M1.41,0.0,+5,0.391
+GND,In2.Cu,63.092,39.413,125.7,zone boundary near same-net land,0.001,outside,R37 reference In2.Cu,b410b73f-29dc-5ad6-b7d9-6e0f8e4477c9,0.0,+3.3_MCU_Ex,0.3953
+GND,In2.Cu,44.858,51.312,126.0,zone boundary near same-net land,0.0003,outside,R37 reference In2.Cu,dc3a7c29-7e25-5e54-804a-e76fe1ce2912,0.0,+5,0.3953
+GND,In2.Cu,52.858,51.312,126.0,zone boundary near same-net land,0.0003,outside,R37 reference In2.Cu,718dc9b9-2bb0-5f3c-b5d0-824ab2376437,0.0,+5,0.3953
+GND,In2.Cu,95.852,65.742,126.2,zone boundary near same-net land,0.0014,outside,R37 reference In2.Cu,9cb1e650-f7ec-5eb8-a280-a8f1e01cb0cd,0.0,/PULSE,0.3953
+GND,In2.Cu,39.536,60.293,126.3,zone boundary near same-net land,0.0001,outside,Ground return In2.Cu 51 | R37 reference In2.Cu,e7408bac-431c-5909-becd-68cd7a52c276,0.2045,/TX2,0.3949
+GND,In2.Cu,94.162,97.725,126.4,zone boundary near same-net land,0.0004,outside,R37 reference In2.Cu,5d05acd8-6ae1-50bc-bd24-a0f5d6600de1,0.0,+5,0.3931
+GND,In2.Cu,83.174,91.879,126.5,zone boundary near same-net land,0.0,outside,R37 reference In2.Cu,3bcdd874-57d6-5793-8d16-20e5c6ee73b5,0.0,+5,0.3943
+GND,In2.Cu,28.784,46.217,126.7,zone boundary near same-net land,0.0004,outside,R37 reference In2.Cu,M1.41,0.0,+5,0.3955
+GND,In2.Cu,82.65,91.876,126.9,zone boundary near same-net land,0.0005,outside,R37 reference In2.Cu,3bcdd874-57d6-5793-8d16-20e5c6ee73b5,0.0,+5,0.3957
+GND,In2.Cu,94.16,98.29,126.9,zone boundary near same-net land,0.001,outside,R37 reference In2.Cu,5d05acd8-6ae1-50bc-bd24-a0f5d6600de1,0.0,+5,0.3921
+GND,In2.Cu,26.676,44.167,127.3,zone boundary near same-net land,0.0012,outside,R37 reference In2.Cu,M1.41,0.0,+5,0.3953
+GND,In2.Cu,45.194,39.489,127.5,zone boundary near same-net land,0.0007,outside,R37 reference In2.Cu,7183f4f6-198e-5e45-8116-96227841f245,0.0,+3.3_MCU_Ex,0.3925
+GND,In2.Cu,67.727,23.449,127.5,zone boundary near same-net land,0.0,outside,R37 reference In2.Cu,d6d2c3ea-d54d-5781-86ae-fc6c17b492d5,0.0004,+5,0.3925
+GND,In2.Cu,67.727,22.951,127.5,zone boundary near same-net land,0.0001,outside,R37 reference In2.Cu,d6d2c3ea-d54d-5781-86ae-fc6c17b492d5,0.0004,+5,0.3925
+GND,In2.Cu,35.575,20.741,128.4,zone boundary away from trace or polygon junction,0.0005,outside,Ground return In2.Cu 64 | R37 reference In2.Cu,,9,Net-(U2-V-),0.391
+GND,In2.Cu,32.809,51.261,128.6,zone clearance or keepout boundary,0.0001,outside,Ground return In2.Cu 56 | R37 adjacent ground 2 In2.Cu 0,,9,/Gap2,0.2594
+GND,In2.Cu,103.244,61.255,128.9,zone boundary near same-net land,0.0007,outside,R37 reference In2.Cu,cc5ccf78-a090-502a-b82b-a081bbbd17e7,0.0,/MOTOR TB6600HG/VMOTOR,0.3923
+GND,In2.Cu,103.756,61.255,128.9,zone boundary near same-net land,0.0007,outside,R37 reference In2.Cu,cc5ccf78-a090-502a-b82b-a081bbbd17e7,0.0,/MOTOR TB6600HG/VMOTOR,0.3923
+GND,In2.Cu,28.041,46.745,129.0,zone boundary near same-net land,0.0007,outside,R37 reference In2.Cu,M1.41,0.0,+5,0.3925
+GND,In2.Cu,28.33,46.456,129.0,zone boundary near same-net land,0.0007,outside,R37 reference In2.Cu,M1.41,0.0,+5,0.3925
+GND,In2.Cu,26.129,46.745,129.0,zone boundary near same-net land,0.0007,outside,R37 reference In2.Cu,M1.41,0.0,+5,0.3925
+GND,In2.Cu,48.357,58.449,129.0,zone boundary away from trace or polygon junction,0.0001,hole,Ground return In2.Cu 49 | R37 reference In2.Cu,,9,+3.3,0.3986
+GND,In2.Cu,35.217,39.91,129.2,zone boundary near same-net land,0.0002,outside,R37 reference In2.Cu,32aa97e1-4ca0-5b76-8dc6-152435d93095,0.0,/IO7,0.3924
+GND,In2.Cu,35.193,46.988,129.4,zone boundary near same-net land,0.0003,outside,Ground return In2.Cu 66 | UART return beneath TX and RX,e2681b35-b040-5cf1-9415-749fd7367107,0.4207,/Gap2,0.2574
+GND,In2.Cu,25.8,44.524,129.9,zone boundary near same-net land,0.0006,outside,Ground return In2.Cu 78,M1.41,0.0,+5,0.3582
+GND,B.Cu,67.837,33.957,0.0,zone clearance or keepout boundary,0.0,outside,Ethernet SPI local ground return | Ethernet backside reference on free area,c5a5e03a-3868-5b68-b379-1b3d43e69b8e,0.912,/W5500_MISO,0.2159
+GND,B.Cu,17.8,36.785,0.0,zone boundary away from trace or polygon junction,0.0002,outside,IO0 sector return B.Cu 1 | R37 reference B.Cu,d01bdefb-159e-576b-afb0-42565fe45e73,1.2655,+3.3,0.3777
+GND,B.Cu,88.932,74.45,0.0,zone boundary away from trace or polygon junction,0.0002,outside,R37 reference B.Cu | TB6600 STEP-DIR local return 2,c942393a-201d-595e-b609-a7272707c546,0.6268,/MOTOR_EN,0.707
+GND,B.Cu,17.804,35.946,0.0,zone boundary away from trace or polygon junction,0.0005,outside,IO0 sector return B.Cu 1 | R37 reference B.Cu,d01bdefb-159e-576b-afb0-42565fe45e73,1.4892,+3.3,0.3766
+GND,B.Cu,57.418,31.012,0.0,zone boundary near same-net land,0.0015,outside,Ethernet backside reference on free area | Ethernet inner signals - backside reference 1,ba99a19f-9f8b-5a2a-a478-7400a4a1c032,0.0,/LINK,0.2708
+GND,B.Cu,59.875,36.309,0.0,zone clearance or keepout boundary,0.0004,outside,Ethernet backside reference on free area | R37 reference B.Cu,,9,/W5500_IRQ,0.201
+GND,B.Cu,56.65,32.954,0.0,zone clearance or keepout boundary,0.0004,outside,Ethernet inner signals - backside reference 1 | R37 reference B.Cu,5e785927-aff4-5194-8203-a1616363ecde,1.4326,/W5500_MISO,0.201
+GND,B.Cu,63.663,32.767,0.0,zone clearance or keepout boundary,0.0003,outside,Ethernet backside reference on free area | R37 reference B.Cu,14aaf05b-aa93-5768-ab11-778b7217d8a4,0.9914,+3.3_MCU_Ex,0.2003
+GND,B.Cu,60.375,35.442,0.0,zone clearance or keepout boundary,0.0005,outside,Ethernet backside reference on free area | R37 reference B.Cu,,9,/W5500_IRQ,0.2001
+GND,B.Cu,55.0,31.397,0.0,zone clearance or keepout boundary,0.0005,outside,Ethernet backside reference on free area | R37 reference B.Cu,5e785927-aff4-5194-8203-a1616363ecde,0.9784,/W5500_CS,0.2001
+GND,B.Cu,44.8,29.567,0.0,zone clearance or keepout boundary,0.0005,hole,Ethernet backside reference on free area | R37 reference B.Cu,,9,3.3VA,0.2001
+GND,B.Cu,48.222,37.358,0.6,zone clearance or keepout boundary,0.0003,outside,Ethernet backside reference on free area | R37 reference B.Cu,,9,3.3VA,0.2118
+GND,B.Cu,92.924,64.886,24.0,zone boundary near same-net land,0.0003,outside,R37 reference B.Cu | TB6600 STEP-DIR local return 1,a4ab815b-e285-50e3-9492-d242d10379bc,0.5024,/MOTOR_TQ,0.2267
+GND,B.Cu,23.002,36.45,72.0,zone boundary away from trace or polygon junction,0.0005,outside,IO0 sector return B.Cu 1 | R37 reference B.Cu,74cbef18-7c3d-5db7-907b-08acf11ab907,0.7877,/Gap1,0.35
+GND,B.Cu,24.666,36.45,78.0,zone boundary away from trace or polygon junction,0.0001,outside,IO0 sector return B.Cu 1 | R37 reference B.Cu,69d88640-c40a-5a11-b40e-d3e897582746,0.7225,/Gap1,0.35
+GND,B.Cu,91.127,63.553,79.5,zone boundary away from trace or polygon junction,0.0003,outside,R37 reference B.Cu | TB6600 STEP-DIR local return 1,,9,/MOTOR_TQ,0.347
+GND,B.Cu,46.5,18.905,90.0,zone clearance or keepout boundary,0.0,outside,R37 reference B.Cu,2edf7745-599f-59dc-8911-15e1a4a14df1,1.4969,,0.0
+GND,B.Cu,64.5,18.905,90.0,zone clearance or keepout boundary,0.0,outside,R37 reference B.Cu,,9,,0.0
+GND,B.Cu,19.7,38.196,99.0,zone clearance or keepout boundary,0.0,outside,IO0 sector return B.Cu 1 | R37 reference B.Cu,d01bdefb-159e-576b-afb0-42565fe45e73,1.1162,/IO1,0.239
+GND,B.Cu,102.876,79.545,99.2,zone boundary away from trace or polygon junction,0.0005,outside,R37 reference B.Cu | TB6600 STEP-DIR local return 3,30cee359-000d-5da2-a5ef-503a9b0afd13,1.2651,/MOTOR_RESET,0.3613
+GND,B.Cu,37.65,33.537,117.0,zone boundary away from trace or polygon junction,0.0001,outside,Ethernet backside reference on free area | R37 reference B.Cu,03c46072-e236-59c6-8a3f-6f7619074dc3,1.2803,+3.3,0.337
+GND,B.Cu,17.925,43.01,120.0,zone boundary away from trace or polygon junction,0.0004,outside,IO0 sector return B.Cu 1 | R37 reference B.Cu,31c5f577-1b4d-552b-a5f7-ef6bc2490bed,1.4972,/IO2,0.305
+GND,B.Cu,18.75,104.312,126.0,zone boundary near same-net land,0.0,outside,R37 reference B.Cu,P7.1,0.0,+3.3,0.3259
+GND,B.Cu,29.75,104.312,126.0,zone boundary near same-net land,0.0,outside,R37 reference B.Cu,P8.1,0.0,+3.3,0.3259
+GND,B.Cu,43.75,104.312,126.0,zone boundary near same-net land,0.0,outside,R37 reference B.Cu,P5.1,0.0,+3.3,0.3259
+GND,B.Cu,63.75,104.312,126.0,zone boundary near same-net land,0.0,outside,R37 reference B.Cu,P6.1,0.0,+3.3,0.3259
+GND,B.Cu,5.512,91.25,126.0,zone boundary near same-net land,0.0,outside,R37 reference B.Cu,P3.1,0.0,+3.3,0.3259
++5,F.Cu,76.025,78.099,108.4,zone boundary near same-net land,0.0,outside,E03 +5 V local bridge to U8 and H1.17,3883f9ea-b991-5ca5-a798-c166eb52b0a7,0.1587,/OPTICAL DIGITAL SENSORS/RB_LED_ADJ,0.5288
++5,In2.Cu,4.8,42.537,0.0,zone boundary away from trace or polygon junction,0.0003,outside,5V distribution1 | E03 supply restoration 3 +5 In2.Cu,,9,,9
++5,In2.Cu,15.8,66.937,0.0,zone boundary away from trace or polygon junction,0.0003,outside,5V distribution1 | E03 supply restoration 3 +5 In2.Cu,,9,,9
++5,In2.Cu,93.443,109.009,70.0,zone boundary near same-net land,0.0001,hole,5V distribution1,H1.17,0.3023,/STB4,1.0554
++5,In2.Cu,92.557,109.009,70.0,zone boundary near same-net land,0.0001,hole,5V distribution1,H1.17,0.3023,GND,1.0554
++5,In2.Cu,82.0,85.0,90.0,zone boundary away from trace or polygon junction,0.0,outside,5V distribution1,,9,,9
++5,In2.Cu,94.0,99.5,90.0,zone boundary away from trace or polygon junction,0.0,outside,5V distribution1,,9,GND,0.6588
++5,In2.Cu,73.4,101.0,90.0,zone boundary away from trace or polygon junction,0.0,outside,5V distribution1,,9,GND,0.6588
++5,In2.Cu,80.0,17.2,90.0,zone boundary away from trace or polygon junction,0.0,outside,5V distribution1,,9,GND,0.6588
++5,In2.Cu,80.0,38.5,90.0,zone boundary away from trace or polygon junction,0.0,outside,5V distribution1,,9,,9
++5,In2.Cu,103.0,47.8,90.0,zone boundary away from trace or polygon junction,0.0,outside,5V distribution1,a025d358-1d7e-57da-acd7-f753149e620d,0.7444,GND,0.6588
++5,In2.Cu,103.0,52.0,90.0,zone boundary away from trace or polygon junction,0.0,outside,5V distribution1,add5b38b-e966-54b1-bc1f-946cd547152f,0.6711,,9
++5,In2.Cu,31.0,57.0,90.0,zone boundary away from trace or polygon junction,0.0,outside,5V distribution1,,9,+3.3,0.5312
++5,In2.Cu,31.0,64.0,90.0,zone boundary near same-net land,0.0,outside,5V distribution1,6349f1eb-f6eb-599a-8636-51ac801c1b12,0.1504,GND,0.8712
++5,In2.Cu,13.0,38.5,90.0,zone boundary away from trace or polygon junction,0.0,outside,5V distribution1,,9,+3.3,0.7726
++5,In2.Cu,5.6,57.0,90.0,zone boundary away from trace or polygon junction,0.0,outside,5V distribution1 | E03 supply restoration 3 +5 In2.Cu,,9,GND,0.37
++5,In2.Cu,31.151,64.0,90.2,zone boundary near same-net land,0.0006,outside,5V distribution1,6349f1eb-f6eb-599a-8636-51ac801c1b12,0.0,GND,0.7949
++5,In2.Cu,31.749,64.0,90.2,zone boundary near same-net land,0.0006,outside,5V distribution1,6349f1eb-f6eb-599a-8636-51ac801c1b12,0.0,GND,0.5037
++5,In2.Cu,78.0,14.651,90.2,zone boundary near same-net land,0.0006,outside,5V distribution1,dc1171df-c672-57e7-b079-dc21e623d9c1,0.0,GND,0.5649
++5,In2.Cu,60.257,51.08,95.2,zone boundary away from trace or polygon junction,0.0001,outside,5V distribution1 | R37 restored trunk +5 0,,9,GND,0.3054
++5,In2.Cu,92.794,108.771,120.0,zone boundary near same-net land,0.0017,hole,5V distribution1,H1.17,0.0,GND,1.1528
++5,In2.Cu,93.771,107.794,120.0,zone boundary near same-net land,0.0017,outside,5V distribution1,H1.17,0.0,/STB4,0.4464
++5,In2.Cu,93.206,108.771,120.0,zone boundary near same-net land,0.0017,hole,5V distribution1,H1.17,0.0,/STB4,1.1528
++5,In2.Cu,93.771,108.206,120.0,zone boundary near same-net land,0.0017,outside,5V distribution1,H1.17,0.0,/STB4,0.4464
++5,In2.Cu,92.229,108.206,120.0,zone boundary near same-net land,0.0017,outside,5V distribution1,H1.17,0.0,GND,0.4464
++5,In2.Cu,93.206,107.229,120.0,zone boundary near same-net land,0.0017,outside,5V distribution1,H1.17,0.0,/STB1,0.4464
++5,In2.Cu,92.229,107.794,120.0,zone boundary near same-net land,0.0017,outside,5V distribution1,H1.17,0.0,GND,0.4464
++5,In2.Cu,92.794,107.229,120.0,zone boundary near same-net land,0.0017,outside,5V distribution1,H1.17,0.0,/STB1,0.4464
++5,In2.Cu,77.741,14.8,123.7,zone boundary near same-net land,0.0005,outside,5V distribution1,dc1171df-c672-57e7-b079-dc21e623d9c1,0.0,GND,0.5035
++3.3,F.Cu,50.079,68.509,61.2,zone boundary near same-net land,0.0003,outside,R37 U9 pullups power landing,R91.1,0.0,/ONE16-BIT IO EXPANDER/SPARE5,0.86
++3.3,F.Cu,84.15,39.812,123.3,zone boundary near same-net land,0.0,outside,Regulator output IC1.4 left shoulder,IC1.4,0.0,,9
++3.3,F.Cu,84.15,38.188,123.3,zone boundary near same-net land,0.0,outside,Regulator output IC1.4 left shoulder,IC1.4,0.0,,9
++3.3,F.Cu,55.649,67.057,127.4,zone boundary near same-net land,0.0006,outside,Pad exit C69.1 right,C69.1,0.0,/SDA,1.2376
++3.3,F.Cu,55.649,66.093,127.4,zone boundary near same-net land,0.0006,outside,Pad exit C69.1 right,C69.1,0.0,/ONE16-BIT IO EXPANDER/SPARE5,0.3848
++3.3,B.Cu,28.272,97.618,0.0,zone boundary away from trace or polygon junction,0.0001,outside,3V3 logic distributionL1 | 3V3 logic distributionR1,,9,GND,0.3517
++3.3,B.Cu,28.2,84.696,0.0,zone boundary away from trace or polygon junction,0.0001,outside,3V3 logic distributionL1 | 3V3 logic distributionR1,,9,GND,0.3033
++3.3,B.Cu,28.2,80.696,0.0,zone boundary away from trace or polygon junction,0.0001,hole,3V3 logic distributionL1 | 3V3 logic distributionR1,,9,GND,0.3033
++3.3,B.Cu,7.169,84.404,67.5,zone boundary near same-net land,0.0005,hole,3V3 logic distributionL1,P3.5,0.3002,Net-(P3-Pad4),1.1172
++3.3,B.Cu,40.634,97.486,67.5,zone boundary near same-net land,0.0005,hole,3V3 logic distributionR1,RV2.1,0.3002,,9
++3.3,B.Cu,62.634,97.486,67.5,zone boundary near same-net land,0.0005,hole,3V3 logic distributionR1,RV3.1,0.3002,,9
++3.3,B.Cu,41.961,96.159,67.5,zone boundary near same-net land,0.0005,hole,3V3 logic distributionR1,RV2.1,0.3002,,9
++3.3,B.Cu,63.961,96.159,67.5,zone boundary near same-net land,0.0005,hole,3V3 logic distributionR1,RV3.1,0.3002,,9
++3.3,B.Cu,18.634,97.486,67.5,zone boundary near same-net land,0.0005,hole,3V3 logic distributionL1,RV1.1,0.3002,,9
++3.3,B.Cu,19.961,96.159,67.5,zone boundary near same-net land,0.0005,hole,3V3 logic distributionL1,RV1.1,0.3002,,9
++3.3,B.Cu,6.604,83.031,67.5,zone boundary near same-net land,0.0005,hole,3V3 logic distributionL1,P3.5,0.3002,,9
++3.3,B.Cu,5.231,84.404,67.5,zone boundary near same-net land,0.0005,hole,3V3 logic distributionL1,P3.5,0.3002,Net-(P3-Pad4),1.1172
++3.3,B.Cu,18.069,96.159,67.5,zone boundary near same-net land,0.0005,hole,3V3 logic distributionL1,RV1.1,0.3002,,9
++3.3,B.Cu,40.069,96.159,67.5,zone boundary near same-net land,0.0005,hole,3V3 logic distributionR1,RV2.1,0.3002,,9
++3.3,B.Cu,62.069,96.159,67.5,zone boundary near same-net land,0.0005,hole,3V3 logic distributionR1,RV3.1,0.3002,,9
++3.3,B.Cu,18.634,95.594,67.5,zone boundary near same-net land,0.0005,hole,3V3 logic distributionL1,RV1.1,0.3002,,9
++3.3,B.Cu,40.634,95.594,67.5,zone boundary near same-net land,0.0005,hole,3V3 logic distributionR1,RV2.1,0.3002,,9
++3.3,B.Cu,62.634,95.594,67.5,zone boundary near same-net land,0.0005,hole,3V3 logic distributionR1,RV3.1,0.3002,,9
++3.3,B.Cu,19.396,95.594,67.5,zone boundary near same-net land,0.0005,hole,3V3 logic distributionL1,RV1.1,0.3002,,9
++3.3,B.Cu,41.396,95.594,67.5,zone boundary near same-net land,0.0005,hole,3V3 logic distributionR1,RV2.1,0.3002,,9
++3.3,B.Cu,63.396,95.594,67.5,zone boundary near same-net land,0.0005,hole,3V3 logic distributionR1,RV3.1,0.3002,,9
++3.3,B.Cu,7.169,83.596,67.5,zone boundary near same-net land,0.0005,hole,3V3 logic distributionL1,P3.5,0.3002,,9
++3.3,B.Cu,18.069,96.921,67.5,zone boundary near same-net land,0.0005,hole,3V3 logic distributionL1,RV1.1,0.3002,,9
++3.3,B.Cu,40.069,96.921,67.5,zone boundary near same-net land,0.0005,hole,3V3 logic distributionR1,RV2.1,0.3002,,9
++3.3,B.Cu,62.069,96.921,67.5,zone boundary near same-net land,0.0005,hole,3V3 logic distributionR1,RV3.1,0.3002,,9
++3.3,B.Cu,41.961,96.921,67.5,zone boundary near same-net land,0.0005,hole,3V3 logic distributionR1,RV2.1,0.3002,,9
++3.3,B.Cu,63.961,96.921,67.5,zone boundary near same-net land,0.0005,hole,3V3 logic distributionR1,RV3.1,0.3002,,9
++3.3,B.Cu,19.396,97.486,67.5,zone boundary near same-net land,0.0005,hole,3V3 logic distributionL1,RV1.1,0.3002,,9
++3.3,B.Cu,41.396,97.486,67.5,zone boundary near same-net land,0.0005,hole,3V3 logic distributionR1,RV2.1,0.3002,,9
++3.3,B.Cu,63.396,97.486,67.5,zone boundary near same-net land,0.0005,hole,3V3 logic distributionR1,RV3.1,0.3002,,9
++3.3,B.Cu,19.961,96.921,67.5,zone boundary near same-net land,0.0005,hole,3V3 logic distributionL1,RV1.1,0.3002,,9
++3.3,B.Cu,5.796,83.031,67.5,zone boundary near same-net land,0.0005,hole,3V3 logic distributionL1,P3.5,0.3002,,9
++3.3,B.Cu,5.231,83.596,67.5,zone boundary near same-net land,0.0005,hole,3V3 logic distributionL1,P3.5,0.3002,,9
++3.3,B.Cu,35.0,31.5,90.0,zone boundary away from trace or polygon junction,0.0,outside,3V3 logic distributionR1,,9,,9
++3.3,B.Cu,17.5,33.2,90.0,zone boundary away from trace or polygon junction,0.0,outside,3V3 logic distributionL1,,9,GND,0.5315
++3.3,B.Cu,17.5,54.2,90.0,zone boundary away from trace or polygon junction,0.0,outside,3V3 logic distributionL1,f901198a-1c36-512b-a0e8-46674b555823,0.8621,GND,0.5315
++3.3,B.Cu,80.5,31.5,90.0,zone boundary away from trace or polygon junction,0.0,outside,3V3 logic distributionR1,,9,/EN,1.4
++3.3,B.Cu,68.5,31.5,90.0,zone boundary away from trace or polygon junction,0.0,outside,3V3 logic distributionR1,,9,GND,0.4745
++3.3,B.Cu,68.7,104.5,90.0,zone boundary away from trace or polygon junction,0.0,outside,3V3 logic distributionR1 | E03 supply restoration 2 +3.3 B.Cu,,9,GND,0.4643
++3.3,B.Cu,61.3,104.5,90.0,zone boundary away from trace or polygon junction,0.0,outside,3V3 logic distributionR1 | E03 supply restoration 2 +3.3 B.Cu,,9,GND,0.468
++3.3,B.Cu,50.7,104.5,90.0,zone boundary away from trace or polygon junction,0.0,outside,3V3 logic distributionR1 | E03 supply restoration 1 +3.3 B.Cu,,9,GND,0.4643
++3.3,B.Cu,41.3,104.5,90.0,zone boundary away from trace or polygon junction,0.0,outside,3V3 logic distributionR1 | E03 supply restoration 1 +3.3 B.Cu,,9,GND,0.468
++3.3,B.Cu,10.13,54.2,90.0,zone boundary away from trace or polygon junction,0.0,outside,3V3 logic distributionL1 | Compact USB R37 restored trunk +3.3 0,,9,GND,0.4643
++3.3,B.Cu,13.5,29.93,90.0,zone boundary away from trace or polygon junction,0.0,outside,3V3 logic distributionL1 | R37 restored trunk +3.3 0,,9,GND,0.468
++3.3,B.Cu,17.5,31.5,90.0,zone boundary away from trace or polygon junction,0.0,outside,3V3 logic distributionL1,,9,GND,0.5315
++3.3,B.Cu,20.5,31.5,90.0,zone boundary away from trace or polygon junction,0.0,outside,3V3 logic distributionL1,,9,GND,0.5315
++3.3,B.Cu,50.1,104.5,90.0,zone boundary away from trace or polygon junction,0.0,outside,3V3 logic distributionR1 | E03 supply restoration 1 +3.3 B.Cu,,9,/OPTICAL DIGITAL SENSORS/G2_LED_A,0.4583
++3.3,B.Cu,68.1,104.5,90.0,zone boundary away from trace or polygon junction,0.0,outside,3V3 logic distributionR1 | E03 supply restoration 2 +3.3 B.Cu,,9,/OPTICAL DIGITAL SENSORS/RB_LED_A,0.4583
++3.3,B.Cu,11.475,55.39,90.0,zone boundary away from trace or polygon junction,0.0,outside,3V3 logic distributionL1 | Compact USB R37 restored trunk +3.3 0 | R37 restored trunk +3.3 0,,9,/IO1,0.3
++3.3,B.Cu,13.5,31.27,90.0,zone boundary away from trace or polygon junction,0.0,outside,3V3 logic distributionL1 | R37 restored trunk +3.3 0,,9,/CL,0.8596
++3.3,B.Cu,24.854,17.8,90.2,zone boundary near same-net land,0.0006,outside,3V3 logic distributionL1,e91b11da-f58d-519d-8aaf-c182f41747b5,0.0,GND,0.3427
++3.3,B.Cu,24.256,17.8,90.2,zone boundary near same-net land,0.0006,outside,3V3 logic distributionL1,e91b11da-f58d-519d-8aaf-c182f41747b5,0.0,GND,0.3419
++3.3,B.Cu,6.365,84.731,122.7,zone boundary near same-net land,0.0005,outside,3V3 logic distributionL1,P3.5,0.0,Net-(P3-Pad4),0.5301
++3.3,B.Cu,6.931,83.835,122.7,zone boundary near same-net land,0.0005,hole,3V3 logic distributionL1,P3.5,0.0,,9
++3.3,B.Cu,6.035,84.731,122.7,zone boundary near same-net land,0.0005,outside,3V3 logic distributionL1,P3.5,0.0,Net-(P3-Pad4),0.5301
++3.3,B.Cu,6.931,84.165,122.7,zone boundary near same-net land,0.0005,hole,3V3 logic distributionL1,P3.5,0.0,Net-(P3-Pad4),1.2255
++3.3,B.Cu,6.035,83.269,122.7,zone boundary near same-net land,0.0005,hole,3V3 logic distributionL1,P3.5,0.0,,9
++3.3,B.Cu,5.469,83.835,122.7,zone boundary near same-net land,0.0005,hole,3V3 logic distributionL1,P3.5,0.0,,9
++3.3,B.Cu,6.365,83.269,122.7,zone boundary near same-net land,0.0005,hole,3V3 logic distributionL1,P3.5,0.0,,9
++3.3,B.Cu,5.469,84.165,122.7,zone boundary near same-net land,0.0005,hole,3V3 logic distributionL1,P3.5,0.0,Net-(P3-Pad4),1.2255
++3.3,B.Cu,41.721,96.68,127.5,zone boundary near same-net land,0.0001,hole,3V3 logic distributionR1,RV2.1,0.0001,,9
++3.3,B.Cu,63.721,96.68,127.5,zone boundary near same-net land,0.0001,hole,3V3 logic distributionR1,RV3.1,0.0001,,9
++3.3,B.Cu,19.155,97.246,127.5,zone boundary near same-net land,0.0001,hole,3V3 logic distributionL1,RV1.1,0.0001,,9
++3.3,B.Cu,19.721,96.68,127.5,zone boundary near same-net land,0.0001,hole,3V3 logic distributionL1,RV1.1,0.0001,,9
++3.3,B.Cu,41.155,97.246,127.5,zone boundary near same-net land,0.0001,hole,3V3 logic distributionR1,RV2.1,0.0001,,9
++3.3,B.Cu,63.155,97.246,127.5,zone boundary near same-net land,0.0001,hole,3V3 logic distributionR1,RV3.1,0.0001,,9
++3.3,B.Cu,40.875,97.246,127.5,zone boundary near same-net land,0.0001,hole,3V3 logic distributionR1,RV2.1,0.0001,,9
++3.3,B.Cu,62.875,97.246,127.5,zone boundary near same-net land,0.0001,hole,3V3 logic distributionR1,RV3.1,0.0001,,9
++3.3,B.Cu,41.721,96.4,127.5,zone boundary near same-net land,0.0001,hole,3V3 logic distributionR1,RV2.1,0.0001,,9
++3.3,B.Cu,63.721,96.4,127.5,zone boundary near same-net land,0.0001,hole,3V3 logic distributionR1,RV3.1,0.0001,,9
++3.3,B.Cu,19.721,96.4,127.5,zone boundary near same-net land,0.0001,hole,3V3 logic distributionL1,RV1.1,0.0001,,9
++3.3,B.Cu,18.875,97.246,127.5,zone boundary near same-net land,0.0001,hole,3V3 logic distributionL1,RV1.1,0.0001,,9
++3.3,B.Cu,19.155,95.834,127.5,zone boundary near same-net land,0.0001,hole,3V3 logic distributionL1,RV1.1,0.0001,,9
++3.3,B.Cu,41.155,95.834,127.5,zone boundary near same-net land,0.0001,hole,3V3 logic distributionR1,RV2.1,0.0001,,9
++3.3,B.Cu,63.155,95.834,127.5,zone boundary near same-net land,0.0001,hole,3V3 logic distributionR1,RV3.1,0.0001,,9
++3.3,B.Cu,18.309,96.68,127.5,zone boundary near same-net land,0.0001,hole,3V3 logic distributionL1,RV1.1,0.0001,,9
++3.3,B.Cu,40.309,96.68,127.5,zone boundary near same-net land,0.0001,hole,3V3 logic distributionR1,RV2.1,0.0001,,9
++3.3,B.Cu,62.309,96.68,127.5,zone boundary near same-net land,0.0001,hole,3V3 logic distributionR1,RV3.1,0.0001,,9
++3.3,B.Cu,18.875,95.834,127.5,zone boundary near same-net land,0.0001,hole,3V3 logic distributionL1,RV1.1,0.0001,,9
++3.3,B.Cu,40.875,95.834,127.5,zone boundary near same-net land,0.0001,hole,3V3 logic distributionR1,RV2.1,0.0001,,9
++3.3,B.Cu,62.875,95.834,127.5,zone boundary near same-net land,0.0001,hole,3V3 logic distributionR1,RV3.1,0.0001,,9
++3.3,B.Cu,40.309,96.4,127.5,zone boundary near same-net land,0.0001,hole,3V3 logic distributionR1,RV2.1,0.0001,,9
++3.3,B.Cu,62.309,96.4,127.5,zone boundary near same-net land,0.0001,hole,3V3 logic distributionR1,RV3.1,0.0001,,9
++3.3,B.Cu,18.309,96.4,127.5,zone boundary near same-net land,0.0001,hole,3V3 logic distributionL1,RV1.1,0.0001,,9
++24,B.Cu,106.657,7.908,72.0,zone boundary near same-net land,0.0005,outside,24V power domain1,SW1.2,0.3023,GND,1.4625
++24,B.Cu,108.778,8.473,72.0,zone boundary near same-net land,0.0005,outside,24V power domain1,SW1.2,0.3023,,9
++24,B.Cu,109.343,7.908,72.0,zone boundary near same-net land,0.0005,outside,24V power domain1,SW1.2,0.3023,GND,1.4625
++24,B.Cu,107.222,8.473,72.0,zone boundary near same-net land,0.0005,outside,24V power domain1,SW1.2,0.3023,,9
++24,B.Cu,102.5,58.0,90.0,zone boundary away from trace or polygon junction,0.0,outside,24V power domain1,,9,GND,0.5315
++24,B.Cu,97.8,90.0,90.0,zone boundary away from trace or polygon junction,0.0,outside,24V power domain1,,9,GND,0.5315
++24,B.Cu,97.8,84.5,90.0,zone boundary away from trace or polygon junction,0.0,outside,24V power domain1,,9,/STB1,0.761
++24,B.Cu,105.5,48.0,90.0,zone boundary away from trace or polygon junction,0.0,outside,24V power domain1,,9,GND,0.4837
++24,B.Cu,105.5,46.0,90.0,zone boundary away from trace or polygon junction,0.0,outside,24V power domain1,,9,GND,0.5315
++24,B.Cu,105.5,38.5,90.0,zone boundary away from trace or polygon junction,0.0,outside,24V power domain1,,9,GND,0.5315
++24,B.Cu,105.5,33.8,90.0,zone boundary away from trace or polygon junction,0.0,outside,24V power domain1,,9,Net-(D10-A),0.9
++24,B.Cu,105.5,26.8,90.0,zone boundary away from trace or polygon junction,0.0,outside,24V power domain1,,9,GND,0.5315
++24,B.Cu,93.15,87.9,90.0,zone boundary near same-net land,0.0,hole,24V power domain1,C6.1,0.3,/IO38,0.925
++24,B.Cu,93.85,88.6,90.0,zone boundary near same-net land,0.0,hole,24V power domain1,C6.1,0.3,,9
++24,B.Cu,93.85,88.3,90.0,zone boundary near same-net land,0.0,hole,24V power domain1,C6.1,0.0,,9
++24,B.Cu,93.45,87.9,90.0,zone boundary near same-net land,0.0,hole,24V power domain1,C6.1,0.0,/IO38,1.225
++24,B.Cu,94.65,88.3,90.0,zone boundary near same-net land,0.0,hole,24V power domain1,C6.1,0.0,,9
++24,B.Cu,94.65,88.6,90.0,zone boundary near same-net land,0.0,hole,24V power domain1,C6.1,0.3,,9
++24,B.Cu,95.35,87.9,90.0,zone boundary near same-net land,0.0,hole,24V power domain1,C6.1,0.3,,9
++24,B.Cu,95.05,87.9,90.0,zone boundary near same-net land,0.0,hole,24V power domain1,C6.1,0.0,,9
++24,B.Cu,94.65,86.7,90.0,zone boundary near same-net land,0.0,hole,24V power domain1,C6.1,0.0,,9
++24,B.Cu,95.05,87.1,90.0,zone boundary near same-net land,0.0,hole,24V power domain1,C6.1,0.0,,9
++24,B.Cu,95.35,87.1,90.0,zone boundary near same-net land,0.0,hole,24V power domain1,C6.1,0.3,,9
++24,B.Cu,94.65,86.4,90.0,zone boundary near same-net land,0.0,hole,24V power domain1,C6.1,0.3,,9
++24,B.Cu,91.0,41.4,90.0,zone boundary near same-net land,0.0,hole,24V power domain1,C28.1,0.3,GND,1.0055
++24,B.Cu,91.9,42.3,90.0,zone boundary near same-net land,0.0,hole,24V power domain1,C28.1,0.3,,9
++24,B.Cu,91.9,42.0,90.0,zone boundary near same-net land,0.0,hole,24V power domain1,C28.1,0.0,,9
++24,B.Cu,91.3,41.4,90.0,zone boundary near same-net land,0.0,hole,24V power domain1,C28.1,0.0,GND,1.3055
++24,B.Cu,92.7,42.0,90.0,zone boundary near same-net land,0.0,hole,24V power domain1,C28.1,0.0,,9
++24,B.Cu,92.7,42.3,90.0,zone boundary near same-net land,0.0,hole,24V power domain1,C28.1,0.3,,9
++24,B.Cu,93.6,41.4,90.0,zone boundary near same-net land,0.0,hole,24V power domain1,C28.1,0.3,,9
++24,B.Cu,93.3,41.4,90.0,zone boundary near same-net land,0.0,hole,24V power domain1,C28.1,0.0,,9
++24,B.Cu,92.7,40.0,90.0,zone boundary near same-net land,0.0,hole,24V power domain1,C28.1,0.0,,9
++24,B.Cu,93.3,40.6,90.0,zone boundary near same-net land,0.0,hole,24V power domain1,C28.1,0.0,,9
++24,B.Cu,93.6,40.6,90.0,zone boundary near same-net land,0.0,hole,24V power domain1,C28.1,0.3,,9
++24,B.Cu,92.7,39.7,90.0,zone boundary near same-net land,0.0,hole,24V power domain1,C28.1,0.3,,9
++24,B.Cu,93.15,87.1,90.0,zone boundary near same-net land,0.0,hole,24V power domain1,C6.1,0.3,/IO38,0.925
++24,B.Cu,93.45,87.1,90.0,zone boundary near same-net land,0.0,hole,24V power domain1,C6.1,0.0,/IO38,1.225
++24,B.Cu,93.85,86.7,90.0,zone boundary near same-net land,0.0,hole,24V power domain1,C6.1,0.0,,9
++24,B.Cu,93.85,86.4,90.0,zone boundary near same-net land,0.0,hole,24V power domain1,C6.1,0.3,,9
++24,B.Cu,91.0,40.6,90.0,zone boundary near same-net land,0.0,hole,24V power domain1,C28.1,0.3,GND,1.0055
++24,B.Cu,91.3,40.6,90.0,zone boundary near same-net land,0.0,hole,24V power domain1,C28.1,0.0,GND,1.3055
++24,B.Cu,91.9,40.0,90.0,zone boundary near same-net land,0.0,hole,24V power domain1,C28.1,0.0,,9
++24,B.Cu,91.9,39.7,90.0,zone boundary near same-net land,0.0,hole,24V power domain1,C28.1,0.3,,9
++24,B.Cu,109.119,7.683,109.3,zone boundary near same-net land,0.0016,outside,24V power domain1,SW1.2,0.0,,9
++24,B.Cu,108.553,8.249,109.3,zone boundary near same-net land,0.0016,hole,24V power domain1,SW1.2,0.0,,9
++24,B.Cu,107.447,8.249,109.3,zone boundary near same-net land,0.0016,hole,24V power domain1,SW1.2,0.0,,9
++24,B.Cu,106.881,7.683,109.3,zone boundary near same-net land,0.0016,outside,24V power domain1,SW1.2,0.0,,9
++24,B.Cu,97.8,96.345,123.8,zone boundary near same-net land,0.0008,outside,24V power domain1,7c929d99-0a25-5590-a0a1-79d2281a8c17,0.0,GND,0.3074
++24,B.Cu,97.8,95.655,123.8,zone boundary near same-net land,0.0008,outside,24V power domain1,7c929d99-0a25-5590-a0a1-79d2281a8c17,0.0,GND,0.3087
+3.3VA,In2.Cu,45.8,20.5,90.0,zone boundary near same-net land,0.0,outside,Ethernet analog after bead1,34956aec-6171-57f3-9275-752ad055616c,0.2961,GND,0.6588
+3.3VA,In2.Cu,46.5,18.905,90.0,zone clearance or keepout boundary,0.0,outside,Ethernet analog after bead1,,9,,0.0
+3.3VA,In2.Cu,49.2,20.5,90.0,zone boundary away from trace or polygon junction,0.0,outside,Ethernet analog after bead1,,9,Net-(C37-Pad2),1.2947
+3.3VA,In2.Cu,48.355,36.616,118.9,zone boundary near same-net land,0.0003,outside,Ethernet analog after bead1,b4c1e8bb-ddbc-52ce-9234-f7173b4a22ad,0.0,GND,0.3006
+3.3VA,In2.Cu,52.125,30.963,127.8,zone boundary near same-net land,0.0002,hole,Ethernet analog after bead1,5f75712c-f9b2-564c-b001-21366e4458c2,0.0004,GND,0.305
+/MOTOR TB6600HG/VMOTOR,F.Cu,117.416,65.374,126.6,zone boundary near same-net land,0.0008,outside,Motor C26 integrated VCC copper,C26.1,0.0,,9
+/MOTOR TB6600HG/VMOTOR,F.Cu,117.416,76.626,126.6,zone boundary near same-net land,0.0008,outside,Motor C50 integrated VCC copper,C50.1,0.0,,9
+/MOTOR TB6600HG/VMOTOR,In2.Cu,95.35,60.4,90.0,zone boundary near same-net land,0.0,outside,Fused motor supply1,C25.1,0.3,GND,1.0265
+/MOTOR TB6600HG/VMOTOR,In2.Cu,95.05,60.4,90.0,zone boundary near same-net land,0.0,outside,Fused motor supply1,C25.1,0.0,GND,0.8757
+/MOTOR TB6600HG/VMOTOR,In2.Cu,94.0,59.2,90.0,zone boundary near same-net land,0.0,outside,Fused motor supply1,C25.1,0.0,,9
+/MOTOR TB6600HG/VMOTOR,In2.Cu,103.0,57.8,90.0,zone boundary away from trace or polygon junction,0.0,outside,Fused motor supply1,,9,+5,0.9037
+/MOTOR TB6600HG/VMOTOR,In2.Cu,107.5,55.3,90.0,zone boundary away from trace or polygon junction,0.0,outside,Fused motor supply1,8f9a1be4-5a19-5d04-8d74-d34e90fc472a,0.8825,,9
+/MOTOR TB6600HG/VMOTOR,In2.Cu,94.65,59.2,90.0,zone boundary near same-net land,0.0,hole,Fused motor supply1,C25.1,0.0,,9
+/MOTOR TB6600HG/VMOTOR,In2.Cu,95.05,59.6,90.0,zone boundary near same-net land,0.0,hole,Fused motor supply1,C25.1,0.0,,9
+/MOTOR TB6600HG/VMOTOR,In2.Cu,95.35,59.6,90.0,zone boundary near same-net land,0.0,hole,Fused motor supply1,C25.1,0.3,,9
+/MOTOR TB6600HG/VMOTOR,In2.Cu,94.65,58.9,90.0,zone boundary near same-net land,0.0,hole,Fused motor supply1,C25.1,0.3,,9
++3.3_MCU_Ex,F.Cu,52.45,35.928,127.5,zone boundary near same-net land,0.0,outside,Pad exit C31.2 right,C31.2,0.0,/LINK,1.0351
++3.3_MCU_Ex,In2.Cu,45.5,44.105,90.0,zone boundary away from trace or polygon junction,0.0,outside,Ethernet digital supply around SCLK end | Ethernet digital supply1,,9,GND,0.305
++3.3_MCU_Ex,In2.Cu,45.5,42.794,90.0,zone boundary away from trace or polygon junction,0.0005,outside,Ethernet digital supply around SCLK end | Ethernet digital supply1,,9,GND,0.306
++3.3_MCU_Ex,In2.Cu,50.5,39.0,90.0,zone boundary away from trace or polygon junction,0.0,outside,Ethernet digital supply1,,9,GND,0.6588
++3.3_MCU_Ex,In2.Cu,60.0,39.0,90.0,zone boundary away from trace or polygon junction,0.0,outside,Ethernet digital supply1,5e932445-303d-5a0a-8366-8c90d0c01b81,1.0501,GND,1.4965
++3.3_MCU_Ex,In2.Cu,60.6,39.0,90.0,zone boundary away from trace or polygon junction,0.0,outside,Ethernet digital supply1,5e932445-303d-5a0a-8366-8c90d0c01b81,0.6368,,9
++3.3_MCU_Ex,In2.Cu,44.59,39.65,105.6,zone boundary away from trace or polygon junction,0.0002,outside,Ethernet digital supply around SCLK end | Ethernet digital supply1,e12dd6cc-34d9-523e-bf33-5c4cb15dad2a,1.2658,GND,0.301
+/VH,B.Cu,80.557,104.991,70.0,zone boundary near same-net land,0.0001,outside,Switched printhead supply1,H1.6,0.3023,+3.3,0.8966
+/VH,B.Cu,75.991,107.557,70.0,zone boundary near same-net land,0.0001,hole,Switched printhead supply1,H1.1,0.3023,GND,0.6965
+/VH,B.Cu,75.991,105.557,70.0,zone boundary near same-net land,0.0001,hole,Switched printhead supply1,H1.2,0.3023,GND,0.6965
+/VH,B.Cu,76.557,104.991,70.0,zone boundary near same-net land,0.0001,hole,Switched printhead supply1,H1.2,0.3023,+3.3,0.8965
+/VH,B.Cu,78.557,104.991,70.0,zone boundary near same-net land,0.0001,hole,Switched printhead supply1,H1.4,0.3023,+3.3,0.8965
+/VH,B.Cu,83.443,104.991,70.0,zone boundary near same-net land,0.0001,outside,Switched printhead supply1,H1.8,0.3023,GND,1.0269
+/VH,B.Cu,75.991,108.443,70.0,zone boundary near same-net land,0.0001,hole,Switched printhead supply1,H1.1,0.3023,GND,0.6965
+/VH,B.Cu,75.991,106.443,70.0,zone boundary near same-net land,0.0001,hole,Switched printhead supply1,H1.2,0.3023,GND,0.6965
+/VH,B.Cu,77.443,104.991,70.0,zone boundary near same-net land,0.0001,hole,Switched printhead supply1,H1.2,0.3023,+3.3,0.8965
+/VH,B.Cu,79.443,104.991,70.0,zone boundary near same-net land,0.0001,hole,Switched printhead supply1,H1.4,0.3023,+3.3,0.8965
+/VH,B.Cu,77.443,109.009,70.0,zone boundary near same-net land,0.0001,hole,Switched printhead supply1,H1.1,0.3023,GND,0.6965
+/VH,B.Cu,79.443,109.009,70.0,zone boundary near same-net land,0.0001,hole,Switched printhead supply1,H1.3,0.3023,GND,0.6965
+/VH,B.Cu,81.443,109.009,70.0,zone boundary near same-net land,0.0001,hole,Switched printhead supply1,H1.5,0.3023,GND,0.6965
+/VH,B.Cu,83.443,109.009,70.0,zone boundary near same-net land,0.0001,hole,Switched printhead supply1,H1.7,0.3023,GND,0.6965
+/VH,B.Cu,76.557,109.009,70.0,zone boundary near same-net land,0.0001,hole,Switched printhead supply1,H1.1,0.3023,GND,0.6965
+/VH,B.Cu,78.557,109.009,70.0,zone boundary near same-net land,0.0001,hole,Switched printhead supply1,H1.3,0.3023,GND,0.6965
+/VH,B.Cu,80.557,109.009,70.0,zone boundary near same-net land,0.0001,hole,Switched printhead supply1,H1.5,0.3023,GND,0.6965
+/VH,B.Cu,82.557,109.009,70.0,zone boundary near same-net land,0.0001,hole,Switched printhead supply1,H1.7,0.3023,GND,0.6965
+/VH,B.Cu,82.0,106.434,90.0,zone boundary near same-net land,0.0002,outside,Switched printhead supply1,H1.6,0.2904,GND,0.9365
+/VH,B.Cu,78.0,108.434,90.0,zone boundary near same-net land,0.0002,hole,Switched printhead supply1,H1.1,0.2904,GND,1.2715
+/VH,B.Cu,80.0,108.434,90.0,zone boundary near same-net land,0.0002,hole,Switched printhead supply1,H1.3,0.2904,GND,1.2715
+/VH,B.Cu,82.0,108.434,90.0,zone boundary near same-net land,0.0002,hole,Switched printhead supply1,H1.5,0.2904,GND,1.2715
+/VH,B.Cu,78.0,106.434,90.0,zone boundary near same-net land,0.0002,hole,Switched printhead supply1,H1.2,0.2904,,9
+/VH,B.Cu,80.0,106.434,90.0,zone boundary near same-net land,0.0002,hole,Switched printhead supply1,H1.4,0.2904,,9
+/VH,B.Cu,77.434,107.0,90.0,zone boundary near same-net land,0.0002,hole,Switched printhead supply1,H1.1,0.2904,,9
+/VH,B.Cu,79.434,107.0,90.0,zone boundary near same-net land,0.0002,hole,Switched printhead supply1,H1.3,0.2904,,9
+/VH,B.Cu,81.434,107.0,90.0,zone boundary near same-net land,0.0002,hole,Switched printhead supply1,H1.5,0.2904,,9
+/VH,B.Cu,83.434,107.0,90.0,zone boundary near same-net land,0.0002,hole,Switched printhead supply1,H1.7,0.2904,/DI1,1.0581
+/VH,B.Cu,81.0,104.4,90.0,zone boundary away from trace or polygon junction,0.0,outside,Switched printhead supply1,H1.6,0.8004,+3.3,0.4988
+/VH,B.Cu,78.0,107.566,90.0,zone boundary near same-net land,0.0002,hole,Switched printhead supply1,H1.1,0.2904,,9
+/VH,B.Cu,80.0,107.566,90.0,zone boundary near same-net land,0.0002,hole,Switched printhead supply1,H1.3,0.2904,,9
+/VH,B.Cu,82.0,107.566,90.0,zone boundary near same-net land,0.0002,hole,Switched printhead supply1,H1.5,0.2904,,9
+/VH,B.Cu,78.0,105.566,90.0,zone boundary near same-net land,0.0002,hole,Switched printhead supply1,H1.2,0.2904,+3.3,1.4715
+/VH,B.Cu,80.0,105.566,90.0,zone boundary near same-net land,0.0002,hole,Switched printhead supply1,H1.4,0.2904,+3.3,1.4715
+/VH,B.Cu,76.566,107.0,90.0,zone boundary near same-net land,0.0002,hole,Switched printhead supply1,H1.1,0.2904,GND,1.2715
+/VH,B.Cu,78.566,107.0,90.0,zone boundary near same-net land,0.0002,hole,Switched printhead supply1,H1.3,0.2904,,9
+/VH,B.Cu,80.566,107.0,90.0,zone boundary near same-net land,0.0002,hole,Switched printhead supply1,H1.5,0.2904,,9
+/VH,B.Cu,82.566,107.0,90.0,zone boundary near same-net land,0.0002,hole,Switched printhead supply1,H1.7,0.2904,,9
+/VH,B.Cu,83.771,105.794,120.0,zone boundary near same-net land,0.0017,outside,Switched printhead supply1,H1.8,0.0,/DI1,0.4464
+/VH,B.Cu,83.771,107.794,120.0,zone boundary near same-net land,0.0017,outside,Switched printhead supply1,H1.7,0.0,/DI2,0.4464
+/VH,B.Cu,76.794,108.771,120.0,zone boundary near same-net land,0.0017,hole,Switched printhead supply1,H1.1,0.0,GND,0.9345
+/VH,B.Cu,78.794,108.771,120.0,zone boundary near same-net land,0.0017,hole,Switched printhead supply1,H1.3,0.0,GND,0.9345
+/VH,B.Cu,80.794,108.771,120.0,zone boundary near same-net land,0.0017,hole,Switched printhead supply1,H1.5,0.0,GND,0.9345
+/VH,B.Cu,82.794,108.771,120.0,zone boundary near same-net land,0.0017,hole,Switched printhead supply1,H1.7,0.0,GND,0.9345
+/VH,B.Cu,77.206,108.771,120.0,zone boundary near same-net land,0.0017,hole,Switched printhead supply1,H1.1,0.0,GND,0.9345
+/VH,B.Cu,79.206,108.771,120.0,zone boundary near same-net land,0.0017,hole,Switched printhead supply1,H1.3,0.0,GND,0.9345
+/VH,B.Cu,81.206,108.771,120.0,zone boundary near same-net land,0.0017,hole,Switched printhead supply1,H1.5,0.0,GND,0.9345
+/VH,B.Cu,83.206,108.771,120.0,zone boundary near same-net land,0.0017,hole,Switched printhead supply1,H1.7,0.0,GND,0.9345
+/VH,B.Cu,83.771,106.206,120.0,zone boundary near same-net land,0.0017,outside,Switched printhead supply1,H1.8,0.0,/DI1,0.4464
+/VH,B.Cu,83.771,108.206,120.0,zone boundary near same-net land,0.0017,outside,Switched printhead supply1,H1.7,0.0,/DI2,0.4464
+/VH,B.Cu,77.771,108.206,120.0,zone boundary near same-net land,0.0017,hole,Switched printhead supply1,H1.1,0.0,GND,1.4995
+/VH,B.Cu,79.771,108.206,120.0,zone boundary near same-net land,0.0017,hole,Switched printhead supply1,H1.3,0.0,GND,1.4995
+/VH,B.Cu,81.771,108.206,120.0,zone boundary near same-net land,0.0017,hole,Switched printhead supply1,H1.5,0.0,GND,1.4995
+/VH,B.Cu,77.771,106.206,120.0,zone boundary near same-net land,0.0017,hole,Switched printhead supply1,H1.2,0.0,,9
+/VH,B.Cu,79.771,106.206,120.0,zone boundary near same-net land,0.0017,hole,Switched printhead supply1,H1.4,0.0,,9
+/VH,B.Cu,81.771,106.206,120.0,zone boundary near same-net land,0.0017,outside,Switched printhead supply1,H1.6,0.0,GND,0.7394
+/VH,B.Cu,77.206,106.771,120.0,zone boundary near same-net land,0.0017,hole,Switched printhead supply1,H1.2,0.0,,9
+/VH,B.Cu,79.206,106.771,120.0,zone boundary near same-net land,0.0017,hole,Switched printhead supply1,H1.4,0.0,,9
+/VH,B.Cu,81.206,106.771,120.0,zone boundary near same-net land,0.0017,hole,Switched printhead supply1,H1.6,0.0,GND,1.4682
+/VH,B.Cu,83.206,106.771,120.0,zone boundary near same-net land,0.0017,hole,Switched printhead supply1,H1.8,0.0,/DI1,1.1528
+/VH,B.Cu,77.771,107.794,120.0,zone boundary near same-net land,0.0017,hole,Switched printhead supply1,H1.1,0.0,,9
+/VH,B.Cu,79.771,107.794,120.0,zone boundary near same-net land,0.0017,hole,Switched printhead supply1,H1.3,0.0,,9
+/VH,B.Cu,81.771,107.794,120.0,zone boundary near same-net land,0.0017,hole,Switched printhead supply1,H1.5,0.0,,9
+/VH,B.Cu,77.771,105.794,120.0,zone boundary near same-net land,0.0017,hole,Switched printhead supply1,H1.2,0.0,,9
+/VH,B.Cu,79.771,105.794,120.0,zone boundary near same-net land,0.0017,hole,Switched printhead supply1,H1.4,0.0,,9
+/VH,B.Cu,76.794,106.771,120.0,zone boundary near same-net land,0.0017,hole,Switched printhead supply1,H1.2,0.0,GND,1.4995
+/VH,B.Cu,78.794,106.771,120.0,zone boundary near same-net land,0.0017,hole,Switched printhead supply1,H1.4,0.0,,9
+/VH,B.Cu,80.794,106.771,120.0,zone boundary near same-net land,0.0017,hole,Switched printhead supply1,H1.6,0.0,,9
+/VH,B.Cu,82.794,106.771,120.0,zone boundary near same-net land,0.0017,hole,Switched printhead supply1,H1.8,0.0,GND,1.4714
+/VH,B.Cu,83.206,105.229,120.0,zone boundary near same-net land,0.0017,outside,Switched printhead supply1,H1.8,0.0,GND,0.8038
+/VH,B.Cu,76.229,108.206,120.0,zone boundary near same-net land,0.0017,hole,Switched printhead supply1,H1.1,0.0,GND,0.9345
+/VH,B.Cu,76.229,106.206,120.0,zone boundary near same-net land,0.0017,hole,Switched printhead supply1,H1.2,0.0,GND,0.9345
+/VH,B.Cu,77.206,105.229,120.0,zone boundary near same-net land,0.0017,hole,Switched printhead supply1,H1.2,0.0,+3.3,1.1345
+/VH,B.Cu,79.206,105.229,120.0,zone boundary near same-net land,0.0017,hole,Switched printhead supply1,H1.4,0.0,+3.3,1.1345
+/VH,B.Cu,82.229,106.206,120.0,zone boundary near same-net land,0.0017,outside,Switched printhead supply1,H1.8,0.0,GND,0.7374
+/VH,B.Cu,80.794,105.229,120.0,zone boundary near same-net land,0.0017,outside,Switched printhead supply1,H1.6,0.0,GND,0.8662
+/VH,B.Cu,76.229,107.794,120.0,zone boundary near same-net land,0.0017,hole,Switched printhead supply1,H1.1,0.0,GND,0.9345
+/VH,B.Cu,76.229,105.794,120.0,zone boundary near same-net land,0.0017,hole,Switched printhead supply1,H1.2,0.0,GND,0.9345
+/VH,B.Cu,76.794,105.229,120.0,zone boundary near same-net land,0.0017,hole,Switched printhead supply1,H1.2,0.0,+3.3,1.1345
+/VH,B.Cu,78.794,105.229,120.0,zone boundary near same-net land,0.0017,hole,Switched printhead supply1,H1.4,0.0,+3.3,1.1345
+/VH,B.Cu,78.229,108.206,120.0,zone boundary near same-net land,0.0017,hole,Switched printhead supply1,H1.3,0.0,GND,1.4995
+/VH,B.Cu,80.229,108.206,120.0,zone boundary near same-net land,0.0017,hole,Switched printhead supply1,H1.5,0.0,GND,1.4995
+/VH,B.Cu,82.229,108.206,120.0,zone boundary near same-net land,0.0017,hole,Switched printhead supply1,H1.7,0.0,GND,1.4995
+/VH,B.Cu,78.229,106.206,120.0,zone boundary near same-net land,0.0017,hole,Switched printhead supply1,H1.4,0.0,,9
+/VH,B.Cu,80.229,106.206,120.0,zone boundary near same-net land,0.0017,hole,Switched printhead supply1,H1.6,0.0,,9
+/VH,B.Cu,77.206,107.229,120.0,zone boundary near same-net land,0.0017,hole,Switched printhead supply1,H1.1,0.0,,9
+/VH,B.Cu,79.206,107.229,120.0,zone boundary near same-net land,0.0017,hole,Switched printhead supply1,H1.3,0.0,,9
+/VH,B.Cu,81.206,107.229,120.0,zone boundary near same-net land,0.0017,hole,Switched printhead supply1,H1.5,0.0,,9
+/VH,B.Cu,83.206,107.229,120.0,zone boundary near same-net land,0.0017,hole,Switched printhead supply1,H1.7,0.0,/DI2,1.1528
+/VH,B.Cu,78.229,107.794,120.0,zone boundary near same-net land,0.0017,hole,Switched printhead supply1,H1.3,0.0,,9
+/VH,B.Cu,80.229,107.794,120.0,zone boundary near same-net land,0.0017,hole,Switched printhead supply1,H1.5,0.0,,9
+/VH,B.Cu,82.229,107.794,120.0,zone boundary near same-net land,0.0017,hole,Switched printhead supply1,H1.7,0.0,,9
+/VH,B.Cu,78.229,105.794,120.0,zone boundary near same-net land,0.0017,hole,Switched printhead supply1,H1.4,0.0,,9
+/VH,B.Cu,80.229,105.794,120.0,zone boundary near same-net land,0.0017,hole,Switched printhead supply1,H1.6,0.0,,9
+/VH,B.Cu,76.794,107.229,120.0,zone boundary near same-net land,0.0017,hole,Switched printhead supply1,H1.1,0.0,GND,1.4995
+/VH,B.Cu,78.794,107.229,120.0,zone boundary near same-net land,0.0017,hole,Switched printhead supply1,H1.3,0.0,,9
+/VH,B.Cu,80.794,107.229,120.0,zone boundary near same-net land,0.0017,hole,Switched printhead supply1,H1.5,0.0,,9
+/VH,B.Cu,82.794,107.229,120.0,zone boundary near same-net land,0.0017,hole,Switched printhead supply1,H1.7,0.0,,9
+/VH,B.Cu,113.8,97.5,126.1,zone boundary away from trace or polygon junction,0.0,outside,Switched printhead supply1,,9,GND,0.3724
+Net-(JDC1-T),B.Cu,115.978,5.787,72.0,zone boundary near same-net land,0.0005,outside,DC input to switch1,SW1.3,0.3023,GND,1.0275
+Net-(JDC1-T),B.Cu,114.422,5.787,72.0,zone boundary near same-net land,0.0005,outside,DC input to switch1,SW1.3,0.3023,GND,1.118
+Net-(JDC1-T),B.Cu,114.647,8.249,109.3,zone boundary near same-net land,0.0016,outside,DC input to switch1,SW1.3,0.0,GND,0.3543
+Net-(JDC1-T),B.Cu,116.319,7.683,109.3,zone boundary near same-net land,0.0016,outside,DC input to switch1,SW1.3,0.0,GND,0.3555
+Net-(JDC1-T),B.Cu,115.753,8.249,109.3,zone boundary near same-net land,0.0016,outside,DC input to switch1,SW1.3,0.0,GND,0.3554
+Net-(JDC1-T),B.Cu,116.319,6.577,109.3,zone boundary near same-net land,0.0016,outside,DC input to switch1,SW1.3,0.0,GND,0.3554
+Net-(JDC1-T),B.Cu,114.081,7.683,109.3,zone boundary near same-net land,0.0016,outside,DC input to switch1,SW1.3,0.0,GND,0.3554
+Net-(JDC1-T),B.Cu,115.753,6.011,109.3,zone boundary near same-net land,0.0016,hole,DC input to switch1,SW1.3,0.0,GND,1.1283
+Net-(JDC1-T),B.Cu,114.081,6.577,109.3,zone boundary near same-net land,0.0016,outside,DC input to switch1,SW1.3,0.0,GND,0.3555
+Net-(JDC1-T),B.Cu,114.647,6.011,109.3,zone boundary near same-net land,0.0016,hole,DC input to switch1,SW1.3,0.0,GND,1.1289

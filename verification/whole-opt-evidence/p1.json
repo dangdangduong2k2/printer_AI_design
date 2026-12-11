@@ -1,0 +1,284 @@
+{
+  "input_sha256": "d9e67cb2939c9e0dfa2257b710ecffb029e551fc5edef436eb04489b9847ff0b",
+  "board_sha256": "d9e67cb2939c9e0dfa2257b710ecffb029e551fc5edef436eb04489b9847ff0b",
+  "units": "mm and mm2 unless stated",
+  "method": "Native filled zones only for pad/via/plane checks. Actual via drill openings subtracted. Positive-area component continuity after erosion by 0.001 mm. Foreign copper clearances use polygonized contours.",
+  "scope": {
+    "changed_tracks_or_vias": 0,
+    "outside_P1": [],
+    "unchanged_track_via_count": 2887,
+    "footprint_count": 266,
+    "placements_unchanged": true,
+    "pad_geometries_and_nets_unchanged": true,
+    "motor_routes": {
+      "/DIR": {
+        "segments": 27,
+        "vias": 5,
+        "changed_objects": []
+      },
+      "/PULSE": {
+        "segments": 30,
+        "vias": 4,
+        "changed_objects": []
+      }
+    },
+    "different_pad_connectivity_groups": []
+  },
+  "pad_to_source_kicad_graph": {
+    "P1.1": true,
+    "P1.2": true,
+    "P1.3": true,
+    "P1.4": true
+  },
+  "rails": {
+    "+5": {
+      "layer": "In2.Cu",
+      "remote_anchor_mm": [
+        18.75,
+        68.0
+      ],
+      "top_zone_names": [
+        "P1 RFID +5 supply"
+      ],
+      "original_via_count": 4,
+      "main_plane_connected_copper_area_mm2": 1833.839,
+      "pads": {
+        "P1.1": {
+          "overlap_mm2": 0.190593,
+          "pad_copper_covered_percent": 16.719,
+          "width_at_pad_toe_mm": 0.6
+        },
+        "P1.2": {
+          "overlap_mm2": 0.190593,
+          "pad_copper_covered_percent": 16.719,
+          "width_at_pad_toe_mm": 0.6
+        }
+      },
+      "vias": [
+        {
+          "xy": [
+            10.18,
+            57.25
+          ],
+          "diameter": 0.6,
+          "drill": 0.3,
+          "top_annulus_in_pad_connected_zone_percent": 100.0,
+          "inner_annulus_in_trunk_percent": 100.0,
+          "solder_pad_edge_gap": {
+            "item": "P1.1",
+            "kind": "pad",
+            "net": "+5",
+            "gap_mm": 1.12949
+          }
+        },
+        {
+          "xy": [
+            10.18,
+            58.1
+          ],
+          "diameter": 0.6,
+          "drill": 0.3,
+          "top_annulus_in_pad_connected_zone_percent": 100.0,
+          "inner_annulus_in_trunk_percent": 100.0,
+          "solder_pad_edge_gap": {
+            "item": "P1.1",
+            "kind": "pad",
+            "net": "+5",
+            "gap_mm": 0.38631
+          }
+        },
+        {
+          "xy": [
+            10.18,
+            58.95
+          ],
+          "diameter": 0.6,
+          "drill": 0.3,
+          "top_annulus_in_pad_connected_zone_percent": 100.0,
+          "inner_annulus_in_trunk_percent": 100.0,
+          "solder_pad_edge_gap": {
+            "item": "P1.1",
+            "kind": "pad",
+            "net": "+5",
+            "gap_mm": 0.170361
+          }
+        },
+        {
+          "xy": [
+            10.18,
+            59.8
+          ],
+          "diameter": 0.6,
+          "drill": 0.3,
+          "top_annulus_in_pad_connected_zone_percent": 100.0,
+          "inner_annulus_in_trunk_percent": 100.0,
+          "solder_pad_edge_gap": {
+            "item": "P1.2",
+            "kind": "pad",
+            "net": "+5",
+            "gap_mm": 0.170361
+          }
+        }
+      ],
+      "closest_foil_to_foreign_FCu_pad": {
+        "item": "P1.3",
+        "kind": "pad",
+        "net": "GND",
+        "gap_mm": 0.4
+      },
+      "closest_foil_or_via_to_foreign_copper_by_layer": {
+        "F.Cu": {
+          "item": "P1 RFID GND return",
+          "kind": "zone",
+          "net": "GND",
+          "gap_mm": 0.22
+        },
+        "In1.Cu": {
+          "item": "R37 reference In1.Cu",
+          "kind": "zone",
+          "net": "GND",
+          "gap_mm": 0.20054
+        },
+        "In2.Cu": {
+          "item": "68edebe5-cb7a-5bfc-96c9-d89051a0e71e",
+          "kind": "via",
+          "net": "GND",
+          "gap_mm": 0.500722
+        },
+        "B.Cu": {
+          "item": "R37 reference B.Cu",
+          "kind": "zone",
+          "net": "GND",
+          "gap_mm": 0.200541
+        }
+      },
+      "minimum_spacing_ok": true,
+      "solid_connections": true
+    },
+    "GND": {
+      "layer": "In1.Cu",
+      "remote_anchor_mm": [
+        13.23,
+        54.85
+      ],
+      "top_zone_names": [
+        "P1 RFID GND return"
+      ],
+      "original_via_count": 4,
+      "main_plane_connected_copper_area_mm2": 12423.045,
+      "pads": {
+        "P1.3": {
+          "overlap_mm2": 0.19023,
+          "pad_copper_covered_percent": 16.687,
+          "width_at_pad_toe_mm": 0.6
+        },
+        "P1.4": {
+          "overlap_mm2": 0.19023,
+          "pad_copper_covered_percent": 16.687,
+          "width_at_pad_toe_mm": 0.6
+        }
+      },
+      "vias": [
+        {
+          "xy": [
+            11.7,
+            60.72
+          ],
+          "diameter": 0.6,
+          "drill": 0.3,
+          "top_annulus_in_pad_connected_zone_percent": 100.0,
+          "inner_annulus_in_trunk_percent": 100.0,
+          "solder_pad_edge_gap": {
+            "item": "R15.2",
+            "kind": "pad",
+            "net": "/IO1",
+            "gap_mm": 1.119871
+          }
+        },
+        {
+          "xy": [
+            10.18,
+            60.9
+          ],
+          "diameter": 0.6,
+          "drill": 0.3,
+          "top_annulus_in_pad_connected_zone_percent": 100.0,
+          "inner_annulus_in_trunk_percent": 100.0,
+          "solder_pad_edge_gap": {
+            "item": "P1.3",
+            "kind": "pad",
+            "net": "GND",
+            "gap_mm": 0.170361
+          }
+        },
+        {
+          "xy": [
+            11.7,
+            61.48
+          ],
+          "diameter": 0.6,
+          "drill": 0.3,
+          "top_annulus_in_pad_connected_zone_percent": 100.0,
+          "inner_annulus_in_trunk_percent": 100.0,
+          "solder_pad_edge_gap": {
+            "item": "R15.2",
+            "kind": "pad",
+            "net": "/IO1",
+            "gap_mm": 1.100361
+          }
+        },
+        {
+          "xy": [
+            10.18,
+            61.9
+          ],
+          "diameter": 0.6,
+          "drill": 0.3,
+          "top_annulus_in_pad_connected_zone_percent": 100.0,
+          "inner_annulus_in_trunk_percent": 100.0,
+          "solder_pad_edge_gap": {
+            "item": "P1.4",
+            "kind": "pad",
+            "net": "GND",
+            "gap_mm": 0.170361
+          }
+        }
+      ],
+      "closest_foil_to_foreign_FCu_pad": {
+        "item": "P1.2",
+        "kind": "pad",
+        "net": "+5",
+        "gap_mm": 0.272235
+      },
+      "closest_foil_or_via_to_foreign_copper_by_layer": {
+        "F.Cu": {
+          "item": "94fd6e2c-81b8-59d6-946d-09d80849b48f",
+          "kind": "via",
+          "net": "/IO1",
+          "gap_mm": 0.200544
+        },
+        "In1.Cu": {
+          "item": "6e581d6f-5876-58fb-aeac-954eb3be508e",
+          "kind": "via",
+          "net": "Net-(P1-EN)",
+          "gap_mm": 0.292243
+        },
+        "In2.Cu": {
+          "item": "6e581d6f-5876-58fb-aeac-954eb3be508e",
+          "kind": "via",
+          "net": "Net-(P1-EN)",
+          "gap_mm": 0.292243
+        },
+        "B.Cu": {
+          "item": "6e581d6f-5876-58fb-aeac-954eb3be508e",
+          "kind": "via",
+          "net": "Net-(P1-EN)",
+          "gap_mm": 0.292243
+        }
+      },
+      "minimum_spacing_ok": true,
+      "solid_connections": true
+    }
+  },
+  "passed": true
+}

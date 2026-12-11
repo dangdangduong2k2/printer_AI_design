@@ -1,0 +1,65 @@
+{
+ "board_sha256": "334195c81583a48ac7a7eb776cfb8b78cd8b51b3d781bd674129821599dc26a5",
+ "corridors": [
+  {
+   "net": "+3.3",
+   "layer": "B.Cu",
+   "drawn_width_mm": 0.6,
+   "tested_width_mm": 0.56,
+   "endpoints": [
+    [
+     41.6,
+     104.1
+    ],
+    [
+     50.4,
+     104.1
+    ]
+   ],
+   "physically_continuous": true,
+   "connected_pad_group_sizes": [
+    58
+   ]
+  },
+  {
+   "net": "+3.3",
+   "layer": "B.Cu",
+   "drawn_width_mm": 0.6,
+   "tested_width_mm": 0.56,
+   "endpoints": [
+    [
+     61.6,
+     104.1
+    ],
+    [
+     68.4,
+     104.1
+    ]
+   ],
+   "physically_continuous": true,
+   "connected_pad_group_sizes": [
+    58
+   ]
+  },
+  {
+   "net": "+5",
+   "layer": "In2.Cu",
+   "drawn_width_mm": 3.2,
+   "tested_width_mm": 3.0,
+   "endpoints": [
+    [
+     15.8,
+     69.2
+    ],
+    [
+     4.8,
+     44.8
+    ]
+   ],
+   "physically_continuous": true,
+   "connected_pad_group_sizes": [
+    31
+   ]
+  }
+ ]
+}

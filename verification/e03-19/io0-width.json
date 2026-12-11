@@ -1,0 +1,3476 @@
+{
+ "sha": "b7985701d4d6e5f44555d2b2abba7a8387dd2499321f8341e43dae207c86b7f8",
+ "before_mm2": 0.8397260071254466,
+ "residual_mm2": 0,
+ "method": "Exact residual projected polygons of IO0; a single eroded connected GND metal carrier must reach the full polygon envelope and close to the actual incoming and outgoing adjacent reference. Two-barrel tests require real layer membership and polygon-to-annulus overlap. Dimensions are audit geometry, not EMI limits.",
+ "rows": [
+  {
+   "layer": "B.Cu",
+   "area_mm2": 0.0010762332076195901,
+   "bounds": [
+    18.82074385317782,
+    38.975055251861036,
+    18.85,
+    39.07441933597127
+   ],
+   "witness": {
+    "type": "two_distinct_locally_plated_GND_returns",
+    "reference": "In2.Cu",
+    "full_polygon_projection_distance_mm": 0.5,
+    "minimum_strip_mm": 0.15,
+    "contact_names": [
+     "d01bdefb-159e-576b-afb0-42565fe45e73",
+     "6450b1e0-e7c0-5b8d-afdf-49755dbefc51"
+    ],
+    "contact_xy": [
+     [
+      19.365,
+      36.82
+     ],
+     [
+      21.25,
+      37.875
+     ]
+    ],
+    "end_distances_mm": [
+     2.21574,
+     2.68302
+    ]
+   }
+  },
+  {
+   "layer": "B.Cu",
+   "area_mm2": 1.9991601269550363e-06,
+   "bounds": [
+    36.30675527585281,
+    39.290583696143095,
+    36.31341532322571,
+    39.296993911553564
+   ],
+   "witness": {
+    "type": "two_distinct_locally_plated_GND_returns",
+    "reference": "In2.Cu",
+    "full_polygon_projection_distance_mm": 0.5,
+    "minimum_strip_mm": 0.15,
+    "contact_names": [
+     "32aa97e1-4ca0-5b76-8dc6-152435d93095",
+     "3c95b4ab-8d87-5791-b653-13b71e70982b"
+    ],
+    "contact_xy": [
+     [
+      35.125,
+      39.625
+     ],
+     [
+      35.125,
+      40.5
+     ]
+    ],
+    "end_distances_mm": [
+     1.2284,
+     1.69102
+    ]
+   }
+  },
+  {
+   "layer": "B.Cu",
+   "area_mm2": 1.9991601269550363e-06,
+   "bounds": [
+    36.165583696143095,
+    39.43175527585281,
+    36.171993911553564,
+    39.43841532322571
+   ],
+   "witness": {
+    "type": "two_distinct_locally_plated_GND_returns",
+    "reference": "In2.Cu",
+    "full_polygon_projection_distance_mm": 0.5,
+    "minimum_strip_mm": 0.15,
+    "contact_names": [
+     "32aa97e1-4ca0-5b76-8dc6-152435d93095",
+     "3c95b4ab-8d87-5791-b653-13b71e70982b"
+    ],
+    "contact_xy": [
+     [
+      35.125,
+      39.625
+     ],
+     [
+      35.125,
+      40.5
+     ]
+    ],
+    "end_distances_mm": [
+     1.05833,
+     1.49103
+    ]
+   }
+  },
+  {
+   "layer": "B.Cu",
+   "area_mm2": 3.343913083244252e-08,
+   "bounds": [
+    36.42369974628735,
+    39.55936974457272,
+    36.42464425542728,
+    39.56041184981916
+   ],
+   "witness": {
+    "type": "two_distinct_locally_plated_GND_returns",
+    "reference": "In2.Cu",
+    "full_polygon_projection_distance_mm": 0.5,
+    "minimum_strip_mm": 0.15,
+    "contact_names": [
+     "32aa97e1-4ca0-5b76-8dc6-152435d93095",
+     "3c95b4ab-8d87-5791-b653-13b71e70982b"
+    ],
+    "contact_xy": [
+     [
+      35.125,
+      39.625
+     ],
+     [
+      35.125,
+      40.5
+     ]
+    ],
+    "end_distances_mm": [
+     1.3013,
+     1.60295
+    ]
+   }
+  },
+  {
+   "layer": "B.Cu",
+   "area_mm2": 9.487670411103582e-08,
+   "bounds": [
+    36.41416929899726,
+    39.571963783862124,
+    36.415307191133486,
+    39.57386224219824
+   ],
+   "witness": {
+    "type": "two_distinct_locally_plated_GND_returns",
+    "reference": "In2.Cu",
+    "full_polygon_projection_distance_mm": 0.5,
+    "minimum_strip_mm": 0.15,
+    "contact_names": [
+     "32aa97e1-4ca0-5b76-8dc6-152435d93095",
+     "3c95b4ab-8d87-5791-b653-13b71e70982b"
+    ],
+    "contact_xy": [
+     [
+      35.125,
+      39.625
+     ],
+     [
+      35.125,
+      40.5
+     ]
+    ],
+    "end_distances_mm": [
+     1.2914,
+     1.58735
+    ]
+   }
+  },
+  {
+   "layer": "B.Cu",
+   "area_mm2": 9.500347113089738e-08,
+   "bounds": [
+    36.40261087626234,
+    39.60046702130124,
+    36.403149015460045,
+    39.60261539340533
+   ],
+   "witness": {
+    "type": "two_distinct_locally_plated_GND_returns",
+    "reference": "In2.Cu",
+    "full_polygon_projection_distance_mm": 0.5,
+    "minimum_strip_mm": 0.15,
+    "contact_names": [
+     "32aa97e1-4ca0-5b76-8dc6-152435d93095",
+     "3c95b4ab-8d87-5791-b653-13b71e70982b"
+    ],
+    "contact_xy": [
+     [
+      35.125,
+      39.625
+     ],
+     [
+      35.125,
+      40.5
+     ]
+    ],
+    "end_distances_mm": [
+     1.27838,
+     1.56128
+    ]
+   }
+  },
+  {
+   "layer": "B.Cu",
+   "area_mm2": 1.24342833114262e-07,
+   "bounds": [
+    36.4001193039108,
+    39.61671976314766,
+    36.400376781951906,
+    39.6219608490775
+   ],
+   "witness": {
+    "type": "two_distinct_locally_plated_GND_returns",
+    "reference": "In2.Cu",
+    "full_polygon_projection_distance_mm": 0.5,
+    "minimum_strip_mm": 0.15,
+    "contact_names": [
+     "32aa97e1-4ca0-5b76-8dc6-152435d93095",
+     "3c95b4ab-8d87-5791-b653-13b71e70982b"
+    ],
+    "contact_xy": [
+     [
+      35.125,
+      39.625
+     ],
+     [
+      35.125,
+      40.5
+     ]
+    ],
+    "end_distances_mm": [
+     1.2754,
+     1.54819
+    ]
+   }
+  },
+  {
+   "layer": "B.Cu",
+   "area_mm2": 1.2453247450606745e-07,
+   "bounds": [
+    36.431530889345424,
+    39.697782756174206,
+    36.43541184981916,
+    39.70130025371265
+   ],
+   "witness": {
+    "type": "two_distinct_locally_plated_GND_returns",
+    "reference": "In2.Cu",
+    "full_polygon_projection_distance_mm": 0.5,
+    "minimum_strip_mm": 0.15,
+    "contact_names": [
+     "32aa97e1-4ca0-5b76-8dc6-152435d93095",
+     "3c95b4ab-8d87-5791-b653-13b71e70982b"
+    ],
+    "contact_xy": [
+     [
+      35.125,
+      39.625
+     ],
+     [
+      35.125,
+      40.5
+     ]
+    ],
+    "end_distances_mm": [
+     1.30856,
+     1.53463
+    ]
+   }
+  },
+  {
+   "layer": "B.Cu",
+   "area_mm2": 0.001076450104766816,
+   "bounds": [
+    18.65,
+    39.925570664028726,
+    18.67925964113539,
+    40.024942225021434
+   ],
+   "witness": {
+    "type": "two_distinct_locally_plated_GND_returns",
+    "reference": "In2.Cu",
+    "full_polygon_projection_distance_mm": 0.5,
+    "minimum_strip_mm": 0.15,
+    "contact_names": [
+     "c6d0074a-b412-5fe9-9f4d-340773e37b51",
+     "a0b14aaf-b730-5ac5-9489-8b12d90f216a"
+    ],
+    "contact_xy": [
+     [
+      19.375,
+      39.75
+     ],
+     [
+      19.375,
+      41.375
+     ]
+    ],
+    "end_distances_mm": [
+     0.74596,
+     1.53241
+    ]
+   }
+  },
+  {
+   "layer": "B.Cu",
+   "area_mm2": 0.0010841455750906974,
+   "bounds": [
+    36.4,
+    39.925570664028655,
+    36.429259891103186,
+    40.02656287281785
+   ],
+   "witness": {
+    "type": "two_distinct_locally_plated_GND_returns",
+    "reference": "In2.Cu",
+    "full_polygon_projection_distance_mm": 0.5,
+    "minimum_strip_mm": 0.15,
+    "contact_names": [
+     "32aa97e1-4ca0-5b76-8dc6-152435d93095",
+     "3c95b4ab-8d87-5791-b653-13b71e70982b"
+    ],
+    "contact_xy": [
+     [
+      35.125,
+      39.625
+     ],
+     [
+      35.125,
+      40.5
+     ]
+    ],
+    "end_distances_mm": [
+     1.30995,
+     1.36006
+    ]
+   }
+  },
+  {
+   "layer": "B.Cu",
+   "area_mm2": 3.343913083244252e-08,
+   "bounds": [
+    36.42369974628735,
+    41.05936974457272,
+    36.42464425542728,
+    41.06041184981916
+   ],
+   "witness": {
+    "type": "two_distinct_locally_plated_GND_returns",
+    "reference": "In2.Cu",
+    "full_polygon_projection_distance_mm": 0.5,
+    "minimum_strip_mm": 0.15,
+    "contact_names": [
+     "32aa97e1-4ca0-5b76-8dc6-152435d93095",
+     "3c95b4ab-8d87-5791-b653-13b71e70982b"
+    ],
+    "contact_xy": [
+     [
+      35.125,
+      39.625
+     ],
+     [
+      35.125,
+      40.5
+     ]
+    ],
+    "end_distances_mm": [
+     1.93559,
+     1.41445
+    ]
+   }
+  },
+  {
+   "layer": "B.Cu",
+   "area_mm2": 9.487670411103582e-08,
+   "bounds": [
+    36.41416929899726,
+    41.071963783862124,
+    36.415307191133486,
+    41.07386224219824
+   ],
+   "witness": {
+    "type": "two_distinct_locally_plated_GND_returns",
+    "reference": "In2.Cu",
+    "full_polygon_projection_distance_mm": 0.5,
+    "minimum_strip_mm": 0.15,
+    "contact_names": [
+     "32aa97e1-4ca0-5b76-8dc6-152435d93095",
+     "3c95b4ab-8d87-5791-b653-13b71e70982b"
+    ],
+    "contact_xy": [
+     [
+      35.125,
+      39.625
+     ],
+     [
+      35.125,
+      40.5
+     ]
+    ],
+    "end_distances_mm": [
+     1.93871,
+     1.41113
+    ]
+   }
+  },
+  {
+   "layer": "B.Cu",
+   "area_mm2": 9.500347113089738e-08,
+   "bounds": [
+    36.40261087626234,
+    41.10046702130124,
+    36.403149015460045,
+    41.10261539340533
+   ],
+   "witness": {
+    "type": "two_distinct_locally_plated_GND_returns",
+    "reference": "In2.Cu",
+    "full_polygon_projection_distance_mm": 0.5,
+    "minimum_strip_mm": 0.15,
+    "contact_names": [
+     "32aa97e1-4ca0-5b76-8dc6-152435d93095",
+     "3c95b4ab-8d87-5791-b653-13b71e70982b"
+    ],
+    "contact_xy": [
+     [
+      35.125,
+      39.625
+     ],
+     [
+      35.125,
+      40.5
+     ]
+    ],
+    "end_distances_mm": [
+     1.95209,
+     1.4126
+    ]
+   }
+  },
+  {
+   "layer": "B.Cu",
+   "area_mm2": 1.24342833114262e-07,
+   "bounds": [
+    36.4001193039108,
+    41.11671976314766,
+    36.400376781951906,
+    41.1219608490775
+   ],
+   "witness": {
+    "type": "two_distinct_locally_plated_GND_returns",
+    "reference": "In2.Cu",
+    "full_polygon_projection_distance_mm": 0.5,
+    "minimum_strip_mm": 0.15,
+    "contact_names": [
+     "32aa97e1-4ca0-5b76-8dc6-152435d93095",
+     "3c95b4ab-8d87-5791-b653-13b71e70982b"
+    ],
+    "contact_xy": [
+     [
+      35.125,
+      39.625
+     ],
+     [
+      35.125,
+      40.5
+     ]
+    ],
+    "end_distances_mm": [
+     1.9626,
+     1.41872
+    ]
+   }
+  },
+  {
+   "layer": "B.Cu",
+   "area_mm2": 1.24342833114262e-07,
+   "bounds": [
+    36.4001193039108,
+    41.1280391509225,
+    36.400376781951906,
+    41.13328023685234
+   ],
+   "witness": {
+    "type": "two_distinct_locally_plated_GND_returns",
+    "reference": "In2.Cu",
+    "full_polygon_projection_distance_mm": 0.5,
+    "minimum_strip_mm": 0.15,
+    "contact_names": [
+     "32aa97e1-4ca0-5b76-8dc6-152435d93095",
+     "3c95b4ab-8d87-5791-b653-13b71e70982b"
+    ],
+    "contact_xy": [
+     [
+      35.125,
+      39.625
+     ],
+     [
+      35.125,
+      40.5
+     ]
+    ],
+    "end_distances_mm": [
+     1.97105,
+     1.42395
+    ]
+   }
+  },
+  {
+   "layer": "B.Cu",
+   "area_mm2": 9.500347113089738e-08,
+   "bounds": [
+    36.40261087626234,
+    41.14738460659467,
+    36.403149015460045,
+    41.14953297869876
+   ],
+   "witness": {
+    "type": "two_distinct_locally_plated_GND_returns",
+    "reference": "In2.Cu",
+    "full_polygon_projection_distance_mm": 0.7,
+    "minimum_strip_mm": 0.15,
+    "contact_names": [
+     "32aa97e1-4ca0-5b76-8dc6-152435d93095",
+     "3c95b4ab-8d87-5791-b653-13b71e70982b"
+    ],
+    "contact_xy": [
+     [
+      35.125,
+      39.625
+     ],
+     [
+      35.125,
+      40.5
+     ]
+    ],
+    "end_distances_mm": [
+     1.98745,
+     1.43372
+    ]
+   }
+  },
+  {
+   "layer": "B.Cu",
+   "area_mm2": 9.487670411103582e-08,
+   "bounds": [
+    36.41416929899726,
+    41.17613775780176,
+    36.415307191133486,
+    41.178036216137876
+   ],
+   "witness": {
+    "type": "two_distinct_locally_plated_GND_returns",
+    "reference": "In2.Cu",
+    "full_polygon_projection_distance_mm": 0.7,
+    "minimum_strip_mm": 0.15,
+    "contact_names": [
+     "32aa97e1-4ca0-5b76-8dc6-152435d93095",
+     "3c95b4ab-8d87-5791-b653-13b71e70982b"
+    ],
+    "contact_xy": [
+     [
+      35.125,
+      39.625
+     ],
+     [
+      35.125,
+      40.5
+     ]
+    ],
+    "end_distances_mm": [
+     2.01692,
+     1.45761
+    ]
+   }
+  },
+  {
+   "layer": "B.Cu",
+   "area_mm2": 3.343913083244252e-08,
+   "bounds": [
+    36.42369974628735,
+    41.18958815018084,
+    36.42464425542728,
+    41.19063025542728
+   ],
+   "witness": {
+    "type": "two_distinct_locally_plated_GND_returns",
+    "reference": "In2.Cu",
+    "full_polygon_projection_distance_mm": 0.7,
+    "minimum_strip_mm": 0.15,
+    "contact_names": [
+     "32aa97e1-4ca0-5b76-8dc6-152435d93095",
+     "3c95b4ab-8d87-5791-b653-13b71e70982b"
+    ],
+    "contact_xy": [
+     [
+      35.125,
+      39.625
+     ],
+     [
+      35.125,
+      40.5
+     ]
+    ],
+    "end_distances_mm": [
+     2.03336,
+     1.47175
+    ]
+   }
+  },
+  {
+   "layer": "B.Cu",
+   "area_mm2": 0.0010764997773017226,
+   "bounds": [
+    35.725056119387766,
+    41.195739531769036,
+    35.824429335971345,
+    41.225
+   ],
+   "witness": {
+    "type": "two_distinct_locally_plated_GND_returns",
+    "reference": "In2.Cu",
+    "full_polygon_projection_distance_mm": 0.5,
+    "minimum_strip_mm": 0.15,
+    "contact_names": [
+     "3c95b4ab-8d87-5791-b653-13b71e70982b",
+     "32aa97e1-4ca0-5b76-8dc6-152435d93095"
+    ],
+    "contact_xy": [
+     [
+      35.125,
+      40.5
+     ],
+     [
+      35.125,
+      39.625
+     ]
+    ],
+    "end_distances_mm": [
+     0.94111,
+     1.7462
+    ]
+   }
+  },
+  {
+   "layer": "B.Cu",
+   "area_mm2": 0.0010764213208214468,
+   "bounds": [
+    36.4,
+    41.300570664028655,
+    36.42925917821223,
+    41.39994123120191
+   ],
+   "witness": {
+    "type": "two_distinct_locally_plated_GND_returns",
+    "reference": "In2.Cu",
+    "full_polygon_projection_distance_mm": 0.7,
+    "minimum_strip_mm": 0.15,
+    "contact_names": [
+     "32aa97e1-4ca0-5b76-8dc6-152435d93095",
+     "3c95b4ab-8d87-5791-b653-13b71e70982b"
+    ],
+    "contact_xy": [
+     [
+      35.125,
+      39.625
+     ],
+     [
+      35.125,
+      40.5
+     ]
+    ],
+    "end_distances_mm": [
+     2.10551,
+     1.56062
+    ]
+   }
+  },
+  {
+   "layer": "B.Cu",
+   "area_mm2": 0.0010764649756366163,
+   "bounds": [
+    36.4,
+    44.35005728427125,
+    36.429259891103186,
+    44.449429335971345
+   ],
+   "witness": {
+    "type": "two_distinct_locally_plated_GND_returns",
+    "reference": "B.Cu",
+    "full_polygon_projection_distance_mm": 0.5,
+    "minimum_strip_mm": 0.15,
+    "contact_names": [
+     "bb3a29d6-e1ad-551c-8a79-bc4a95b41115",
+     "e2681b35-b040-5cf1-9415-749fd7367107"
+    ],
+    "contact_xy": [
+     [
+      35.75,
+      43.375
+     ],
+     [
+      35.29449,
+      46.29978
+     ]
+    ],
+    "end_distances_mm": [
+     1.17185,
+     2.15545
+    ]
+   }
+  },
+  {
+   "layer": "B.Cu",
+   "area_mm2": 3.343913083244252e-08,
+   "bounds": [
+    36.42369974628735,
+    44.93436974457272,
+    36.42464425542728,
+    44.93541184981916
+   ],
+   "witness": {
+    "type": "two_distinct_locally_plated_GND_returns",
+    "reference": "B.Cu",
+    "full_polygon_projection_distance_mm": 0.5,
+    "minimum_strip_mm": 0.15,
+    "contact_names": [
+     "bb3a29d6-e1ad-551c-8a79-bc4a95b41115",
+     "e2681b35-b040-5cf1-9415-749fd7367107"
+    ],
+    "contact_xy": [
+     [
+      35.75,
+      43.375
+     ],
+     [
+      35.29449,
+      46.29978
+     ]
+    ],
+    "end_distances_mm": [
+     1.69905,
+     1.77105
+    ]
+   }
+  },
+  {
+   "layer": "B.Cu",
+   "area_mm2": 9.489925487557518e-08,
+   "bounds": [
+    36.41416902853742,
+    44.946963783862124,
+    36.415307191133486,
+    44.94886269343321
+   ],
+   "witness": {
+    "type": "two_distinct_locally_plated_GND_returns",
+    "reference": "B.Cu",
+    "full_polygon_projection_distance_mm": 0.5,
+    "minimum_strip_mm": 0.15,
+    "contact_names": [
+     "bb3a29d6-e1ad-551c-8a79-bc4a95b41115",
+     "e2681b35-b040-5cf1-9415-749fd7367107"
+    ],
+    "contact_xy": [
+     [
+      35.75,
+      43.375
+     ],
+     [
+      35.29449,
+      46.29978
+     ]
+    ],
+    "end_distances_mm": [
+     1.70696,
+     1.75461
+    ]
+   }
+  },
+  {
+   "layer": "B.Cu",
+   "area_mm2": 9.45013509090482e-08,
+   "bounds": [
+    36.402611280482034,
+    44.975470692651726,
+    36.403148095834624,
+    44.97761377966983
+   ],
+   "witness": {
+    "type": "two_distinct_locally_plated_GND_returns",
+    "reference": "B.Cu",
+    "full_polygon_projection_distance_mm": 0.5,
+    "minimum_strip_mm": 0.15,
+    "contact_names": [
+     "bb3a29d6-e1ad-551c-8a79-bc4a95b41115",
+     "e2681b35-b040-5cf1-9415-749fd7367107"
+    ],
+    "contact_xy": [
+     [
+      35.75,
+      43.375
+     ],
+     [
+      35.29449,
+      46.29978
+     ]
+    ],
+    "end_distances_mm": [
+     1.72861,
+     1.72513
+    ]
+   }
+  },
+  {
+   "layer": "B.Cu",
+   "area_mm2": 3.32156274274887e-08,
+   "bounds": [
+    36.400308,
+    44.99171980375975,
+    36.40037677995676,
+    44.99311985194275
+   ],
+   "witness": {
+    "type": "two_distinct_locally_plated_GND_returns",
+    "reference": "B.Cu",
+    "full_polygon_projection_distance_mm": 0.5,
+    "minimum_strip_mm": 0.15,
+    "contact_names": [
+     "bb3a29d6-e1ad-551c-8a79-bc4a95b41115",
+     "e2681b35-b040-5cf1-9415-749fd7367107"
+    ],
+    "contact_xy": [
+     [
+      35.75,
+      43.375
+     ],
+     [
+      35.29449,
+      46.29978
+     ]
+    ],
+    "end_distances_mm": [
+     1.74263,
+     1.71178
+    ]
+   }
+  },
+  {
+   "layer": "B.Cu",
+   "area_mm2": 1.24342833114262e-07,
+   "bounds": [
+    36.4001193039108,
+    45.0030391509225,
+    36.400376781951906,
+    45.00828023685234
+   ],
+   "witness": {
+    "type": "two_distinct_locally_plated_GND_returns",
+    "reference": "B.Cu",
+    "full_polygon_projection_distance_mm": 0.5,
+    "minimum_strip_mm": 0.15,
+    "contact_names": [
+     "bb3a29d6-e1ad-551c-8a79-bc4a95b41115",
+     "e2681b35-b040-5cf1-9415-749fd7367107"
+    ],
+    "contact_xy": [
+     [
+      35.75,
+      43.375
+     ],
+     [
+      35.29449,
+      46.29978
+     ]
+    ],
+    "end_distances_mm": [
+     1.75304,
+     1.70028
+    ]
+   }
+  },
+  {
+   "layer": "B.Cu",
+   "area_mm2": 9.500347113497119e-08,
+   "bounds": [
+    36.40261087626234,
+    45.02238460659467,
+    36.403149015460045,
+    45.02453297869876
+   ],
+   "witness": {
+    "type": "two_distinct_locally_plated_GND_returns",
+    "reference": "B.Cu",
+    "full_polygon_projection_distance_mm": 0.5,
+    "minimum_strip_mm": 0.15,
+    "contact_names": [
+     "bb3a29d6-e1ad-551c-8a79-bc4a95b41115",
+     "e2681b35-b040-5cf1-9415-749fd7367107"
+    ],
+    "contact_xy": [
+     [
+      35.75,
+      43.375
+     ],
+     [
+      35.29449,
+      46.29978
+     ]
+    ],
+    "end_distances_mm": [
+     1.77194,
+     1.68979
+    ]
+   }
+  },
+  {
+   "layer": "B.Cu",
+   "area_mm2": 9.489925487589918e-08,
+   "bounds": [
+    36.41416902853742,
+    45.05113730656679,
+    36.415307191133486,
+    45.053036216137876
+   ],
+   "witness": {
+    "type": "two_distinct_locally_plated_GND_returns",
+    "reference": "B.Cu",
+    "full_polygon_projection_distance_mm": 0.5,
+    "minimum_strip_mm": 0.15,
+    "contact_names": [
+     "bb3a29d6-e1ad-551c-8a79-bc4a95b41115",
+     "e2681b35-b040-5cf1-9415-749fd7367107"
+    ],
+    "contact_xy": [
+     [
+      35.75,
+      43.375
+     ],
+     [
+      35.29449,
+      46.29978
+     ]
+    ],
+    "end_distances_mm": [
+     1.80293,
+     1.67648
+    ]
+   }
+  },
+  {
+   "layer": "B.Cu",
+   "area_mm2": 1.2561977682232062e-07,
+   "bounds": [
+    36.42369974628735,
+    45.06458815018084,
+    36.427247955358915,
+    45.06850299560967
+   ],
+   "witness": {
+    "type": "two_distinct_locally_plated_GND_returns",
+    "reference": "B.Cu",
+    "full_polygon_projection_distance_mm": 0.5,
+    "minimum_strip_mm": 0.15,
+    "contact_names": [
+     "bb3a29d6-e1ad-551c-8a79-bc4a95b41115",
+     "e2681b35-b040-5cf1-9415-749fd7367107"
+    ],
+    "contact_xy": [
+     [
+      35.75,
+      43.375
+     ],
+     [
+      35.29449,
+      46.29978
+     ]
+    ],
+    "end_distances_mm": [
+     1.81895,
+     1.67308
+    ]
+   }
+  },
+  {
+   "layer": "B.Cu",
+   "area_mm2": 3.321659093586831e-08,
+   "bounds": [
+    36.49171976314766,
+    39.525308,
+    36.49311985194275,
+    39.525376781951906
+   ],
+   "witness": {
+    "type": "two_distinct_locally_plated_GND_returns",
+    "reference": "In2.Cu",
+    "full_polygon_projection_distance_mm": 0.5,
+    "minimum_strip_mm": 0.15,
+    "contact_names": [
+     "32aa97e1-4ca0-5b76-8dc6-152435d93095",
+     "3c95b4ab-8d87-5791-b653-13b71e70982b"
+    ],
+    "contact_xy": [
+     [
+      35.125,
+      39.625
+     ],
+     [
+      35.125,
+      40.5
+     ]
+    ],
+    "end_distances_mm": [
+     1.37035,
+     1.67981
+    ]
+   }
+  },
+  {
+   "layer": "B.Cu",
+   "area_mm2": 3.3216590935868314e-08,
+   "bounds": [
+    36.50688014805725,
+    39.525308,
+    36.50828023685234,
+    39.525376781951906
+   ],
+   "witness": {
+    "type": "two_distinct_locally_plated_GND_returns",
+    "reference": "In2.Cu",
+    "full_polygon_projection_distance_mm": 0.5,
+    "minimum_strip_mm": 0.15,
+    "contact_names": [
+     "32aa97e1-4ca0-5b76-8dc6-152435d93095",
+     "3c95b4ab-8d87-5791-b653-13b71e70982b"
+    ],
+    "contact_xy": [
+     [
+      35.125,
+      39.625
+     ],
+     [
+      35.125,
+      40.5
+     ]
+    ],
+    "end_distances_mm": [
+     1.38547,
+     1.69214
+    ]
+   }
+  },
+  {
+   "layer": "B.Cu",
+   "area_mm2": 9.500347113089738e-08,
+   "bounds": [
+    36.47546702130124,
+    39.52761087626234,
+    36.47761539340533,
+    39.528149015460045
+   ],
+   "witness": {
+    "type": "two_distinct_locally_plated_GND_returns",
+    "reference": "In2.Cu",
+    "full_polygon_projection_distance_mm": 0.5,
+    "minimum_strip_mm": 0.15,
+    "contact_names": [
+     "3c95b4ab-8d87-5791-b653-13b71e70982b",
+     "32aa97e1-4ca0-5b76-8dc6-152435d93095"
+    ],
+    "contact_xy": [
+     [
+      35.125,
+      40.5
+     ],
+     [
+      35.125,
+      39.625
+     ]
+    ],
+    "end_distances_mm": [
+     1.66587,
+     1.35394
+    ]
+   }
+  },
+  {
+   "layer": "B.Cu",
+   "area_mm2": 9.487670411103588e-08,
+   "bounds": [
+    36.446963783862124,
+    39.53916929899726,
+    36.44886224219824,
+    39.540307191133486
+   ],
+   "witness": {
+    "type": "two_distinct_locally_plated_GND_returns",
+    "reference": "In2.Cu",
+    "full_polygon_projection_distance_mm": 0.5,
+    "minimum_strip_mm": 0.15,
+    "contact_names": [
+     "32aa97e1-4ca0-5b76-8dc6-152435d93095",
+     "3c95b4ab-8d87-5791-b653-13b71e70982b"
+    ],
+    "contact_xy": [
+     [
+      35.125,
+      39.625
+     ],
+     [
+      35.125,
+      40.5
+     ]
+    ],
+    "end_distances_mm": [
+     1.32664,
+     1.63358
+    ]
+   }
+  },
+  {
+   "layer": "B.Cu",
+   "area_mm2": 3.343913083244252e-08,
+   "bounds": [
+    36.43436974457272,
+    39.54869974628735,
+    36.43541184981916,
+    39.54964425542728
+   ],
+   "witness": {
+    "type": "two_distinct_locally_plated_GND_returns",
+    "reference": "In2.Cu",
+    "full_polygon_projection_distance_mm": 0.5,
+    "minimum_strip_mm": 0.15,
+    "contact_names": [
+     "32aa97e1-4ca0-5b76-8dc6-152435d93095",
+     "3c95b4ab-8d87-5791-b653-13b71e70982b"
+    ],
+    "contact_xy": [
+     [
+      35.125,
+      39.625
+     ],
+     [
+      35.125,
+      40.5
+     ]
+    ],
+    "end_distances_mm": [
+     1.31263,
+     1.61791
+    ]
+   }
+  },
+  {
+   "layer": "B.Cu",
+   "area_mm2": 9.485501263416595e-08,
+   "bounds": [
+    36.446963783862124,
+    39.709692808866514,
+    36.44886180815734,
+    39.71083044084863
+   ],
+   "witness": {
+    "type": "two_distinct_locally_plated_GND_returns",
+    "reference": "In2.Cu",
+    "full_polygon_projection_distance_mm": 0.5,
+    "minimum_strip_mm": 0.15,
+    "contact_names": [
+     "32aa97e1-4ca0-5b76-8dc6-152435d93095",
+     "3c95b4ab-8d87-5791-b653-13b71e70982b"
+    ],
+    "contact_xy": [
+     [
+      35.125,
+      39.625
+     ],
+     [
+      35.125,
+      40.5
+     ]
+    ],
+    "end_distances_mm": [
+     1.32467,
+     1.54123
+    ]
+   }
+  },
+  {
+   "layer": "B.Cu",
+   "area_mm2": 9.497157161759665e-08,
+   "bounds": [
+    36.47546774266466,
+    39.72185116523208,
+    36.47761539340533,
+    39.72238912373766
+   ],
+   "witness": {
+    "type": "two_distinct_locally_plated_GND_returns",
+    "reference": "In2.Cu",
+    "full_polygon_projection_distance_mm": 0.5,
+    "minimum_strip_mm": 0.15,
+    "contact_names": [
+     "32aa97e1-4ca0-5b76-8dc6-152435d93095",
+     "3c95b4ab-8d87-5791-b653-13b71e70982b"
+    ],
+    "contact_xy": [
+     [
+      35.125,
+      39.625
+     ],
+     [
+      35.125,
+      40.5
+     ]
+    ],
+    "end_distances_mm": [
+     1.35394,
+     1.56021
+    ]
+   }
+  },
+  {
+   "layer": "B.Cu",
+   "area_mm2": 9.443906224131913e-08,
+   "bounds": [
+    36.52238622033017,
+    39.72185225799643,
+    36.52452789477553,
+    39.722388719517966
+   ],
+   "witness": {
+    "type": "two_distinct_locally_plated_GND_returns",
+    "reference": "In2.Cu",
+    "full_polygon_projection_distance_mm": 0.5,
+    "minimum_strip_mm": 0.15,
+    "contact_names": [
+     "32aa97e1-4ca0-5b76-8dc6-152435d93095",
+     "3c95b4ab-8d87-5791-b653-13b71e70982b"
+    ],
+    "contact_xy": [
+     [
+      35.125,
+      39.625
+     ],
+     [
+      35.125,
+      40.5
+     ]
+    ],
+    "end_distances_mm": [
+     1.40288,
+     1.59918
+    ]
+   }
+  },
+  {
+   "layer": "B.Cu",
+   "area_mm2": 3.321659093586831e-08,
+   "bounds": [
+    36.49171976314766,
+    39.724623218048094,
+    36.49311985194275,
+    39.724692
+   ],
+   "witness": {
+    "type": "two_distinct_locally_plated_GND_returns",
+    "reference": "In2.Cu",
+    "full_polygon_projection_distance_mm": 0.5,
+    "minimum_strip_mm": 0.15,
+    "contact_names": [
+     "32aa97e1-4ca0-5b76-8dc6-152435d93095",
+     "3c95b4ab-8d87-5791-b653-13b71e70982b"
+    ],
+    "contact_xy": [
+     [
+      35.125,
+      39.625
+     ],
+     [
+      35.125,
+      40.5
+     ]
+    ],
+    "end_distances_mm": [
+     1.37035,
+     1.57253
+    ]
+   }
+  },
+  {
+   "layer": "B.Cu",
+   "area_mm2": 3.32156274274887e-08,
+   "bounds": [
+    36.50688014805725,
+    39.72462322004324,
+    36.50828019624025,
+    39.724692
+   ],
+   "witness": {
+    "type": "two_distinct_locally_plated_GND_returns",
+    "reference": "In2.Cu",
+    "full_polygon_projection_distance_mm": 0.5,
+    "minimum_strip_mm": 0.15,
+    "contact_names": [
+     "3c95b4ab-8d87-5791-b653-13b71e70982b",
+     "32aa97e1-4ca0-5b76-8dc6-152435d93095"
+    ],
+    "contact_xy": [
+     [
+      35.125,
+      40.5
+     ],
+     [
+      35.125,
+      39.625
+     ]
+    ],
+    "end_distances_mm": [
+     1.58577,
+     1.38547
+    ]
+   }
+  },
+  {
+   "layer": "B.Cu",
+   "area_mm2": 1.2434283311426196e-07,
+   "bounds": [
+    36.5030391509225,
+    41.0251193039108,
+    36.50828023685234,
+    41.025376781951906
+   ],
+   "witness": {
+    "type": "two_distinct_locally_plated_GND_returns",
+    "reference": "In2.Cu",
+    "full_polygon_projection_distance_mm": 0.5,
+    "minimum_strip_mm": 0.15,
+    "contact_names": [
+     "3c95b4ab-8d87-5791-b653-13b71e70982b",
+     "32aa97e1-4ca0-5b76-8dc6-152435d93095"
+    ],
+    "contact_xy": [
+     [
+      35.125,
+      40.5
+     ],
+     [
+      35.125,
+      39.625
+     ]
+    ],
+    "end_distances_mm": [
+     1.4747,
+     1.96838
+    ]
+   }
+  },
+  {
+   "layer": "B.Cu",
+   "area_mm2": 3.321659093586831e-08,
+   "bounds": [
+    36.49171976314766,
+    41.025308,
+    36.49311985194275,
+    41.025376781951906
+   ],
+   "witness": {
+    "type": "two_distinct_locally_plated_GND_returns",
+    "reference": "In2.Cu",
+    "full_polygon_projection_distance_mm": 0.5,
+    "minimum_strip_mm": 0.15,
+    "contact_names": [
+     "3c95b4ab-8d87-5791-b653-13b71e70982b",
+     "32aa97e1-4ca0-5b76-8dc6-152435d93095"
+    ],
+    "contact_xy": [
+     [
+      35.125,
+      40.5
+     ],
+     [
+      35.125,
+      39.625
+     ]
+    ],
+    "end_distances_mm": [
+     1.46422,
+     1.95771
+    ]
+   }
+  },
+  {
+   "layer": "B.Cu",
+   "area_mm2": 9.500347113089738e-08,
+   "bounds": [
+    36.47546702130124,
+    41.02761087626234,
+    36.47761539340533,
+    41.028149015460045
+   ],
+   "witness": {
+    "type": "two_distinct_locally_plated_GND_returns",
+    "reference": "In2.Cu",
+    "full_polygon_projection_distance_mm": 0.5,
+    "minimum_strip_mm": 0.15,
+    "contact_names": [
+     "32aa97e1-4ca0-5b76-8dc6-152435d93095",
+     "3c95b4ab-8d87-5791-b653-13b71e70982b"
+    ],
+    "contact_xy": [
+     [
+      35.125,
+      39.625
+     ],
+     [
+      35.125,
+      40.5
+     ]
+    ],
+    "end_distances_mm": [
+     1.94856,
+     1.45007
+    ]
+   }
+  },
+  {
+   "layer": "B.Cu",
+   "area_mm2": 9.487670411103588e-08,
+   "bounds": [
+    36.446963783862124,
+    41.03916929899726,
+    36.44886224219824,
+    41.040307191133486
+   ],
+   "witness": {
+    "type": "two_distinct_locally_plated_GND_returns",
+    "reference": "In2.Cu",
+    "full_polygon_projection_distance_mm": 0.5,
+    "minimum_strip_mm": 0.15,
+    "contact_names": [
+     "32aa97e1-4ca0-5b76-8dc6-152435d93095",
+     "3c95b4ab-8d87-5791-b653-13b71e70982b"
+    ],
+    "contact_xy": [
+     [
+      35.125,
+      39.625
+     ],
+     [
+      35.125,
+      40.5
+     ]
+    ],
+    "end_distances_mm": [
+     1.93713,
+     1.42812
+    ]
+   }
+  },
+  {
+   "layer": "B.Cu",
+   "area_mm2": 3.343913083244252e-08,
+   "bounds": [
+    36.43436974457272,
+    41.04869974628735,
+    36.43541184981916,
+    41.04964425542728
+   ],
+   "witness": {
+    "type": "two_distinct_locally_plated_GND_returns",
+    "reference": "In2.Cu",
+    "full_polygon_projection_distance_mm": 0.5,
+    "minimum_strip_mm": 0.15,
+    "contact_names": [
+     "32aa97e1-4ca0-5b76-8dc6-152435d93095",
+     "3c95b4ab-8d87-5791-b653-13b71e70982b"
+    ],
+    "contact_xy": [
+     [
+      35.125,
+      39.625
+     ],
+     [
+      35.125,
+      40.5
+     ]
+    ],
+    "end_distances_mm": [
+     1.93497,
+     1.42006
+    ]
+   }
+  },
+  {
+   "layer": "B.Cu",
+   "area_mm2": 3.343913083244252e-08,
+   "bounds": [
+    36.43436974457272,
+    41.20035574457272,
+    36.43541184981916,
+    41.20130025371265
+   ],
+   "witness": {
+    "type": "two_distinct_locally_plated_GND_returns",
+    "reference": "In2.Cu",
+    "full_polygon_projection_distance_mm": 0.7,
+    "minimum_strip_mm": 0.15,
+    "contact_names": [
+     "32aa97e1-4ca0-5b76-8dc6-152435d93095",
+     "3c95b4ab-8d87-5791-b653-13b71e70982b"
+    ],
+    "contact_xy": [
+     [
+      35.125,
+      39.625
+     ],
+     [
+      35.125,
+      40.5
+     ]
+    ],
+    "end_distances_mm": [
+     2.04846,
+     1.48627
+    ]
+   }
+  },
+  {
+   "layer": "B.Cu",
+   "area_mm2": 9.487670411103588e-08,
+   "bounds": [
+    36.446963783862124,
+    41.209692808866514,
+    36.44886224219824,
+    41.21083070100274
+   ],
+   "witness": {
+    "type": "two_distinct_locally_plated_GND_returns",
+    "reference": "In2.Cu",
+    "full_polygon_projection_distance_mm": 0.7,
+    "minimum_strip_mm": 0.15,
+    "contact_names": [
+     "3c95b4ab-8d87-5791-b653-13b71e70982b",
+     "32aa97e1-4ca0-5b76-8dc6-152435d93095"
+    ],
+    "contact_xy": [
+     [
+      35.125,
+      40.5
+     ],
+     [
+      35.125,
+      39.625
+     ]
+    ],
+    "end_distances_mm": [
+     1.50042,
+     2.06579
+    ]
+   }
+  },
+  {
+   "layer": "B.Cu",
+   "area_mm2": 9.500347113089738e-08,
+   "bounds": [
+    36.47546702130124,
+    41.221850984539955,
+    36.47761539340533,
+    41.22238912373766
+   ],
+   "witness": {
+    "type": "two_distinct_locally_plated_GND_returns",
+    "reference": "In2.Cu",
+    "full_polygon_projection_distance_mm": 0.7,
+    "minimum_strip_mm": 0.15,
+    "contact_names": [
+     "3c95b4ab-8d87-5791-b653-13b71e70982b",
+     "32aa97e1-4ca0-5b76-8dc6-152435d93095"
+    ],
+    "contact_xy": [
+     [
+      35.125,
+      40.5
+     ],
+     [
+      35.125,
+      39.625
+     ]
+    ],
+    "end_distances_mm": [
+     1.53128,
+     2.09314
+    ]
+   }
+  },
+  {
+   "layer": "B.Cu",
+   "area_mm2": 3.321659093586831e-08,
+   "bounds": [
+    36.49171976314766,
+    41.224623218048094,
+    36.49311985194275,
+    41.224692
+   ],
+   "witness": {
+    "type": "two_distinct_locally_plated_GND_returns",
+    "reference": "In2.Cu",
+    "full_polygon_projection_distance_mm": 0.7,
+    "minimum_strip_mm": 0.15,
+    "contact_names": [
+     "3c95b4ab-8d87-5791-b653-13b71e70982b",
+     "32aa97e1-4ca0-5b76-8dc6-152435d93095"
+    ],
+    "contact_xy": [
+     [
+      35.125,
+      40.5
+     ],
+     [
+      35.125,
+      39.625
+     ]
+    ],
+    "end_distances_mm": [
+     1.54693,
+     2.10494
+    ]
+   }
+  },
+  {
+   "layer": "B.Cu",
+   "area_mm2": 1.24342833114262e-07,
+   "bounds": [
+    36.5030391509225,
+    41.224623218048094,
+    36.50828023685234,
+    41.2248806960892
+   ],
+   "witness": {
+    "type": "two_distinct_locally_plated_GND_returns",
+    "reference": "In2.Cu",
+    "full_polygon_projection_distance_mm": 0.7,
+    "minimum_strip_mm": 0.15,
+    "contact_names": [
+     "32aa97e1-4ca0-5b76-8dc6-152435d93095",
+     "3c95b4ab-8d87-5791-b653-13b71e70982b"
+    ],
+    "contact_xy": [
+     [
+      35.125,
+      39.625
+     ],
+     [
+      35.125,
+      40.5
+     ]
+    ],
+    "end_distances_mm": [
+     2.11477,
+     1.55706
+    ]
+   }
+  },
+  {
+   "layer": "B.Cu",
+   "area_mm2": 3.32156274274887e-08,
+   "bounds": [
+    36.49171980375975,
+    44.900308,
+    36.49311985194275,
+    44.90037677995676
+   ],
+   "witness": {
+    "type": "two_distinct_locally_plated_GND_returns",
+    "reference": "B.Cu",
+    "full_polygon_projection_distance_mm": 0.5,
+    "minimum_strip_mm": 0.15,
+    "contact_names": [
+     "e2681b35-b040-5cf1-9415-749fd7367107",
+     "bb3a29d6-e1ad-551c-8a79-bc4a95b41115"
+    ],
+    "contact_xy": [
+     [
+      35.29449,
+      46.29978
+     ],
+     [
+      35.75,
+      43.375
+     ]
+    ],
+    "end_distances_mm": [
+     1.84165,
+     1.6967
+    ]
+   }
+  },
+  {
+   "layer": "B.Cu",
+   "area_mm2": 3.32156274274887e-08,
+   "bounds": [
+    36.50688014805725,
+    44.900308,
+    36.50828019624025,
+    44.90037677995676
+   ],
+   "witness": {
+    "type": "two_distinct_locally_plated_GND_returns",
+    "reference": "B.Cu",
+    "full_polygon_projection_distance_mm": 0.5,
+    "minimum_strip_mm": 0.15,
+    "contact_names": [
+     "e2681b35-b040-5cf1-9415-749fd7367107",
+     "bb3a29d6-e1ad-551c-8a79-bc4a95b41115"
+    ],
+    "contact_xy": [
+     [
+      35.29449,
+      46.29978
+     ],
+     [
+      35.75,
+      43.375
+     ]
+    ],
+    "end_distances_mm": [
+     1.8516,
+     1.70346
+    ]
+   }
+  },
+  {
+   "layer": "B.Cu",
+   "area_mm2": 9.450135090904818e-08,
+   "bounds": [
+    36.475470692651726,
+    44.902611280482034,
+    36.47761377966983,
+    44.903148095834624
+   ],
+   "witness": {
+    "type": "two_distinct_locally_plated_GND_returns",
+    "reference": "B.Cu",
+    "full_polygon_projection_distance_mm": 0.5,
+    "minimum_strip_mm": 0.15,
+    "contact_names": [
+     "bb3a29d6-e1ad-551c-8a79-bc4a95b41115",
+     "e2681b35-b040-5cf1-9415-749fd7367107"
+    ],
+    "contact_xy": [
+     [
+      35.75,
+      43.375
+     ],
+     [
+      35.29449,
+      46.29978
+     ]
+    ],
+    "end_distances_mm": [
+     1.69205,
+     1.82902
+    ]
+   }
+  },
+  {
+   "layer": "B.Cu",
+   "area_mm2": 9.45013509090482e-08,
+   "bounds": [
+    36.52238622033017,
+    44.902611280482034,
+    36.524529307348274,
+    44.903148095834624
+   ],
+   "witness": {
+    "type": "two_distinct_locally_plated_GND_returns",
+    "reference": "B.Cu",
+    "full_polygon_projection_distance_mm": 0.5,
+    "minimum_strip_mm": 0.15,
+    "contact_names": [
+     "bb3a29d6-e1ad-551c-8a79-bc4a95b41115",
+     "e2681b35-b040-5cf1-9415-749fd7367107"
+    ],
+    "contact_xy": [
+     [
+      35.75,
+      43.375
+     ],
+     [
+      35.29449,
+      46.29978
+     ]
+    ],
+    "end_distances_mm": [
+     1.71178,
+     1.86107
+    ]
+   }
+  },
+  {
+   "layer": "B.Cu",
+   "area_mm2": 9.489925487557508e-08,
+   "bounds": [
+    36.446963783862124,
+    44.91416902853742,
+    36.44886269343321,
+    44.915307191133486
+   ],
+   "witness": {
+    "type": "two_distinct_locally_plated_GND_returns",
+    "reference": "B.Cu",
+    "full_polygon_projection_distance_mm": 0.5,
+    "minimum_strip_mm": 0.15,
+    "contact_names": [
+     "bb3a29d6-e1ad-551c-8a79-bc4a95b41115",
+     "e2681b35-b040-5cf1-9415-749fd7367107"
+    ],
+    "contact_xy": [
+     [
+      35.75,
+      43.375
+     ],
+     [
+      35.29449,
+      46.29978
+     ]
+    ],
+    "end_distances_mm": [
+     1.6904,
+     1.80138
+    ]
+   }
+  },
+  {
+   "layer": "B.Cu",
+   "area_mm2": 3.343913083244252e-08,
+   "bounds": [
+    36.43436974457272,
+    44.92369974628735,
+    36.43541184981916,
+    44.92464425542728
+   ],
+   "witness": {
+    "type": "two_distinct_locally_plated_GND_returns",
+    "reference": "B.Cu",
+    "full_polygon_projection_distance_mm": 0.5,
+    "minimum_strip_mm": 0.15,
+    "contact_names": [
+     "bb3a29d6-e1ad-551c-8a79-bc4a95b41115",
+     "e2681b35-b040-5cf1-9415-749fd7367107"
+    ],
+    "contact_xy": [
+     [
+      35.75,
+      43.375
+     ],
+     [
+      35.29449,
+      46.29978
+     ]
+    ],
+    "end_distances_mm": [
+     1.69359,
+     1.78615
+    ]
+   }
+  },
+  {
+   "layer": "B.Cu",
+   "area_mm2": 3.343913083244252e-08,
+   "bounds": [
+    36.43436974457272,
+    45.07535574457272,
+    36.43541184981916,
+    45.07630025371265
+   ],
+   "witness": {
+    "type": "two_distinct_locally_plated_GND_returns",
+    "reference": "B.Cu",
+    "full_polygon_projection_distance_mm": 0.5,
+    "minimum_strip_mm": 0.15,
+    "contact_names": [
+     "bb3a29d6-e1ad-551c-8a79-bc4a95b41115",
+     "e2681b35-b040-5cf1-9415-749fd7367107"
+    ],
+    "contact_xy": [
+     [
+      35.75,
+      43.375
+     ],
+     [
+      35.29449,
+      46.29978
+     ]
+    ],
+    "end_distances_mm": [
+     1.83291,
+     1.6729
+    ]
+   }
+  },
+  {
+   "layer": "B.Cu",
+   "area_mm2": 9.487670411103588e-08,
+   "bounds": [
+    36.446963783862124,
+    45.084692808866514,
+    36.44886224219824,
+    45.08583070100274
+   ],
+   "witness": {
+    "type": "two_distinct_locally_plated_GND_returns",
+    "reference": "B.Cu",
+    "full_polygon_projection_distance_mm": 0.5,
+    "minimum_strip_mm": 0.15,
+    "contact_names": [
+     "bb3a29d6-e1ad-551c-8a79-bc4a95b41115",
+     "e2681b35-b040-5cf1-9415-749fd7367107"
+    ],
+    "contact_xy": [
+     [
+      35.75,
+      43.375
+     ],
+     [
+      35.29449,
+      46.29978
+     ]
+    ],
+    "end_distances_mm": [
+     1.8463,
+     1.67519
+    ]
+   }
+  },
+  {
+   "layer": "B.Cu",
+   "area_mm2": 9.500347113089738e-08,
+   "bounds": [
+    36.47546702130124,
+    45.096850984539955,
+    36.47761539340533,
+    45.09738912373766
+   ],
+   "witness": {
+    "type": "two_distinct_locally_plated_GND_returns",
+    "reference": "B.Cu",
+    "full_polygon_projection_distance_mm": 0.5,
+    "minimum_strip_mm": 0.15,
+    "contact_names": [
+     "bb3a29d6-e1ad-551c-8a79-bc4a95b41115",
+     "e2681b35-b040-5cf1-9415-749fd7367107"
+    ],
+    "contact_xy": [
+     [
+      35.75,
+      43.375
+     ],
+     [
+      35.29449,
+      46.29978
+     ]
+    ],
+    "end_distances_mm": [
+     1.86844,
+     1.68687
+    ]
+   }
+  },
+  {
+   "layer": "B.Cu",
+   "area_mm2": 3.321659093586831e-08,
+   "bounds": [
+    36.50688014805725,
+    45.099623218048094,
+    36.50828023685234,
+    45.099692
+   ],
+   "witness": {
+    "type": "two_distinct_locally_plated_GND_returns",
+    "reference": "B.Cu",
+    "full_polygon_projection_distance_mm": 0.5,
+    "minimum_strip_mm": 0.15,
+    "contact_names": [
+     "bb3a29d6-e1ad-551c-8a79-bc4a95b41115",
+     "e2681b35-b040-5cf1-9415-749fd7367107"
+    ],
+    "contact_xy": [
+     [
+      35.75,
+      43.375
+     ],
+     [
+      35.29449,
+      46.29978
+     ]
+    ],
+    "end_distances_mm": [
+     1.88396,
+     1.7059
+    ]
+   }
+  },
+  {
+   "layer": "B.Cu",
+   "area_mm2": 3.321659093586831e-08,
+   "bounds": [
+    36.49171976314766,
+    45.099623218048094,
+    36.49311985194275,
+    45.099692
+   ],
+   "witness": {
+    "type": "two_distinct_locally_plated_GND_returns",
+    "reference": "B.Cu",
+    "full_polygon_projection_distance_mm": 0.5,
+    "minimum_strip_mm": 0.15,
+    "contact_names": [
+     "e2681b35-b040-5cf1-9415-749fd7367107",
+     "bb3a29d6-e1ad-551c-8a79-bc4a95b41115"
+    ],
+    "contact_xy": [
+     [
+      35.29449,
+      46.29978
+     ],
+     [
+      35.75,
+      43.375
+     ]
+    ],
+    "end_distances_mm": [
+     1.69521,
+     1.87797
+    ]
+   }
+  },
+  {
+   "layer": "B.Cu",
+   "area_mm2": 9.500347113089738e-08,
+   "bounds": [
+    36.52238460659467,
+    39.52761087626234,
+    36.52453297869876,
+    39.528149015460045
+   ],
+   "witness": {
+    "type": "two_distinct_locally_plated_GND_returns",
+    "reference": "In2.Cu",
+    "full_polygon_projection_distance_mm": 0.5,
+    "minimum_strip_mm": 0.15,
+    "contact_names": [
+     "32aa97e1-4ca0-5b76-8dc6-152435d93095",
+     "3c95b4ab-8d87-5791-b653-13b71e70982b"
+    ],
+    "contact_xy": [
+     [
+      35.125,
+      39.625
+     ],
+     [
+      35.125,
+      40.5
+     ]
+    ],
+    "end_distances_mm": [
+     1.40077,
+     1.70387
+    ]
+   }
+  },
+  {
+   "layer": "B.Cu",
+   "area_mm2": 9.487670411103582e-08,
+   "bounds": [
+    36.55113775780176,
+    39.53916929899726,
+    36.553036216137876,
+    39.540307191133486
+   ],
+   "witness": {
+    "type": "two_distinct_locally_plated_GND_returns",
+    "reference": "In2.Cu",
+    "full_polygon_projection_distance_mm": 0.5,
+    "minimum_strip_mm": 0.15,
+    "contact_names": [
+     "32aa97e1-4ca0-5b76-8dc6-152435d93095",
+     "3c95b4ab-8d87-5791-b653-13b71e70982b"
+    ],
+    "contact_xy": [
+     [
+      35.125,
+      39.625
+     ],
+     [
+      35.125,
+      40.5
+     ]
+    ],
+    "end_distances_mm": [
+     1.42872,
+     1.72055
+    ]
+   }
+  },
+  {
+   "layer": "B.Cu",
+   "area_mm2": 3.343913083244252e-08,
+   "bounds": [
+    36.56458815018084,
+    39.54869974628735,
+    36.56563025542728,
+    39.54964425542728
+   ],
+   "witness": {
+    "type": "two_distinct_locally_plated_GND_returns",
+    "reference": "In2.Cu",
+    "full_polygon_projection_distance_mm": 0.5,
+    "minimum_strip_mm": 0.15,
+    "contact_names": [
+     "32aa97e1-4ca0-5b76-8dc6-152435d93095",
+     "3c95b4ab-8d87-5791-b653-13b71e70982b"
+    ],
+    "contact_xy": [
+     [
+      35.125,
+      39.625
+     ],
+     [
+      35.125,
+      40.5
+     ]
+    ],
+    "end_distances_mm": [
+     1.44161,
+     1.72586
+    ]
+   }
+  },
+  {
+   "layer": "B.Cu",
+   "area_mm2": 1.2453247450727617e-07,
+   "bounds": [
+    36.572782756174206,
+    39.556530889345424,
+    36.57630025371265,
+    39.56041184981916
+   ],
+   "witness": {
+    "type": "two_distinct_locally_plated_GND_returns",
+    "reference": "In2.Cu",
+    "full_polygon_projection_distance_mm": 0.5,
+    "minimum_strip_mm": 0.15,
+    "contact_names": [
+     "32aa97e1-4ca0-5b76-8dc6-152435d93095",
+     "3c95b4ab-8d87-5791-b653-13b71e70982b"
+    ],
+    "contact_xy": [
+     [
+      35.125,
+      39.625
+     ],
+     [
+      35.125,
+      40.5
+     ]
+    ],
+    "end_distances_mm": [
+     1.4494,
+     1.7289
+    ]
+   }
+  },
+  {
+   "layer": "B.Cu",
+   "area_mm2": 9.487670411724312e-08,
+   "bounds": [
+    36.584692808866514,
+    39.571963783862124,
+    36.58583070100274,
+    39.57386224219824
+   ],
+   "witness": {
+    "type": "two_distinct_locally_plated_GND_returns",
+    "reference": "In2.Cu",
+    "full_polygon_projection_distance_mm": 0.5,
+    "minimum_strip_mm": 0.15,
+    "contact_names": [
+     "32aa97e1-4ca0-5b76-8dc6-152435d93095",
+     "3c95b4ab-8d87-5791-b653-13b71e70982b"
+    ],
+    "contact_xy": [
+     [
+      35.125,
+      39.625
+     ],
+     [
+      35.125,
+      40.5
+     ]
+    ],
+    "end_distances_mm": [
+     1.46066,
+     1.72967
+    ]
+   }
+  },
+  {
+   "layer": "B.Cu",
+   "area_mm2": 9.373827392924033e-08,
+   "bounds": [
+    36.58469602318566,
+    39.67614385901016,
+    36.58582704407915,
+    39.67803085337038
+   ],
+   "witness": {
+    "type": "two_distinct_locally_plated_GND_returns",
+    "reference": "In2.Cu",
+    "full_polygon_projection_distance_mm": 0.5,
+    "minimum_strip_mm": 0.15,
+    "contact_names": [
+     "32aa97e1-4ca0-5b76-8dc6-152435d93095",
+     "3c95b4ab-8d87-5791-b653-13b71e70982b"
+    ],
+    "contact_xy": [
+     [
+      35.125,
+      39.625
+     ],
+     [
+      35.125,
+      40.5
+     ]
+    ],
+    "end_distances_mm": [
+     1.46172,
+     1.67522
+    ]
+   }
+  },
+  {
+   "layer": "B.Cu",
+   "area_mm2": 3.343548853795415e-08,
+   "bounds": [
+    36.57535574457272,
+    39.689588263690275,
+    36.57630015083369,
+    39.69063025542728
+   ],
+   "witness": {
+    "type": "two_distinct_locally_plated_GND_returns",
+    "reference": "In2.Cu",
+    "full_polygon_projection_distance_mm": 0.5,
+    "minimum_strip_mm": 0.15,
+    "contact_names": [
+     "32aa97e1-4ca0-5b76-8dc6-152435d93095",
+     "3c95b4ab-8d87-5791-b653-13b71e70982b"
+    ],
+    "contact_xy": [
+     [
+      35.125,
+      39.625
+     ],
+     [
+      35.125,
+      40.5
+     ]
+    ],
+    "end_distances_mm": [
+     1.45274,
+     1.66091
+    ]
+   }
+  },
+  {
+   "layer": "B.Cu",
+   "area_mm2": 3.3435488537954176e-08,
+   "bounds": [
+    36.564588263690275,
+    39.70035574457272,
+    36.56563025542728,
+    39.70130015083369
+   ],
+   "witness": {
+    "type": "two_distinct_locally_plated_GND_returns",
+    "reference": "In2.Cu",
+    "full_polygon_projection_distance_mm": 0.5,
+    "minimum_strip_mm": 0.15,
+    "contact_names": [
+     "32aa97e1-4ca0-5b76-8dc6-152435d93095",
+     "3c95b4ab-8d87-5791-b653-13b71e70982b"
+    ],
+    "contact_xy": [
+     [
+      35.125,
+      39.625
+     ],
+     [
+      35.125,
+      40.5
+     ]
+    ],
+    "end_distances_mm": [
+     1.4426,
+     1.64631
+    ]
+   }
+  },
+  {
+   "layer": "B.Cu",
+   "area_mm2": 9.373827392924033e-08,
+   "bounds": [
+    36.55114385901016,
+    39.70969602318566,
+    36.55303085337038,
+    39.71082704407915
+   ],
+   "witness": {
+    "type": "two_distinct_locally_plated_GND_returns",
+    "reference": "In2.Cu",
+    "full_polygon_projection_distance_mm": 0.5,
+    "minimum_strip_mm": 0.15,
+    "contact_names": [
+     "32aa97e1-4ca0-5b76-8dc6-152435d93095",
+     "3c95b4ab-8d87-5791-b653-13b71e70982b"
+    ],
+    "contact_xy": [
+     [
+      35.125,
+      39.625
+     ],
+     [
+      35.125,
+      40.5
+     ]
+    ],
+    "end_distances_mm": [
+     1.43054,
+     1.62993
+    ]
+   }
+  },
+  {
+   "layer": "B.Cu",
+   "area_mm2": 9.500347113089738e-08,
+   "bounds": [
+    36.52238460659467,
+    41.02761087626234,
+    36.52453297869876,
+    41.028149015460045
+   ],
+   "witness": {
+    "type": "two_distinct_locally_plated_GND_returns",
+    "reference": "In2.Cu",
+    "full_polygon_projection_distance_mm": 0.7,
+    "minimum_strip_mm": 0.15,
+    "contact_names": [
+     "3c95b4ab-8d87-5791-b653-13b71e70982b",
+     "32aa97e1-4ca0-5b76-8dc6-152435d93095"
+    ],
+    "contact_xy": [
+     [
+      35.125,
+      40.5
+     ],
+     [
+      35.125,
+      39.625
+     ]
+    ],
+    "end_distances_mm": [
+     1.49367,
+     1.9818
+    ]
+   }
+  },
+  {
+   "layer": "B.Cu",
+   "area_mm2": 9.487670411103582e-08,
+   "bounds": [
+    36.55113775780176,
+    41.03916929899726,
+    36.553036216137876,
+    41.040307191133486
+   ],
+   "witness": {
+    "type": "two_distinct_locally_plated_GND_returns",
+    "reference": "In2.Cu",
+    "full_polygon_projection_distance_mm": 0.7,
+    "minimum_strip_mm": 0.15,
+    "contact_names": [
+     "3c95b4ab-8d87-5791-b653-13b71e70982b",
+     "32aa97e1-4ca0-5b76-8dc6-152435d93095"
+    ],
+    "contact_xy": [
+     [
+      35.125,
+      40.5
+     ],
+     [
+      35.125,
+      39.625
+     ]
+    ],
+    "end_distances_mm": [
+     1.52465,
+     2.01057
+    ]
+   }
+  },
+  {
+   "layer": "B.Cu",
+   "area_mm2": 3.343913083244252e-08,
+   "bounds": [
+    36.56458815018084,
+    41.04869974628735,
+    36.56563025542728,
+    41.04964425542728
+   ],
+   "witness": {
+    "type": "two_distinct_locally_plated_GND_returns",
+    "reference": "In2.Cu",
+    "full_polygon_projection_distance_mm": 0.7,
+    "minimum_strip_mm": 0.15,
+    "contact_names": [
+     "32aa97e1-4ca0-5b76-8dc6-152435d93095",
+     "3c95b4ab-8d87-5791-b653-13b71e70982b"
+    ],
+    "contact_xy": [
+     [
+      35.125,
+      39.625
+     ],
+     [
+      35.125,
+      40.5
+     ]
+    ],
+    "end_distances_mm": [
+     2.02468,
+     1.54192
+    ]
+   }
+  },
+  {
+   "layer": "B.Cu",
+   "area_mm2": 3.343913083244252e-08,
+   "bounds": [
+    36.57535574457272,
+    41.05936974457272,
+    36.57630025371265,
+    41.06041184981916
+   ],
+   "witness": {
+    "type": "two_distinct_locally_plated_GND_returns",
+    "reference": "In2.Cu",
+    "full_polygon_projection_distance_mm": 0.7,
+    "minimum_strip_mm": 0.15,
+    "contact_names": [
+     "32aa97e1-4ca0-5b76-8dc6-152435d93095",
+     "3c95b4ab-8d87-5791-b653-13b71e70982b"
+    ],
+    "contact_xy": [
+     [
+      35.125,
+      39.625
+     ],
+     [
+      35.125,
+      40.5
+     ]
+    ],
+    "end_distances_mm": [
+     2.03984,
+     1.55574
+    ]
+   }
+  },
+  {
+   "layer": "B.Cu",
+   "area_mm2": 9.487670411103588e-08,
+   "bounds": [
+    36.584692808866514,
+    41.17613775780176,
+    36.58583070100274,
+    41.178036216137876
+   ],
+   "witness": {
+    "type": "two_distinct_locally_plated_GND_returns",
+    "reference": "In2.Cu",
+    "full_polygon_projection_distance_mm": 0.7,
+    "minimum_strip_mm": 0.15,
+    "contact_names": [
+     "32aa97e1-4ca0-5b76-8dc6-152435d93095",
+     "3c95b4ab-8d87-5791-b653-13b71e70982b"
+    ],
+    "contact_xy": [
+     [
+      35.125,
+      39.625
+     ],
+     [
+      35.125,
+      40.5
+     ]
+    ],
+    "end_distances_mm": [
+     2.13074,
+     1.60948
+    ]
+   }
+  },
+  {
+   "layer": "B.Cu",
+   "area_mm2": 3.343913083244252e-08,
+   "bounds": [
+    36.57535574457272,
+    41.18958815018084,
+    36.57630025371265,
+    41.19063025542728
+   ],
+   "witness": {
+    "type": "two_distinct_locally_plated_GND_returns",
+    "reference": "In2.Cu",
+    "full_polygon_projection_distance_mm": 0.7,
+    "minimum_strip_mm": 0.15,
+    "contact_names": [
+     "32aa97e1-4ca0-5b76-8dc6-152435d93095",
+     "3c95b4ab-8d87-5791-b653-13b71e70982b"
+    ],
+    "contact_xy": [
+     [
+      35.125,
+      39.625
+     ],
+     [
+      35.125,
+      40.5
+     ]
+    ],
+    "end_distances_mm": [
+     2.13406,
+     1.60639
+    ]
+   }
+  },
+  {
+   "layer": "B.Cu",
+   "area_mm2": 3.343913083244252e-08,
+   "bounds": [
+    36.56458815018084,
+    41.20035574457272,
+    36.56563025542728,
+    41.20130025371265
+   ],
+   "witness": {
+    "type": "two_distinct_locally_plated_GND_returns",
+    "reference": "In2.Cu",
+    "full_polygon_projection_distance_mm": 0.7,
+    "minimum_strip_mm": 0.15,
+    "contact_names": [
+     "32aa97e1-4ca0-5b76-8dc6-152435d93095",
+     "3c95b4ab-8d87-5791-b653-13b71e70982b"
+    ],
+    "contact_xy": [
+     [
+      35.125,
+      39.625
+     ],
+     [
+      35.125,
+      40.5
+     ]
+    ],
+    "end_distances_mm": [
+     2.13475,
+     1.60132
+    ]
+   }
+  },
+  {
+   "layer": "B.Cu",
+   "area_mm2": 9.487670411103582e-08,
+   "bounds": [
+    36.55113775780176,
+    41.209692808866514,
+    36.553036216137876,
+    41.21083070100274
+   ],
+   "witness": {
+    "type": "two_distinct_locally_plated_GND_returns",
+    "reference": "In2.Cu",
+    "full_polygon_projection_distance_mm": 0.7,
+    "minimum_strip_mm": 0.15,
+    "contact_names": [
+     "32aa97e1-4ca0-5b76-8dc6-152435d93095",
+     "3c95b4ab-8d87-5791-b653-13b71e70982b"
+    ],
+    "contact_xy": [
+     [
+      35.125,
+      39.625
+     ],
+     [
+      35.125,
+      40.5
+     ]
+    ],
+    "end_distances_mm": [
+     2.1332,
+     1.59347
+    ]
+   }
+  },
+  {
+   "layer": "B.Cu",
+   "area_mm2": 9.500347113089738e-08,
+   "bounds": [
+    36.52238460659467,
+    41.221850984539955,
+    36.52453297869876,
+    41.22238912373766
+   ],
+   "witness": {
+    "type": "two_distinct_locally_plated_GND_returns",
+    "reference": "In2.Cu",
+    "full_polygon_projection_distance_mm": 0.7,
+    "minimum_strip_mm": 0.15,
+    "contact_names": [
+     "32aa97e1-4ca0-5b76-8dc6-152435d93095",
+     "3c95b4ab-8d87-5791-b653-13b71e70982b"
+    ],
+    "contact_xy": [
+     [
+      35.125,
+      39.625
+     ],
+     [
+      35.125,
+      40.5
+     ]
+    ],
+    "end_distances_mm": [
+     2.12335,
+     1.57306
+    ]
+   }
+  },
+  {
+   "layer": "B.Cu",
+   "area_mm2": 9.489925487557518e-08,
+   "bounds": [
+    36.55113730656679,
+    44.91416902853742,
+    36.553036216137876,
+    44.915307191133486
+   ],
+   "witness": {
+    "type": "two_distinct_locally_plated_GND_returns",
+    "reference": "B.Cu",
+    "full_polygon_projection_distance_mm": 0.5,
+    "minimum_strip_mm": 0.15,
+    "contact_names": [
+     "bb3a29d6-e1ad-551c-8a79-bc4a95b41115",
+     "e2681b35-b040-5cf1-9415-749fd7367107"
+    ],
+    "contact_xy": [
+     [
+      35.75,
+      43.375
+     ],
+     [
+      35.29449,
+      46.29978
+     ]
+    ],
+    "end_distances_mm": [
+     1.73518,
+     1.87102
+    ]
+   }
+  },
+  {
+   "layer": "B.Cu",
+   "area_mm2": 1.256197768206113e-07,
+   "bounds": [
+    36.56458815018084,
+    44.92369974628735,
+    36.56850299560967,
+    44.927247955358915
+   ],
+   "witness": {
+    "type": "two_distinct_locally_plated_GND_returns",
+    "reference": "B.Cu",
+    "full_polygon_projection_distance_mm": 0.5,
+    "minimum_strip_mm": 0.15,
+    "contact_names": [
+     "bb3a29d6-e1ad-551c-8a79-bc4a95b41115",
+     "e2681b35-b040-5cf1-9415-749fd7367107"
+    ],
+    "contact_xy": [
+     [
+      35.75,
+      43.375
+     ],
+     [
+      35.29449,
+      46.29978
+     ]
+    ],
+    "end_distances_mm": [
+     1.74986,
+     1.87269
+    ]
+   }
+  },
+  {
+   "layer": "B.Cu",
+   "area_mm2": 3.343913083244252e-08,
+   "bounds": [
+    36.57535574457272,
+    45.06458815018084,
+    36.57630025371265,
+    45.06563025542728
+   ],
+   "witness": {
+    "type": "two_distinct_locally_plated_GND_returns",
+    "reference": "B.Cu",
+    "full_polygon_projection_distance_mm": 0.5,
+    "minimum_strip_mm": 0.15,
+    "contact_names": [
+     "bb3a29d6-e1ad-551c-8a79-bc4a95b41115",
+     "e2681b35-b040-5cf1-9415-749fd7367107"
+    ],
+    "contact_xy": [
+     [
+      35.75,
+      43.375
+     ],
+     [
+      35.29449,
+      46.29978
+     ]
+    ],
+    "end_distances_mm": [
+     1.88082,
+     1.77869
+    ]
+   }
+  },
+  {
+   "layer": "B.Cu",
+   "area_mm2": 3.343913083244252e-08,
+   "bounds": [
+    36.56458815018084,
+    45.07535574457272,
+    36.56563025542728,
+    45.07630025371265
+   ],
+   "witness": {
+    "type": "two_distinct_locally_plated_GND_returns",
+    "reference": "B.Cu",
+    "full_polygon_projection_distance_mm": 0.5,
+    "minimum_strip_mm": 0.15,
+    "contact_names": [
+     "bb3a29d6-e1ad-551c-8a79-bc4a95b41115",
+     "e2681b35-b040-5cf1-9415-749fd7367107"
+    ],
+    "contact_xy": [
+     [
+      35.75,
+      43.375
+     ],
+     [
+      35.29449,
+      46.29978
+     ]
+    ],
+    "end_distances_mm": [
+     1.88586,
+     1.76353
+    ]
+   }
+  },
+  {
+   "layer": "B.Cu",
+   "area_mm2": 9.487670411103582e-08,
+   "bounds": [
+    36.55113775780176,
+    45.084692808866514,
+    36.553036216137876,
+    45.08583070100274
+   ],
+   "witness": {
+    "type": "two_distinct_locally_plated_GND_returns",
+    "reference": "B.Cu",
+    "full_polygon_projection_distance_mm": 0.5,
+    "minimum_strip_mm": 0.15,
+    "contact_names": [
+     "bb3a29d6-e1ad-551c-8a79-bc4a95b41115",
+     "e2681b35-b040-5cf1-9415-749fd7367107"
+    ],
+    "contact_xy": [
+     [
+      35.75,
+      43.375
+     ],
+     [
+      35.29449,
+      46.29978
+     ]
+    ],
+    "end_distances_mm": [
+     1.88889,
+     1.74724
+    ]
+   }
+  },
+  {
+   "layer": "B.Cu",
+   "area_mm2": 9.500347113089738e-08,
+   "bounds": [
+    36.52238460659467,
+    45.096850984539955,
+    36.52453297869876,
+    45.09738912373766
+   ],
+   "witness": {
+    "type": "two_distinct_locally_plated_GND_returns",
+    "reference": "B.Cu",
+    "full_polygon_projection_distance_mm": 0.5,
+    "minimum_strip_mm": 0.15,
+    "contact_names": [
+     "bb3a29d6-e1ad-551c-8a79-bc4a95b41115",
+     "e2681b35-b040-5cf1-9415-749fd7367107"
+    ],
+    "contact_xy": [
+     [
+      35.75,
+      43.375
+     ],
+     [
+      35.29449,
+      46.29978
+     ]
+    ],
+    "end_distances_mm": [
+     1.88803,
+     1.71857
+    ]
+   }
+  },
+  {
+   "layer": "B.Cu",
+   "area_mm2": 9.500347113546599e-08,
+   "bounds": [
+    36.596850984539955,
+    39.60046702130124,
+    36.59738912373766,
+    39.60261539340533
+   ],
+   "witness": {
+    "type": "two_distinct_locally_plated_GND_returns",
+    "reference": "In2.Cu",
+    "full_polygon_projection_distance_mm": 0.5,
+    "minimum_strip_mm": 0.15,
+    "contact_names": [
+     "32aa97e1-4ca0-5b76-8dc6-152435d93095",
+     "3c95b4ab-8d87-5791-b653-13b71e70982b"
+    ],
+    "contact_xy": [
+     [
+      35.125,
+      39.625
+     ],
+     [
+      35.125,
+      40.5
+     ]
+    ],
+    "end_distances_mm": [
+     1.47206,
+     1.72431
+    ]
+   }
+  },
+  {
+   "layer": "B.Cu",
+   "area_mm2": 1.24342833114262e-07,
+   "bounds": [
+    36.599623218048094,
+    39.61671976314766,
+    36.5998806960892,
+    39.6219608490775
+   ],
+   "witness": {
+    "type": "two_distinct_locally_plated_GND_returns",
+    "reference": "In2.Cu",
+    "full_polygon_projection_distance_mm": 0.5,
+    "minimum_strip_mm": 0.15,
+    "contact_names": [
+     "32aa97e1-4ca0-5b76-8dc6-152435d93095",
+     "3c95b4ab-8d87-5791-b653-13b71e70982b"
+    ],
+    "contact_xy": [
+     [
+      35.125,
+      39.625
+     ],
+     [
+      35.125,
+      40.5
+     ]
+    ],
+    "end_distances_mm": [
+     1.47465,
+     1.71646
+    ]
+   }
+  },
+  {
+   "layer": "B.Cu",
+   "area_mm2": 3.32156274274887e-08,
+   "bounds": [
+    36.59962322004324,
+    39.63188014805725,
+    36.599692,
+    39.63328019624025
+   ],
+   "witness": {
+    "type": "two_distinct_locally_plated_GND_returns",
+    "reference": "In2.Cu",
+    "full_polygon_projection_distance_mm": 0.5,
+    "minimum_strip_mm": 0.15,
+    "contact_names": [
+     "32aa97e1-4ca0-5b76-8dc6-152435d93095",
+     "3c95b4ab-8d87-5791-b653-13b71e70982b"
+    ],
+    "contact_xy": [
+     [
+      35.125,
+      39.625
+     ],
+     [
+      35.125,
+      40.5
+     ]
+    ],
+    "end_distances_mm": [
+     1.47471,
+     1.71047
+    ]
+   }
+  },
+  {
+   "layer": "B.Cu",
+   "area_mm2": 9.443906224131913e-08,
+   "bounds": [
+    36.59685225799643,
+    39.64738622033017,
+    36.597388719517966,
+    39.64952789477553
+   ],
+   "witness": {
+    "type": "two_distinct_locally_plated_GND_returns",
+    "reference": "In2.Cu",
+    "full_polygon_projection_distance_mm": 0.5,
+    "minimum_strip_mm": 0.15,
+    "contact_names": [
+     "32aa97e1-4ca0-5b76-8dc6-152435d93095",
+     "3c95b4ab-8d87-5791-b653-13b71e70982b"
+    ],
+    "contact_xy": [
+     [
+      35.125,
+      39.625
+     ],
+     [
+      35.125,
+      40.5
+     ]
+    ],
+    "end_distances_mm": [
+     1.47256,
+     1.6999
+    ]
+   }
+  },
+  {
+   "layer": "B.Cu",
+   "area_mm2": 0.0010765234963699382,
+   "bounds": [
+    36.57073915802366,
+    40.35005528427124,
+    36.6,
+    40.449429335971345
+   ],
+   "witness": {
+    "type": "two_distinct_locally_plated_GND_returns",
+    "reference": "In2.Cu",
+    "full_polygon_projection_distance_mm": 0.5,
+    "minimum_strip_mm": 0.15,
+    "contact_names": [
+     "32aa97e1-4ca0-5b76-8dc6-152435d93095",
+     "3c95b4ab-8d87-5791-b653-13b71e70982b"
+    ],
+    "contact_xy": [
+     [
+      35.125,
+      39.625
+     ],
+     [
+      35.125,
+      40.5
+     ]
+    ],
+    "end_distances_mm": [
+     1.64357,
+     1.47587
+    ]
+   }
+  },
+  {
+   "layer": "B.Cu",
+   "area_mm2": 9.487670411103588e-08,
+   "bounds": [
+    36.584692808866514,
+    41.071963783862124,
+    36.58583070100274,
+    41.07386224219824
+   ],
+   "witness": {
+    "type": "two_distinct_locally_plated_GND_returns",
+    "reference": "In2.Cu",
+    "full_polygon_projection_distance_mm": 0.7,
+    "minimum_strip_mm": 0.15,
+    "contact_names": [
+     "32aa97e1-4ca0-5b76-8dc6-152435d93095",
+     "3c95b4ab-8d87-5791-b653-13b71e70982b"
+    ],
+    "contact_xy": [
+     [
+      35.125,
+      39.625
+     ],
+     [
+      35.125,
+      40.5
+     ]
+    ],
+    "end_distances_mm": [
+     2.05534,
+     1.5695
+    ]
+   }
+  },
+  {
+   "layer": "B.Cu",
+   "area_mm2": 9.500347113089738e-08,
+   "bounds": [
+    36.596850984539955,
+    41.10046702130124,
+    36.59738912373766,
+    41.10261539340533
+   ],
+   "witness": {
+    "type": "two_distinct_locally_plated_GND_returns",
+    "reference": "In2.Cu",
+    "full_polygon_projection_distance_mm": 0.7,
+    "minimum_strip_mm": 0.15,
+    "contact_names": [
+     "32aa97e1-4ca0-5b76-8dc6-152435d93095",
+     "3c95b4ab-8d87-5791-b653-13b71e70982b"
+    ],
+    "contact_xy": [
+     [
+      35.125,
+      39.625
+     ],
+     [
+      35.125,
+      40.5
+     ]
+    ],
+    "end_distances_mm": [
+     2.08407,
+     1.59094
+    ]
+   }
+  },
+  {
+   "layer": "B.Cu",
+   "area_mm2": 1.24342833114262e-07,
+   "bounds": [
+    36.599623218048094,
+    41.11671976314766,
+    36.5998806960892,
+    41.1219608490775
+   ],
+   "witness": {
+    "type": "two_distinct_locally_plated_GND_returns",
+    "reference": "In2.Cu",
+    "full_polygon_projection_distance_mm": 0.7,
+    "minimum_strip_mm": 0.15,
+    "contact_names": [
+     "32aa97e1-4ca0-5b76-8dc6-152435d93095",
+     "3c95b4ab-8d87-5791-b653-13b71e70982b"
+    ],
+    "contact_xy": [
+     [
+      35.125,
+      39.625
+     ],
+     [
+      35.125,
+      40.5
+     ]
+    ],
+    "end_distances_mm": [
+     2.09756,
+     1.60066
+    ]
+   }
+  },
+  {
+   "layer": "B.Cu",
+   "area_mm2": 1.2434283311426196e-07,
+   "bounds": [
+    36.599623218048094,
+    41.1280391509225,
+    36.5998806960892,
+    41.13328023685234
+   ],
+   "witness": {
+    "type": "two_distinct_locally_plated_GND_returns",
+    "reference": "In2.Cu",
+    "full_polygon_projection_distance_mm": 0.7,
+    "minimum_strip_mm": 0.15,
+    "contact_names": [
+     "32aa97e1-4ca0-5b76-8dc6-152435d93095",
+     "3c95b4ab-8d87-5791-b653-13b71e70982b"
+    ],
+    "contact_xy": [
+     [
+      35.125,
+      39.625
+     ],
+     [
+      35.125,
+      40.5
+     ]
+    ],
+    "end_distances_mm": [
+     2.1058,
+     1.60485
+    ]
+   }
+  },
+  {
+   "layer": "B.Cu",
+   "area_mm2": 9.500347113089738e-08,
+   "bounds": [
+    36.596850984539955,
+    41.14738460659467,
+    36.59738912373766,
+    41.14953297869876
+   ],
+   "witness": {
+    "type": "two_distinct_locally_plated_GND_returns",
+    "reference": "In2.Cu",
+    "full_polygon_projection_distance_mm": 0.7,
+    "minimum_strip_mm": 0.15,
+    "contact_names": [
+     "32aa97e1-4ca0-5b76-8dc6-152435d93095",
+     "3c95b4ab-8d87-5791-b653-13b71e70982b"
+    ],
+    "contact_xy": [
+     [
+      35.125,
+      39.625
+     ],
+     [
+      35.125,
+      40.5
+     ]
+    ],
+    "end_distances_mm": [
+     2.11792,
+     1.6088
+    ]
+   }
+  },
+  {
+   "layer": "B.Cu",
+   "area_mm2": 1.2434283311426196e-07,
+   "bounds": [
+    36.599623218048094,
+    45.0030391509225,
+    36.5998806960892,
+    45.00828023685234
+   ],
+   "witness": {
+    "type": "two_distinct_locally_plated_GND_returns",
+    "reference": "B.Cu",
+    "full_polygon_projection_distance_mm": 0.5,
+    "minimum_strip_mm": 0.15,
+    "contact_names": [
+     "bb3a29d6-e1ad-551c-8a79-bc4a95b41115",
+     "e2681b35-b040-5cf1-9415-749fd7367107"
+    ],
+    "contact_xy": [
+     [
+      35.75,
+      43.375
+     ],
+     [
+      35.29449,
+      46.29978
+     ]
+    ],
+    "end_distances_mm": [
+     1.83652,
+     1.83612
+    ]
+   }
+  },
+  {
+   "layer": "B.Cu",
+   "area_mm2": 9.500347113089738e-08,
+   "bounds": [
+    36.596850984539955,
+    45.02238460659467,
+    36.59738912373766,
+    45.02453297869876
+   ],
+   "witness": {
+    "type": "two_distinct_locally_plated_GND_returns",
+    "reference": "B.Cu",
+    "full_polygon_projection_distance_mm": 0.5,
+    "minimum_strip_mm": 0.15,
+    "contact_names": [
+     "bb3a29d6-e1ad-551c-8a79-bc4a95b41115",
+     "e2681b35-b040-5cf1-9415-749fd7367107"
+    ],
+    "contact_xy": [
+     [
+      35.75,
+      43.375
+     ],
+     [
+      35.29449,
+      46.29978
+     ]
+    ],
+    "end_distances_mm": [
+     1.85255,
+     1.82274
+    ]
+   }
+  },
+  {
+   "layer": "B.Cu",
+   "area_mm2": 9.487670411103588e-08,
+   "bounds": [
+    36.584692808866514,
+    45.05113775780176,
+    36.58583070100274,
+    45.053036216137876
+   ],
+   "witness": {
+    "type": "two_distinct_locally_plated_GND_returns",
+    "reference": "B.Cu",
+    "full_polygon_projection_distance_mm": 0.5,
+    "minimum_strip_mm": 0.15,
+    "contact_names": [
+     "bb3a29d6-e1ad-551c-8a79-bc4a95b41115",
+     "e2681b35-b040-5cf1-9415-749fd7367107"
+    ],
+    "contact_xy": [
+     [
+      35.75,
+      43.375
+     ],
+     [
+      35.29449,
+      46.29978
+     ]
+    ],
+    "end_distances_mm": [
+     1.87298,
+     1.79416
+    ]
+   }
+  },
+  {
+   "layer": "B.Cu",
+   "area_mm2": 1.9975271201407947e-06,
+   "bounds": [
+    61.311587327508995,
+    46.66558385281026,
+    61.318244724147185,
+    46.67199150906767
+   ],
+   "witness": {
+    "type": "two_distinct_locally_plated_GND_returns",
+    "reference": "B.Cu",
+    "full_polygon_projection_distance_mm": 0.5,
+    "minimum_strip_mm": 0.15,
+    "contact_names": [
+     "0f74c1cc-ff80-5a97-94b3-74baf16330d3",
+     "eede593e-6ecf-5d18-9c21-1e1f92996c93"
+    ],
+    "contact_xy": [
+     [
+      60.875,
+      46.25
+     ],
+     [
+      58.75,
+      47.625
+     ]
+    ],
+    "end_distances_mm": [
+     0.60742,
+     2.73312
+    ]
+   }
+  },
+  {
+   "layer": "B.Cu",
+   "area_mm2": 1.997527120210688e-06,
+   "bounds": [
+    61.45300849093226,
+    46.80675527585281,
+    61.45941614718975,
+    46.81341267249108
+   ],
+   "witness": {
+    "type": "two_distinct_locally_plated_GND_returns",
+    "reference": "B.Cu",
+    "full_polygon_projection_distance_mm": 0.5,
+    "minimum_strip_mm": 0.15,
+    "contact_names": [
+     "eede593e-6ecf-5d18-9c21-1e1f92996c93",
+     "0f74c1cc-ff80-5a97-94b3-74baf16330d3"
+    ],
+    "contact_xy": [
+     [
+      58.75,
+      47.625
+     ],
+     [
+      60.875,
+      46.25
+     ]
+    ],
+    "end_distances_mm": [
+     2.82222,
+     0.80734
+    ]
+   }
+  },
+  {
+   "layer": "B.Cu",
+   "area_mm2": 0.0010763904972381515,
+   "bounds": [
+    60.68309855724844,
+    47.23021467837191,
+    60.75336391010557,
+    47.30048
+   ],
+   "witness": {
+    "type": "two_distinct_locally_plated_GND_returns",
+    "reference": "B.Cu",
+    "full_polygon_projection_distance_mm": 0.5,
+    "minimum_strip_mm": 0.15,
+    "contact_names": [
+     "0f74c1cc-ff80-5a97-94b3-74baf16330d3",
+     "eede593e-6ecf-5d18-9c21-1e1f92996c93"
+    ],
+    "contact_xy": [
+     [
+      60.875,
+      46.25
+     ],
+     [
+      58.75,
+      47.625
+     ]
+    ],
+    "end_distances_mm": [
+     0.98773,
+     1.96015
+    ]
+   }
+  },
+  {
+   "layer": "B.Cu",
+   "area_mm2": 0.7669141716260742,
+   "bounds": [
+    46.975057284271244,
+    48.025,
+    59.566590419512195,
+    48.725
+   ],
+   "witness": {
+    "type": "two_distinct_locally_plated_GND_returns",
+    "reference": "In2.Cu",
+    "full_polygon_projection_distance_mm": 0.7,
+    "minimum_strip_mm": 0.15,
+    "contact_names": [
+     "5e183f8b-c9db-5ef0-b48f-07be34934e0a",
+     "eede593e-6ecf-5d18-9c21-1e1f92996c93"
+    ],
+    "contact_xy": [
+     [
+      49.625,
+      48.0
+     ],
+     [
+      58.75,
+      47.625
+     ]
+    ],
+    "end_distances_mm": [
+     2.65948,
+     1.3496
+    ]
+   }
+  },
+  {
+   "layer": "B.Cu",
+   "area_mm2": 0.06417779645742674,
+   "bounds": [
+    39.683534,
+    48.10520839476602,
+    42.24964566985529,
+    48.17548
+   ],
+   "witness": {
+    "type": "two_distinct_locally_plated_GND_returns",
+    "reference": "In2.Cu",
+    "full_polygon_projection_distance_mm": 0.5,
+    "minimum_strip_mm": 0.15,
+    "contact_names": [
+     "32126d81-cfdf-5cdd-a9da-e61eacbbcefe",
+     "c9656cea-d933-504a-94d0-94878f25b69e"
+    ],
+    "contact_xy": [
+     [
+      39.25,
+      48.625
+     ],
+     [
+      43.375,
+      47.625
+     ]
+    ],
+    "end_distances_mm": [
+     0.62452,
+     1.24179
+    ]
+   }
+  }
+ ]
+}

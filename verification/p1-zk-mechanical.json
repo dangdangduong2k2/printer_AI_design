@@ -1,0 +1,82 @@
+{
+  "P1": {
+    "Footprint": "project_mechanical:CKMTW_F-FPC1M12P-B310_12P_P1.0_BottomContact",
+    "MPN": "F-FPC1M12P-B310",
+    "Manufacturer": "Ckmtw",
+    "LCSC": "C2895039",
+    "Datasheet": "https://datasheet.lcsc.com/datasheet/pdf/fc4c91719197efd1fdccddeecc132bbb.pdf?productCode=C2895039",
+    "SupplierURL": "https://www.lcsc.com/product-detail/C2895039.html",
+    "Footprint_Status": "USER_SELECTED_CKMTW_DRAWING_CHECKED",
+    "PinMapping": "1,2=+5V;3,4=GND;5=EN;9=module RX;10=module TX;6,7,8,11,12=NC. Two retention pads unnumbered, no net. Harness must map pin1 to pin1.",
+    "MechanicalNote": "12P pitch1mm bottom-contact slide-lock, FFC thickness0.30mm. Pad order checked against manufacturer recommended PCB view. Confirm FFC orientation end-to-end on actual ZK module.",
+    "RatingNote": "Connector drawing has no per-contact current rating. ZK lists1.5A typical/2.5A maximum; FFC/contact current and voltage drop still require validation."
+  },
+  "P1_datasheet_image_ocr_note": "PDF is scanned; automated text matching failed. Visually confirmed title, C2895039, F-FPC1M12P-B310 revA and12P row.",
+  "P1_lands": {
+    "signal_pitch_mm": 1,
+    "signal_size_mm": [
+      0.6,
+      1.9
+    ],
+    "signal_first_xy": [
+      -5.5,
+      -1.17
+    ],
+    "retention_xy": [
+      [
+        -8.25,
+        1.18
+      ],
+      [
+        8.25,
+        1.18
+      ]
+    ],
+    "retention_size_mm": [
+      2.5,
+      2.8
+    ],
+    "retention_numbers": "unnumbered/no net"
+  },
+  "module": {
+    "source": "https://www.zk-rfid.com/edit_file/image/20231219/20231219171405_33556.png",
+    "size_mm": [
+      57,
+      36.8,
+      7.3
+    ],
+    "hole_pitch_mm": [
+      51,
+      30.8
+    ],
+    "holes_local_xy_mm": [
+      [
+        3.5,
+        3
+      ],
+      [
+        54.5,
+        3
+      ],
+      [
+        3.5,
+        33.8
+      ],
+      [
+        54.5,
+        33.8
+      ]
+    ],
+    "user_screw": "M2.5",
+    "carrier_drill_mm": 2.7,
+    "proposed_standoff_mm": 6,
+    "thermal_solution": "pending; ZK specifies thermal contact with heat-spreading base"
+  },
+  "schematic_instance": [
+    [
+      "C:\\Users\\Duong\\Documents\\Codex\\2026-12-08\\https-github-com-aklofas-kicad-happy\\outputs\\schematic-kicad-digital-sensors\\schematic.kicad_sch",
+      "project_rfid:ZK7180M_Host_12P"
+    ]
+  ],
+  "module_mount_status": "Cancelled by user; no module mounting holes or board extension in current PCB"
+}

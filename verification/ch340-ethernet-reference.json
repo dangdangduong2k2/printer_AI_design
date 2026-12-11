@@ -1,0 +1,468 @@
+{
+  "sha256": "c4a819f3ae01bde8b56a645f1dcd81f83c68a773ecdacb9df1947d58aa8cb38b",
+  "signals": [
+    {
+      "net": "/RX+",
+      "layer": "F.Cu",
+      "reference_layer": "In1.Cu",
+      "second_reference_in1_gnd_mm": null,
+      "total_mm": 9.7419,
+      "evaluated_mm": 9.7419,
+      "actual_gnd_overlap_mm": 9.7419,
+      "missing_including_antipads_mm": 0.0,
+      "missing_away_from_drill_clearances_mm": 0.0,
+      "longest_missing_away_from_drills_mm": 0.0,
+      "gaps": [],
+      "alternate_power_reference_mm": {}
+    },
+    {
+      "net": "/RX-",
+      "layer": "F.Cu",
+      "reference_layer": "In1.Cu",
+      "second_reference_in1_gnd_mm": null,
+      "total_mm": 6.0385,
+      "evaluated_mm": 6.0385,
+      "actual_gnd_overlap_mm": 6.0385,
+      "missing_including_antipads_mm": 0.0,
+      "missing_away_from_drill_clearances_mm": 0.0,
+      "longest_missing_away_from_drills_mm": 0.0,
+      "gaps": [],
+      "alternate_power_reference_mm": {}
+    },
+    {
+      "net": "/TX+",
+      "layer": "F.Cu",
+      "reference_layer": "In1.Cu",
+      "second_reference_in1_gnd_mm": null,
+      "total_mm": 16.7619,
+      "evaluated_mm": 9.8252,
+      "actual_gnd_overlap_mm": 9.8252,
+      "missing_including_antipads_mm": 0.0,
+      "missing_away_from_drill_clearances_mm": 0.0,
+      "longest_missing_away_from_drills_mm": 0.0,
+      "gaps": [],
+      "alternate_power_reference_mm": {}
+    },
+    {
+      "net": "/TX-",
+      "layer": "F.Cu",
+      "reference_layer": "In1.Cu",
+      "second_reference_in1_gnd_mm": null,
+      "total_mm": 16.7619,
+      "evaluated_mm": 10.0945,
+      "actual_gnd_overlap_mm": 10.0945,
+      "missing_including_antipads_mm": 0.0,
+      "missing_away_from_drill_clearances_mm": 0.0,
+      "longest_missing_away_from_drills_mm": 0.0,
+      "gaps": [],
+      "alternate_power_reference_mm": {}
+    },
+    {
+      "net": "/W5500_CLK",
+      "layer": "B.Cu",
+      "reference_layer": "In2.Cu",
+      "second_reference_in1_gnd_mm": null,
+      "total_mm": 17.8536,
+      "evaluated_mm": 17.8536,
+      "actual_gnd_overlap_mm": 16.8526,
+      "missing_including_antipads_mm": 1.001,
+      "missing_away_from_drill_clearances_mm": 0.0,
+      "longest_missing_away_from_drills_mm": 0.0,
+      "gaps": [],
+      "alternate_power_reference_mm": {}
+    },
+    {
+      "net": "/W5500_CLK",
+      "layer": "F.Cu",
+      "reference_layer": "In1.Cu",
+      "second_reference_in1_gnd_mm": null,
+      "total_mm": 8.9208,
+      "evaluated_mm": 8.9208,
+      "actual_gnd_overlap_mm": 7.8802,
+      "missing_including_antipads_mm": 1.0406,
+      "missing_away_from_drill_clearances_mm": 0.0,
+      "longest_missing_away_from_drills_mm": 0.0,
+      "gaps": [],
+      "alternate_power_reference_mm": {}
+    },
+    {
+      "net": "/W5500_CS",
+      "layer": "B.Cu",
+      "reference_layer": "In2.Cu",
+      "second_reference_in1_gnd_mm": null,
+      "total_mm": 16.1948,
+      "evaluated_mm": 16.1948,
+      "actual_gnd_overlap_mm": 11.8002,
+      "missing_including_antipads_mm": 4.3946,
+      "missing_away_from_drill_clearances_mm": 2.4261,
+      "longest_missing_away_from_drills_mm": 2.0018,
+      "gaps": [
+        {
+          "length_mm": 2.0018,
+          "from_xy": [
+            45.9,
+            36.1
+          ],
+          "to_xy": [
+            44.4845,
+            37.5155
+          ]
+        },
+        {
+          "length_mm": 0.4243,
+          "from_xy": [
+            41.7,
+            40.3
+          ],
+          "to_xy": [
+            41.4,
+            40.6
+          ]
+        }
+      ],
+      "alternate_power_reference_mm": {
+        "3.3VA": 1.264
+      }
+    },
+    {
+      "net": "/W5500_CS",
+      "layer": "F.Cu",
+      "reference_layer": "In1.Cu",
+      "second_reference_in1_gnd_mm": null,
+      "total_mm": 6.206,
+      "evaluated_mm": 6.206,
+      "actual_gnd_overlap_mm": 5.1738,
+      "missing_including_antipads_mm": 1.0323,
+      "missing_away_from_drill_clearances_mm": 0.0,
+      "longest_missing_away_from_drills_mm": 0.0,
+      "gaps": [],
+      "alternate_power_reference_mm": {}
+    },
+    {
+      "net": "/W5500_CS",
+      "layer": "In2.Cu",
+      "reference_layer": "B.Cu",
+      "second_reference_in1_gnd_mm": 2.29,
+      "total_mm": 3.3713,
+      "evaluated_mm": 3.3713,
+      "actual_gnd_overlap_mm": 1.4521,
+      "missing_including_antipads_mm": 1.9192,
+      "missing_away_from_drill_clearances_mm": 0.818,
+      "longest_missing_away_from_drills_mm": 0.818,
+      "gaps": [
+        {
+          "length_mm": 0.818,
+          "from_xy": [
+            52.3005,
+            32.4495
+          ],
+          "to_xy": [
+            51.72210056388157,
+            33.02789943611843
+          ]
+        }
+      ],
+      "alternate_power_reference_mm": {
+        "/W5500_CS": 0.488
+      }
+    },
+    {
+      "net": "/W5500_IRQ",
+      "layer": "B.Cu",
+      "reference_layer": "In2.Cu",
+      "second_reference_in1_gnd_mm": null,
+      "total_mm": 38.1066,
+      "evaluated_mm": 38.1066,
+      "actual_gnd_overlap_mm": 24.5188,
+      "missing_including_antipads_mm": 13.5878,
+      "missing_away_from_drill_clearances_mm": 11.5223,
+      "longest_missing_away_from_drills_mm": 5.8029,
+      "gaps": [
+        {
+          "length_mm": 5.8029,
+          "from_xy": [
+            59.02163899999999,
+            34.0
+          ],
+          "to_xy": [
+            62.38114579457658,
+            38.13114579457658
+          ]
+        },
+        {
+          "length_mm": 3.3591,
+          "from_xy": [
+            50.731,
+            44.0
+          ],
+          "to_xy": [
+            47.47548483578832,
+            43.75
+          ]
+        },
+        {
+          "length_mm": 1.902,
+          "from_xy": [
+            43.302,
+            43.75
+          ],
+          "to_xy": [
+            41.4,
+            43.75
+          ]
+        },
+        {
+          "length_mm": 0.4584,
+          "from_xy": [
+            62.75,
+            39.02163899999999
+          ],
+          "to_xy": [
+            62.75,
+            39.48
+          ]
+        }
+      ],
+      "alternate_power_reference_mm": {
+        "+3.3_MCU_Ex": 6.879
+      }
+    },
+    {
+      "net": "/W5500_IRQ",
+      "layer": "F.Cu",
+      "reference_layer": "In1.Cu",
+      "second_reference_in1_gnd_mm": null,
+      "total_mm": 4.8942,
+      "evaluated_mm": 4.8942,
+      "actual_gnd_overlap_mm": 3.3099,
+      "missing_including_antipads_mm": 1.5843,
+      "missing_away_from_drill_clearances_mm": 0.0,
+      "longest_missing_away_from_drills_mm": 0.0,
+      "gaps": [],
+      "alternate_power_reference_mm": {}
+    },
+    {
+      "net": "/W5500_MISO",
+      "layer": "B.Cu",
+      "reference_layer": "In2.Cu",
+      "second_reference_in1_gnd_mm": null,
+      "total_mm": 36.5135,
+      "evaluated_mm": 36.5135,
+      "actual_gnd_overlap_mm": 35.5125,
+      "missing_including_antipads_mm": 1.001,
+      "missing_away_from_drill_clearances_mm": 0.0,
+      "longest_missing_away_from_drills_mm": 0.0,
+      "gaps": [],
+      "alternate_power_reference_mm": {}
+    },
+    {
+      "net": "/W5500_MISO",
+      "layer": "F.Cu",
+      "reference_layer": "In1.Cu",
+      "second_reference_in1_gnd_mm": null,
+      "total_mm": 8.6356,
+      "evaluated_mm": 8.6356,
+      "actual_gnd_overlap_mm": 6.594,
+      "missing_including_antipads_mm": 2.0416,
+      "missing_away_from_drill_clearances_mm": 0.0,
+      "longest_missing_away_from_drills_mm": 0.0,
+      "gaps": [],
+      "alternate_power_reference_mm": {}
+    },
+    {
+      "net": "/W5500_MISO",
+      "layer": "In2.Cu",
+      "reference_layer": "B.Cu",
+      "second_reference_in1_gnd_mm": 5.893,
+      "total_mm": 6.8938,
+      "evaluated_mm": 6.8938,
+      "actual_gnd_overlap_mm": 3.5858,
+      "missing_including_antipads_mm": 3.308,
+      "missing_away_from_drill_clearances_mm": 2.307,
+      "longest_missing_away_from_drills_mm": 2.307,
+      "gaps": [
+        {
+          "length_mm": 2.307,
+          "from_xy": [
+            59.9495,
+            33.1995
+          ],
+          "to_xy": [
+            61.924971,
+            34.0
+          ]
+        }
+      ],
+      "alternate_power_reference_mm": {}
+    },
+    {
+      "net": "/W5500_MOSI",
+      "layer": "B.Cu",
+      "reference_layer": "In2.Cu",
+      "second_reference_in1_gnd_mm": null,
+      "total_mm": 47.27,
+      "evaluated_mm": 47.27,
+      "actual_gnd_overlap_mm": 38.559,
+      "missing_including_antipads_mm": 8.711,
+      "missing_away_from_drill_clearances_mm": 6.6243,
+      "longest_missing_away_from_drills_mm": 3.9393,
+      "gaps": [
+        {
+          "length_mm": 3.9393,
+          "from_xy": [
+            61.1995,
+            33.6995
+          ],
+          "to_xy": [
+            64.27789943611843,
+            33.72210056388157
+          ]
+        },
+        {
+          "length_mm": 2.685,
+          "from_xy": [
+            58.27163899999999,
+            32.82
+          ],
+          "to_xy": [
+            60.674971,
+            33.5
+          ]
+        }
+      ],
+      "alternate_power_reference_mm": {
+        "+3.3_MCU_Ex": 2.864
+      }
+    },
+    {
+      "net": "/W5500_MOSI",
+      "layer": "F.Cu",
+      "reference_layer": "In1.Cu",
+      "second_reference_in1_gnd_mm": null,
+      "total_mm": 6.356,
+      "evaluated_mm": 6.356,
+      "actual_gnd_overlap_mm": 4.3156,
+      "missing_including_antipads_mm": 2.0403,
+      "missing_away_from_drill_clearances_mm": 0.0,
+      "longest_missing_away_from_drills_mm": 0.0,
+      "gaps": [],
+      "alternate_power_reference_mm": {}
+    },
+    {
+      "net": "/W5500_RST",
+      "layer": "B.Cu",
+      "reference_layer": "In2.Cu",
+      "second_reference_in1_gnd_mm": null,
+      "total_mm": 22.4069,
+      "evaluated_mm": 22.4069,
+      "actual_gnd_overlap_mm": 12.8018,
+      "missing_including_antipads_mm": 9.6051,
+      "missing_away_from_drill_clearances_mm": 5.4556,
+      "longest_missing_away_from_drills_mm": 4.2067,
+      "gaps": [
+        {
+          "length_mm": 4.2067,
+          "from_xy": [
+            61.77163899999999,
+            35.5
+          ],
+          "to_xy": [
+            65.97836099999999,
+            35.5
+          ]
+        },
+        {
+          "length_mm": 0.7284,
+          "from_xy": [
+            50.5,
+            44.75
+          ],
+          "to_xy": [
+            49.77163899999999,
+            44.75
+          ]
+        },
+        {
+          "length_mm": 0.5205,
+          "from_xy": [
+            40.54214746164244,
+            39.25
+          ],
+          "to_xy": [
+            40.02163899999999,
+            39.25
+          ]
+        }
+      ],
+      "alternate_power_reference_mm": {
+        "+3.3_MCU_Ex": 4.385
+      }
+    },
+    {
+      "net": "/W5500_RST",
+      "layer": "F.Cu",
+      "reference_layer": "In1.Cu",
+      "second_reference_in1_gnd_mm": null,
+      "total_mm": 25.8202,
+      "evaluated_mm": 25.8202,
+      "actual_gnd_overlap_mm": 21.6933,
+      "missing_including_antipads_mm": 4.1269,
+      "missing_away_from_drill_clearances_mm": 0.0,
+      "longest_missing_away_from_drills_mm": 0.0,
+      "gaps": [],
+      "alternate_power_reference_mm": {}
+    },
+    {
+      "net": "Net-(J4-RD+)",
+      "layer": "F.Cu",
+      "reference_layer": "In1.Cu",
+      "second_reference_in1_gnd_mm": null,
+      "total_mm": 10.3475,
+      "evaluated_mm": 1.8148,
+      "actual_gnd_overlap_mm": 1.1012,
+      "missing_including_antipads_mm": 0.7136,
+      "missing_away_from_drill_clearances_mm": 0.7136,
+      "longest_missing_away_from_drills_mm": 0.7136,
+      "gaps": [
+        {
+          "length_mm": 0.7136,
+          "from_xy": [
+            52.280939759036144,
+            19.580939759036145
+          ],
+          "to_xy": [
+            52.19,
+            18.905
+          ]
+        }
+      ],
+      "alternate_power_reference_mm": {}
+    },
+    {
+      "net": "Net-(J4-RD-)",
+      "layer": "F.Cu",
+      "reference_layer": "In1.Cu",
+      "second_reference_in1_gnd_mm": null,
+      "total_mm": 11.9454,
+      "evaluated_mm": 5.081,
+      "actual_gnd_overlap_mm": 4.872,
+      "missing_including_antipads_mm": 0.209,
+      "missing_away_from_drill_clearances_mm": 0.209,
+      "longest_missing_away_from_drills_mm": 0.209,
+      "gaps": [
+        {
+          "length_mm": 0.209,
+          "from_xy": [
+            53.04780113636364,
+            19.052801136363637
+          ],
+          "to_xy": [
+            52.9,
+            18.905
+          ]
+        }
+      ],
+      "alternate_power_reference_mm": {}
+    }
+  ]
+}

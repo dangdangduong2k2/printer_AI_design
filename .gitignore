@@ -1,0 +1,8 @@
+/.history/
+/schematic-kicad-digital-sensors.zip
+*.kicad_prl
+*.lck
+_autosave-*
+~*
+__pycache__/
+/libraries/3dmodels/kicad/libraries/

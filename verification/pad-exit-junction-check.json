@@ -1,0 +1,33 @@
+{
+  "net": "Net-(D10-A)",
+  "layer": "F.Cu",
+  "pads": [
+    "L1.2",
+    "C3.1",
+    "C2.1"
+  ],
+  "source_sha256": "0f3f6c9c0482ea9dceff3781bf04980abf2cc97a55bdd59ddcfdb848fb666f37",
+  "source": "KiCad F.Cu pad, track and refilled zone polygon union",
+  "trunk_center_x_mm": 110,
+  "trunk_nominal_width_mm": 1.5,
+  "profile_step_mm": 0.01,
+  "monotonic_edge_tolerance_mm": 0.0001,
+  "no_reversals_in_both_measured_shoulders": true,
+  "shoulders": [
+    {
+      "shoulder": "upper",
+      "bevel_to_straight_trunk_degrees": 135.0,
+      "bevel_to_horizontal_branch_degrees": 135.0
+    },
+    {
+      "shoulder": "lower",
+      "bevel_to_straight_trunk_degrees": 135.0,
+      "bevel_to_horizontal_branch_degrees": 135.0
+    }
+  ],
+  "L1.2_pad_join_degrees": {
+    "left": 135.0,
+    "right": 135.0
+  },
+  "board_sha256": "da7f79594765716be4acc65102cc543ac2188e7f147c61bb70c7b5a4669dc6ee"
+}

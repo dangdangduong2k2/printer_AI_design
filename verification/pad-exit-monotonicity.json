@@ -1,0 +1,235 @@
+{
+  "board_sha256": "da7f79594765716be4acc65102cc543ac2188e7f147c61bb70c7b5a4669dc6ee",
+  "layer": "F.Cu",
+  "method": "Cross-sections of the centerline-containing interval of the union of same-net native KiCad pad, track, via and filled-zone polygons. At each successive outward station evaluate each outer edge separately against the most constricted preceding halfwidth. Positive regain is the maximum subsequent increase in halfwidth. Sample the last 0.26 mm of the pad and the transition through its nominal neck. Coordinate u points outward from the pad face and positive transverse v is (-dy,dx) in KiCad board coordinates.",
+  "regular_station_step_mm": 0.00025,
+  "native_pad_track_polygon_chord_error_mm": 0.0001,
+  "extra_stations": "Included polygon vertices and stations at +/-0.000001 mm along u around each in-bounds vertex.",
+  "per_side_regain_pass_limit_mm": 0.00025,
+  "scope": "Excludes expansion after the neck caused by downstream bends or via annuli. Evaluates native copper geometry and is not a fabrication tolerance, current rating or EMC measurement.",
+  "passed": true,
+  "transitions": [
+    {
+      "pad": "C31.2",
+      "exit_side": "right",
+      "net": "+3.3_MCU_Ex",
+      "from_face_mm": [
+        -0.26,
+        0.38
+      ],
+      "stations": 2693,
+      "maximum_outward_regain_negative_transverse_mm": 0.0,
+      "maximum_outward_regain_positive_transverse_mm": 0.0,
+      "pass": true
+    },
+    {
+      "pad": "C31.2",
+      "exit_side": "down",
+      "net": "+3.3_MCU_Ex",
+      "from_face_mm": [
+        -0.26,
+        0.25
+      ],
+      "stations": 2053,
+      "maximum_outward_regain_negative_transverse_mm": 0.0,
+      "maximum_outward_regain_positive_transverse_mm": 0.0,
+      "pass": true
+    },
+    {
+      "pad": "U12.28",
+      "exit_side": "down",
+      "net": "+3.3_MCU_Ex",
+      "from_face_mm": [
+        -0.26,
+        0.045
+      ],
+      "stations": 1243,
+      "maximum_outward_regain_negative_transverse_mm": 0.0,
+      "maximum_outward_regain_positive_transverse_mm": 0.0,
+      "pass": true
+    },
+    {
+      "pad": "C2.1",
+      "exit_side": "up",
+      "net": "Net-(D10-A)",
+      "from_face_mm": [
+        -0.26,
+        0.045
+      ],
+      "stations": 1229,
+      "maximum_outward_regain_negative_transverse_mm": 0.0,
+      "maximum_outward_regain_positive_transverse_mm": 0.0,
+      "pass": true
+    },
+    {
+      "pad": "C2.1",
+      "exit_side": "down",
+      "net": "Net-(D10-A)",
+      "from_face_mm": [
+        -0.26,
+        0.045
+      ],
+      "stations": 1231,
+      "maximum_outward_regain_negative_transverse_mm": 0.0,
+      "maximum_outward_regain_positive_transverse_mm": 0.0,
+      "pass": true
+    },
+    {
+      "pad": "C56.2",
+      "exit_side": "up",
+      "net": "+3.3",
+      "from_face_mm": [
+        -0.26,
+        0.25
+      ],
+      "stations": 2139,
+      "maximum_outward_regain_negative_transverse_mm": 0.0,
+      "maximum_outward_regain_positive_transverse_mm": 0.0,
+      "pass": true
+    },
+    {
+      "pad": "C61.1",
+      "exit_side": "right",
+      "net": "+5",
+      "from_face_mm": [
+        -0.26,
+        0.21
+      ],
+      "stations": 1891,
+      "maximum_outward_regain_negative_transverse_mm": 0.0,
+      "maximum_outward_regain_positive_transverse_mm": 0.0,
+      "pass": true
+    },
+    {
+      "pad": "C44.1",
+      "exit_side": "down",
+      "net": "+3.3",
+      "from_face_mm": [
+        -0.26,
+        0.18
+      ],
+      "stations": 1771,
+      "maximum_outward_regain_negative_transverse_mm": 0.0,
+      "maximum_outward_regain_positive_transverse_mm": 0.0,
+      "pass": true
+    },
+    {
+      "pad": "C57.2",
+      "exit_side": "left",
+      "net": "+3.3",
+      "from_face_mm": [
+        -0.26,
+        0.36
+      ],
+      "stations": 2611,
+      "maximum_outward_regain_negative_transverse_mm": 0.0,
+      "maximum_outward_regain_positive_transverse_mm": 0.0,
+      "pass": true
+    },
+    {
+      "pad": "C65.1",
+      "exit_side": "left",
+      "net": "+3.3",
+      "from_face_mm": [
+        -0.26,
+        0.28
+      ],
+      "stations": 2291,
+      "maximum_outward_regain_negative_transverse_mm": 0.0,
+      "maximum_outward_regain_positive_transverse_mm": 0.0,
+      "pass": true
+    },
+    {
+      "pad": "C66.1",
+      "exit_side": "left",
+      "net": "+3.3",
+      "from_face_mm": [
+        -0.26,
+        0.28
+      ],
+      "stations": 2291,
+      "maximum_outward_regain_negative_transverse_mm": 0.0,
+      "maximum_outward_regain_positive_transverse_mm": 0.0,
+      "pass": true
+    },
+    {
+      "pad": "C67.1",
+      "exit_side": "left",
+      "net": "+3.3",
+      "from_face_mm": [
+        -0.26,
+        0.28
+      ],
+      "stations": 2291,
+      "maximum_outward_regain_negative_transverse_mm": 0.0,
+      "maximum_outward_regain_positive_transverse_mm": 0.0,
+      "pass": true
+    },
+    {
+      "pad": "C69.1",
+      "exit_side": "right",
+      "net": "+3.3",
+      "from_face_mm": [
+        -0.26,
+        0.34
+      ],
+      "stations": 2533,
+      "maximum_outward_regain_negative_transverse_mm": 0.0,
+      "maximum_outward_regain_positive_transverse_mm": 0.0,
+      "pass": true
+    },
+    {
+      "pad": "C13.2",
+      "exit_side": "right",
+      "net": "+3.3",
+      "from_face_mm": [
+        -0.26,
+        0.24
+      ],
+      "stations": 2132,
+      "maximum_outward_regain_negative_transverse_mm": 0.0,
+      "maximum_outward_regain_positive_transverse_mm": 0.0,
+      "pass": true
+    },
+    {
+      "pad": "C14.2",
+      "exit_side": "up",
+      "net": "+3.3",
+      "from_face_mm": [
+        -0.26,
+        0.23
+      ],
+      "stations": 2043,
+      "maximum_outward_regain_negative_transverse_mm": 0.0,
+      "maximum_outward_regain_positive_transverse_mm": 0.0,
+      "pass": true
+    },
+    {
+      "pad": "C4.2",
+      "exit_side": "right",
+      "net": "+5",
+      "from_face_mm": [
+        -0.26,
+        0.24
+      ],
+      "stations": 2120,
+      "maximum_outward_regain_negative_transverse_mm": 0.0,
+      "maximum_outward_regain_positive_transverse_mm": 0.0,
+      "pass": true
+    },
+    {
+      "pad": "C42.2",
+      "exit_side": "right",
+      "net": "+5",
+      "from_face_mm": [
+        -0.26,
+        0.24
+      ],
+      "stations": 2204,
+      "maximum_outward_regain_negative_transverse_mm": 0.0,
+      "maximum_outward_regain_positive_transverse_mm": 0.0,
+      "pass": true
+    }
+  ],
+  "source_sha256": "0f3f6c9c0482ea9dceff3781bf04980abf2cc97a55bdd59ddcfdb848fb666f37"
+}

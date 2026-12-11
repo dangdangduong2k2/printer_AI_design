@@ -1,0 +1,83 @@
+{
+  "change": "Add 9 DNP 0805 fixed alternatives for 6 tuning potentiometers",
+  "replacements": [
+    {
+      "Channel": "G1",
+      "Pot": "RV1",
+      "Type": "DIVIDER",
+      "Resistors": [
+        "R109",
+        "R110"
+      ],
+      "Pins": {
+        "upper": "1-2",
+        "lower": "2-3"
+      }
+    },
+    {
+      "Channel": "G1",
+      "Pot": "RV4",
+      "Type": "RHEOSTAT",
+      "Resistors": [
+        "R111"
+      ],
+      "Pins": {
+        "resistance": "1 to tied 2+3"
+      },
+      "Keep": "R36"
+    },
+    {
+      "Channel": "G2",
+      "Pot": "RV2",
+      "Type": "DIVIDER",
+      "Resistors": [
+        "R112",
+        "R113"
+      ],
+      "Pins": {
+        "upper": "1-2",
+        "lower": "2-3"
+      }
+    },
+    {
+      "Channel": "G2",
+      "Pot": "RV5",
+      "Type": "RHEOSTAT",
+      "Resistors": [
+        "R114"
+      ],
+      "Pins": {
+        "resistance": "1 to tied 2+3"
+      },
+      "Keep": "R31"
+    },
+    {
+      "Channel": "RB",
+      "Pot": "RV3",
+      "Type": "DIVIDER",
+      "Resistors": [
+        "R115",
+        "R116"
+      ],
+      "Pins": {
+        "upper": "1-2",
+        "lower": "2-3"
+      }
+    },
+    {
+      "Channel": "RB",
+      "Pot": "RV6",
+      "Type": "RHEOSTAT",
+      "Resistors": [
+        "R117"
+      ],
+      "Pins": {
+        "resistance": "1 to tied 2+3"
+      },
+      "Keep": "R41"
+    }
+  ],
+  "root_unchanged": true,
+  "old_child_sha256": "471ce7e5250d8d60a355f6211be8c88c14ee323ed142a84abe4949b1d1710c09",
+  "new_child_sha256": "df48b0929ecd08613d23bddbf280399f8060c615759462270474a87910e5432a"
+}

@@ -1,0 +1,24 @@
+﻿Reference,Value,MPN,Manufacturer,Footprint,DNP,Notes
+U9,TCA9535PWR,TCA9535PWR,Texas Instruments,Package_SO:TSSOP-24_4.4x7.8mm_P0.65mm,no,"Single I2C expander. Address0x26. P00-P02mode;P03/4LED;P05buzzer;P06/7inputs;P10/11/12motorEN/RESET/TQ;P13-P17spare. Config0=C0,Config1=F8 after writing safe output latches."
+C68,1uF / 16V,,,Capacitor_SMD:C_0805_2012Metric,no,X7R0805; local U9 decoupling. C68 replaces an unspecified source value.
+C69,100nF / 16V,,,Capacitor_SMD:C_0805_2012Metric,no,X7R0805; local U9 decoupling. C68 replaces an unspecified source value.
+R95,10k,,,Resistor_SMD:R_0805_2012Metric,no,Existing bus pullup retained. Start at100kHz; check rise time on assembled PCB.
+R96,10k,,,Resistor_SMD:R_0805_2012Metric,no,Existing bus pullup retained. Start at100kHz; check rise time on assembled PCB.
+R126,100k,,,Resistor_SMD:R_0805_2012Metric,no,Defines unused input at boot. Spare GPIO; can be reassigned later. No external connector allocated.
+R127,100k,,,Resistor_SMD:R_0805_2012Metric,no,Defines unused input at boot. Spare GPIO; can be reassigned later. No external connector allocated.
+R128,100k,,,Resistor_SMD:R_0805_2012Metric,no,Defines unused input at boot. Spare GPIO; can be reassigned later. No external connector allocated.
+R129,100k,,,Resistor_SMD:R_0805_2012Metric,no,Defines unused input at boot. Spare GPIO; can be reassigned later. No external connector allocated.
+R130,100k,,,Resistor_SMD:R_0805_2012Metric,no,Defines unused input at boot. Spare GPIO; can be reassigned later. No external connector allocated.
+R94,10k,,,Resistor_SMD:R_0805_2012Metric,no,Default HIGH:111 standby at power-up. Mode bits must be changed with motor disabled/reset.
+R93,10k,,,Resistor_SMD:R_0805_2012Metric,no,Default HIGH:111 standby at power-up. Mode bits must be changed with motor disabled/reset.
+R92,10k,,,Resistor_SMD:R_0805_2012Metric,no,Default HIGH:111 standby at power-up. Mode bits must be changed with motor disabled/reset.
+R124,1k,,,Resistor_SMD:R_0805_2012Metric,no,Limits current into existing S8550 PNP base. Active LOW; approximately2.6mA max base-drive current at3.3V.
+R91,10k,,,Resistor_SMD:R_0805_2012Metric,no,Holds PNP LED driver OFF while U9 is input at POR.
+R125,1k,,,Resistor_SMD:R_0805_2012Metric,no,Limits current into existing S8550 PNP base. Active LOW; approximately2.6mA max base-drive current at3.3V.
+R90,10k,,,Resistor_SMD:R_0805_2012Metric,no,Holds PNP LED driver OFF while U9 is input at POR.
+R89,10k,,,Resistor_SMD:R_0805_2012Metric,no,Changed former buzzer pullup to pulldown: default OFF. Existing R18 base resistor and R22 pulldown retained.
+R88,10k,,,Resistor_SMD:R_0805_2012Metric,no,External switch input pullup. Keep P06/P07 as inputs; retain existing connector and100R protection.
+R87,10k,,,Resistor_SMD:R_0805_2012Metric,no,External switch input pullup. Keep P06/P07 as inputs; retain existing connector and100R protection.
+R131,10k,,,Resistor_SMD:R_0805_2012Metric,no,"TCA9535 address A0; independent 10k pull-down. A2:A0=110, 7-bit I2C address0x26. 0805,1%."
+R132,10k,,,Resistor_SMD:R_0805_2012Metric,no,"TCA9535 address A1; independent 10k pull-up. A2:A0=110, 7-bit I2C address0x26. 0805,1%."
+R133,10k,,,Resistor_SMD:R_0805_2012Metric,no,"TCA9535 address A2; independent 10k pull-up. A2:A0=110, 7-bit I2C address0x26. 0805,1%."

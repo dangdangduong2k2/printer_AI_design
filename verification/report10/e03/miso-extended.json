@@ -1,0 +1,54 @@
+{
+  "sha": "f7afc61f8cc6e4e20688c2ad2301481cd60d9319889096f43dc65b6d5f73356a",
+  "net": "/W5500_MISO",
+  "confirmed": true,
+  "witness": {
+    "physical_route_length_mm": 19.13830712474619,
+    "source_extension_mm": 0.23,
+    "destination_extension_mm": 2.23,
+    "centerline": [
+      [
+        40.345060000000004,
+        44.5
+      ],
+      [
+        40.75,
+        44.5
+      ],
+      [
+        42.75,
+        46.5
+      ],
+      [
+        58.65494,
+        46.5
+      ]
+    ],
+    "entire_signal_strip_area_mm2": 3.8272185249282136,
+    "verified_return_foils": [
+      "B.Cu",
+      "In2.Cu"
+    ],
+    "maximum_coplanar_window_mm": 2.2,
+    "min_connected_sideground_width_mm": 0.15,
+    "source_sink_handoffs": [
+      [
+        0.6626095408307985,
+        "6ca90dbc-9cb3-5fe9-90cf-df0236d407df",
+        [
+          40.125,
+          45.125
+        ]
+      ],
+      [
+        2.234091852095608,
+        "0f74c1cc-ff80-5a97-94b3-74baf16330d3",
+        [
+          60.875,
+          46.25
+        ]
+      ]
+    ],
+    "area_outside_verified_strip_mm2": 8.79475134578158e-07
+  }
+}

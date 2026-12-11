@@ -1,0 +1,269 @@
+﻿Reference,SourceReference,Value,OriginalFootprint,KiCadFootprint,Status,BOMCheck,Notes
+B1,B1,BUZZER,BUZZER 9055,project_mechanical:HYDZ_HY09-5TCE_D9_P4,MANUFACTURER_DIMENSIONS_MATCHED,MATCH,https://www.hydzelec.com/hydz-classic-small-magnetic-sounder-hy09-5t-product/
+C1,C1,103,C_0805_SMD,Capacitor_SMD:C_0805_2012Metric,PACKAGE_AND_PAD_MATCH,MATCH,Source specifies 0805; value from instance retained.
+C2,C2,220uF/16V,C_6.3x7,Capacitor_THT:CP_Radial_D6.3mm_P2.50mm,SOURCE_LAND_PATTERN_MATCHED,MATCH,https://www.thegioiic.com/tu-hoa-220uf-16v-6-3x7mm-xuyen-lo
+C3,C3,104,C_0805_SMD,Capacitor_SMD:C_0805_2012Metric,PACKAGE_AND_PAD_MATCH,MATCH,Source specifies 0805; value from instance retained.
+C4,C4,10uF/25V,C_0805_SMD,Capacitor_SMD:C_0805_2012Metric,PACKAGE_AND_PAD_MATCH,MATCH,Source specifies 0805; value from instance retained.
+C5,C5,22uF 6V3,C_0805_SMD,Capacitor_SMD:C_0805_2012Metric,PACKAGE_AND_PAD_MATCH,MATCH,Source specifies 0805; value from instance retained.
+C6,C6,220uF/35V,C8X12mm,Capacitor_THT:CP_Radial_D8.0mm_P3.50mm,SOURCE_LAND_PATTERN_MATCHED,MATCH,https://www.thegioiic.com/tu-hoa-220uf-35v-8x12mm-xuyen-lo
+C8,C8,220uF/16V,C_6.3x7,Capacitor_THT:CP_Radial_D6.3mm_P2.50mm,SOURCE_LAND_PATTERN_MATCHED,MATCH,https://www.thegioiic.com/tu-hoa-220uf-16v-6-3x7mm-xuyen-lo
+C9,C9,4.7uF,C_0805_SMD,Capacitor_SMD:C_0805_2012Metric,PACKAGE_AND_PAD_MATCH,MATCH,Source specifies 0805; value from instance retained.
+C10,C10,104,C_0805_SMD,Capacitor_SMD:C_0805_2012Metric,PACKAGE_AND_PAD_MATCH,MATCH,Source specifies 0805; value from instance retained.
+C11,C11,104,C_0805_SMD,Capacitor_SMD:C_0805_2012Metric,PACKAGE_AND_PAD_MATCH,MATCH,Source specifies 0805; value from instance retained.
+C12,C12,104,C_0805_SMD,Capacitor_SMD:C_0805_2012Metric,PACKAGE_AND_PAD_MATCH,MATCH,Source specifies 0805; value from instance retained.
+C13,C13,10uF/16V,C_0805_SMD,Capacitor_SMD:C_0805_2012Metric,PACKAGE_AND_PAD_MATCH,MATCH,Source specifies 0805; value from instance retained.
+C14,C14,104,C_0805_SMD,Capacitor_SMD:C_0805_2012Metric,PACKAGE_AND_PAD_MATCH,MATCH,Source specifies 0805; value from instance retained.
+C15,C15,104,C_0805_SMD,Capacitor_SMD:C_0805_2012Metric,PACKAGE_AND_PAD_MATCH,MATCH,Source specifies 0805; value from instance retained.
+C16,C16,1uF/50V,C_0805_SMD,Capacitor_SMD:C_0805_2012Metric,PACKAGE_AND_PAD_MATCH,MATCH,Source specifies 0805; value from instance retained.
+C17,C17,104,C_0805_SMD,Capacitor_SMD:C_0805_2012Metric,PACKAGE_AND_PAD_MATCH,MATCH,Source specifies 0805; value from instance retained.
+C18,C18,104,C_0805_SMD,Capacitor_SMD:C_0805_2012Metric,PACKAGE_AND_PAD_MATCH,MATCH,Source specifies 0805; value from instance retained.
+C19,C19,104,C_0805_SMD,Capacitor_SMD:C_0805_2012Metric,PACKAGE_AND_PAD_MATCH,MATCH,Source specifies 0805; value from instance retained.
+C20,C20,104,C_0805_SMD,Capacitor_SMD:C_0805_2012Metric,PACKAGE_AND_PAD_MATCH,MATCH,Source specifies 0805; value from instance retained.
+C21,C21,104,C_0805_SMD,Capacitor_SMD:C_0805_2012Metric,PACKAGE_AND_PAD_MATCH,MATCH,Source specifies 0805; value from instance retained.
+C22,C22,104,C_0805_SMD,Capacitor_SMD:C_0805_2012Metric,PACKAGE_AND_PAD_MATCH,MATCH,Source specifies 0805; value from instance retained.
+C24,,100nF,,Capacitor_SMD:C_0805_2012Metric,PIN_MAP_VERIFIED,REVISED_SINGLE_IO16,Current-reference filter; wait>=5ms before enabling.
+C25,,100uF / 50V,,Capacitor_THT:CP_Radial_D8.0mm_P3.50mm,PIN_MAP_VERIFIED,REVISED_SINGLE_IO16,C25: lowESR D8x11.5mm pitch3.5mm. C26/C50: X7R at both VCC pins;50V rating.
+C26,,100nF / 50V,,Capacitor_SMD:C_0805_2012Metric,PIN_MAP_VERIFIED,REVISED_SINGLE_IO16,C25: lowESR D8x11.5mm pitch3.5mm. C26/C50: X7R at both VCC pins;50V rating.
+C28,C28,470uF/35V,C8X12mm,Capacitor_THT:CP_Radial_D10.0mm_P5.00mm,SOURCE_LAND_PATTERN_MATCHED,MATCH,https://www.thegioiic.com/tu-hoa-470uf-35v-10x17mm-xuyen-lo
+C29,C29,22pF,C_0805_SMD,Capacitor_SMD:C_0805_2012Metric,PACKAGE_AND_PAD_MATCH,MATCH,Source specifies 0805; value from instance retained.
+C30,C30,6.8nF/50V,C_0805_SMD,Capacitor_SMD:C_0805_2012Metric,PACKAGE_AND_PAD_MATCH,MATCH,Source specifies 0805; value from instance retained.
+C31,C31,104,C_0805_SMD,Capacitor_SMD:C_0805_2012Metric,PACKAGE_AND_PAD_MATCH,MATCH,Source specifies 0805; value from instance retained.
+C32,C32,22pF,C_0805_SMD,Capacitor_SMD:C_0805_2012Metric,PACKAGE_AND_PAD_MATCH,MATCH,Source specifies 0805; value from instance retained.
+C35,C35,4.7uF,C_0805_SMD,Capacitor_SMD:C_0805_2012Metric,PACKAGE_AND_PAD_MATCH,MATCH,Source specifies 0805; value from instance retained.
+C36,C36,6.8nF/50V,C_0805_SMD,Capacitor_SMD:C_0805_2012Metric,PACKAGE_AND_PAD_MATCH,MATCH,Source specifies 0805; value from instance retained.
+C37,C37,10nF/50V,C_0805_SMD,Capacitor_SMD:C_0805_2012Metric,PACKAGE_AND_PAD_MATCH,W5500_REFERENCE_REVISION,WIZnet W5500 integrated MagJack reference. https://docs.wiznet.io/img/products/w5500/w5500_sch_v110_use_mag_.pdf
+C38,C38,104,C_0805_SMD,Capacitor_SMD:C_0805_2012Metric,PACKAGE_AND_PAD_MATCH,MATCH,Source specifies 0805; value from instance retained.
+C39,C39,22nF/50V,C_0805_SMD,Capacitor_SMD:C_0805_2012Metric,PACKAGE_AND_PAD_MATCH,W5500_REFERENCE_REVISION,WIZnet W5500 integrated MagJack reference. https://docs.wiznet.io/img/products/w5500/w5500_sch_v110_use_mag_.pdf
+C40,C40,103,C_0805_SMD,Capacitor_SMD:C_0805_2012Metric,PACKAGE_AND_PAD_MATCH,MATCH,Source specifies 0805; value from instance retained.
+C41,C41,4.7uF,C_0805_SMD,Capacitor_SMD:C_0805_2012Metric,PACKAGE_AND_PAD_MATCH,MATCH,Source specifies 0805; value from instance retained.
+C42,C42,10uF/25V,C_0805_SMD,Capacitor_SMD:C_0805_2012Metric,PACKAGE_AND_PAD_MATCH,MATCH,Source specifies 0805; value from instance retained.
+C43,C43,22uF 6V3,C_0805_SMD,Capacitor_SMD:C_0805_2012Metric,PACKAGE_AND_PAD_MATCH,MATCH,Source specifies 0805; value from instance retained.
+C44,C44,104,C_0805_SMD,Capacitor_SMD:C_0805_2012Metric,PACKAGE_AND_PAD_MATCH,MATCH,Source specifies 0805; value from instance retained.
+C45,C45,10uF/25V,C_0805_SMD,Capacitor_SMD:C_0805_2012Metric,PACKAGE_AND_PAD_MATCH,MATCH,Source specifies 0805; value from instance retained.
+C46,C46,22uF 16V,C_0805_SMD,Capacitor_SMD:C_0805_2012Metric,PACKAGE_AND_PAD_MATCH,MATCH,Source specifies 0805; value from instance retained.
+C47,C47,22uF 16V,C_0805_SMD,Capacitor_SMD:C_0805_2012Metric,PACKAGE_AND_PAD_MATCH,MATCH,Source specifies 0805; value from instance retained.
+C48,C48,104,C_0805_SMD,Capacitor_SMD:C_0805_2012Metric,PACKAGE_AND_PAD_MATCH,MATCH,Source specifies 0805; value from instance retained.
+C49,C49,104,C_0805_SMD,Capacitor_SMD:C_0805_2012Metric,PACKAGE_AND_PAD_MATCH,MATCH,Source specifies 0805; value from instance retained.
+C50,,100nF / 50V,,Capacitor_SMD:C_0805_2012Metric,PIN_MAP_VERIFIED,REVISED_SINGLE_IO16,C25: lowESR D8x11.5mm pitch3.5mm. C26/C50: X7R at both VCC pins;50V rating.
+C51,,100nF / 16V,,Capacitor_SMD:C_0805_2012Metric,PIN_MAP_VERIFIED,REVISED_SINGLE_IO16,"Required VREG bypass,0.1uF. Internal5V output is NOT mainboard3.3V."
+C52,C52,104,C_0805_SMD,Capacitor_SMD:C_0805_2012Metric,PACKAGE_AND_PAD_MATCH,MATCH,Source specifies 0805; value from instance retained.
+C53,C53,22uF 16V,C_0805_SMD,Capacitor_SMD:C_0805_2012Metric,PACKAGE_AND_PAD_MATCH,MATCH,Source specifies 0805; value from instance retained.
+C54,C54,22uF 16V,C_0805_SMD,Capacitor_SMD:C_0805_2012Metric,PACKAGE_AND_PAD_MATCH,MATCH,Source specifies 0805; value from instance retained.
+C55,C55,22uF 16V,C_0805_SMD,Capacitor_SMD:C_0805_2012Metric,PACKAGE_AND_PAD_MATCH,MATCH,Source specifies 0805; value from instance retained.
+C56,C56,104,C_0805_SMD,Capacitor_SMD:C_0805_2012Metric,PACKAGE_AND_PAD_MATCH,MATCH,Source specifies 0805; value from instance retained.
+C57,C57,104,C_0805_SMD,Capacitor_SMD:C_0805_2012Metric,PACKAGE_AND_PAD_MATCH,MATCH,Source specifies 0805; value from instance retained.
+C58,C58,104,C_0805_SMD,Capacitor_SMD:C_0805_2012Metric,PACKAGE_AND_PAD_MATCH,MATCH,Source specifies 0805; value from instance retained.
+C59,C59,104,C_0805_SMD,Capacitor_SMD:C_0805_2012Metric,PACKAGE_AND_PAD_MATCH,MATCH,Source specifies 0805; value from instance retained.
+C60,C60,104,C_0805_SMD,Capacitor_SMD:C_0805_2012Metric,PACKAGE_AND_PAD_MATCH,MATCH,Source specifies 0805; value from instance retained.
+C61,C61,104,C_0805_SMD,Capacitor_SMD:C_0805_2012Metric,PACKAGE_AND_PAD_MATCH,MATCH,Source specifies 0805; value from instance retained.
+C62,C62,104,C_0805_SMD,Capacitor_SMD:C_0805_2012Metric,PACKAGE_AND_PAD_MATCH,MATCH,Source specifies 0805; value from instance retained.
+C63,C63,10uF/25V,C_0805_SMD,Capacitor_SMD:C_0805_2012Metric,PACKAGE_AND_PAD_MATCH,MATCH,Source specifies 0805; value from instance retained.
+C64,C64,104,C_0805_SMD,Capacitor_SMD:C_0805_2012Metric,PACKAGE_AND_PAD_MATCH,MATCH,Source specifies 0805; value from instance retained.
+C65,C65,100nF,C_0805_SMD,Capacitor_SMD:C_0805_2012Metric,SENSOR_REDESIGN_PIN_MAP_CHECKED,REVISED_DESIGN,Local comparator bypass; place at pins5/2
+C66,C66,100nF,C_0805_SMD,Capacitor_SMD:C_0805_2012Metric,SENSOR_REDESIGN_PIN_MAP_CHECKED,REVISED_DESIGN,Local comparator bypass; place at pins5/2
+C67,C67,100nF,C_0805_SMD,Capacitor_SMD:C_0805_2012Metric,SENSOR_REDESIGN_PIN_MAP_CHECKED,REVISED_DESIGN,Local comparator bypass; place at pins5/2
+C68,C68,1uF / 16V,,Capacitor_SMD:C_0805_2012Metric,PIN_MAP_VERIFIED,REVISED_SINGLE_IO16,X7R0805; local U9 decoupling. C68 replaces an unspecified source value.
+C69,C69,100nF / 16V,,Capacitor_SMD:C_0805_2012Metric,PIN_MAP_VERIFIED,REVISED_SINGLE_IO16,X7R0805; local U9 decoupling. C68 replaces an unspecified source value.
+C70,,22nF,,Capacitor_SMD:C_0805_2012Metric,SENSOR_REDESIGN_PIN_MAP_CHECKED,REVISED_DESIGN,Receiver RC; dark-state tau=(10k+1k)*22nF=242us nominal.
+C71,,22nF,,Capacitor_SMD:C_0805_2012Metric,SENSOR_REDESIGN_PIN_MAP_CHECKED,REVISED_DESIGN,Receiver RC; dark-state tau=(10k+1k)*22nF=242us nominal.
+C72,,22nF,,Capacitor_SMD:C_0805_2012Metric,SENSOR_REDESIGN_PIN_MAP_CHECKED,REVISED_DESIGN,Receiver RC; dark-state tau=(10k+1k)*22nF=242us nominal.
+D1,D1,PDS760-13,POWERDI-5_L5.4-W4.0-LS6.5-RD,schematic_footprints:PDS760_A1_A2_K3,PACKAGE_AND_PAD_MATCH,MATCH,"Renumber stock PowerDI5: cathode pad=3, two anodes=1,2; source anodes share GND."
+D2,D2,ZMM12,SOD80C_MFG,Diode_SMD:D_MiniMELF,PACKAGE_AND_PAD_MATCH,MATCH,"Source drawing cathode=1, anode=2."
+D3,D3,SS34,D_SMA,schematic_footprints:D_SMA_A1_K2,PACKAGE_AND_PAD_MATCH,MATCH,"Source cathode=2, anode=1. Renumbered stock footprint; cathode stripe retained."
+D4,D4,LL4148,SOD80C_MFG,Diode_SMD:D_MiniMELF,PACKAGE_AND_PAD_MATCH,MATCH,"Source drawing cathode=1, anode=2."
+D5,D5,SS34,D_SMA,schematic_footprints:D_SMA_A1_K2,PACKAGE_AND_PAD_MATCH,MATCH,"Source cathode=2, anode=1. Renumbered stock footprint; cathode stripe retained."
+D6,D6,1N4148,D_SOD323,schematic_footprints:D_SOD-323_A1_K2,PACKAGE_AND_PAD_MATCH,MATCH,"Source drawing cathode=2, anode=1; renumbered stock footprint."
+D7,D7,MSMBJ8.0CAE3,MICROCHIP_SMBJ_DO214AA_BIDIR,Diode_SMD:D_SMB,PACKAGE_AND_PAD_MATCH,MATCH,SMB DO-214AA; bidirectional terminals.
+D8,D8,MSMBJ8.0CAE3,MICROCHIP_SMBJ_DO214AA_BIDIR,Diode_SMD:D_SMB,PACKAGE_AND_PAD_MATCH,MATCH,SMB DO-214AA; bidirectional terminals.
+D9,D9,TPD1E10B06DPYR,X1SON-2_L1.0-W0.6-P0.65-BI-1,Package_SON:Texas_DPY0002A_0.6x1mm_P0.65mm,PACKAGE_AND_PAD_MATCH,MATCH,TPD1E10B06DPYR exact DPY package.
+D10,D10,SS34,D_SMA,schematic_footprints:D_SMA_A1_K2,PACKAGE_AND_PAD_MATCH,MATCH,"Source cathode=2, anode=1. Renumbered stock footprint; cathode stripe retained."
+D11,D11,SMAJ5.0A,D_SMA,schematic_footprints:D_SMA_A1_K2,PACKAGE_AND_PAD_MATCH,MATCH,"Source cathode=2, anode=1. Renumbered stock footprint; cathode stripe retained."
+D12,D12,TPD1E10B06DPYR,X1SON-2_L1.0-W0.6-P0.65-BI-1,Package_SON:Texas_DPY0002A_0.6x1mm_P0.65mm,PACKAGE_AND_PAD_MATCH,MATCH,TPD1E10B06DPYR exact DPY package.
+D13,D13,TPD1E10B06DPYR,X1SON-2_L1.0-W0.6-P0.65-BI-1,Package_SON:Texas_DPY0002A_0.6x1mm_P0.65mm,PACKAGE_AND_PAD_MATCH,MATCH,TPD1E10B06DPYR exact DPY package.
+D14,D14,TPD1E10B06DPYR,X1SON-2_L1.0-W0.6-P0.65-BI-1,Package_SON:Texas_DPY0002A_0.6x1mm_P0.65mm,PACKAGE_AND_PAD_MATCH,MATCH,TPD1E10B06DPYR exact DPY package.
+D15,D15,TPD1E10B06DPYR,X1SON-2_L1.0-W0.6-P0.65-BI-1,Package_SON:Texas_DPY0002A_0.6x1mm_P0.65mm,PACKAGE_AND_PAD_MATCH,MATCH,TPD1E10B06DPYR exact DPY package.
+D16,D16,TPD1E10B06DPYR,X1SON-2_L1.0-W0.6-P0.65-BI-1,Package_SON:Texas_DPY0002A_0.6x1mm_P0.65mm,PACKAGE_AND_PAD_MATCH,MATCH,TPD1E10B06DPYR exact DPY package.
+D17,,TSAL4400,,,EXTERNAL_SENSOR,REVISED_DESIGN,"Selected reference emitter; mounted opposite Q7, paper between. Not a mainboard PCB component."
+F1,,1A FAST / 125V,,Fuse:Fuse_Littelfuse-NANO2-451_453,PIN_MAP_VERIFIED,REVISED_SINGLE_IO16,Prototype branch protection; verify inrush/fault-current coordination. Fuse does not set phase current.
+H1,H1,PZ200-2-15-Z,HDR-TH_30P-P2.00-V-M-R2-C15-S2.00,schematic_footprints:HDR-TH_30P-P2.00-V-M-R2-C15-S2.00,SUPPLIER_LIBRARY_MATCH,MATCH,Exact EasyEDA/LCSC part library; pad set matches source. Not independently measured against physical part.
+IC1,IC1,AMS1117-3.3,SOT223-4N,Package_TO_SOT_SMD:SOT-223,PACKAGE_AND_PAD_MATCH,MATCH,Preserves separate tab pad 4; source connects 2 and 4 to same output net. Original BOM row 72 specifies the fixed 3.3 V variant.
+IC2,IC2,AMS1117-3.3,SOT223-4N,Package_TO_SOT_SMD:SOT-223,PACKAGE_AND_PAD_MATCH,MATCH,Preserves separate tab pad 4; source connects 2 and 4 to same output net. Original BOM row 72 specifies the fixed 3.3 V variant.
+J2,J2,KH-DR9-F5.08,DB9-TH_KH-DR9-F5.08,schematic_footprints:DB9-TH_KH-DR9-F5.08,SUPPLIER_LIBRARY_MATCH,MATCH,Exact EasyEDA/LCSC part library; pad set matches source. Not independently measured against physical part.
+J3,J3,73725-0110BLF,USB_A_UPRIGHT_73725-0110BLF,schematic_footprints:USB_A_73725-0110BLF_S1_S4,SUPPLIER_LIBRARY_MATCH,MATCH,"Exact DigiKey library footprint; four SH pads renamed S1-S4, all share GND in source."
+J4,J4,HR911105A_C12074,RJ45-TH_HR911105A,schematic_footprints:RJ45-TH_HR911105A,SUPPLIER_LIBRARY_MATCH,MATCH,Exact EasyEDA/LCSC part library; pad set matches source. Not independently measured against physical part.
+JDC1,JDC,PJ-102AH,JACK_DC 5.5 mm,Connector_BarrelJack:BarrelJack_CUI_PJ-102AH_Horizontal,MANUFACTURER_DRAWING_MATCHED,MATCH,1=center positive; 2=outer GND; 3=switched contact NC
+L1,L1,22uH,CDRH104,project_mechanical:TGIC_CDRH104R_220_10.4x10.3_P9.0,USER_SELECTED_TGIC_ATTACHED_DRAWING,MATCH,22 µH; IDC = 2.9 A (CDRH104R datasheet); user-approved BOM 2026-12-11.
+L4,L4,100R @ 100MHz,ferrite_bead_0805,Inductor_SMD:L_0805_2012Metric,PACKAGE_AND_PAD_MATCH,MATCH,CBG201209U101T from original BOM. https://www.thegioiic.com/cbg201209u101t-ferrite-beads-100-ohm-0805
+LED1,LED1,LED GREEN,LED 0805 Green,schematic_footprints:LED_0805_A1_K2,PACKAGE_AND_PAD_MATCH,MATCH,"Source drawing anode=1, cathode=2; renumbered stock footprint."
+M1,M1,ESP32-S3,XCVR_ESP32-S3-WROOM-1U,RF_Module:ESP32-S3-WROOM-1U,PACKAGE_AND_PAD_MATCH,MATCH,"Exact module footprint, pad 41 exposed GND included."
+P1,P1,ZK-7180M 12P,HY2.0 4P Header,project_mechanical:CKMTW_F-FPC1M12P-B310_12P_P1.0_BottomContact,USER_SELECTED_CKMTW_DRAWING_CHECKED,DESIGN_CHANGE,"12P pitch1mm bottom-contact slide-lock, FFC thickness0.30mm. Pad order checked against manufacturer recommended PCB view. Confirm FFC orientation end-to-end on actual ZK module."
+P2,,HY2.0 4P,,project_mechanical:TGIC_HY-4A_P2.00mm_Vertical,SOURCE_LAND_PATTERN_MATCHED,REVISED_SINGLE_IO16,https://www.thegioiic.com/dau-hy-4a-2-0mm-4-chan-thang-xuyen-lo
+P3,P3,HY 2.0 5P,HY2.0 5P Header,project_mechanical:TGIC_HY-5A_P2.00mm_Vertical,SOURCE_LAND_PATTERN_MATCHED,MATCH,https://www.thegioiic.com/dau-hy-5a-2-0mm-5-chan-thang-xuyen-lo
+P4,P4,HY2.0 2P,HY2.0 2P Header,project_mechanical:TGIC_HY-2A_P2.00mm_Vertical,SOURCE_LAND_PATTERN_MATCHED,MATCH,https://www.thegioiic.com/dau-hy-2a-2-0mm-2-chan-thang-xuyen-lo
+P5,P5,HY2.0 4P,HY2.0 4P Header,project_mechanical:TGIC_HY-4A_P2.00mm_Vertical,SOURCE_LAND_PATTERN_MATCHED,REVISED_DESIGN,https://www.thegioiic.com/dau-hy-4a-2-0mm-4-chan-thang-xuyen-lo
+P6,P6,HY2.0 3P,HY2.0 3P Header,project_mechanical:TGIC_HY-3A_P2.00mm_Vertical,SOURCE_LAND_PATTERN_MATCHED,REVISED_DESIGN,https://www.thegioiic.com/dau-hy-3a-2-0mm-3-chan-thang-xuyen-lo
+P7,P7,HY2.0 2P,HY2.0 2P Header,project_mechanical:TGIC_HY-2A_P2.00mm_Vertical,SOURCE_LAND_PATTERN_MATCHED,REVISED_DESIGN,https://www.thegioiic.com/dau-hy-2a-2-0mm-2-chan-thang-xuyen-lo
+P8,P8,HY2.0 2P,HY2.0 2P Header,project_mechanical:TGIC_HY-2A_P2.00mm_Vertical,SOURCE_LAND_PATTERN_MATCHED,REVISED_DESIGN,https://www.thegioiic.com/dau-hy-2a-2-0mm-2-chan-thang-xuyen-lo
+PUSB1,PUSB1,CONN_USB_B,USB_B_RA_THD,project_mechanical:TGIC_BF90_USB_B_RA_THT_SH1_SH2,SOURCE_LAND_PATTERN_MATCHED,MATCH,https://www.thegioiic.com/bf90-cong-usb-cai-2-0-type-b-4-chan-cong-90-do-xuyen-lo
+Q1,Q1,AOD407,TO-252,Package_TO_SOT_SMD:TO-252-2,AOS_PINOUT_AND_TWO_LEAD_PACKAGE_CHECKED,MATCH,1=G; 2=D/tab; 3=S. Two full leads; drain centre lead shortened.
+Q2,Q2,S8550,SOT23_N NXP,Package_TO_SOT_SMD:SOT-23,PACKAGE_AND_PAD_MATCH,MATCH,"2TY, PNP, SOT-23, 1=B, 2=E, 3=C; user-approved BOM 2026-12-11."
+Q3,Q3,S8050,SOT23_N NXP,Package_TO_SOT_SMD:SOT-23,PACKAGE_AND_PAD_MATCH,MATCH,"J3Y, NPN, SOT-23, 1=B, 2=E, 3=C; user-approved BOM 2026-12-11."
+Q4,Q4,S8550,SOT23_N NXP,Package_TO_SOT_SMD:SOT-23,PACKAGE_AND_PAD_MATCH,MATCH,"2TY, PNP, SOT-23, 1=B, 2=E, 3=C; user-approved BOM 2026-12-11."
+Q5,Q5,3904,SOT23_N NXP,Package_TO_SOT_SMD:SOT-23,PACKAGE_AND_PAD_MATCH,MATCH,"Source pinout 1=B,2=E,3=C retained; actual S8050/S8550 supplier variant must match."
+Q6,Q6,3904,SOT23_N NXP,Package_TO_SOT_SMD:SOT-23,PACKAGE_AND_PAD_MATCH,MATCH,"Source pinout 1=B,2=E,3=C retained; actual S8050/S8550 supplier variant must match."
+Q7,,TEFT4300,,,EXTERNAL_SENSOR,REVISED_DESIGN,"Selected reference phototransistor; verify lead E/C physically, not a photodiode. Not a mainboard PCB component."
+R1,R1,22K,RES-SMD-0805,Resistor_SMD:R_0805_2012Metric,PACKAGE_AND_PAD_MATCH,MATCH,"Source specifies 0805; nonpolarized pads 1,2 retained."
+R2,R2,75k,RES-SMD-0805,Resistor_SMD:R_0805_2012Metric,PACKAGE_AND_PAD_MATCH,MATCH,"Source specifies 0805; nonpolarized pads 1,2 retained."
+R3,R3,1k,RES-SMD-0805,Resistor_SMD:R_0805_2012Metric,PACKAGE_AND_PAD_MATCH,MATCH,"Source specifies 0805; nonpolarized pads 1,2 retained."
+R4,R4,33R,RES-SMD-0805,Resistor_SMD:R_0805_2012Metric,PACKAGE_AND_PAD_MATCH,MATCH,"Source specifies 0805; nonpolarized pads 1,2 retained."
+R5,,33k,,Resistor_SMD:R_0805_2012Metric,PIN_MAP_VERIFIED,REVISED_SINGLE_IO16,Datasheetp16:>=30k pullup at5V; using VREG avoids injecting3.3V when motor supply is off.
+R6,,1M,,Resistor_SMD:R_0805_2012Metric,PIN_MAP_VERIFIED,REVISED_SINGLE_IO16,Wiper fail-low bleed
+R7,,33k,,Resistor_SMD:R_0805_2012Metric,PIN_MAP_VERIFIED,REVISED_SINGLE_IO16,Datasheetp16:>=30k pullup at5V; using VREG avoids injecting3.3V when motor supply is off.
+R8,,27k 1%,,Resistor_SMD:R_0805_2012Metric,PIN_MAP_VERIFIED,REVISED_SINGLE_IO16,Upper end-stop resistor; retain after RV7 replacement.
+R9,,4k7 1%,,Resistor_SMD:R_0805_2012Metric,PIN_MAP_VERIFIED,REVISED_SINGLE_IO16,Lower end-stop; retain after RV7 replacement.
+R10,R10,10K,RES-SMD-0805,Resistor_SMD:R_0805_2012Metric,PACKAGE_AND_PAD_MATCH,MATCH,"Source specifies 0805; nonpolarized pads 1,2 retained."
+R11,,0R47 1% 1W,,Resistor_SMD:R_2512_6332Metric,PIN_MAP_VERIFIED,REVISED_SINGLE_IO16,"2512 low-inductance shunt >=1W; RNF0.47ohm; Kelvin-route NFA/NFB, join return at PGND."
+R12,,0R47 1% 1W,,Resistor_SMD:R_2512_6332Metric,PIN_MAP_VERIFIED,REVISED_SINGLE_IO16,"2512 low-inductance shunt >=1W; RNF0.47ohm; Kelvin-route NFA/NFB, join return at PGND."
+R13,R13,33R,RES-SMD-0805,Resistor_SMD:R_0805_2012Metric,PACKAGE_AND_PAD_MATCH,MATCH,"Source specifies 0805; nonpolarized pads 1,2 retained."
+R14,R14,33R,RES-SMD-0805,Resistor_SMD:R_0805_2012Metric,PACKAGE_AND_PAD_MATCH,MATCH,"Source specifies 0805; nonpolarized pads 1,2 retained."
+R15,R15,33R,RES-SMD-0805,Resistor_SMD:R_0805_2012Metric,PACKAGE_AND_PAD_MATCH,MATCH,"Source specifies 0805; nonpolarized pads 1,2 retained."
+R16,R16,33R,RES-SMD-0805,Resistor_SMD:R_0805_2012Metric,PACKAGE_AND_PAD_MATCH,MATCH,"Source specifies 0805; nonpolarized pads 1,2 retained."
+R17,R17,10K,RES-SMD-0805,Resistor_SMD:R_0805_2012Metric,PACKAGE_AND_PAD_MATCH,MATCH,"Source specifies 0805; nonpolarized pads 1,2 retained."
+R18,R18,1k,RES-SMD-0805,Resistor_SMD:R_0805_2012Metric,PACKAGE_AND_PAD_MATCH,MATCH,"Source specifies 0805; nonpolarized pads 1,2 retained."
+R19,R19,100R,RES-SMD-0805,Resistor_SMD:R_0805_2012Metric,PACKAGE_AND_PAD_MATCH,MATCH,"Source specifies 0805; nonpolarized pads 1,2 retained."
+R20,R20,100R,RES-SMD-0805,Resistor_SMD:R_0805_2012Metric,PACKAGE_AND_PAD_MATCH,MATCH,"Source specifies 0805; nonpolarized pads 1,2 retained."
+R21,R21,100R,RES-SMD-0805,Resistor_SMD:R_0805_2012Metric,PACKAGE_AND_PAD_MATCH,MATCH,"Source specifies 0805; nonpolarized pads 1,2 retained."
+R22,R22,10K,RES-SMD-0805,Resistor_SMD:R_0805_2012Metric,PACKAGE_AND_PAD_MATCH,MATCH,"Source specifies 0805; nonpolarized pads 1,2 retained."
+R23,R23,100R,RES-SMD-0805,Resistor_SMD:R_0805_2012Metric,PACKAGE_AND_PAD_MATCH,MATCH,"Source specifies 0805; nonpolarized pads 1,2 retained."
+R24,R24,10K,RES-SMD-0805,Resistor_SMD:R_0805_2012Metric,PACKAGE_AND_PAD_MATCH,MATCH,"Source specifies 0805; nonpolarized pads 1,2 retained."
+R28,R28,4.7K,RES-SMD-0805,Resistor_SMD:R_0805_2012Metric,REVISED,CH340X_DTR_STRAP,CH340X push-pull DTR mode. 4.7 kOhm between U4 pins 5 and 6 (WCH CH340DS1 section 5.3).
+R31,R31,100R,RES-SMD-0805,Resistor_SMD:R_0805_2012Metric,SENSOR_REDESIGN_PIN_MAP_CHECKED,REVISED_DESIGN,Hard current limit; 0805 1% >=0.125W. Never bypass this resistor.
+R32,R32,100R,RES-SMD-0805,Resistor_SMD:R_0805_2012Metric,SENSOR_REDESIGN_PIN_MAP_CHECKED,REVISED_DESIGN,Series damping/protection to existing ESP32 digital input; no ADC required
+R33,R33,10k,RES-SMD-0805,Resistor_SMD:R_0805_2012Metric,SENSOR_REDESIGN_PIN_MAP_CHECKED,REVISED_DESIGN,Receiver load default10k; tune4.7k-22k only if LED trim cannot avoid saturation / improve contrast.
+R34,R34,10k,RES-SMD-0805,Resistor_SMD:R_0805_2012Metric,SENSOR_REDESIGN_PIN_MAP_CHECKED,REVISED_DESIGN,Receiver load default10k; tune4.7k-22k only if LED trim cannot avoid saturation / improve contrast.
+R35,R35,10k,RES-SMD-0805,Resistor_SMD:R_0805_2012Metric,SENSOR_REDESIGN_PIN_MAP_CHECKED,REVISED_DESIGN,Receiver load default10k; tune4.7k-22k only if LED trim cannot avoid saturation / improve contrast.
+R36,R36,100R,RES-SMD-0805,Resistor_SMD:R_0805_2012Metric,SENSOR_REDESIGN_PIN_MAP_CHECKED,REVISED_DESIGN,Hard current limit; 0805 1% >=0.125W. Never bypass this resistor.
+R37,R37,100R,RES-SMD-0805,Resistor_SMD:R_0805_2012Metric,SENSOR_REDESIGN_PIN_MAP_CHECKED,REVISED_DESIGN,Series damping/protection to existing ESP32 digital input; no ADC required
+R38,R38,100R,RES-SMD-0805,Resistor_SMD:R_0805_2012Metric,SENSOR_REDESIGN_PIN_MAP_CHECKED,REVISED_DESIGN,Series damping/protection to existing ESP32 digital input; no ADC required
+R39,R39,10K,RES-SMD-0805,Resistor_SMD:R_0805_2012Metric,PACKAGE_AND_PAD_MATCH,MATCH,"Source specifies 0805; nonpolarized pads 1,2 retained."
+R40,R40,10K,RES-SMD-0805,Resistor_SMD:R_0805_2012Metric,PACKAGE_AND_PAD_MATCH,MATCH,"Source specifies 0805; nonpolarized pads 1,2 retained."
+R41,R41,100R,RES-SMD-0805,Resistor_SMD:R_0805_2012Metric,SENSOR_REDESIGN_PIN_MAP_CHECKED,REVISED_DESIGN,Hard current limit; 0805 1% >=0.125W. Never bypass this resistor.
+R42,R42,10K,RES-SMD-0805,Resistor_SMD:R_0805_2012Metric,PACKAGE_AND_PAD_MATCH,MATCH,"Source specifies 0805; nonpolarized pads 1,2 retained."
+R43,R43,30k,RES-SMD-0805,Resistor_SMD:R_0805_2012Metric,PACKAGE_AND_PAD_MATCH,MATCH,"Source specifies 0805; nonpolarized pads 1,2 retained."
+R44,R44,33R,RES-SMD-0805,Resistor_SMD:R_0805_2012Metric,PACKAGE_AND_PAD_MATCH,MATCH,"Source specifies 0805; nonpolarized pads 1,2 retained."
+R45,R45,33R,RES-SMD-0805,Resistor_SMD:R_0805_2012Metric,PACKAGE_AND_PAD_MATCH,MATCH,"Source specifies 0805; nonpolarized pads 1,2 retained."
+R46,R46,10K,RES-SMD-0805,Resistor_SMD:R_0805_2012Metric,PACKAGE_AND_PAD_MATCH,MATCH,"Source specifies 0805; nonpolarized pads 1,2 retained."
+R47,R47,10K,RES-SMD-0805,Resistor_SMD:R_0805_2012Metric,PACKAGE_AND_PAD_MATCH,MATCH,"Source specifies 0805; nonpolarized pads 1,2 retained."
+R48,R48,1k,RES-SMD-0805,Resistor_SMD:R_0805_2012Metric,PACKAGE_AND_PAD_MATCH,MATCH,"Source specifies 0805; nonpolarized pads 1,2 retained."
+R49,R49,33R,RES-SMD-0805,Resistor_SMD:R_0805_2012Metric,PACKAGE_AND_PAD_MATCH,MATCH,"Source specifies 0805; nonpolarized pads 1,2 retained."
+R50,R50,100K,RES-SMD-0805,Resistor_SMD:R_0805_2012Metric,PACKAGE_AND_PAD_MATCH,MATCH,"Source specifies 0805; nonpolarized pads 1,2 retained."
+R51,R51,10K,RES-SMD-0805,Resistor_SMD:R_0805_2012Metric,PACKAGE_AND_PAD_MATCH,MATCH,"Source specifies 0805; nonpolarized pads 1,2 retained."
+R52,R52,33R,RES-SMD-0805,Resistor_SMD:R_0805_2012Metric,PACKAGE_AND_PAD_MATCH,MATCH,"Source specifies 0805; nonpolarized pads 1,2 retained."
+R53,R53,10K,RES-SMD-0805,Resistor_SMD:R_0805_2012Metric,PACKAGE_AND_PAD_MATCH,MATCH,"Source specifies 0805; nonpolarized pads 1,2 retained."
+R54,R54,10K,RES-SMD-0805,Resistor_SMD:R_0805_2012Metric,PACKAGE_AND_PAD_MATCH,MATCH,"Source specifies 0805; nonpolarized pads 1,2 retained."
+R55,R55,0R,RES-SMD-0805,Resistor_SMD:R_0805_2012Metric,PACKAGE_AND_PAD_MATCH,MATCH,"Source specifies 0805; nonpolarized pads 1,2 retained."
+R56,R56,10K,RES-SMD-0805,Resistor_SMD:R_0805_2012Metric,PACKAGE_AND_PAD_MATCH,MATCH,"Source specifies 0805; nonpolarized pads 1,2 retained."
+R57,R57,1M,RES-SMD-0805,Resistor_SMD:R_0805_2012Metric,PACKAGE_AND_PAD_MATCH,MATCH,"Source specifies 0805; nonpolarized pads 1,2 retained."
+R58,R58,10K,RES-SMD-0805,Resistor_SMD:R_0805_2012Metric,PACKAGE_AND_PAD_MATCH,MATCH,"Source specifies 0805; nonpolarized pads 1,2 retained."
+R59,R59,33R,RES-SMD-0805,Resistor_SMD:R_0805_2012Metric,PACKAGE_AND_PAD_MATCH,MATCH,"Source specifies 0805; nonpolarized pads 1,2 retained."
+R60,R60,49.9R 1%,RES-SMD-0805,Resistor_SMD:R_0805_2012Metric,PACKAGE_AND_PAD_MATCH,W5500_REFERENCE_REVISION,WIZnet W5500 integrated MagJack reference. https://docs.wiznet.io/img/products/w5500/w5500_sch_v110_use_mag_.pdf
+R61,R61,12.4k 1%,RES-SMD-0805,Resistor_SMD:R_0805_2012Metric,PACKAGE_AND_PAD_MATCH,W5500_REFERENCE_REVISION,WIZnet W5500 integrated MagJack reference. https://docs.wiznet.io/img/products/w5500/w5500_sch_v110_use_mag_.pdf
+R62,R62,49.9R 1%,RES-SMD-0805,Resistor_SMD:R_0805_2012Metric,PACKAGE_AND_PAD_MATCH,W5500_REFERENCE_REVISION,WIZnet W5500 integrated MagJack reference. https://docs.wiznet.io/img/products/w5500/w5500_sch_v110_use_mag_.pdf
+R63,R63,10K,RES-SMD-0805,Resistor_SMD:R_0805_2012Metric,PACKAGE_AND_PAD_MATCH,MATCH,"Source specifies 0805; nonpolarized pads 1,2 retained."
+R64,R64,33R,RES-SMD-0805,Resistor_SMD:R_0805_2012Metric,PACKAGE_AND_PAD_MATCH,MATCH,"Source specifies 0805; nonpolarized pads 1,2 retained."
+R65,R65,10K,RES-SMD-0805,Resistor_SMD:R_0805_2012Metric,PACKAGE_AND_PAD_MATCH,MATCH,"Source specifies 0805; nonpolarized pads 1,2 retained."
+R66,R66,1k,RES-SMD-0805,Resistor_SMD:R_0805_2012Metric,PACKAGE_AND_PAD_MATCH,MATCH,"Source specifies 0805; nonpolarized pads 1,2 retained."
+R67,R67,49.9R 1%,RES-SMD-0805,Resistor_SMD:R_0805_2012Metric,PACKAGE_AND_PAD_MATCH,W5500_REFERENCE_REVISION,WIZnet W5500 integrated MagJack reference. https://docs.wiznet.io/img/products/w5500/w5500_sch_v110_use_mag_.pdf
+R68,R68,10R 1%,RES-SMD-0805,Resistor_SMD:R_0805_2012Metric,PACKAGE_AND_PAD_MATCH,W5500_REFERENCE_REVISION,WIZnet W5500 integrated MagJack reference. https://docs.wiznet.io/img/products/w5500/w5500_sch_v110_use_mag_.pdf
+R69,R69,1k,RES-SMD-0805,Resistor_SMD:R_0805_2012Metric,PACKAGE_AND_PAD_MATCH,MATCH,"Source specifies 0805; nonpolarized pads 1,2 retained."
+R70,R70,33R,RES-SMD-0805,Resistor_SMD:R_0805_2012Metric,PACKAGE_AND_PAD_MATCH,MATCH,"Source specifies 0805; nonpolarized pads 1,2 retained."
+R71,R71,49.9R 1%,RES-SMD-0805,Resistor_SMD:R_0805_2012Metric,PACKAGE_AND_PAD_MATCH,W5500_REFERENCE_REVISION,WIZnet W5500 integrated MagJack reference. https://docs.wiznet.io/img/products/w5500/w5500_sch_v110_use_mag_.pdf
+R72,R72,0R,RES-SMD-0805,Resistor_SMD:R_0805_2012Metric,PACKAGE_AND_PAD_MATCH,MATCH,"Source specifies 0805; nonpolarized pads 1,2 retained."
+R73,R73,10K,RES-SMD-0805,Resistor_SMD:R_0805_2012Metric,PACKAGE_AND_PAD_MATCH,MATCH,"Source specifies 0805; nonpolarized pads 1,2 retained."
+R74,R74,33R,RES-SMD-0805,Resistor_SMD:R_0805_2012Metric,PACKAGE_AND_PAD_MATCH,MATCH,"Source specifies 0805; nonpolarized pads 1,2 retained."
+R75,R75,10K,RES-SMD-0805,Resistor_SMD:R_0805_2012Metric,PACKAGE_AND_PAD_MATCH,MATCH,"Source specifies 0805; nonpolarized pads 1,2 retained."
+R76,R76,10K,RES-SMD-0805,Resistor_SMD:R_0805_2012Metric,PACKAGE_AND_PAD_MATCH,MATCH,"Source specifies 0805; nonpolarized pads 1,2 retained."
+R77,R77,10K,RES-SMD-0805,Resistor_SMD:R_0805_2012Metric,PACKAGE_AND_PAD_MATCH,MATCH,"Source specifies 0805; nonpolarized pads 1,2 retained."
+R78,R78,1k,RES-SMD-0805,Resistor_SMD:R_0805_2012Metric,PACKAGE_AND_PAD_MATCH,MATCH,"Source specifies 0805; nonpolarized pads 1,2 retained."
+R79,R79,10K,RES-SMD-0805,Resistor_SMD:R_0805_2012Metric,PACKAGE_AND_PAD_MATCH,MATCH,"Source specifies 0805; nonpolarized pads 1,2 retained."
+R81,R81,10K,RES-SMD-0805,Resistor_SMD:R_0805_2012Metric,PACKAGE_AND_PAD_MATCH,MATCH,"Source specifies 0805; nonpolarized pads 1,2 retained."
+R82,R82,680k,RES-SMD-0805,Resistor_SMD:R_0805_2012Metric,PACKAGE_AND_PAD_MATCH,MATCH,"Source specifies 0805; nonpolarized pads 1,2 retained."
+R83,R83,33k,RES-SMD-0805,Resistor_SMD:R_0805_2012Metric,PACKAGE_AND_PAD_MATCH,MATCH,"Source specifies 0805; nonpolarized pads 1,2 retained."
+R84,R84,33R,RES-SMD-0805,Resistor_SMD:R_0805_2012Metric,PACKAGE_AND_PAD_MATCH,MATCH,"Source specifies 0805; nonpolarized pads 1,2 retained."
+R85,R85,100K,RES-SMD-0805,Resistor_SMD:R_0805_2012Metric,PACKAGE_AND_PAD_MATCH,MATCH,"Source specifies 0805; nonpolarized pads 1,2 retained."
+R86,R86,33R,RES-SMD-0805,Resistor_SMD:R_0805_2012Metric,PACKAGE_AND_PAD_MATCH,MATCH,"Source specifies 0805; nonpolarized pads 1,2 retained."
+R87,R87,10k,,Resistor_SMD:R_0805_2012Metric,PIN_MAP_VERIFIED,REVISED_SINGLE_IO16,External switch input pullup. Keep P06/P07 as inputs; retain existing connector and100R protection.
+R88,R88,10k,,Resistor_SMD:R_0805_2012Metric,PIN_MAP_VERIFIED,REVISED_SINGLE_IO16,External switch input pullup. Keep P06/P07 as inputs; retain existing connector and100R protection.
+R89,R89,10k,,Resistor_SMD:R_0805_2012Metric,PIN_MAP_VERIFIED,REVISED_SINGLE_IO16,Changed former buzzer pullup to pulldown: default OFF. Existing R18 base resistor and R22 pulldown retained.
+R90,R90,10k,,Resistor_SMD:R_0805_2012Metric,PIN_MAP_VERIFIED,REVISED_SINGLE_IO16,Holds PNP LED driver OFF while U9 is input at POR.
+R91,R91,10k,,Resistor_SMD:R_0805_2012Metric,PIN_MAP_VERIFIED,REVISED_SINGLE_IO16,Holds PNP LED driver OFF while U9 is input at POR.
+R92,R92,10k,,Resistor_SMD:R_0805_2012Metric,PIN_MAP_VERIFIED,REVISED_SINGLE_IO16,Default HIGH:111 standby at power-up. Mode bits must be changed with motor disabled/reset.
+R93,R93,10k,,Resistor_SMD:R_0805_2012Metric,PIN_MAP_VERIFIED,REVISED_SINGLE_IO16,Default HIGH:111 standby at power-up. Mode bits must be changed with motor disabled/reset.
+R94,R94,10k,,Resistor_SMD:R_0805_2012Metric,PIN_MAP_VERIFIED,REVISED_SINGLE_IO16,Default HIGH:111 standby at power-up. Mode bits must be changed with motor disabled/reset.
+R95,R95,10k,,Resistor_SMD:R_0805_2012Metric,PIN_MAP_VERIFIED,REVISED_SINGLE_IO16,Existing bus pullup retained. Start at100kHz; check rise time on assembled PCB.
+R96,R96,10k,,Resistor_SMD:R_0805_2012Metric,PIN_MAP_VERIFIED,REVISED_SINGLE_IO16,Existing bus pullup retained. Start at100kHz; check rise time on assembled PCB.
+R99,,10K,,Resistor_SMD:R_0805_2012Metric,STANDARD_0805,NEW_DESIGN_PART,EN pull-up to +5; 10k 0805 1%
+R100,,1k,,Resistor_SMD:R_0805_2012Metric,SENSOR_REDESIGN_PIN_MAP_CHECKED,REVISED_DESIGN,Input filter series resistance
+R101,,22k,,Resistor_SMD:R_0805_2012Metric,SENSOR_REDESIGN_PIN_MAP_CHECKED,REVISED_DESIGN,Threshold isolation resistor for positive feedback; 1%
+R102,,1M,,Resistor_SMD:R_0805_2012Metric,SENSOR_REDESIGN_PIN_MAP_CHECKED,REVISED_DESIGN,"External hysteresis ~71-79mV ideal, plus comparator internal hysteresis; 1%"
+R103,,1k,,Resistor_SMD:R_0805_2012Metric,SENSOR_REDESIGN_PIN_MAP_CHECKED,REVISED_DESIGN,Input filter series resistance
+R104,,22k,,Resistor_SMD:R_0805_2012Metric,SENSOR_REDESIGN_PIN_MAP_CHECKED,REVISED_DESIGN,Threshold isolation resistor for positive feedback; 1%
+R105,,1M,,Resistor_SMD:R_0805_2012Metric,SENSOR_REDESIGN_PIN_MAP_CHECKED,REVISED_DESIGN,"External hysteresis ~71-79mV ideal, plus comparator internal hysteresis; 1%"
+R106,,1k,,Resistor_SMD:R_0805_2012Metric,SENSOR_REDESIGN_PIN_MAP_CHECKED,REVISED_DESIGN,Input filter series resistance
+R107,,22k,,Resistor_SMD:R_0805_2012Metric,SENSOR_REDESIGN_PIN_MAP_CHECKED,REVISED_DESIGN,Threshold isolation resistor for positive feedback; 1%
+R108,,1M,,Resistor_SMD:R_0805_2012Metric,SENSOR_REDESIGN_PIN_MAP_CHECKED,REVISED_DESIGN,"External hysteresis ~71-79mV ideal, plus comparator internal hysteresis; 1%"
+R109,,TUNE,,Resistor_SMD:R_0805_2012Metric,SENSOR_REDESIGN_PIN_MAP_CHECKED,REVISED_DESIGN_DNP,"Fixed option for RV1: upper divider resistor. After tuning, power off, remove pot, measure terminals1-2 off circuit. Fit measured value, 0805 1%. Fit R110 together; never populate with the pot."
+R110,,TUNE,,Resistor_SMD:R_0805_2012Metric,SENSOR_REDESIGN_PIN_MAP_CHECKED,REVISED_DESIGN_DNP,"Fixed option for RV1: lower divider resistor. After tuning, power off, remove pot, measure terminals2-3 off circuit. Fit measured value, 0805 1%. Fit R109 together. Preserve both absolute values to retain source impedance and hysteresis."
+R111,,TUNE,,Resistor_SMD:R_0805_2012Metric,SENSOR_REDESIGN_PIN_MAP_CHECKED,REVISED_DESIGN_DNP,"Fixed option for rheostat RV4. After tuning, power off and remove pot. Measure terminal1 to tied terminals2+3 off circuit; fit this resistance, 0805 1% >=0.125W. Retain fixed 100-ohm limiter R36. Never populate with the pot."
+R112,,TUNE,,Resistor_SMD:R_0805_2012Metric,SENSOR_REDESIGN_PIN_MAP_CHECKED,REVISED_DESIGN_DNP,"Fixed option for RV2: upper divider resistor. After tuning, power off, remove pot, measure terminals1-2 off circuit. Fit measured value, 0805 1%. Fit R113 together; never populate with the pot."
+R113,,TUNE,,Resistor_SMD:R_0805_2012Metric,SENSOR_REDESIGN_PIN_MAP_CHECKED,REVISED_DESIGN_DNP,"Fixed option for RV2: lower divider resistor. After tuning, power off, remove pot, measure terminals2-3 off circuit. Fit measured value, 0805 1%. Fit R112 together. Preserve both absolute values to retain source impedance and hysteresis."
+R114,,TUNE,,Resistor_SMD:R_0805_2012Metric,SENSOR_REDESIGN_PIN_MAP_CHECKED,REVISED_DESIGN_DNP,"Fixed option for rheostat RV5. After tuning, power off and remove pot. Measure terminal1 to tied terminals2+3 off circuit; fit this resistance, 0805 1% >=0.125W. Retain fixed 100-ohm limiter R31. Never populate with the pot."
+R115,,TUNE,,Resistor_SMD:R_0805_2012Metric,SENSOR_REDESIGN_PIN_MAP_CHECKED,REVISED_DESIGN_DNP,"Fixed option for RV3: upper divider resistor. After tuning, power off, remove pot, measure terminals1-2 off circuit. Fit measured value, 0805 1%. Fit R116 together; never populate with the pot."
+R116,,TUNE,,Resistor_SMD:R_0805_2012Metric,SENSOR_REDESIGN_PIN_MAP_CHECKED,REVISED_DESIGN_DNP,"Fixed option for RV3: lower divider resistor. After tuning, power off, remove pot, measure terminals2-3 off circuit. Fit measured value, 0805 1%. Fit R115 together. Preserve both absolute values to retain source impedance and hysteresis."
+R117,,TUNE,,Resistor_SMD:R_0805_2012Metric,SENSOR_REDESIGN_PIN_MAP_CHECKED,REVISED_DESIGN_DNP,"Fixed option for rheostat RV6. After tuning, power off and remove pot. Measure terminal1 to tied terminals2+3 off circuit; fit this resistance, 0805 1% >=0.125W. Retain fixed 100-ohm limiter R41. Never populate with the pot."
+R118,,TUNE,,Resistor_SMD:R_0805_2012Metric,PIN_MAP_VERIFIED,REVISED_SINGLE_IO16,0805 fixed replacement arm. Leave empty while tuning; remove RV7 and populate BOTH R118/R119 after calibration.
+R119,,TUNE,,Resistor_SMD:R_0805_2012Metric,PIN_MAP_VERIFIED,REVISED_SINGLE_IO16,0805 fixed replacement arm. Leave empty while tuning; remove RV7 and populate BOTH R118/R119 after calibration.
+R120,,51k 1%,,Resistor_SMD:R_0805_2012Metric,PIN_MAP_VERIFIED,REVISED_SINGLE_IO16,Toshiba nominal40kHz chopper oscillator.
+R121,,10k,,Resistor_SMD:R_0805_2012Metric,PIN_MAP_VERIFIED,REVISED_SINGLE_IO16,External LOW at power-on while TCA9535 outputs are high impedance.
+R122,,10k,,Resistor_SMD:R_0805_2012Metric,PIN_MAP_VERIFIED,REVISED_SINGLE_IO16,External LOW at power-on while TCA9535 outputs are high impedance.
+R123,,10k,,Resistor_SMD:R_0805_2012Metric,PIN_MAP_VERIFIED,REVISED_SINGLE_IO16,External LOW at power-on while TCA9535 outputs are high impedance.
+R124,,1k,,Resistor_SMD:R_0805_2012Metric,PIN_MAP_VERIFIED,REVISED_SINGLE_IO16,Limits current into existing S8550 PNP base. Active LOW; approximately2.6mA max base-drive current at3.3V.
+R125,,1k,,Resistor_SMD:R_0805_2012Metric,PIN_MAP_VERIFIED,REVISED_SINGLE_IO16,Limits current into existing S8550 PNP base. Active LOW; approximately2.6mA max base-drive current at3.3V.
+R126,,100k,,Resistor_SMD:R_0805_2012Metric,PIN_MAP_VERIFIED,REVISED_SINGLE_IO16,Defines unused input at boot. Spare GPIO; can be reassigned later. No external connector allocated.
+R127,,100k,,Resistor_SMD:R_0805_2012Metric,PIN_MAP_VERIFIED,REVISED_SINGLE_IO16,Defines unused input at boot. Spare GPIO; can be reassigned later. No external connector allocated.
+R128,,100k,,Resistor_SMD:R_0805_2012Metric,PIN_MAP_VERIFIED,REVISED_SINGLE_IO16,Defines unused input at boot. Spare GPIO; can be reassigned later. No external connector allocated.
+R129,,100k,,Resistor_SMD:R_0805_2012Metric,PIN_MAP_VERIFIED,REVISED_SINGLE_IO16,Defines unused input at boot. Spare GPIO; can be reassigned later. No external connector allocated.
+R130,,100k,,Resistor_SMD:R_0805_2012Metric,PIN_MAP_VERIFIED,REVISED_SINGLE_IO16,Defines unused input at boot. Spare GPIO; can be reassigned later. No external connector allocated.
+R131,,10k,,Resistor_SMD:R_0805_2012Metric,ADDED_VERIFIED,NEW_DESIGN,"TCA9535 address A0; independent 10k pull-down. A2:A0=110, 7-bit I2C address0x26. 0805,1%."
+R132,,10k,,Resistor_SMD:R_0805_2012Metric,ADDED_VERIFIED,NEW_DESIGN,"TCA9535 address A1; independent 10k pull-up. A2:A0=110, 7-bit I2C address0x26. 0805,1%."
+R133,,10k,,Resistor_SMD:R_0805_2012Metric,ADDED_VERIFIED,NEW_DESIGN,"TCA9535 address A2; independent 10k pull-up. A2:A0=110, 7-bit I2C address0x26. 0805,1%."
+R134,,1K,,Resistor_SMD:R_0805_2012Metric,ADDED_VERIFIED,NEW_DESIGN,1 kOhm series between DTR# and ESP32 GPIO0 to limit contention with the BOOT button.
+RV1,,10k THRESH,,Potentiometer_THT:Potentiometer_Bourns_3386P_Vertical,SENSOR_REDESIGN_PIN_MAP_CHECKED,REVISED_DESIGN,Independent switching threshold. Start near midpoint; calibrate with actual media. TUNE_ONLY: after calibration remove this pot and populate R109+R110; never fit both options.
+RV2,,10k THRESH,,Potentiometer_THT:Potentiometer_Bourns_3386P_Vertical,SENSOR_REDESIGN_PIN_MAP_CHECKED,REVISED_DESIGN,Independent switching threshold. Start near midpoint; calibrate with actual media. TUNE_ONLY: after calibration remove this pot and populate R112+R113; never fit both options.
+RV3,,10k THRESH,,Potentiometer_THT:Potentiometer_Bourns_3386P_Vertical,SENSOR_REDESIGN_PIN_MAP_CHECKED,REVISED_DESIGN,Independent switching threshold. Start near midpoint; calibrate with actual media. TUNE_ONLY: after calibration remove this pot and populate R115+R116; never fit both options.
+RV4,,1k LED,,Potentiometer_THT:Potentiometer_Bourns_3386P_Vertical,SENSOR_REDESIGN_PIN_MAP_CHECKED,REVISED_DESIGN,LED current adjust. Wiper2 tied to end3; open wiper leaves full series resistance. Start at maximum resistance. TUNE_ONLY: after calibration remove this pot and populate R111; never fit both options.
+RV5,,1k LED,,Potentiometer_THT:Potentiometer_Bourns_3386P_Vertical,SENSOR_REDESIGN_PIN_MAP_CHECKED,REVISED_DESIGN,LED current adjust. Wiper2 tied to end3; open wiper leaves full series resistance. Start at maximum resistance. TUNE_ONLY: after calibration remove this pot and populate R114; never fit both options.
+RV6,,1k LED,,Potentiometer_THT:Potentiometer_Bourns_3386P_Vertical,SENSOR_REDESIGN_PIN_MAP_CHECKED,REVISED_DESIGN,LED current adjust. Wiper2 tied to end3; open wiper leaves full series resistance. Start at maximum resistance. TUNE_ONLY: after calibration remove this pot and populate R117; never fit both options.
+RV7,,10k,,Potentiometer_THT:Potentiometer_Bourns_3386P_Vertical,PIN_MAP_VERIFIED,REVISED_SINGLE_IO16,Start near pin3/minimum. Measure VREF before ENABLE. Remove after tune and fit R118/R119; retain R8/R9.
+S1,S1,SW-SMD,SW-SMD 3x6 mm,project_mechanical:TGIC_Tactile_6.1x3.6_H2.5_2Pin_P7.6,SOURCE_LAND_PATTERN_MATCHED,MATCH,https://www.thegioiic.com/nut-nhan-3x6mm-cao-2-5mm-2-chan-smd-dau-do
+S2,S2,SW-SMD,SW-SMD 3x6 mm,project_mechanical:TGIC_Tactile_6.1x3.6_H2.5_2Pin_P7.6,SOURCE_LAND_PATTERN_MATCHED,MATCH,https://www.thegioiic.com/nut-nhan-3x6mm-cao-2-5mm-2-chan-smd-dau-do
+SW1,SW?,601-10211BB-W,SW-TH_601-10211BB-W,schematic_footprints:SW-TH_601-10211BB-W,SUPPLIER_LIBRARY_MATCH,RESOLVED_USER_C61030,Exact EasyEDA/LCSC C61030 footprint; source pin numbering preserved. User selected 601-10211BB-W on 2026-12-08; original BOM row14 superseded. https://jlcpcb.com/partdetail/Made_inChina-601_10211BBW/C61030
+TP1,,VREF,,TestPoint:TestPoint_Pad_D2.0mm,PIN_MAP_VERIFIED,REVISED_SINGLE_IO16,Probe against TP4 before enable. I100%=VREF/1.41 amperes. Motor rated current unknown.
+TP2,,ALERT_5V,,TestPoint:TestPoint_Pad_D2.0mm,PIN_MAP_VERIFIED,REVISED_SINGLE_IO16,5V-domain measurement only; not connected to ESP32.
+TP3,,MO_5V,,TestPoint:TestPoint_Pad_D2.0mm,PIN_MAP_VERIFIED,REVISED_SINGLE_IO16,5V-domain measurement only; not connected to ESP32.
+TP4,,GND,,TestPoint:TestPoint_Pad_D2.0mm,PIN_MAP_VERIFIED,REVISED_SINGLE_IO16,Ground measurement reference.
+U1,U1,TPS5430DDAR,ESOP-8_L4.9-W3.9-P1.27-LS6.0-TL-EP,Package_SO:TI_SO-PowerPAD-8_ThermalVias,PACKAGE_AND_PAD_MATCH,MATCH,KiCad TPS5430DDA recommended footprint; thermal pad=9.
+U2,U2,MAX3232ESE+T,SOIC-16_L9.9-W3.9-P1.27-LS6.0-BL,Package_SO:SOIC-16_3.9x9.9mm_P1.27mm,PACKAGE_AND_PAD_MATCH,MATCH,
+U3,,TB6600HG,,project_motor:HZIP25-P-1.00F_Vertical,PIN_MAP_VERIFIED,REVISED_SINGLE_IO16,"LCSC C66042. Active-HIGH ENABLE, active-LOW RESET. Latch/Auto=LOW. Datasheet2026-04-07. Verify heatsink design."
+U4,U4,CH340X,VSSOP-10,Package_SO:MSOP-10_3x3mm_P0.5mm,PACKAGE_AND_PAD_MATCH,MATCH,CH340X is MSOP-10; source symbol name and KiCad CH340X assignment agree.
+U5,U5,25MHz / CL18pF,CRYSTAL-SMD_4P-L3.2-W2.5-BL,Crystal:Crystal_SMD_3225-4Pin_3.2x2.5mm,PACKAGE_AND_PAD_MATCH,W5500_REFERENCE_REVISION,"Original BOM XXACBCNANF-25MHZ CL8pF. Use Abracon ABM8-25.000MHZ-D2Y-T CL18pF, 3225. https://abracon.com/Resonators/abm8.pdf"
+U8,U8,74HCT245D,SOIC-20_L12.8-W7.5-P1.27-LS10.3-TL,Package_SO:SOIC-20W_7.5x12.8mm_P1.27mm,PACKAGE_AND_PAD_MATCH,MATCH,"74HCT245D SOT163-1; 7.5x12.8mm, pitch1.27."
+U9,U9,TCA9535PWR,,Package_SO:TSSOP-24_4.4x7.8mm_P0.65mm,PIN_MAP_VERIFIED,REVISED_SINGLE_IO16,"Single I2C expander. Address0x26. P00-P02mode;P03/4LED;P05buzzer;P06/7inputs;P10/11/12motorEN/RESET/TQ;P13-P17spare. Config0=C0,Config1=F8 after writing safe output latches."
+U12,U12,W5500,LQFP-48_L7.0-W7.0-P0.50-LS9.0-BL,Package_QFP:LQFP-48_7x7mm_P0.5mm,PACKAGE_AND_PAD_MATCH,MATCH,"W5500 datasheet: LQFP48 7x7mm, pitch 0.5mm."
+U13,,TLV7031DBVR,,Package_TO_SOT_SMD:SOT-23-5,SENSOR_REDESIGN_PIN_MAP_CHECKED,REVISED_DESIGN,Push-pull3.3V output. IN-=sensor; IN+=adjustable threshold plus positive feedback. HIGH=more received light.
+U14,,TLV7031DBVR,,Package_TO_SOT_SMD:SOT-23-5,SENSOR_REDESIGN_PIN_MAP_CHECKED,REVISED_DESIGN,Push-pull3.3V output. IN-=sensor; IN+=adjustable threshold plus positive feedback. HIGH=more received light.
+U15,,TLV7031DBVR,,Package_TO_SOT_SMD:SOT-23-5,SENSOR_REDESIGN_PIN_MAP_CHECKED,REVISED_DESIGN,Push-pull3.3V output. IN-=sensor; IN+=adjustable threshold plus positive feedback. HIGH=more received light.
+U16,,ITR8307/TR8,,OptoDevice:Everlight_ITR8307,EXTERNAL_SENSOR,REVISED_DESIGN,"External sensor PCB/cable. Logical pins exactly match vendor:1K,2A,3C,4E. Standard library footprint is a PCB-cutout mounting style; confirm mechanics on sensor PCB."
+U17,,ITR8307/TR8,,OptoDevice:Everlight_ITR8307,EXTERNAL_SENSOR,REVISED_DESIGN,"External sensor PCB/cable. Logical pins exactly match vendor:1K,2A,3C,4E. Standard library footprint is a PCB-cutout mounting style; confirm mechanics on sensor PCB."
+C73,,1nF / 2kV,,Capacitor_SMD:C_1812_4532Metric,MANUFACTURER_DIMENSIONS_MATCHED,W5500_REFERENCE_REVISION,https://search.kemet.com/component-documentation/download/specsheet/C1812C102JGGACTU
+C74,,10uF/16V,C_0805_SMD,Capacitor_SMD:C_0805_2012Metric,PACKAGE_AND_PAD_MATCH,W5500_REFERENCE_REVISION,10uF analog bulk at the W5500 supply bead L4.

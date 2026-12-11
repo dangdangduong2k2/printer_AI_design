@@ -1,0 +1,228 @@
+{
+  "before": "56b5b2692a55257540a0f129943fd570d1d583750e444af9c813e7a5397509dc",
+  "after": "5f9e6a3dabad9113e76a197b0ceef9bcb876f6459fb1f4c57bbae4e763b9d30f",
+  "net": "/IO7",
+  "source": "M1.7",
+  "receiver": "U8.5",
+  "functional_vias_after": 10,
+  "unnecessary_vertical_tip_mm": [
+    68,
+    30
+  ],
+  "overlapping_length_before_mm": 10.25,
+  "overlapping_length_after_mm": 0,
+  "old_via_zones_remaining": 0,
+  "track_object_length_before_mm": 140.13423,
+  "track_object_length_after_mm": 117.31316,
+  "fixed_other_objects_identical": true,
+  "pad_groups_identical": true,
+  "new_segments": [
+    [
+      [
+        57.25,
+        42.875
+      ],
+      [
+        70.625,
+        42.875
+      ]
+    ],
+    [
+      [
+        70.625,
+        42.875
+      ],
+      [
+        85.25,
+        57.5
+      ]
+    ]
+  ],
+  "actual_vias_xy": [
+    [
+      28.875,
+      50.125
+    ],
+    [
+      31.375,
+      47.625
+    ],
+    [
+      35.75,
+      37.5
+    ],
+    [
+      42.25,
+      31.0
+    ],
+    [
+      42.25,
+      33.125
+    ],
+    [
+      42.25,
+      38.375
+    ],
+    [
+      43.125,
+      40.75
+    ],
+    [
+      57.25,
+      42.875
+    ],
+    [
+      85.25,
+      73.75
+    ],
+    [
+      85.25,
+      79.75
+    ]
+  ],
+  "local_checks": {
+    "before_sha": "56b5b2692a55257540a0f129943fd570d1d583750e444af9c813e7a5397509dc",
+    "after_sha": "5f9e6a3dabad9113e76a197b0ceef9bcb876f6459fb1f4c57bbae4e763b9d30f",
+    "all_functional_pad_groups_unchanged": true,
+    "foreign_fixed_copper_unchanged": true,
+    "pad_connection": {
+      "M1.7": [
+        "M1.7",
+        "U8.5"
+      ],
+      "U8.5": [
+        "M1.7",
+        "U8.5"
+      ]
+    },
+    "before": {
+      "via_xy": [
+        [
+          28.875,
+          50.125
+        ],
+        [
+          31.375,
+          47.625
+        ],
+        [
+          35.75,
+          37.5
+        ],
+        [
+          42.25,
+          31.0
+        ],
+        [
+          42.25,
+          33.125
+        ],
+        [
+          42.25,
+          38.375
+        ],
+        [
+          43.125,
+          40.75
+        ],
+        [
+          57.25,
+          42.875
+        ],
+        [
+          85.25,
+          73.75
+        ],
+        [
+          85.25,
+          79.75
+        ]
+      ],
+      "pad_names": [
+        "M1.7",
+        "U8.5"
+      ],
+      "segment_count": 28,
+      "top_records_length_mm": 97.810111781,
+      "top_union_length_mm": 87.560111781,
+      "top_overlap_mm": 10.25
+    },
+    "after": {
+      "via_xy": [
+        [
+          28.875,
+          50.125
+        ],
+        [
+          31.375,
+          47.625
+        ],
+        [
+          35.75,
+          37.5
+        ],
+        [
+          42.25,
+          31.0
+        ],
+        [
+          42.25,
+          33.125
+        ],
+        [
+          42.25,
+          38.375
+        ],
+        [
+          43.125,
+          40.75
+        ],
+        [
+          57.25,
+          42.875
+        ],
+        [
+          85.25,
+          73.75
+        ],
+        [
+          85.25,
+          79.75
+        ]
+      ],
+      "pad_names": [
+        "M1.7",
+        "U8.5"
+      ],
+      "segment_count": 25,
+      "top_records_length_mm": 74.989043969,
+      "top_union_length_mm": 74.989043969,
+      "top_overlap_mm": 0.0
+    },
+    "cut_record_length_mm": 22.82107,
+    "cut_unique_centerline_mm": 12.57107,
+    "new_horizontal_part": {
+      "points_mm": [
+        [
+          65.625,
+          42.875
+        ],
+        [
+          70.625,
+          42.875
+        ]
+      ],
+      "width_mm": 0.2,
+      "in1_gnd_source": "same galvanic copper as JDC1.2",
+      "in1_missing_ground_mm2": 0.0,
+      "foreign_fixed_clearance_mm": 1.225361,
+      "nearest_foreign_net": "/W5500_RST",
+      "nearest_object": "b3401df4-9a42-5fb5-9f9c-1287473c44d5"
+    },
+    "drc": {
+      "violations": 0,
+      "unconnected_items": 0,
+      "schematic_parity": 0
+    }
+  }
+}

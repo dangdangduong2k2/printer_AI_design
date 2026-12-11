@@ -1,0 +1,9 @@
+{
+ "before": 1.338958740234375,
+ "after": 3.23602294921875,
+ "unit": "mm",
+ "net": "+5",
+ "layer": "In2.Cu",
+ "test": "erosion of merged copper between (71,52) and (12,52) mm",
+ "board": "1dd7e38f131442766536ae1d21610c7f94e663c7a6114164a2b637ccc6fc520c"
+}

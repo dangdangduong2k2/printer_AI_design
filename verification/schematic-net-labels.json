@@ -1,0 +1,44 @@
+{
+  "date": "2026-12-10",
+  "kicad_version": "10.0.6",
+  "printer": [
+    "CLK",
+    "DI1",
+    "DI2",
+    "DO2",
+    "LAT",
+    "STB1",
+    "STB2",
+    "STB3",
+    "STB4",
+    "STB_5V",
+    "TM1"
+  ],
+  "ethernet": [
+    "XI",
+    "XO",
+    "ACT",
+    "LINK",
+    "RX-",
+    "RX+",
+    "TX-",
+    "TX+"
+  ],
+  "labels_restored": 24,
+  "comparison": "KiCad XML components, libparts and nets equal before and after",
+  "components": 268,
+  "nets": 218,
+  "pin_connections": 821,
+  "erc": 0,
+  "drc": 0,
+  "unconnected": 0,
+  "schematic_parity": 0,
+  "board_sha256": "f7afc61f8cc6e4e20688c2ad2301481cd60d9319889096f43dc65b6d5f73356a",
+  "schematic_before_sha256": "860d5956a30ec953f1764ee28f5f10c9e982409854d66e1a78dea52e7b46e7cc",
+  "schematic_after_sha256": "789a0663302fa7a089a17edf3c301d692778acc5b5ed35ec7cd2890569968f57",
+  "rules": 36,
+  "rule_status_from_existing_board_review": {
+    "Đạt": 22,
+    "Cần xác minh": 14
+  }
+}

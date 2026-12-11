@@ -1,0 +1,44 @@
+{
+  "board_sha256": "334195c81583a48ac7a7eb776cfb8b78cd8b51b3d781bd674129821599dc26a5",
+  "drc": 0,
+  "open_connections": 0,
+  "parity": 0,
+  "erc": 0,
+  "rules": {
+    "Đạt trong phạm vi kiểm": 27,
+    "Chờ xác minh": 10
+  },
+  "sites_fixed": 87,
+  "sites_open": [],
+  "source_usb_lengths": [
+    84.94175,
+    84.94175
+  ],
+  "usb_resistor_to_module_max_mm": 2.61843,
+  "E03_FCu_four_original_slots_mm": {
+    "/IO5": 0,
+    "/DI2": 0,
+    "/DO2": 0,
+    "/STB4": 0
+  },
+  "E03_largest_measured_unreferenced_run": [
+    14.8426,
+    "/STB1",
+    "In2.Cu"
+  ],
+  "E13_SPI_gaps_mm": [
+    [
+      "/W5500_IRQ",
+      "In2.Cu",
+      "B.Cu",
+      0.0554
+    ]
+  ],
+  "E13_SPI_GND_via_max_distance_mm": 0.6364,
+  "E03_motor_layout": {
+    "DIR": true,
+    "PULSE": true,
+    "detailed_evidence": "e03-motor.json"
+  },
+  "E08e_current": "e08e-sau-sua-motor.json"
+}

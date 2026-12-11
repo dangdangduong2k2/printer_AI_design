@@ -1,0 +1,3999 @@
+{
+  "board_size_mm": [
+    120.0,
+    100.0
+  ],
+  "copper_layers": 4,
+  "main_board_components": 261,
+  "verified_footprints": 243,
+  "unresolved_reservations": [
+    "B1",
+    "C2",
+    "C6",
+    "C8",
+    "C28",
+    "JDC1",
+    "L1",
+    "P1",
+    "P3",
+    "P4",
+    "PUSB1",
+    "S1",
+    "S2",
+    "P5",
+    "P6",
+    "P7",
+    "P8",
+    "P2"
+  ],
+  "board_only_holes": {
+    "MH1": [
+      17.0,
+      20.0
+    ],
+    "MH2": [
+      115.5,
+      29.7
+    ]
+  },
+  "hole_diameter_mm": 3.2,
+  "hole_left_y_confirmed": false,
+  "connector_x_from_left_mm": {
+    "J3": 6.5,
+    "J2": 27.5,
+    "J4": 55.5,
+    "PUSB1": 74,
+    "JDC1": 88.5,
+    "SW1": 108
+  },
+  "fixed_placement_collisions": [],
+  "placement": {
+    "J3": {
+      "x": 6.5,
+      "y": 8.86,
+      "rotation": 180,
+      "bbox": [
+        3.4,
+        -2.94,
+        9.65,
+        17.24
+      ],
+      "fixed": true,
+      "group": "USB_HOST",
+      "placeholder": false
+    },
+    "J2": {
+      "x": 27.5,
+      "y": 6.35,
+      "rotation": 180,
+      "bbox": [
+        12.1,
+        -0.0,
+        42.9,
+        9.5
+      ],
+      "fixed": true,
+      "group": "PRINT",
+      "placeholder": false
+    },
+    "J4": {
+      "x": 55.5,
+      "y": 10.1,
+      "rotation": 180,
+      "bbox": [
+        47.48,
+        -2.8,
+        63.52,
+        18.5
+      ],
+      "fixed": true,
+      "group": "ETHERNET",
+      "placeholder": false
+    },
+    "PUSB1": {
+      "x": 74,
+      "y": 5.7,
+      "rotation": 0,
+      "bbox": [
+        67.75,
+        -2.8,
+        80.25,
+        14.2
+      ],
+      "fixed": true,
+      "group": "USB_DEBUG",
+      "placeholder": true
+    },
+    "JDC1": {
+      "x": 88.5,
+      "y": 4.7,
+      "rotation": 0,
+      "bbox": [
+        83.5,
+        -2.8,
+        93.5,
+        12.2
+      ],
+      "fixed": true,
+      "group": "POWER",
+      "placeholder": true
+    },
+    "SW1": {
+      "x": 108,
+      "y": 7.13,
+      "rotation": 0,
+      "bbox": [
+        97.07,
+        -2.8,
+        118.93,
+        9.06
+      ],
+      "fixed": true,
+      "group": "POWER",
+      "placeholder": false
+    },
+    "M1": {
+      "x": 26,
+      "y": 44,
+      "rotation": 90,
+      "bbox": [
+        16.15,
+        34.25,
+        36.3,
+        53.75
+      ],
+      "fixed": true,
+      "group": "MCU",
+      "placeholder": false
+    },
+    "U12": {
+      "x": 55,
+      "y": 30,
+      "rotation": 270,
+      "bbox": [
+        49.85,
+        24.85,
+        60.15,
+        35.15
+      ],
+      "fixed": true,
+      "group": "ETHERNET",
+      "placeholder": false
+    },
+    "U5": {
+      "x": 55,
+      "y": 39,
+      "rotation": 0,
+      "bbox": [
+        52.9,
+        37.25,
+        57.1,
+        40.75
+      ],
+      "fixed": true,
+      "group": "ETHERNET",
+      "placeholder": false
+    },
+    "U2": {
+      "x": 28,
+      "y": 24,
+      "rotation": 0,
+      "bbox": [
+        24.3,
+        18.8,
+        31.7,
+        29.2
+      ],
+      "fixed": true,
+      "group": "RS232",
+      "placeholder": false
+    },
+    "U4": {
+      "x": 74,
+      "y": 23,
+      "rotation": 0,
+      "bbox": [
+        70.9,
+        21.25,
+        77.1,
+        24.75
+      ],
+      "fixed": true,
+      "group": "USB_DEBUG",
+      "placeholder": false
+    },
+    "U9": {
+      "x": 58,
+      "y": 53,
+      "rotation": 0,
+      "bbox": [
+        54.15,
+        48.85,
+        61.85,
+        57.15
+      ],
+      "fixed": true,
+      "group": "IO16",
+      "placeholder": false
+    },
+    "U1": {
+      "x": 94,
+      "y": 23,
+      "rotation": 0,
+      "bbox": [
+        90.25,
+        20.25,
+        97.75,
+        25.75
+      ],
+      "fixed": true,
+      "group": "POWER",
+      "placeholder": false
+    },
+    "IC1": {
+      "x": 83,
+      "y": 38,
+      "rotation": 0,
+      "bbox": [
+        78.6,
+        34.4,
+        87.4,
+        41.6
+      ],
+      "fixed": true,
+      "group": "POWER",
+      "placeholder": false
+    },
+    "IC2": {
+      "x": 63,
+      "y": 40,
+      "rotation": 90,
+      "bbox": [
+        59.4,
+        35.6,
+        66.6,
+        44.4
+      ],
+      "fixed": true,
+      "group": "ETHERNET",
+      "placeholder": false
+    },
+    "L1": {
+      "x": 105.2,
+      "y": 22,
+      "rotation": 0,
+      "bbox": [
+        99.7,
+        16.5,
+        110.7,
+        27.5
+      ],
+      "fixed": true,
+      "group": "POWER",
+      "placeholder": true
+    },
+    "C28": {
+      "x": 112,
+      "y": 43,
+      "rotation": 0,
+      "bbox": [
+        105.5,
+        36.5,
+        118.5,
+        49.5
+      ],
+      "fixed": true,
+      "group": "POWER",
+      "placeholder": true
+    },
+    "C2": {
+      "x": 92,
+      "y": 35,
+      "rotation": 0,
+      "bbox": [
+        88.25,
+        31.25,
+        95.75,
+        38.75
+      ],
+      "fixed": true,
+      "group": "POWER",
+      "placeholder": true
+    },
+    "C8": {
+      "x": 101,
+      "y": 35.5,
+      "rotation": 0,
+      "bbox": [
+        97.25,
+        31.75,
+        104.75,
+        39.25
+      ],
+      "fixed": true,
+      "group": "POWER",
+      "placeholder": true
+    },
+    "U3": {
+      "x": 108,
+      "y": 59,
+      "rotation": 270,
+      "bbox": [
+        106.55,
+        55.85,
+        116.85,
+        86.15
+      ],
+      "fixed": true,
+      "group": "MOTOR",
+      "placeholder": false
+    },
+    "P2": {
+      "x": 113,
+      "y": 95,
+      "rotation": 0,
+      "bbox": [
+        107.0,
+        91.0,
+        119.0,
+        99.0
+      ],
+      "fixed": true,
+      "group": "MOTOR",
+      "placeholder": true
+    },
+    "H1": {
+      "x": 91,
+      "y": 97,
+      "rotation": 0,
+      "bbox": [
+        76.0,
+        95.0,
+        106.0,
+        99.0
+      ],
+      "fixed": true,
+      "group": "PRINT",
+      "placeholder": false
+    },
+    "U8": {
+      "x": 77.5,
+      "y": 76,
+      "rotation": 0,
+      "bbox": [
+        71.57,
+        69.35,
+        83.43,
+        82.65
+      ],
+      "fixed": true,
+      "group": "PRINT",
+      "placeholder": false
+    },
+    "Q1": {
+      "x": 91.5,
+      "y": 87,
+      "rotation": 0,
+      "bbox": [
+        85.11,
+        83.5,
+        96.21,
+        90.5
+      ],
+      "fixed": true,
+      "group": "PRINT",
+      "placeholder": false
+    },
+    "C6": {
+      "x": 95.5,
+      "y": 77,
+      "rotation": 0,
+      "bbox": [
+        90.0,
+        71.5,
+        101.0,
+        82.5
+      ],
+      "fixed": true,
+      "group": "PRINT",
+      "placeholder": true
+    },
+    "P1": {
+      "x": 6,
+      "y": 65,
+      "rotation": 90,
+      "bbox": [
+        1.0,
+        52.0,
+        11.0,
+        78.0
+      ],
+      "fixed": true,
+      "group": "RFID",
+      "placeholder": true
+    },
+    "B1": {
+      "x": 19.5,
+      "y": 64.5,
+      "rotation": 0,
+      "bbox": [
+        14.25,
+        59.25,
+        24.75,
+        69.75
+      ],
+      "fixed": true,
+      "group": "IO_EXT",
+      "placeholder": true
+    },
+    "P3": {
+      "x": 5,
+      "y": 87,
+      "rotation": 90,
+      "bbox": [
+        1.0,
+        80.0,
+        9.0,
+        94.0
+      ],
+      "fixed": true,
+      "group": "IO_EXT",
+      "placeholder": true
+    },
+    "P4": {
+      "x": 5,
+      "y": 29,
+      "rotation": 90,
+      "bbox": [
+        1.0,
+        25.0,
+        9.0,
+        33.0
+      ],
+      "fixed": true,
+      "group": "IO_EXT",
+      "placeholder": true
+    },
+    "S1": {
+      "x": 19,
+      "y": 56.5,
+      "rotation": 0,
+      "bbox": [
+        15.5,
+        54.5,
+        22.5,
+        58.5
+      ],
+      "fixed": true,
+      "group": "MCU",
+      "placeholder": true
+    },
+    "S2": {
+      "x": 29,
+      "y": 56.5,
+      "rotation": 0,
+      "bbox": [
+        25.5,
+        54.5,
+        32.5,
+        58.5
+      ],
+      "fixed": true,
+      "group": "MCU",
+      "placeholder": true
+    },
+    "P7": {
+      "x": 17,
+      "y": 95,
+      "rotation": 0,
+      "bbox": [
+        13.0,
+        91.0,
+        21.0,
+        99.0
+      ],
+      "fixed": true,
+      "group": "GAP1",
+      "placeholder": true
+    },
+    "P8": {
+      "x": 28,
+      "y": 95,
+      "rotation": 0,
+      "bbox": [
+        24.0,
+        91.0,
+        32.0,
+        99.0
+      ],
+      "fixed": true,
+      "group": "GAP1",
+      "placeholder": true
+    },
+    "P5": {
+      "x": 44,
+      "y": 95,
+      "rotation": 0,
+      "bbox": [
+        38.0,
+        91.0,
+        50.0,
+        99.0
+      ],
+      "fixed": true,
+      "group": "GAP2",
+      "placeholder": true
+    },
+    "P6": {
+      "x": 65,
+      "y": 95,
+      "rotation": 0,
+      "bbox": [
+        60.0,
+        91.0,
+        70.0,
+        99.0
+      ],
+      "fixed": true,
+      "group": "RIBBON",
+      "placeholder": true
+    },
+    "U13": {
+      "x": 22,
+      "y": 77,
+      "rotation": 0,
+      "bbox": [
+        19.95,
+        75.3,
+        24.05,
+        78.7
+      ],
+      "fixed": true,
+      "group": "GAP1",
+      "placeholder": false
+    },
+    "U14": {
+      "x": 44,
+      "y": 77,
+      "rotation": 0,
+      "bbox": [
+        41.95,
+        75.3,
+        46.05,
+        78.7
+      ],
+      "fixed": true,
+      "group": "GAP2",
+      "placeholder": false
+    },
+    "U15": {
+      "x": 65,
+      "y": 77,
+      "rotation": 0,
+      "bbox": [
+        62.95,
+        75.3,
+        67.05,
+        78.7
+      ],
+      "fixed": true,
+      "group": "RIBBON",
+      "placeholder": false
+    },
+    "RV1": {
+      "x": 17,
+      "y": 86,
+      "rotation": 0,
+      "bbox": [
+        9.44,
+        83.34,
+        19.48,
+        88.67
+      ],
+      "fixed": true,
+      "group": "GAP1",
+      "placeholder": false
+    },
+    "RV4": {
+      "x": 28,
+      "y": 86,
+      "rotation": 0,
+      "bbox": [
+        20.44,
+        83.34,
+        30.48,
+        88.67
+      ],
+      "fixed": true,
+      "group": "GAP1",
+      "placeholder": false
+    },
+    "RV2": {
+      "x": 39,
+      "y": 86,
+      "rotation": 0,
+      "bbox": [
+        31.44,
+        83.34,
+        41.48,
+        88.67
+      ],
+      "fixed": true,
+      "group": "GAP2",
+      "placeholder": false
+    },
+    "RV5": {
+      "x": 50,
+      "y": 86,
+      "rotation": 0,
+      "bbox": [
+        42.44,
+        83.34,
+        52.48,
+        88.67
+      ],
+      "fixed": true,
+      "group": "GAP2",
+      "placeholder": false
+    },
+    "RV3": {
+      "x": 61,
+      "y": 86,
+      "rotation": 0,
+      "bbox": [
+        53.44,
+        83.34,
+        63.48,
+        88.67
+      ],
+      "fixed": true,
+      "group": "RIBBON",
+      "placeholder": false
+    },
+    "RV6": {
+      "x": 72,
+      "y": 86,
+      "rotation": 0,
+      "bbox": [
+        64.44,
+        83.34,
+        74.48,
+        88.67
+      ],
+      "fixed": true,
+      "group": "RIBBON",
+      "placeholder": false
+    },
+    "C68": {
+      "x": 64,
+      "y": 52,
+      "rotation": 0,
+      "bbox": [
+        62.3,
+        51.02,
+        65.7,
+        52.98
+      ],
+      "fixed": true,
+      "group": "IO16",
+      "placeholder": false
+    },
+    "C69": {
+      "x": 64,
+      "y": 49,
+      "rotation": 0,
+      "bbox": [
+        62.3,
+        48.02,
+        65.7,
+        49.98
+      ],
+      "fixed": true,
+      "group": "IO16",
+      "placeholder": false
+    },
+    "C67": {
+      "x": 26.5,
+      "y": 76,
+      "rotation": 0,
+      "bbox": [
+        24.8,
+        75.02,
+        28.2,
+        76.98
+      ],
+      "fixed": true,
+      "group": "GAP1",
+      "placeholder": false
+    },
+    "C66": {
+      "x": 48.5,
+      "y": 76,
+      "rotation": 0,
+      "bbox": [
+        46.8,
+        75.02,
+        50.2,
+        76.98
+      ],
+      "fixed": true,
+      "group": "GAP2",
+      "placeholder": false
+    },
+    "C65": {
+      "x": 69.5,
+      "y": 76,
+      "rotation": 0,
+      "bbox": [
+        67.8,
+        75.02,
+        71.2,
+        76.98
+      ],
+      "fixed": true,
+      "group": "RIBBON",
+      "placeholder": false
+    },
+    "C13": {
+      "x": 14,
+      "y": 52,
+      "rotation": 0,
+      "bbox": [
+        12.3,
+        51.02,
+        15.7,
+        52.98
+      ],
+      "fixed": true,
+      "group": "MCU",
+      "placeholder": false
+    },
+    "C14": {
+      "x": 14,
+      "y": 49.5,
+      "rotation": 0,
+      "bbox": [
+        12.3,
+        48.52,
+        15.7,
+        50.48
+      ],
+      "fixed": true,
+      "group": "MCU",
+      "placeholder": false
+    },
+    "C17": {
+      "x": 52,
+      "y": 22,
+      "rotation": 270,
+      "bbox": [
+        51.02,
+        20.3,
+        52.98,
+        23.7
+      ],
+      "fixed": true,
+      "group": "ETHERNET",
+      "placeholder": false
+    },
+    "C18": {
+      "x": 55,
+      "y": 22,
+      "rotation": 270,
+      "bbox": [
+        54.02,
+        20.3,
+        55.98,
+        23.7
+      ],
+      "fixed": true,
+      "group": "ETHERNET",
+      "placeholder": false
+    },
+    "C19": {
+      "x": 58,
+      "y": 22,
+      "rotation": 270,
+      "bbox": [
+        57.02,
+        20.3,
+        58.98,
+        23.7
+      ],
+      "fixed": true,
+      "group": "ETHERNET",
+      "placeholder": false
+    },
+    "C20": {
+      "x": 46.5,
+      "y": 27,
+      "rotation": 0,
+      "bbox": [
+        44.8,
+        26.02,
+        48.2,
+        27.98
+      ],
+      "fixed": true,
+      "group": "ETHERNET",
+      "placeholder": false
+    },
+    "C21": {
+      "x": 46.5,
+      "y": 30,
+      "rotation": 0,
+      "bbox": [
+        44.8,
+        29.02,
+        48.2,
+        30.98
+      ],
+      "fixed": true,
+      "group": "ETHERNET",
+      "placeholder": false
+    },
+    "C22": {
+      "x": 46.5,
+      "y": 33,
+      "rotation": 0,
+      "bbox": [
+        44.8,
+        32.02,
+        48.2,
+        33.98
+      ],
+      "fixed": true,
+      "group": "ETHERNET",
+      "placeholder": false
+    },
+    "C29": {
+      "x": 51,
+      "y": 39,
+      "rotation": 90,
+      "bbox": [
+        50.02,
+        37.3,
+        51.98,
+        40.7
+      ],
+      "fixed": true,
+      "group": "ETHERNET",
+      "placeholder": false
+    },
+    "C32": {
+      "x": 55,
+      "y": 43,
+      "rotation": 0,
+      "bbox": [
+        53.3,
+        42.02,
+        56.7,
+        43.98
+      ],
+      "fixed": true,
+      "group": "ETHERNET",
+      "placeholder": false
+    },
+    "C24": {
+      "x": 104.4,
+      "y": 63,
+      "rotation": 180,
+      "bbox": [
+        102.7,
+        62.02,
+        106.1,
+        63.98
+      ],
+      "fixed": true,
+      "group": "MOTOR",
+      "placeholder": false
+    },
+    "C25": {
+      "x": 95.5,
+      "y": 64,
+      "rotation": 0,
+      "bbox": [
+        93.0,
+        59.75,
+        101.5,
+        68.25
+      ],
+      "fixed": true,
+      "group": "MOTOR",
+      "placeholder": false
+    },
+    "C26": {
+      "x": 104.4,
+      "y": 69,
+      "rotation": 180,
+      "bbox": [
+        102.7,
+        68.02,
+        106.1,
+        69.98
+      ],
+      "fixed": true,
+      "group": "MOTOR",
+      "placeholder": false
+    },
+    "C50": {
+      "x": 104.4,
+      "y": 73,
+      "rotation": 180,
+      "bbox": [
+        102.7,
+        72.02,
+        106.1,
+        73.98
+      ],
+      "fixed": true,
+      "group": "MOTOR",
+      "placeholder": false
+    },
+    "C51": {
+      "x": 104.4,
+      "y": 82,
+      "rotation": 180,
+      "bbox": [
+        102.7,
+        81.02,
+        106.1,
+        82.98
+      ],
+      "fixed": true,
+      "group": "MOTOR",
+      "placeholder": false
+    },
+    "F1": {
+      "x": 100,
+      "y": 49,
+      "rotation": 0,
+      "bbox": [
+        96.31,
+        47.17,
+        103.69,
+        50.83
+      ],
+      "fixed": true,
+      "group": "MOTOR",
+      "placeholder": false
+    },
+    "C9": {
+      "x": 99.5,
+      "y": 14,
+      "rotation": 0,
+      "bbox": [
+        97.8,
+        13.02,
+        101.2,
+        14.98
+      ],
+      "fixed": true,
+      "group": "POWER",
+      "placeholder": false
+    },
+    "C10": {
+      "x": 96,
+      "y": 17,
+      "rotation": 0,
+      "bbox": [
+        94.3,
+        16.02,
+        97.7,
+        17.98
+      ],
+      "fixed": true,
+      "group": "POWER",
+      "placeholder": false
+    },
+    "C1": {
+      "x": 88.75,
+      "y": 23,
+      "rotation": 90,
+      "bbox": [
+        87.77,
+        21.3,
+        89.73,
+        24.7
+      ],
+      "fixed": true,
+      "group": "POWER",
+      "placeholder": false
+    },
+    "C4": {
+      "x": 83,
+      "y": 43.5,
+      "rotation": 0,
+      "bbox": [
+        81.3,
+        42.52,
+        84.7,
+        44.48
+      ],
+      "fixed": true,
+      "group": "POWER",
+      "placeholder": false
+    },
+    "C5": {
+      "x": 83,
+      "y": 32.5,
+      "rotation": 0,
+      "bbox": [
+        81.3,
+        31.52,
+        84.7,
+        33.48
+      ],
+      "fixed": true,
+      "group": "POWER",
+      "placeholder": false
+    },
+    "RV7": {
+      "x": 90.0,
+      "y": 66.0,
+      "rotation": 0,
+      "bbox": [
+        82.44,
+        63.34,
+        92.48,
+        68.67
+      ],
+      "fixed": false,
+      "group": "MOTOR",
+      "placeholder": false
+    },
+    "D1": {
+      "x": 95.5,
+      "y": 28.5,
+      "rotation": 0,
+      "bbox": [
+        91.7,
+        26.22,
+        99.31,
+        30.78
+      ],
+      "fixed": false,
+      "group": "POWER",
+      "placeholder": false
+    },
+    "D7": {
+      "x": 25.0,
+      "y": 15.5,
+      "rotation": 0,
+      "bbox": [
+        21.35,
+        13.25,
+        28.65,
+        17.75
+      ],
+      "fixed": false,
+      "group": "RS232",
+      "placeholder": false
+    },
+    "D8": {
+      "x": 33.0,
+      "y": 15.5,
+      "rotation": 0,
+      "bbox": [
+        29.35,
+        13.25,
+        36.65,
+        17.75
+      ],
+      "fixed": false,
+      "group": "RS232",
+      "placeholder": false
+    },
+    "R11": {
+      "x": 104.0,
+      "y": 57.5,
+      "rotation": 90,
+      "bbox": [
+        102.07,
+        53.67,
+        105.93,
+        61.33
+      ],
+      "fixed": false,
+      "group": "MOTOR",
+      "placeholder": false
+    },
+    "R12": {
+      "x": 110.5,
+      "y": 53.5,
+      "rotation": 0,
+      "bbox": [
+        106.67,
+        51.57,
+        114.33,
+        55.43
+      ],
+      "fixed": false,
+      "group": "MOTOR",
+      "placeholder": false
+    },
+    "D10": {
+      "x": 107.0,
+      "y": 31.5,
+      "rotation": 90,
+      "bbox": [
+        105.25,
+        28.0,
+        108.75,
+        35.0
+      ],
+      "fixed": false,
+      "group": "POWER",
+      "placeholder": false
+    },
+    "D3": {
+      "x": 6.5,
+      "y": 19.5,
+      "rotation": 0,
+      "bbox": [
+        3.0,
+        17.75,
+        10.0,
+        21.25
+      ],
+      "fixed": false,
+      "group": "USB_HOST",
+      "placeholder": false
+    },
+    "D5": {
+      "x": 73.0,
+      "y": 17.0,
+      "rotation": 0,
+      "bbox": [
+        69.5,
+        15.25,
+        76.5,
+        18.75
+      ],
+      "fixed": false,
+      "group": "USB_DEBUG",
+      "placeholder": false
+    },
+    "D11": {
+      "x": 101.5,
+      "y": 41.5,
+      "rotation": 0,
+      "bbox": [
+        98.0,
+        39.75,
+        105.0,
+        43.25
+      ],
+      "fixed": false,
+      "group": "POWER",
+      "placeholder": false
+    },
+    "Q3": {
+      "x": 27.0,
+      "y": 64.5,
+      "rotation": 90,
+      "bbox": [
+        25.3,
+        62.57,
+        28.7,
+        66.43
+      ],
+      "fixed": false,
+      "group": "IO_EXT",
+      "placeholder": false
+    },
+    "Q6": {
+      "x": 77.0,
+      "y": 85.0,
+      "rotation": 0,
+      "bbox": [
+        75.07,
+        83.3,
+        78.93,
+        86.7
+      ],
+      "fixed": false,
+      "group": "PRINT",
+      "placeholder": false
+    },
+    "Q2": {
+      "x": 35.0,
+      "y": 62.5,
+      "rotation": 0,
+      "bbox": [
+        33.07,
+        60.8,
+        36.93,
+        64.2
+      ],
+      "fixed": false,
+      "group": "IO_EXT",
+      "placeholder": false
+    },
+    "Q4": {
+      "x": 33.5,
+      "y": 66.5,
+      "rotation": 0,
+      "bbox": [
+        31.57,
+        64.8,
+        35.43,
+        68.2
+      ],
+      "fixed": false,
+      "group": "IO_EXT",
+      "placeholder": false
+    },
+    "Q5": {
+      "x": 87.5,
+      "y": 78.5,
+      "rotation": 0,
+      "bbox": [
+        85.57,
+        76.8,
+        89.43,
+        80.2
+      ],
+      "fixed": false,
+      "group": "PRINT",
+      "placeholder": false
+    },
+    "D2": {
+      "x": 87.0,
+      "y": 82.0,
+      "rotation": 0,
+      "bbox": [
+        84.35,
+        80.9,
+        89.65,
+        83.1
+      ],
+      "fixed": false,
+      "group": "PRINT",
+      "placeholder": false
+    },
+    "D4": {
+      "x": 28.0,
+      "y": 61.0,
+      "rotation": 0,
+      "bbox": [
+        25.35,
+        59.9,
+        30.65,
+        62.1
+      ],
+      "fixed": false,
+      "group": "IO_EXT",
+      "placeholder": false
+    },
+    "TP1": {
+      "x": 103.5,
+      "y": 66.0,
+      "rotation": 0,
+      "bbox": [
+        102.0,
+        64.5,
+        105.0,
+        67.5
+      ],
+      "fixed": false,
+      "group": "MOTOR",
+      "placeholder": false
+    },
+    "TP2": {
+      "x": 104.5,
+      "y": 76.0,
+      "rotation": 0,
+      "bbox": [
+        103.0,
+        74.5,
+        106.0,
+        77.5
+      ],
+      "fixed": false,
+      "group": "MOTOR",
+      "placeholder": false
+    },
+    "TP3": {
+      "x": 100.0,
+      "y": 57.5,
+      "rotation": 0,
+      "bbox": [
+        98.5,
+        56.0,
+        101.5,
+        59.0
+      ],
+      "fixed": false,
+      "group": "MOTOR",
+      "placeholder": false
+    },
+    "TP4": {
+      "x": 108.5,
+      "y": 89.0,
+      "rotation": 0,
+      "bbox": [
+        107.0,
+        87.5,
+        110.0,
+        90.5
+      ],
+      "fixed": false,
+      "group": "MOTOR",
+      "placeholder": false
+    },
+    "C15": {
+      "x": 24.0,
+      "y": 56.0,
+      "rotation": 90,
+      "bbox": [
+        23.02,
+        54.3,
+        24.98,
+        57.7
+      ],
+      "fixed": false,
+      "group": "MCU",
+      "placeholder": false
+    },
+    "C3": {
+      "x": 101.5,
+      "y": 30.0,
+      "rotation": 0,
+      "bbox": [
+        99.8,
+        29.02,
+        103.2,
+        30.98
+      ],
+      "fixed": false,
+      "group": "POWER",
+      "placeholder": false
+    },
+    "C16": {
+      "x": 34.0,
+      "y": 56.0,
+      "rotation": 90,
+      "bbox": [
+        33.02,
+        54.3,
+        34.98,
+        57.7
+      ],
+      "fixed": false,
+      "group": "MCU",
+      "placeholder": false
+    },
+    "C30": {
+      "x": 60.5,
+      "y": 22.5,
+      "rotation": 90,
+      "bbox": [
+        59.52,
+        20.8,
+        61.48,
+        24.2
+      ],
+      "fixed": false,
+      "group": "ETHERNET",
+      "placeholder": false
+    },
+    "C35": {
+      "x": 86.0,
+      "y": 92.0,
+      "rotation": 0,
+      "bbox": [
+        84.3,
+        91.02,
+        87.7,
+        92.98
+      ],
+      "fixed": false,
+      "group": "PRINT",
+      "placeholder": false
+    },
+    "C36": {
+      "x": 61.5,
+      "y": 26.5,
+      "rotation": 90,
+      "bbox": [
+        60.52,
+        24.8,
+        62.48,
+        28.2
+      ],
+      "fixed": false,
+      "group": "ETHERNET",
+      "placeholder": false
+    },
+    "C58": {
+      "x": 83.5,
+      "y": 88.5,
+      "rotation": 90,
+      "bbox": [
+        82.52,
+        86.8,
+        84.48,
+        90.2
+      ],
+      "fixed": false,
+      "group": "PRINT",
+      "placeholder": false
+    },
+    "C12": {
+      "x": 22.5,
+      "y": 20.0,
+      "rotation": 90,
+      "bbox": [
+        21.52,
+        18.3,
+        23.48,
+        21.7
+      ],
+      "fixed": false,
+      "group": "RS232",
+      "placeholder": false
+    },
+    "C37": {
+      "x": 63.0,
+      "y": 21.0,
+      "rotation": 90,
+      "bbox": [
+        62.02,
+        19.3,
+        63.98,
+        22.7
+      ],
+      "fixed": false,
+      "group": "ETHERNET",
+      "placeholder": false
+    },
+    "C48": {
+      "x": 33.5,
+      "y": 20.5,
+      "rotation": 90,
+      "bbox": [
+        32.52,
+        18.8,
+        34.48,
+        22.2
+      ],
+      "fixed": false,
+      "group": "RS232",
+      "placeholder": false
+    },
+    "C39": {
+      "x": 49.5,
+      "y": 21.0,
+      "rotation": 90,
+      "bbox": [
+        48.52,
+        19.3,
+        50.48,
+        22.7
+      ],
+      "fixed": false,
+      "group": "ETHERNET",
+      "placeholder": false
+    },
+    "C70": {
+      "x": 21.0,
+      "y": 82.0,
+      "rotation": 0,
+      "bbox": [
+        19.3,
+        81.02,
+        22.7,
+        82.98
+      ],
+      "fixed": false,
+      "group": "GAP1",
+      "placeholder": false
+    },
+    "C71": {
+      "x": 43.5,
+      "y": 82.0,
+      "rotation": 0,
+      "bbox": [
+        41.8,
+        81.02,
+        45.2,
+        82.98
+      ],
+      "fixed": false,
+      "group": "GAP2",
+      "placeholder": false
+    },
+    "C72": {
+      "x": 64.5,
+      "y": 82.0,
+      "rotation": 0,
+      "bbox": [
+        62.8,
+        81.02,
+        66.2,
+        82.98
+      ],
+      "fixed": false,
+      "group": "RIBBON",
+      "placeholder": false
+    },
+    "C11": {
+      "x": 33.5,
+      "y": 24.5,
+      "rotation": 90,
+      "bbox": [
+        32.52,
+        22.8,
+        34.48,
+        26.2
+      ],
+      "fixed": false,
+      "group": "RS232",
+      "placeholder": false
+    },
+    "C40": {
+      "x": 48.5,
+      "y": 36.5,
+      "rotation": 90,
+      "bbox": [
+        47.52,
+        34.8,
+        49.48,
+        38.2
+      ],
+      "fixed": false,
+      "group": "ETHERNET",
+      "placeholder": false
+    },
+    "C41": {
+      "x": 46.0,
+      "y": 36.5,
+      "rotation": 90,
+      "bbox": [
+        45.02,
+        34.8,
+        46.98,
+        38.2
+      ],
+      "fixed": false,
+      "group": "ETHERNET",
+      "placeholder": false
+    },
+    "C49": {
+      "x": 22.5,
+      "y": 24.0,
+      "rotation": 90,
+      "bbox": [
+        21.52,
+        22.3,
+        23.48,
+        25.7
+      ],
+      "fixed": false,
+      "group": "RS232",
+      "placeholder": false
+    },
+    "C31": {
+      "x": 47.5,
+      "y": 24.5,
+      "rotation": 0,
+      "bbox": [
+        45.8,
+        23.52,
+        49.2,
+        25.48
+      ],
+      "fixed": false,
+      "group": "ETHERNET",
+      "placeholder": false
+    },
+    "C38": {
+      "x": 47.0,
+      "y": 21.0,
+      "rotation": 90,
+      "bbox": [
+        46.02,
+        19.3,
+        47.98,
+        22.7
+      ],
+      "fixed": false,
+      "group": "ETHERNET",
+      "placeholder": false
+    },
+    "C42": {
+      "x": 44.0,
+      "y": 23.0,
+      "rotation": 90,
+      "bbox": [
+        43.02,
+        21.3,
+        44.98,
+        24.7
+      ],
+      "fixed": false,
+      "group": "ETHERNET",
+      "placeholder": false
+    },
+    "C43": {
+      "x": 61.5,
+      "y": 30.5,
+      "rotation": 90,
+      "bbox": [
+        60.52,
+        28.8,
+        62.48,
+        32.2
+      ],
+      "fixed": false,
+      "group": "ETHERNET",
+      "placeholder": false
+    },
+    "C44": {
+      "x": 39.5,
+      "y": 15.0,
+      "rotation": 0,
+      "bbox": [
+        37.8,
+        14.02,
+        41.2,
+        15.98
+      ],
+      "fixed": false,
+      "group": "RS232",
+      "placeholder": false
+    },
+    "C45": {
+      "x": 43.0,
+      "y": 15.0,
+      "rotation": 90,
+      "bbox": [
+        42.02,
+        13.3,
+        43.98,
+        16.7
+      ],
+      "fixed": false,
+      "group": "RS232",
+      "placeholder": false
+    },
+    "C46": {
+      "x": 46.0,
+      "y": 40.0,
+      "rotation": 0,
+      "bbox": [
+        44.3,
+        39.02,
+        47.7,
+        40.98
+      ],
+      "fixed": false,
+      "group": "ETHERNET",
+      "placeholder": false
+    },
+    "C47": {
+      "x": 64.0,
+      "y": 25.0,
+      "rotation": 90,
+      "bbox": [
+        63.02,
+        23.3,
+        64.98,
+        26.7
+      ],
+      "fixed": false,
+      "group": "ETHERNET",
+      "placeholder": false
+    },
+    "C52": {
+      "x": 117.0,
+      "y": 24.0,
+      "rotation": 0,
+      "bbox": [
+        115.3,
+        23.02,
+        118.7,
+        24.98
+      ],
+      "fixed": false,
+      "group": "POWER",
+      "placeholder": false
+    },
+    "C53": {
+      "x": 113.0,
+      "y": 24.0,
+      "rotation": 0,
+      "bbox": [
+        111.3,
+        23.02,
+        114.7,
+        24.98
+      ],
+      "fixed": false,
+      "group": "POWER",
+      "placeholder": false
+    },
+    "C54": {
+      "x": 103.0,
+      "y": 45.0,
+      "rotation": 0,
+      "bbox": [
+        101.3,
+        44.02,
+        104.7,
+        45.98
+      ],
+      "fixed": false,
+      "group": "POWER",
+      "placeholder": false
+    },
+    "C55": {
+      "x": 116.5,
+      "y": 21.5,
+      "rotation": 0,
+      "bbox": [
+        114.8,
+        20.52,
+        118.2,
+        22.48
+      ],
+      "fixed": false,
+      "group": "POWER",
+      "placeholder": false
+    },
+    "C56": {
+      "x": 75.0,
+      "y": 30.0,
+      "rotation": 0,
+      "bbox": [
+        73.3,
+        29.02,
+        76.7,
+        30.98
+      ],
+      "fixed": false,
+      "group": "USB_DEBUG",
+      "placeholder": false
+    },
+    "C57": {
+      "x": 78.5,
+      "y": 30.0,
+      "rotation": 90,
+      "bbox": [
+        77.52,
+        28.3,
+        79.48,
+        31.7
+      ],
+      "fixed": false,
+      "group": "USB_DEBUG",
+      "placeholder": false
+    },
+    "C59": {
+      "x": 39.5,
+      "y": 60.0,
+      "rotation": 0,
+      "bbox": [
+        37.8,
+        59.02,
+        41.2,
+        60.98
+      ],
+      "fixed": false,
+      "group": "IO_EXT",
+      "placeholder": false
+    },
+    "C60": {
+      "x": 43.0,
+      "y": 60.0,
+      "rotation": 90,
+      "bbox": [
+        42.02,
+        58.3,
+        43.98,
+        61.7
+      ],
+      "fixed": false,
+      "group": "IO_EXT",
+      "placeholder": false
+    },
+    "C61": {
+      "x": 12.5,
+      "y": 60.5,
+      "rotation": 90,
+      "bbox": [
+        11.52,
+        58.8,
+        13.48,
+        62.2
+      ],
+      "fixed": false,
+      "group": "IO_EXT",
+      "placeholder": false
+    },
+    "C62": {
+      "x": 12.5,
+      "y": 64.5,
+      "rotation": 90,
+      "bbox": [
+        11.52,
+        62.8,
+        13.48,
+        66.2
+      ],
+      "fixed": false,
+      "group": "IO_EXT",
+      "placeholder": false
+    },
+    "C63": {
+      "x": 90.0,
+      "y": 93.5,
+      "rotation": 0,
+      "bbox": [
+        88.3,
+        92.52,
+        91.7,
+        94.48
+      ],
+      "fixed": false,
+      "group": "PRINT",
+      "placeholder": false
+    },
+    "C64": {
+      "x": 94.0,
+      "y": 93.5,
+      "rotation": 0,
+      "bbox": [
+        92.3,
+        92.52,
+        95.7,
+        94.48
+      ],
+      "fixed": false,
+      "group": "PRINT",
+      "placeholder": false
+    },
+    "R118": {
+      "x": 95.5,
+      "y": 70.0,
+      "rotation": 0,
+      "bbox": [
+        93.82,
+        69.05,
+        97.18,
+        70.95
+      ],
+      "fixed": false,
+      "group": "MOTOR",
+      "placeholder": false
+    },
+    "R119": {
+      "x": 91.5,
+      "y": 70.0,
+      "rotation": 0,
+      "bbox": [
+        89.82,
+        69.05,
+        93.18,
+        70.95
+      ],
+      "fixed": false,
+      "group": "MOTOR",
+      "placeholder": false
+    },
+    "R2": {
+      "x": 93.0,
+      "y": 18.0,
+      "rotation": 90,
+      "bbox": [
+        92.05,
+        16.32,
+        93.95,
+        19.68
+      ],
+      "fixed": false,
+      "group": "POWER",
+      "placeholder": false
+    },
+    "R28": {
+      "x": 78.5,
+      "y": 23.0,
+      "rotation": 90,
+      "bbox": [
+        77.55,
+        21.32,
+        79.45,
+        24.68
+      ],
+      "fixed": false,
+      "group": "USB_DEBUG",
+      "placeholder": false
+    },
+    "R4": {
+      "x": 87.5,
+      "y": 75.5,
+      "rotation": 0,
+      "bbox": [
+        85.82,
+        74.55,
+        89.18,
+        76.45
+      ],
+      "fixed": false,
+      "group": "PRINT",
+      "placeholder": false
+    },
+    "R44": {
+      "x": 87.5,
+      "y": 73.0,
+      "rotation": 0,
+      "bbox": [
+        85.82,
+        72.05,
+        89.18,
+        73.95
+      ],
+      "fixed": false,
+      "group": "PRINT",
+      "placeholder": false
+    },
+    "R49": {
+      "x": 98.5,
+      "y": 84.0,
+      "rotation": 0,
+      "bbox": [
+        96.82,
+        83.05,
+        100.18,
+        84.95
+      ],
+      "fixed": false,
+      "group": "PRINT",
+      "placeholder": false
+    },
+    "R52": {
+      "x": 98.0,
+      "y": 87.0,
+      "rotation": 90,
+      "bbox": [
+        97.05,
+        85.32,
+        98.95,
+        88.68
+      ],
+      "fixed": false,
+      "group": "PRINT",
+      "placeholder": false
+    },
+    "R57": {
+      "x": 62.5,
+      "y": 34.0,
+      "rotation": 0,
+      "bbox": [
+        60.82,
+        33.05,
+        64.18,
+        34.95
+      ],
+      "fixed": false,
+      "group": "ETHERNET",
+      "placeholder": false
+    },
+    "R101": {
+      "x": 18.0,
+      "y": 81.0,
+      "rotation": 90,
+      "bbox": [
+        17.05,
+        79.32,
+        18.95,
+        82.68
+      ],
+      "fixed": false,
+      "group": "GAP1",
+      "placeholder": false
+    },
+    "R104": {
+      "x": 40.0,
+      "y": 81.0,
+      "rotation": 90,
+      "bbox": [
+        39.05,
+        79.32,
+        40.95,
+        82.68
+      ],
+      "fixed": false,
+      "group": "GAP2",
+      "placeholder": false
+    },
+    "R107": {
+      "x": 61.0,
+      "y": 81.0,
+      "rotation": 90,
+      "bbox": [
+        60.05,
+        79.32,
+        61.95,
+        82.68
+      ],
+      "fixed": false,
+      "group": "RIBBON",
+      "placeholder": false
+    },
+    "R45": {
+      "x": 81.0,
+      "y": 87.5,
+      "rotation": 90,
+      "bbox": [
+        80.05,
+        85.82,
+        81.95,
+        89.18
+      ],
+      "fixed": false,
+      "group": "PRINT",
+      "placeholder": false
+    },
+    "R5": {
+      "x": 104.5,
+      "y": 79.0,
+      "rotation": 0,
+      "bbox": [
+        102.82,
+        78.05,
+        106.18,
+        79.95
+      ],
+      "fixed": false,
+      "group": "MOTOR",
+      "placeholder": false
+    },
+    "R6": {
+      "x": 99.5,
+      "y": 70.0,
+      "rotation": 0,
+      "bbox": [
+        97.82,
+        69.05,
+        101.18,
+        70.95
+      ],
+      "fixed": false,
+      "group": "MOTOR",
+      "placeholder": false
+    },
+    "R60": {
+      "x": 64.0,
+      "y": 29.0,
+      "rotation": 90,
+      "bbox": [
+        63.05,
+        27.32,
+        64.95,
+        30.68
+      ],
+      "fixed": false,
+      "group": "ETHERNET",
+      "placeholder": false
+    },
+    "R62": {
+      "x": 65.5,
+      "y": 21.0,
+      "rotation": 90,
+      "bbox": [
+        64.55,
+        19.32,
+        66.45,
+        22.68
+      ],
+      "fixed": false,
+      "group": "ETHERNET",
+      "placeholder": false
+    },
+    "R7": {
+      "x": 104.5,
+      "y": 84.5,
+      "rotation": 0,
+      "bbox": [
+        102.82,
+        83.55,
+        106.18,
+        85.45
+      ],
+      "fixed": false,
+      "group": "MOTOR",
+      "placeholder": false
+    },
+    "R100": {
+      "x": 25.0,
+      "y": 82.0,
+      "rotation": 0,
+      "bbox": [
+        23.32,
+        81.05,
+        26.68,
+        82.95
+      ],
+      "fixed": false,
+      "group": "GAP1",
+      "placeholder": false
+    },
+    "R102": {
+      "x": 22.0,
+      "y": 74.0,
+      "rotation": 0,
+      "bbox": [
+        20.32,
+        73.05,
+        23.68,
+        74.95
+      ],
+      "fixed": false,
+      "group": "GAP1",
+      "placeholder": false
+    },
+    "R103": {
+      "x": 47.5,
+      "y": 82.0,
+      "rotation": 0,
+      "bbox": [
+        45.82,
+        81.05,
+        49.18,
+        82.95
+      ],
+      "fixed": false,
+      "group": "GAP2",
+      "placeholder": false
+    },
+    "R105": {
+      "x": 44.0,
+      "y": 74.0,
+      "rotation": 0,
+      "bbox": [
+        42.32,
+        73.05,
+        45.68,
+        74.95
+      ],
+      "fixed": false,
+      "group": "GAP2",
+      "placeholder": false
+    },
+    "R106": {
+      "x": 68.5,
+      "y": 82.0,
+      "rotation": 0,
+      "bbox": [
+        66.82,
+        81.05,
+        70.18,
+        82.95
+      ],
+      "fixed": false,
+      "group": "RIBBON",
+      "placeholder": false
+    },
+    "R108": {
+      "x": 65.5,
+      "y": 74.0,
+      "rotation": 0,
+      "bbox": [
+        63.82,
+        73.05,
+        67.18,
+        74.95
+      ],
+      "fixed": false,
+      "group": "RIBBON",
+      "placeholder": false
+    },
+    "R111": {
+      "x": 22.5,
+      "y": 91.0,
+      "rotation": 90,
+      "bbox": [
+        21.55,
+        89.32,
+        23.45,
+        92.68
+      ],
+      "fixed": false,
+      "group": "GAP1",
+      "placeholder": false
+    },
+    "R114": {
+      "x": 51.5,
+      "y": 91.5,
+      "rotation": 90,
+      "bbox": [
+        50.55,
+        89.82,
+        52.45,
+        93.18
+      ],
+      "fixed": false,
+      "group": "GAP2",
+      "placeholder": false
+    },
+    "R117": {
+      "x": 71.5,
+      "y": 91.5,
+      "rotation": 90,
+      "bbox": [
+        70.55,
+        89.82,
+        72.45,
+        93.18
+      ],
+      "fixed": false,
+      "group": "RIBBON",
+      "placeholder": false
+    },
+    "R18": {
+      "x": 27.0,
+      "y": 68.0,
+      "rotation": 0,
+      "bbox": [
+        25.32,
+        67.05,
+        28.68,
+        68.95
+      ],
+      "fixed": false,
+      "group": "IO_EXT",
+      "placeholder": false
+    },
+    "R19": {
+      "x": 12.5,
+      "y": 68.5,
+      "rotation": 90,
+      "bbox": [
+        11.55,
+        66.82,
+        13.45,
+        70.18
+      ],
+      "fixed": false,
+      "group": "IO_EXT",
+      "placeholder": false
+    },
+    "R23": {
+      "x": 14.5,
+      "y": 73.0,
+      "rotation": 0,
+      "bbox": [
+        12.82,
+        72.05,
+        16.18,
+        73.95
+      ],
+      "fixed": false,
+      "group": "IO_EXT",
+      "placeholder": false
+    },
+    "R39": {
+      "x": 14.0,
+      "y": 55.5,
+      "rotation": 90,
+      "bbox": [
+        13.05,
+        53.82,
+        14.95,
+        57.18
+      ],
+      "fixed": false,
+      "group": "MCU",
+      "placeholder": false
+    },
+    "R46": {
+      "x": 83.0,
+      "y": 84.5,
+      "rotation": 0,
+      "bbox": [
+        81.32,
+        83.55,
+        84.68,
+        85.45
+      ],
+      "fixed": false,
+      "group": "PRINT",
+      "placeholder": false
+    },
+    "R55": {
+      "x": 98.0,
+      "y": 93.5,
+      "rotation": 0,
+      "bbox": [
+        96.32,
+        92.55,
+        99.68,
+        94.45
+      ],
+      "fixed": false,
+      "group": "PRINT",
+      "placeholder": false
+    },
+    "R59": {
+      "x": 83.0,
+      "y": 92.5,
+      "rotation": 90,
+      "bbox": [
+        82.05,
+        90.82,
+        83.95,
+        94.18
+      ],
+      "fixed": false,
+      "group": "PRINT",
+      "placeholder": false
+    },
+    "R124": {
+      "x": 63.5,
+      "y": 55.5,
+      "rotation": 90,
+      "bbox": [
+        62.55,
+        53.82,
+        64.45,
+        57.18
+      ],
+      "fixed": false,
+      "group": "IO16",
+      "placeholder": false
+    },
+    "R125": {
+      "x": 60.5,
+      "y": 58.5,
+      "rotation": 0,
+      "bbox": [
+        58.82,
+        57.55,
+        62.18,
+        59.45
+      ],
+      "fixed": false,
+      "group": "IO16",
+      "placeholder": false
+    },
+    "R13": {
+      "x": 36.0,
+      "y": 20.0,
+      "rotation": 90,
+      "bbox": [
+        35.05,
+        18.32,
+        36.95,
+        21.68
+      ],
+      "fixed": false,
+      "group": "RS232",
+      "placeholder": false
+    },
+    "R14": {
+      "x": 36.0,
+      "y": 24.0,
+      "rotation": 90,
+      "bbox": [
+        35.05,
+        22.32,
+        36.95,
+        25.68
+      ],
+      "fixed": false,
+      "group": "RS232",
+      "placeholder": false
+    },
+    "R32": {
+      "x": 48.5,
+      "y": 79.5,
+      "rotation": 0,
+      "bbox": [
+        46.82,
+        78.55,
+        50.18,
+        80.45
+      ],
+      "fixed": false,
+      "group": "GAP2",
+      "placeholder": false
+    },
+    "R37": {
+      "x": 26.5,
+      "y": 79.0,
+      "rotation": 0,
+      "bbox": [
+        24.82,
+        78.05,
+        28.18,
+        79.95
+      ],
+      "fixed": false,
+      "group": "GAP1",
+      "placeholder": false
+    },
+    "R38": {
+      "x": 69.5,
+      "y": 79.5,
+      "rotation": 0,
+      "bbox": [
+        67.82,
+        78.55,
+        71.18,
+        80.45
+      ],
+      "fixed": false,
+      "group": "RIBBON",
+      "placeholder": false
+    },
+    "R40": {
+      "x": 36.5,
+      "y": 56.0,
+      "rotation": 90,
+      "bbox": [
+        35.55,
+        54.32,
+        37.45,
+        57.68
+      ],
+      "fixed": false,
+      "group": "MCU",
+      "placeholder": false
+    },
+    "R43": {
+      "x": 78.0,
+      "y": 88.0,
+      "rotation": 0,
+      "bbox": [
+        76.32,
+        87.05,
+        79.68,
+        88.95
+      ],
+      "fixed": false,
+      "group": "PRINT",
+      "placeholder": false
+    },
+    "R48": {
+      "x": 87.5,
+      "y": 70.5,
+      "rotation": 0,
+      "bbox": [
+        85.82,
+        69.55,
+        89.18,
+        71.45
+      ],
+      "fixed": false,
+      "group": "PRINT",
+      "placeholder": false
+    },
+    "R64": {
+      "x": 80.0,
+      "y": 90.5,
+      "rotation": 0,
+      "bbox": [
+        78.32,
+        89.55,
+        81.68,
+        91.45
+      ],
+      "fixed": false,
+      "group": "PRINT",
+      "placeholder": false
+    },
+    "R70": {
+      "x": 80.0,
+      "y": 93.0,
+      "rotation": 0,
+      "bbox": [
+        78.32,
+        92.05,
+        81.68,
+        93.95
+      ],
+      "fixed": false,
+      "group": "PRINT",
+      "placeholder": false
+    },
+    "R74": {
+      "x": 77.0,
+      "y": 91.0,
+      "rotation": 90,
+      "bbox": [
+        76.05,
+        89.32,
+        77.95,
+        92.68
+      ],
+      "fixed": false,
+      "group": "PRINT",
+      "placeholder": false
+    },
+    "R78": {
+      "x": 74.5,
+      "y": 91.0,
+      "rotation": 90,
+      "bbox": [
+        73.55,
+        89.32,
+        75.45,
+        92.68
+      ],
+      "fixed": false,
+      "group": "PRINT",
+      "placeholder": false
+    },
+    "R84": {
+      "x": 11.5,
+      "y": 19.0,
+      "rotation": 90,
+      "bbox": [
+        10.55,
+        17.32,
+        12.45,
+        20.68
+      ],
+      "fixed": false,
+      "group": "USB_HOST",
+      "placeholder": false
+    },
+    "R86": {
+      "x": 7.5,
+      "y": 23.0,
+      "rotation": 0,
+      "bbox": [
+        5.82,
+        22.05,
+        9.18,
+        23.95
+      ],
+      "fixed": false,
+      "group": "USB_HOST",
+      "placeholder": false
+    },
+    "R109": {
+      "x": 15.0,
+      "y": 82.0,
+      "rotation": 0,
+      "bbox": [
+        13.32,
+        81.05,
+        16.68,
+        82.95
+      ],
+      "fixed": false,
+      "group": "GAP1",
+      "placeholder": false
+    },
+    "R110": {
+      "x": 15.0,
+      "y": 79.5,
+      "rotation": 0,
+      "bbox": [
+        13.32,
+        78.55,
+        16.68,
+        80.45
+      ],
+      "fixed": false,
+      "group": "GAP1",
+      "placeholder": false
+    },
+    "R112": {
+      "x": 36.5,
+      "y": 91.0,
+      "rotation": 90,
+      "bbox": [
+        35.55,
+        89.32,
+        37.45,
+        92.68
+      ],
+      "fixed": false,
+      "group": "GAP2",
+      "placeholder": false
+    },
+    "R113": {
+      "x": 34.0,
+      "y": 91.0,
+      "rotation": 90,
+      "bbox": [
+        33.05,
+        89.32,
+        34.95,
+        92.68
+      ],
+      "fixed": false,
+      "group": "GAP2",
+      "placeholder": false
+    },
+    "R115": {
+      "x": 58.5,
+      "y": 91.0,
+      "rotation": 90,
+      "bbox": [
+        57.55,
+        89.32,
+        59.45,
+        92.68
+      ],
+      "fixed": false,
+      "group": "RIBBON",
+      "placeholder": false
+    },
+    "R116": {
+      "x": 56.0,
+      "y": 91.0,
+      "rotation": 90,
+      "bbox": [
+        55.05,
+        89.32,
+        56.95,
+        92.68
+      ],
+      "fixed": false,
+      "group": "RIBBON",
+      "placeholder": false
+    },
+    "R15": {
+      "x": 12.5,
+      "y": 76.0,
+      "rotation": 90,
+      "bbox": [
+        11.55,
+        74.32,
+        13.45,
+        77.68
+      ],
+      "fixed": false,
+      "group": "RFID",
+      "placeholder": false
+    },
+    "R16": {
+      "x": 15.0,
+      "y": 76.0,
+      "rotation": 90,
+      "bbox": [
+        14.05,
+        74.32,
+        15.95,
+        77.68
+      ],
+      "fixed": false,
+      "group": "RFID",
+      "placeholder": false
+    },
+    "R20": {
+      "x": 25.0,
+      "y": 72.0,
+      "rotation": 90,
+      "bbox": [
+        24.05,
+        70.32,
+        25.95,
+        73.68
+      ],
+      "fixed": false,
+      "group": "IO_EXT",
+      "placeholder": false
+    },
+    "R21": {
+      "x": 22.0,
+      "y": 71.5,
+      "rotation": 0,
+      "bbox": [
+        20.32,
+        70.55,
+        23.68,
+        72.45
+      ],
+      "fixed": false,
+      "group": "IO_EXT",
+      "placeholder": false
+    },
+    "R42": {
+      "x": 98.5,
+      "y": 90.0,
+      "rotation": 0,
+      "bbox": [
+        96.82,
+        89.05,
+        100.18,
+        90.95
+      ],
+      "fixed": false,
+      "group": "PRINT",
+      "placeholder": false
+    },
+    "R66": {
+      "x": 65.5,
+      "y": 33.0,
+      "rotation": 90,
+      "bbox": [
+        64.55,
+        31.32,
+        66.45,
+        34.68
+      ],
+      "fixed": false,
+      "group": "ETHERNET",
+      "placeholder": false
+    },
+    "R69": {
+      "x": 51.0,
+      "y": 42.5,
+      "rotation": 0,
+      "bbox": [
+        49.32,
+        41.55,
+        52.68,
+        43.45
+      ],
+      "fixed": false,
+      "group": "ETHERNET",
+      "placeholder": false
+    },
+    "R73": {
+      "x": 101.5,
+      "y": 92.5,
+      "rotation": 90,
+      "bbox": [
+        100.55,
+        90.82,
+        102.45,
+        94.18
+      ],
+      "fixed": false,
+      "group": "PRINT",
+      "placeholder": false
+    },
+    "R1": {
+      "x": 90.5,
+      "y": 18.0,
+      "rotation": 90,
+      "bbox": [
+        89.55,
+        16.32,
+        91.45,
+        19.68
+      ],
+      "fixed": false,
+      "group": "POWER",
+      "placeholder": false
+    },
+    "R10": {
+      "x": 100.5,
+      "y": 87.0,
+      "rotation": 90,
+      "bbox": [
+        99.55,
+        85.32,
+        101.45,
+        88.68
+      ],
+      "fixed": false,
+      "group": "PRINT",
+      "placeholder": false
+    },
+    "R121": {
+      "x": 97.0,
+      "y": 57.5,
+      "rotation": 90,
+      "bbox": [
+        96.05,
+        55.82,
+        97.95,
+        59.18
+      ],
+      "fixed": false,
+      "group": "MOTOR",
+      "placeholder": false
+    },
+    "R122": {
+      "x": 100.0,
+      "y": 54.5,
+      "rotation": 0,
+      "bbox": [
+        98.32,
+        53.55,
+        101.68,
+        55.45
+      ],
+      "fixed": false,
+      "group": "MOTOR",
+      "placeholder": false
+    },
+    "R123": {
+      "x": 94.5,
+      "y": 57.5,
+      "rotation": 90,
+      "bbox": [
+        93.55,
+        55.82,
+        95.45,
+        59.18
+      ],
+      "fixed": false,
+      "group": "MOTOR",
+      "placeholder": false
+    },
+    "R17": {
+      "x": 17.5,
+      "y": 72.0,
+      "rotation": 90,
+      "bbox": [
+        16.55,
+        70.32,
+        18.45,
+        73.68
+      ],
+      "fixed": false,
+      "group": "IO_EXT",
+      "placeholder": false
+    },
+    "R22": {
+      "x": 30.0,
+      "y": 66.5,
+      "rotation": 90,
+      "bbox": [
+        29.05,
+        64.82,
+        30.95,
+        68.18
+      ],
+      "fixed": false,
+      "group": "IO_EXT",
+      "placeholder": false
+    },
+    "R24": {
+      "x": 27.5,
+      "y": 72.5,
+      "rotation": 90,
+      "bbox": [
+        26.55,
+        70.82,
+        28.45,
+        74.18
+      ],
+      "fixed": false,
+      "group": "IO_EXT",
+      "placeholder": false
+    },
+    "R31": {
+      "x": 51.5,
+      "y": 82.0,
+      "rotation": 0,
+      "bbox": [
+        49.82,
+        81.05,
+        53.18,
+        82.95
+      ],
+      "fixed": false,
+      "group": "GAP2",
+      "placeholder": false
+    },
+    "R33": {
+      "x": 58.0,
+      "y": 82.0,
+      "rotation": 0,
+      "bbox": [
+        56.32,
+        81.05,
+        59.68,
+        82.95
+      ],
+      "fixed": false,
+      "group": "RIBBON",
+      "placeholder": false
+    },
+    "R34": {
+      "x": 29.0,
+      "y": 82.0,
+      "rotation": 0,
+      "bbox": [
+        27.32,
+        81.05,
+        30.68,
+        82.95
+      ],
+      "fixed": false,
+      "group": "GAP1",
+      "placeholder": false
+    },
+    "R35": {
+      "x": 37.0,
+      "y": 82.0,
+      "rotation": 0,
+      "bbox": [
+        35.32,
+        81.05,
+        38.68,
+        82.95
+      ],
+      "fixed": false,
+      "group": "GAP2",
+      "placeholder": false
+    },
+    "R36": {
+      "x": 18.5,
+      "y": 77.0,
+      "rotation": 90,
+      "bbox": [
+        17.55,
+        75.32,
+        19.45,
+        78.68
+      ],
+      "fixed": false,
+      "group": "GAP1",
+      "placeholder": false
+    },
+    "R41": {
+      "x": 61.5,
+      "y": 77.0,
+      "rotation": 90,
+      "bbox": [
+        60.55,
+        75.32,
+        62.45,
+        78.68
+      ],
+      "fixed": false,
+      "group": "RIBBON",
+      "placeholder": false
+    },
+    "R47": {
+      "x": 103.0,
+      "y": 87.5,
+      "rotation": 90,
+      "bbox": [
+        102.05,
+        85.82,
+        103.95,
+        89.18
+      ],
+      "fixed": false,
+      "group": "PRINT",
+      "placeholder": false
+    },
+    "R50": {
+      "x": 70.0,
+      "y": 72.5,
+      "rotation": 90,
+      "bbox": [
+        69.05,
+        70.82,
+        70.95,
+        74.18
+      ],
+      "fixed": false,
+      "group": "PRINT",
+      "placeholder": false
+    },
+    "R51": {
+      "x": 104.5,
+      "y": 90.5,
+      "rotation": 0,
+      "bbox": [
+        102.82,
+        89.55,
+        106.18,
+        91.45
+      ],
+      "fixed": false,
+      "group": "PRINT",
+      "placeholder": false
+    },
+    "R53": {
+      "x": 104.5,
+      "y": 93.0,
+      "rotation": 0,
+      "bbox": [
+        102.82,
+        92.05,
+        106.18,
+        93.95
+      ],
+      "fixed": false,
+      "group": "PRINT",
+      "placeholder": false
+    },
+    "R63": {
+      "x": 47.0,
+      "y": 42.5,
+      "rotation": 0,
+      "bbox": [
+        45.32,
+        41.55,
+        48.68,
+        43.45
+      ],
+      "fixed": false,
+      "group": "ETHERNET",
+      "placeholder": false
+    },
+    "R65": {
+      "x": 73.5,
+      "y": 94.5,
+      "rotation": 0,
+      "bbox": [
+        71.82,
+        93.55,
+        75.18,
+        95.45
+      ],
+      "fixed": false,
+      "group": "PRINT",
+      "placeholder": false
+    },
+    "R67": {
+      "x": 66.5,
+      "y": 25.5,
+      "rotation": 90,
+      "bbox": [
+        65.55,
+        23.82,
+        67.45,
+        27.18
+      ],
+      "fixed": false,
+      "group": "ETHERNET",
+      "placeholder": false
+    },
+    "R68": {
+      "x": 45.0,
+      "y": 18.0,
+      "rotation": 0,
+      "bbox": [
+        43.32,
+        17.05,
+        46.68,
+        18.95
+      ],
+      "fixed": false,
+      "group": "ETHERNET",
+      "placeholder": false
+    },
+    "R71": {
+      "x": 67.0,
+      "y": 28.5,
+      "rotation": 0,
+      "bbox": [
+        65.32,
+        27.55,
+        68.68,
+        29.45
+      ],
+      "fixed": false,
+      "group": "ETHERNET",
+      "placeholder": false
+    },
+    "R75": {
+      "x": 74.5,
+      "y": 97.5,
+      "rotation": 90,
+      "bbox": [
+        73.55,
+        95.82,
+        75.45,
+        99.18
+      ],
+      "fixed": false,
+      "group": "PRINT",
+      "placeholder": false
+    },
+    "R76": {
+      "x": 72.0,
+      "y": 97.5,
+      "rotation": 90,
+      "bbox": [
+        71.05,
+        95.82,
+        72.95,
+        99.18
+      ],
+      "fixed": false,
+      "group": "PRINT",
+      "placeholder": false
+    },
+    "R77": {
+      "x": 80.0,
+      "y": 68.0,
+      "rotation": 0,
+      "bbox": [
+        78.32,
+        67.05,
+        81.68,
+        68.95
+      ],
+      "fixed": false,
+      "group": "PRINT",
+      "placeholder": false
+    },
+    "R79": {
+      "x": 76.0,
+      "y": 68.0,
+      "rotation": 0,
+      "bbox": [
+        74.32,
+        67.05,
+        77.68,
+        68.95
+      ],
+      "fixed": false,
+      "group": "PRINT",
+      "placeholder": false
+    },
+    "R8": {
+      "x": 90.0,
+      "y": 62.0,
+      "rotation": 0,
+      "bbox": [
+        88.32,
+        61.05,
+        91.68,
+        62.95
+      ],
+      "fixed": false,
+      "group": "MOTOR",
+      "placeholder": false
+    },
+    "R81": {
+      "x": 43.0,
+      "y": 29.0,
+      "rotation": 90,
+      "bbox": [
+        42.05,
+        27.32,
+        43.95,
+        30.68
+      ],
+      "fixed": false,
+      "group": "ETHERNET",
+      "placeholder": false
+    },
+    "R82": {
+      "x": 90.0,
+      "y": 29.0,
+      "rotation": 90,
+      "bbox": [
+        89.05,
+        27.32,
+        90.95,
+        30.68
+      ],
+      "fixed": false,
+      "group": "POWER",
+      "placeholder": false
+    },
+    "R83": {
+      "x": 87.5,
+      "y": 29.0,
+      "rotation": 90,
+      "bbox": [
+        86.55,
+        27.32,
+        88.45,
+        30.68
+      ],
+      "fixed": false,
+      "group": "POWER",
+      "placeholder": false
+    },
+    "R85": {
+      "x": 69.5,
+      "y": 69.5,
+      "rotation": 0,
+      "bbox": [
+        67.82,
+        68.55,
+        71.18,
+        70.45
+      ],
+      "fixed": false,
+      "group": "PRINT",
+      "placeholder": false
+    },
+    "R87": {
+      "x": 63.5,
+      "y": 59.5,
+      "rotation": 90,
+      "bbox": [
+        62.55,
+        57.82,
+        64.45,
+        61.18
+      ],
+      "fixed": false,
+      "group": "IO16",
+      "placeholder": false
+    },
+    "R88": {
+      "x": 66.0,
+      "y": 55.5,
+      "rotation": 90,
+      "bbox": [
+        65.05,
+        53.82,
+        66.95,
+        57.18
+      ],
+      "fixed": false,
+      "group": "IO16",
+      "placeholder": false
+    },
+    "R89": {
+      "x": 66.5,
+      "y": 58.5,
+      "rotation": 0,
+      "bbox": [
+        64.82,
+        57.55,
+        68.18,
+        59.45
+      ],
+      "fixed": false,
+      "group": "IO16",
+      "placeholder": false
+    },
+    "R9": {
+      "x": 86.0,
+      "y": 62.0,
+      "rotation": 0,
+      "bbox": [
+        84.32,
+        61.05,
+        87.68,
+        62.95
+      ],
+      "fixed": false,
+      "group": "MOTOR",
+      "placeholder": false
+    },
+    "R90": {
+      "x": 66.5,
+      "y": 61.0,
+      "rotation": 0,
+      "bbox": [
+        64.82,
+        60.05,
+        68.18,
+        61.95
+      ],
+      "fixed": false,
+      "group": "IO16",
+      "placeholder": false
+    },
+    "R91": {
+      "x": 68.5,
+      "y": 55.0,
+      "rotation": 90,
+      "bbox": [
+        67.55,
+        53.32,
+        69.45,
+        56.68
+      ],
+      "fixed": false,
+      "group": "IO16",
+      "placeholder": false
+    },
+    "R92": {
+      "x": 60.0,
+      "y": 47.5,
+      "rotation": 0,
+      "bbox": [
+        58.32,
+        46.55,
+        61.68,
+        48.45
+      ],
+      "fixed": false,
+      "group": "IO16",
+      "placeholder": false
+    },
+    "R93": {
+      "x": 67.0,
+      "y": 51.0,
+      "rotation": 90,
+      "bbox": [
+        66.05,
+        49.32,
+        67.95,
+        52.68
+      ],
+      "fixed": false,
+      "group": "IO16",
+      "placeholder": false
+    },
+    "R94": {
+      "x": 64.0,
+      "y": 46.5,
+      "rotation": 0,
+      "bbox": [
+        62.32,
+        45.55,
+        65.68,
+        47.45
+      ],
+      "fixed": false,
+      "group": "IO16",
+      "placeholder": false
+    },
+    "R95": {
+      "x": 52.5,
+      "y": 51.5,
+      "rotation": 90,
+      "bbox": [
+        51.55,
+        49.82,
+        53.45,
+        53.18
+      ],
+      "fixed": false,
+      "group": "IO16",
+      "placeholder": false
+    },
+    "R96": {
+      "x": 55.5,
+      "y": 47.5,
+      "rotation": 0,
+      "bbox": [
+        53.82,
+        46.55,
+        57.18,
+        48.45
+      ],
+      "fixed": false,
+      "group": "IO16",
+      "placeholder": false
+    },
+    "LED1": {
+      "x": 103.5,
+      "y": 15.0,
+      "rotation": 0,
+      "bbox": [
+        101.82,
+        14.05,
+        105.18,
+        15.95
+      ],
+      "fixed": false,
+      "group": "POWER",
+      "placeholder": false
+    },
+    "R120": {
+      "x": 96.0,
+      "y": 54.5,
+      "rotation": 0,
+      "bbox": [
+        94.32,
+        53.55,
+        97.68,
+        55.45
+      ],
+      "fixed": false,
+      "group": "MOTOR",
+      "placeholder": false
+    },
+    "R126": {
+      "x": 52.5,
+      "y": 55.5,
+      "rotation": 90,
+      "bbox": [
+        51.55,
+        53.82,
+        53.45,
+        57.18
+      ],
+      "fixed": false,
+      "group": "IO16",
+      "placeholder": false
+    },
+    "R127": {
+      "x": 55.0,
+      "y": 58.5,
+      "rotation": 0,
+      "bbox": [
+        53.32,
+        57.55,
+        56.68,
+        59.45
+      ],
+      "fixed": false,
+      "group": "IO16",
+      "placeholder": false
+    },
+    "R128": {
+      "x": 52.0,
+      "y": 59.5,
+      "rotation": 90,
+      "bbox": [
+        51.05,
+        57.82,
+        52.95,
+        61.18
+      ],
+      "fixed": false,
+      "group": "IO16",
+      "placeholder": false
+    },
+    "R129": {
+      "x": 55.0,
+      "y": 61.0,
+      "rotation": 0,
+      "bbox": [
+        53.32,
+        60.05,
+        56.68,
+        61.95
+      ],
+      "fixed": false,
+      "group": "IO16",
+      "placeholder": false
+    },
+    "R130": {
+      "x": 50.0,
+      "y": 55.5,
+      "rotation": 90,
+      "bbox": [
+        49.05,
+        53.82,
+        50.95,
+        57.18
+      ],
+      "fixed": false,
+      "group": "IO16",
+      "placeholder": false
+    },
+    "R131": {
+      "x": 50.0,
+      "y": 51.5,
+      "rotation": 90,
+      "bbox": [
+        49.05,
+        49.82,
+        50.95,
+        53.18
+      ],
+      "fixed": false,
+      "group": "IO16",
+      "placeholder": false
+    },
+    "R132": {
+      "x": 51.5,
+      "y": 48.5,
+      "rotation": 0,
+      "bbox": [
+        49.82,
+        47.55,
+        53.18,
+        49.45
+      ],
+      "fixed": false,
+      "group": "IO16",
+      "placeholder": false
+    },
+    "R133": {
+      "x": 47.5,
+      "y": 53.0,
+      "rotation": 90,
+      "bbox": [
+        46.55,
+        51.32,
+        48.45,
+        54.68
+      ],
+      "fixed": false,
+      "group": "IO16",
+      "placeholder": false
+    },
+    "R3": {
+      "x": 107.5,
+      "y": 15.0,
+      "rotation": 0,
+      "bbox": [
+        105.82,
+        14.05,
+        109.18,
+        15.95
+      ],
+      "fixed": false,
+      "group": "POWER",
+      "placeholder": false
+    },
+    "R54": {
+      "x": 43.0,
+      "y": 33.0,
+      "rotation": 90,
+      "bbox": [
+        42.05,
+        31.32,
+        43.95,
+        34.68
+      ],
+      "fixed": false,
+      "group": "ETHERNET",
+      "placeholder": false
+    },
+    "R56": {
+      "x": 42.5,
+      "y": 26.0,
+      "rotation": 0,
+      "bbox": [
+        40.82,
+        25.05,
+        44.18,
+        26.95
+      ],
+      "fixed": false,
+      "group": "ETHERNET",
+      "placeholder": false
+    },
+    "R58": {
+      "x": 42.5,
+      "y": 36.0,
+      "rotation": 0,
+      "bbox": [
+        40.82,
+        35.05,
+        44.18,
+        36.95
+      ],
+      "fixed": false,
+      "group": "ETHERNET",
+      "placeholder": false
+    },
+    "R61": {
+      "x": 42.5,
+      "y": 39.0,
+      "rotation": 90,
+      "bbox": [
+        41.55,
+        37.32,
+        43.45,
+        40.68
+      ],
+      "fixed": false,
+      "group": "ETHERNET",
+      "placeholder": false
+    },
+    "R72": {
+      "x": 51.0,
+      "y": 45.0,
+      "rotation": 0,
+      "bbox": [
+        49.32,
+        44.05,
+        52.68,
+        45.95
+      ],
+      "fixed": false,
+      "group": "ETHERNET",
+      "placeholder": false
+    },
+    "R99": {
+      "x": 5.0,
+      "y": 50.5,
+      "rotation": 0,
+      "bbox": [
+        3.32,
+        49.55,
+        6.68,
+        51.45
+      ],
+      "fixed": false,
+      "group": "RFID",
+      "placeholder": false
+    },
+    "D6": {
+      "x": 75.5,
+      "y": 26.5,
+      "rotation": 0,
+      "bbox": [
+        73.9,
+        25.55,
+        77.1,
+        27.45
+      ],
+      "fixed": false,
+      "group": "USB_DEBUG",
+      "placeholder": false
+    },
+    "L4": {
+      "x": 58.0,
+      "y": 43.0,
+      "rotation": 90,
+      "bbox": [
+        57.15,
+        41.25,
+        58.85,
+        44.75
+      ],
+      "fixed": false,
+      "group": "ETHERNET",
+      "placeholder": false
+    },
+    "D12": {
+      "x": 73.5,
+      "y": 20.0,
+      "rotation": 0,
+      "bbox": [
+        72.85,
+        19.55,
+        74.15,
+        20.45
+      ],
+      "fixed": false,
+      "group": "USB_DEBUG",
+      "placeholder": false
+    },
+    "D13": {
+      "x": 75.0,
+      "y": 20.0,
+      "rotation": 90,
+      "bbox": [
+        74.55,
+        19.35,
+        75.45,
+        20.65
+      ],
+      "fixed": false,
+      "group": "USB_DEBUG",
+      "placeholder": false
+    },
+    "D15": {
+      "x": 10.0,
+      "y": 23.5,
+      "rotation": 90,
+      "bbox": [
+        9.55,
+        22.85,
+        10.45,
+        24.15
+      ],
+      "fixed": false,
+      "group": "USB_HOST",
+      "placeholder": false
+    },
+    "D16": {
+      "x": 10.0,
+      "y": 25.0,
+      "rotation": 0,
+      "bbox": [
+        9.35,
+        24.55,
+        10.65,
+        25.45
+      ],
+      "fixed": false,
+      "group": "USB_HOST",
+      "placeholder": false
+    },
+    "D14": {
+      "x": 7.5,
+      "y": 46.0,
+      "rotation": 0,
+      "bbox": [
+        6.85,
+        45.55,
+        8.15,
+        46.45
+      ],
+      "fixed": false,
+      "group": "USB_HOST",
+      "placeholder": false
+    },
+    "D9": {
+      "x": 71.0,
+      "y": 31.0,
+      "rotation": 0,
+      "bbox": [
+        70.35,
+        30.55,
+        71.65,
+        31.45
+      ],
+      "fixed": false,
+      "group": "USB_DEBUG",
+      "placeholder": false
+    }
+  },
+  "groups": {
+    "IO_EXT": [
+      "B1",
+      "C59",
+      "C60",
+      "C61",
+      "C62",
+      "D4",
+      "P3",
+      "P4",
+      "Q2",
+      "Q3",
+      "Q4",
+      "R17",
+      "R18",
+      "R19",
+      "R20",
+      "R21",
+      "R22",
+      "R23",
+      "R24"
+    ],
+    "POWER": [
+      "C1",
+      "C2",
+      "C3",
+      "C4",
+      "C5",
+      "C8",
+      "C9",
+      "C10",
+      "C28",
+      "C52",
+      "C53",
+      "C54",
+      "C55",
+      "D1",
+      "D10",
+      "D11",
+      "IC1",
+      "JDC1",
+      "L1",
+      "LED1",
+      "R1",
+      "R2",
+      "R3",
+      "R82",
+      "R83",
+      "SW1",
+      "U1"
+    ],
+    "PRINT": [
+      "C6",
+      "C35",
+      "C58",
+      "C63",
+      "C64",
+      "D2",
+      "H1",
+      "J2",
+      "Q1",
+      "Q5",
+      "Q6",
+      "R4",
+      "R10",
+      "R42",
+      "R43",
+      "R44",
+      "R45",
+      "R46",
+      "R47",
+      "R48",
+      "R49",
+      "R50",
+      "R51",
+      "R52",
+      "R53",
+      "R55",
+      "R59",
+      "R64",
+      "R65",
+      "R70",
+      "R73",
+      "R74",
+      "R75",
+      "R76",
+      "R77",
+      "R78",
+      "R79",
+      "R85",
+      "U8"
+    ],
+    "RS232": [
+      "C11",
+      "C12",
+      "C44",
+      "C45",
+      "C48",
+      "C49",
+      "D7",
+      "D8",
+      "R13",
+      "R14",
+      "U2"
+    ],
+    "MCU": [
+      "C13",
+      "C14",
+      "C15",
+      "C16",
+      "M1",
+      "R39",
+      "R40",
+      "S1",
+      "S2"
+    ],
+    "ETHERNET": [
+      "C17",
+      "C18",
+      "C19",
+      "C20",
+      "C21",
+      "C22",
+      "C29",
+      "C30",
+      "C31",
+      "C32",
+      "C36",
+      "C37",
+      "C38",
+      "C39",
+      "C40",
+      "C41",
+      "C42",
+      "C43",
+      "C46",
+      "C47",
+      "IC2",
+      "J4",
+      "L4",
+      "R54",
+      "R56",
+      "R57",
+      "R58",
+      "R60",
+      "R61",
+      "R62",
+      "R63",
+      "R66",
+      "R67",
+      "R68",
+      "R69",
+      "R71",
+      "R72",
+      "R81",
+      "U5",
+      "U12"
+    ],
+    "USB_DEBUG": [
+      "C56",
+      "C57",
+      "D5",
+      "D6",
+      "D9",
+      "D12",
+      "D13",
+      "PUSB1",
+      "R28",
+      "U4"
+    ],
+    "USB_HOST": [
+      "D3",
+      "D14",
+      "D15",
+      "D16",
+      "J3",
+      "R84",
+      "R86"
+    ],
+    "RFID": [
+      "P1",
+      "R15",
+      "R16",
+      "R99"
+    ],
+    "RIBBON": [
+      "C65",
+      "C72",
+      "P6",
+      "R33",
+      "R38",
+      "R41",
+      "R106",
+      "R107",
+      "R108",
+      "R115",
+      "R116",
+      "R117",
+      "RV3",
+      "RV6",
+      "U15"
+    ],
+    "GAP2": [
+      "C66",
+      "C71",
+      "P5",
+      "R31",
+      "R32",
+      "R35",
+      "R103",
+      "R104",
+      "R105",
+      "R112",
+      "R113",
+      "R114",
+      "RV2",
+      "RV5",
+      "U14"
+    ],
+    "GAP1": [
+      "C67",
+      "C70",
+      "P7",
+      "P8",
+      "R34",
+      "R36",
+      "R37",
+      "R100",
+      "R101",
+      "R102",
+      "R109",
+      "R110",
+      "R111",
+      "RV1",
+      "RV4",
+      "U13"
+    ],
+    "MOTOR": [
+      "C24",
+      "C25",
+      "C26",
+      "C50",
+      "C51",
+      "F1",
+      "P2",
+      "R5",
+      "R6",
+      "R7",
+      "R8",
+      "R9",
+      "R11",
+      "R12",
+      "R118",
+      "R119",
+      "R120",
+      "R121",
+      "R122",
+      "R123",
+      "RV7",
+      "TP1",
+      "TP2",
+      "TP3",
+      "TP4",
+      "U3"
+    ],
+    "IO16": [
+      "C68",
+      "C69",
+      "R87",
+      "R88",
+      "R89",
+      "R90",
+      "R91",
+      "R92",
+      "R93",
+      "R94",
+      "R95",
+      "R96",
+      "R124",
+      "R125",
+      "R126",
+      "R127",
+      "R128",
+      "R129",
+      "R130",
+      "R131",
+      "R132",
+      "R133",
+      "U9"
+    ]
+  },
+  "routes": 0,
+  "source_netlist": "C:\\Users\\Duong\\Documents\\Codex\\2026-12-08\\https-github-com-aklofas-kicad-happy\\outputs\\schematic-kicad-digital-sensors\\verification\\schematic.net.xml"
+}

@@ -1,0 +1,42 @@
+{
+  "board_sha256": "5c79f9c7ba8d80d709d7fd74bfd5b2839fbdbab99e2a16ac766de3946506a620",
+  "baseline": "409faa2189773f2e4bb2def65e7dd6e93aa5747e8e0a7888cd48127f5e57dd6a",
+  "all_pad_connectivity_groups_identical": true,
+  "all_vias_and_positions_identical": true,
+  "other_nets_routed_primitives_identical": true,
+  "U9_pad_entries": {
+    "U9.4": {
+      "net": "/M2",
+      "horizontal_entry": true,
+      "width_mm": 0.2
+    },
+    "U9.13": {
+      "net": "/MOTOR_EN",
+      "horizontal_entry": true,
+      "width_mm": 0.2
+    }
+  },
+  "motor_en_B_via_mm": [
+    88.125,
+    73.75
+  ],
+  "motor_en_B_junction_mm": [
+    88.125,
+    75.375
+  ],
+  "B_Cu_junction": "One straight trace from via to horizontal trunk. Two inner shoulders chamfered 45 degrees.",
+  "B_Cu_3V3_pour_component_counts": {
+    "409faa2189773f2e4bb2def65e7dd6e93aa5747e8e0a7888cd48127f5e57dd6a": 1,
+    "5c79f9c7ba8d80d709d7fd74bfd5b2839fbdbab99e2a16ac766de3946506a620": 1
+  },
+  "net_lengths_mm": {
+    "/M2": {
+      "before_track_mm": 80.75718,
+      "after_track_mm": 79.72988
+    },
+    "/MOTOR_EN": {
+      "before_track_mm": 96.23278,
+      "after_track_mm": 95.7076
+    }
+  }
+}

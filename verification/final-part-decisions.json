@@ -1,0 +1,39 @@
+{
+  "L1": {
+    "Footprint": "project_mechanical:TGIC_CDRH104R_220_10.4x10.3_P9.0",
+    "MPN": "CDRH104 / 1038-220 (TGIC)",
+    "Datasheet": "https://file.thegioiic.com/upload/documents/1734591036_CDRH104R.pdf",
+    "SupplierURL": "https://www.thegioiic.com/cuon-cam-dan-smd-cdrh104-1038-220-22uh-3-6a",
+    "Footprint_Status": "USER_SELECTED_TGIC_ATTACHED_DRAWING",
+    "RatingNote": "22uH; TGIC title3.6A, attachedPDF2.9A. Current capability not validated."
+  },
+  "Q1": {
+    "Footprint": "Package_TO_SOT_SMD:TO-252-2",
+    "Datasheet": "https://www.aosmd.com/sites/default/files/res/datasheets/AOD407.pdf",
+    "MPN": "AOD407",
+    "Manufacturer": "Alpha & Omega Semiconductor",
+    "PinMapping": "1=G; 2=D/tab; 3=S. Two full leads; drain centre lead shortened.",
+    "Footprint_Status": "AOS_PINOUT_AND_TWO_LEAD_PACKAGE_CHECKED"
+  },
+  "P1": {
+    "TargetModule": "ZK-7180M",
+    "TargetManufacturer": "Shenzhen ZKHY RFID Technology Co., Ltd.",
+    "Footprint_Status": "USER_SELECTED_CKMTW_DRAWING_CHECKED",
+    "PowerRequirement": "3.8-5.25V at module; 5V nominal; 2.5A maximum. Validate shared +5 rail under full load.",
+    "PinoutSource": "https://www.zk-rfid.com/en/product_show.php?id=84&lm=46",
+    "BOM_Check": "DESIGN_CHANGE: replaces original HY2.0 4-pin P1",
+    "PinMapping": "1,2=+5V;3,4=GND;5=EN;9=module RX;10=module TX;6,7,8,11,12=NC. Two retention pads unnumbered, no net. Harness must map pin1 to pin1.",
+    "MechanicalNote": "12P pitch1mm bottom-contact slide-lock, FFC thickness0.30mm. Pad order checked against manufacturer recommended PCB view. Confirm FFC orientation end-to-end on actual ZK module.",
+    "Footprint": "project_mechanical:CKMTW_F-FPC1M12P-B310_12P_P1.0_BottomContact",
+    "Datasheet": "https://datasheet.lcsc.com/datasheet/pdf/fc4c91719197efd1fdccddeecc132bbb.pdf?productCode=C2895039",
+    "Description": "12-position host connector to external ZK-7180M module",
+    "MPN": "F-FPC1M12P-B310",
+    "Manufacturer": "Ckmtw",
+    "LCSC": "C2895039",
+    "SupplierURL": "https://www.lcsc.com/product-detail/C2895039.html",
+    "RatingNote": "Connector drawing has no per-contact current rating. ZK lists1.5A typical/2.5A maximum; FFC/contact current and voltage drop still require validation."
+  },
+  "B1": {
+    "Footprint_Status": "MANUFACTURER_DIMENSIONS_MATCHED"
+  }
+}

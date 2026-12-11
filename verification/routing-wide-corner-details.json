@@ -1,0 +1,2114 @@
+{
+  "board_sha256": "081176408fdf22dfdd27cac2c416fb05290f81ff603661fd60b804bc8b09e95c",
+  "entries": [
+    {
+      "layer": "In1.Cu",
+      "net": "GND",
+      "xy": [
+        75.5,
+        47.0
+      ],
+      "angle": 0.0,
+      "kind": "tip",
+      "near": "via",
+      "dist": 10.889,
+      "classification": "boundary_between_touching_pours",
+      "after_submicron_closing_boundary_mm": 1.9,
+      "actual_smaller_angle_at_010_020_035mm": [
+        180.0,
+        180.0,
+        180.0
+      ],
+      "net_shapes": [
+        [
+          "zone",
+          "CH340X USB and ESP32 local ground reference"
+        ],
+        [
+          "zone",
+          "Motor logic and I2C ground reference"
+        ]
+      ],
+      "near_through_hole_pad": null,
+      "nearest_other_copper_mm": null,
+      "nearest_other_owner": null
+    },
+    {
+      "layer": "In1.Cu",
+      "net": "GND",
+      "xy": [
+        98.0475,
+        53.8605
+      ],
+      "angle": 5.9,
+      "kind": "tip",
+      "near": "C25.2",
+      "dist": 6.147,
+      "classification": "obtuse_or_smooth_on_physical_boundary",
+      "after_submicron_closing_boundary_mm": 3.6e-05,
+      "actual_smaller_angle_at_010_020_035mm": [
+        171.78,
+        160.85,
+        163.99
+      ],
+      "net_shapes": [
+        [
+          "zone",
+          "Motor PGND shunts and local SGND"
+        ],
+        [
+          "zone",
+          "TB6600 quiet VREF return"
+        ]
+      ],
+      "near_through_hole_pad": null,
+      "nearest_other_copper_mm": 0.20079,
+      "nearest_other_owner": "47aa9597-8315-5307-9283-ee6d5fade7ce"
+    },
+    {
+      "layer": "In1.Cu",
+      "net": "GND",
+      "xy": [
+        77.4,
+        48.9
+      ],
+      "angle": 45.0,
+      "kind": "tip",
+      "near": "via",
+      "dist": 9.613,
+      "classification": "obtuse_or_smooth_on_physical_boundary",
+      "after_submicron_closing_boundary_mm": 4.9e-05,
+      "actual_smaller_angle_at_010_020_035mm": [
+        135.05,
+        135.02,
+        135.01
+      ],
+      "net_shapes": [
+        [
+          "zone",
+          "CH340X USB and ESP32 local ground reference"
+        ],
+        [
+          "zone",
+          "Motor logic and I2C ground reference"
+        ]
+      ],
+      "near_through_hole_pad": null,
+      "nearest_other_copper_mm": null,
+      "nearest_other_owner": null
+    },
+    {
+      "layer": "In1.Cu",
+      "net": "GND",
+      "xy": [
+        97.2,
+        53.0
+      ],
+      "angle": 45.0,
+      "kind": "tip",
+      "near": "C25.2",
+      "dist": 7.022,
+      "classification": "obtuse_or_smooth_on_physical_boundary",
+      "after_submicron_closing_boundary_mm": 4.9e-05,
+      "actual_smaller_angle_at_010_020_035mm": [
+        135.05,
+        135.02,
+        135.01
+      ],
+      "net_shapes": [
+        [
+          "zone",
+          "Motor PGND shunts and local SGND"
+        ],
+        [
+          "zone",
+          "TB6600 quiet VREF return"
+        ]
+      ],
+      "near_through_hole_pad": null,
+      "nearest_other_copper_mm": 1.05104,
+      "nearest_other_owner": "ef1c9bd7-3a74-56d8-861d-0ee2427d88e4"
+    },
+    {
+      "layer": "In1.Cu",
+      "net": "GND",
+      "xy": [
+        98.0502,
+        53.8502
+      ],
+      "angle": 66.5,
+      "kind": "tip",
+      "near": "C25.2",
+      "dist": 6.157,
+      "classification": "obtuse_or_smooth_on_physical_boundary",
+      "after_submicron_closing_boundary_mm": 1.2e-05,
+      "actual_smaller_angle_at_010_020_035mm": [
+        171.76,
+        160.84,
+        166.27
+      ],
+      "net_shapes": [
+        [
+          "zone",
+          "Motor PGND shunts and local SGND"
+        ],
+        [
+          "zone",
+          "TB6600 quiet VREF return"
+        ]
+      ],
+      "near_through_hole_pad": null,
+      "nearest_other_copper_mm": 0.20085,
+      "nearest_other_owner": "47aa9597-8315-5307-9283-ee6d5fade7ce"
+    },
+    {
+      "layer": "In2.Cu",
+      "net": "+5",
+      "xy": [
+        93.4431,
+        109.0088
+      ],
+      "angle": 64.8,
+      "kind": "notch",
+      "near": "H1.17",
+      "dist": 1.102,
+      "classification": "component_thermal_relief",
+      "after_submicron_closing_boundary_mm": 0.000356,
+      "actual_smaller_angle_at_010_020_035mm": [
+        65.31,
+        63.99,
+        57.39
+      ],
+      "net_shapes": [
+        [
+          "zone",
+          "5V distribution1"
+        ]
+      ],
+      "near_through_hole_pad": "H1.17",
+      "nearest_other_copper_mm": 1.05516,
+      "nearest_other_owner": "H1.19"
+    },
+    {
+      "layer": "In2.Cu",
+      "net": "+5",
+      "xy": [
+        92.5569,
+        109.0088
+      ],
+      "angle": 64.8,
+      "kind": "notch",
+      "near": "H1.17",
+      "dist": 1.102,
+      "classification": "component_thermal_relief",
+      "after_submicron_closing_boundary_mm": 0.000356,
+      "actual_smaller_angle_at_010_020_035mm": [
+        65.32,
+        63.99,
+        57.39
+      ],
+      "net_shapes": [
+        [
+          "zone",
+          "5V distribution1"
+        ]
+      ],
+      "near_through_hole_pad": "H1.17",
+      "nearest_other_copper_mm": 1.05516,
+      "nearest_other_owner": "H1.15"
+    },
+    {
+      "layer": "In2.Cu",
+      "net": "GND",
+      "xy": [
+        67.1417,
+        34.5354
+      ],
+      "angle": 0.0,
+      "kind": "notch",
+      "near": "via",
+      "dist": 0.34,
+      "classification": "boundary_between_touching_pours",
+      "after_submicron_closing_boundary_mm": 0.04469,
+      "actual_smaller_angle_at_010_020_035mm": [
+        169.86,
+        179.0,
+        160.44
+      ],
+      "net_shapes": [
+        [
+          "zone",
+          "SPI return stitch In2.Cu [67.125, 34.875]"
+        ],
+        [
+          "zone",
+          "Ethernet SPI adjacent reference 1"
+        ]
+      ],
+      "near_through_hole_pad": null,
+      "nearest_other_copper_mm": 0.2466,
+      "nearest_other_owner": "019d3a92-e5d9-5f56-9b56-94dd5767bec6"
+    },
+    {
+      "layer": "In2.Cu",
+      "net": "GND",
+      "xy": [
+        66.9389,
+        34.6079
+      ],
+      "angle": 58.5,
+      "kind": "tip",
+      "near": "via",
+      "dist": 0.326,
+      "classification": "obtuse_or_smooth_on_physical_boundary",
+      "after_submicron_closing_boundary_mm": 8e-06,
+      "actual_smaller_angle_at_010_020_035mm": [
+        142.67,
+        179.42,
+        154.79
+      ],
+      "net_shapes": [
+        [
+          "zone",
+          "SPI return stitch In2.Cu [67.125, 34.875]"
+        ],
+        [
+          "zone",
+          "Ethernet SPI adjacent reference 1"
+        ]
+      ],
+      "near_through_hole_pad": null,
+      "nearest_other_copper_mm": 0.38313,
+      "nearest_other_owner": "019d3a92-e5d9-5f56-9b56-94dd5767bec6"
+    },
+    {
+      "layer": "In2.Cu",
+      "net": "GND",
+      "xy": [
+        62.9278,
+        44.74
+      ],
+      "angle": 82.9,
+      "kind": "tip",
+      "near": "via",
+      "dist": 1.133,
+      "classification": "obtuse_or_smooth_on_physical_boundary",
+      "after_submicron_closing_boundary_mm": 1e-05,
+      "actual_smaller_angle_at_010_020_035mm": [
+        169.79,
+        158.85,
+        140.82
+      ],
+      "net_shapes": [
+        [
+          "zone",
+          "UART return beneath TX and RX"
+        ],
+        [
+          "zone",
+          "Ethernet SPI adjacent reference 1"
+        ]
+      ],
+      "near_through_hole_pad": null,
+      "nearest_other_copper_mm": 0.20063,
+      "nearest_other_owner": "5f288eaa-9c8e-5d4e-bb84-689789d0c5dc"
+    },
+    {
+      "layer": "In2.Cu",
+      "net": "GND",
+      "xy": [
+        38.8846,
+        45.9596
+      ],
+      "angle": 0.0,
+      "kind": "notch",
+      "near": "via",
+      "dist": 0.591,
+      "classification": "boundary_between_touching_pours",
+      "after_submicron_closing_boundary_mm": 0.02208,
+      "actual_smaller_angle_at_010_020_035mm": [
+        133.99,
+        111.9,
+        78.55
+      ],
+      "net_shapes": [
+        [
+          "zone",
+          "SPI return stitch In2.Cu [39.125, 46.5]"
+        ],
+        [
+          "zone",
+          "Ethernet SPI adjacent reference 1"
+        ]
+      ],
+      "near_through_hole_pad": null,
+      "nearest_other_copper_mm": 0.35018,
+      "nearest_other_owner": "3e35436c-066a-5d43-b0fa-44fed60c0ad3"
+    },
+    {
+      "layer": "In2.Cu",
+      "net": "GND",
+      "xy": [
+        44.0297,
+        42.6547
+      ],
+      "angle": 0.0,
+      "kind": "notch",
+      "near": "via",
+      "dist": 0.488,
+      "classification": "boundary_between_touching_pours",
+      "after_submicron_closing_boundary_mm": 0.130879,
+      "actual_smaller_angle_at_010_020_035mm": [
+        169.73,
+        157.14,
+        140.41
+      ],
+      "net_shapes": [
+        [
+          "zone",
+          "Ethernet SPI adjacent reference 4"
+        ],
+        [
+          "zone",
+          "SPI return stitch In2.Cu [44.375, 43.0]"
+        ]
+      ],
+      "near_through_hole_pad": null,
+      "nearest_other_copper_mm": 0.33263,
+      "nearest_other_owner": "462ee601-bb3d-54b1-b7ed-6a1f2e98a4d3"
+    },
+    {
+      "layer": "In2.Cu",
+      "net": "GND",
+      "xy": [
+        43.9665,
+        42.8072
+      ],
+      "angle": 52.5,
+      "kind": "tip",
+      "near": "via",
+      "dist": 0.452,
+      "classification": "obtuse_or_smooth_on_physical_boundary",
+      "after_submicron_closing_boundary_mm": 2e-06,
+      "actual_smaller_angle_at_010_020_035mm": [
+        165.06,
+        154.82,
+        139.99
+      ],
+      "net_shapes": [
+        [
+          "zone",
+          "Ethernet SPI adjacent reference 4"
+        ],
+        [
+          "zone",
+          "SPI return stitch In2.Cu [44.375, 43.0]"
+        ]
+      ],
+      "near_through_hole_pad": null,
+      "nearest_other_copper_mm": 0.20513,
+      "nearest_other_owner": "462ee601-bb3d-54b1-b7ed-6a1f2e98a4d3"
+    },
+    {
+      "layer": "In2.Cu",
+      "net": "GND",
+      "xy": [
+        44.6154,
+        42.7596
+      ],
+      "angle": 54.4,
+      "kind": "notch",
+      "near": "via",
+      "dist": 0.34,
+      "classification": "boundary_between_touching_pours",
+      "after_submicron_closing_boundary_mm": 0.051626,
+      "actual_smaller_angle_at_010_020_035mm": [
+        114.45,
+        99.48,
+        93.81
+      ],
+      "net_shapes": [
+        [
+          "zone",
+          "Ethernet SPI adjacent reference 4"
+        ],
+        [
+          "zone",
+          "SPI return stitch In2.Cu [44.375, 43.0]"
+        ]
+      ],
+      "near_through_hole_pad": null,
+      "nearest_other_copper_mm": 0.37361,
+      "nearest_other_owner": "Ethernet digital supply around SCLK end"
+    },
+    {
+      "layer": "In2.Cu",
+      "net": "GND",
+      "xy": [
+        45.8846,
+        39.7404
+      ],
+      "angle": 58.7,
+      "kind": "notch",
+      "near": "via",
+      "dist": 0.34,
+      "classification": "boundary_between_touching_pours",
+      "after_submicron_closing_boundary_mm": 0.051626,
+      "actual_smaller_angle_at_010_020_035mm": [
+        125.3,
+        119.99,
+        132.62
+      ],
+      "net_shapes": [
+        [
+          "zone",
+          "Ethernet SPI adjacent reference 4"
+        ],
+        [
+          "zone",
+          "SPI return stitch In2.Cu [46.125, 39.5]"
+        ]
+      ],
+      "near_through_hole_pad": null,
+      "nearest_other_copper_mm": 1.0818,
+      "nearest_other_owner": "Ethernet digital supply around SCLK end"
+    },
+    {
+      "layer": "In2.Cu",
+      "net": "GND",
+      "xy": [
+        46.3654,
+        39.2596
+      ],
+      "angle": 58.7,
+      "kind": "notch",
+      "near": "via",
+      "dist": 0.34,
+      "classification": "boundary_between_touching_pours",
+      "after_submicron_closing_boundary_mm": 0.051626,
+      "actual_smaller_angle_at_010_020_035mm": [
+        125.29,
+        118.89,
+        132.62
+      ],
+      "net_shapes": [
+        [
+          "zone",
+          "Ethernet SPI adjacent reference 4"
+        ],
+        [
+          "zone",
+          "SPI return stitch In2.Cu [46.125, 39.5]"
+        ]
+      ],
+      "near_through_hole_pad": null,
+      "nearest_other_copper_mm": 0.7596,
+      "nearest_other_owner": "Ethernet analog after bead1"
+    },
+    {
+      "layer": "In2.Cu",
+      "net": "GND",
+      "xy": [
+        62.9816,
+        44.8638
+      ],
+      "angle": 35.5,
+      "kind": "tip",
+      "near": "via",
+      "dist": 1.13,
+      "classification": "obtuse_or_smooth_on_physical_boundary",
+      "after_submicron_closing_boundary_mm": 5.9e-05,
+      "actual_smaller_angle_at_010_020_035mm": [
+        169.79,
+        159.17,
+        141.87
+      ],
+      "net_shapes": [
+        [
+          "zone",
+          "UART return beneath TX and RX"
+        ],
+        [
+          "zone",
+          "Ethernet SPI adjacent reference 1"
+        ]
+      ],
+      "near_through_hole_pad": null,
+      "nearest_other_copper_mm": 0.20076,
+      "nearest_other_owner": "5f288eaa-9c8e-5d4e-bb84-689789d0c5dc"
+    },
+    {
+      "layer": "B.Cu",
+      "net": "+24",
+      "xy": [
+        106.6566,
+        7.9077
+      ],
+      "angle": 72.0,
+      "kind": "notch",
+      "near": "SW1.2",
+      "dist": 1.552,
+      "classification": "component_thermal_relief",
+      "after_submicron_closing_boundary_mm": 0.00039,
+      "actual_smaller_angle_at_010_020_035mm": [
+        72.24,
+        72.12,
+        62.66
+      ],
+      "net_shapes": [
+        [
+          "zone",
+          "24V power domain1"
+        ]
+      ],
+      "near_through_hole_pad": "SW1.2",
+      "nearest_other_copper_mm": 4.2077,
+      "nearest_other_owner": "DC input to switch1"
+    },
+    {
+      "layer": "B.Cu",
+      "net": "+24",
+      "xy": [
+        109.3434,
+        7.9077
+      ],
+      "angle": 72.0,
+      "kind": "notch",
+      "near": "SW1.2",
+      "dist": 1.552,
+      "classification": "component_thermal_relief",
+      "after_submicron_closing_boundary_mm": 0.00039,
+      "actual_smaller_angle_at_010_020_035mm": [
+        72.24,
+        72.12,
+        62.66
+      ],
+      "net_shapes": [
+        [
+          "zone",
+          "24V power domain1"
+        ]
+      ],
+      "near_through_hole_pad": "SW1.2",
+      "nearest_other_copper_mm": 4.2077,
+      "nearest_other_owner": "DC input to switch1"
+    },
+    {
+      "layer": "B.Cu",
+      "net": "+24",
+      "xy": [
+        108.7777,
+        8.4734
+      ],
+      "angle": 72.0,
+      "kind": "notch",
+      "near": "SW1.2",
+      "dist": 1.552,
+      "classification": "component_thermal_relief",
+      "after_submicron_closing_boundary_mm": 0.00039,
+      "actual_smaller_angle_at_010_020_035mm": [
+        72.24,
+        72.12,
+        62.66
+      ],
+      "net_shapes": [
+        [
+          "zone",
+          "24V power domain1"
+        ]
+      ],
+      "near_through_hole_pad": "SW1.2",
+      "nearest_other_copper_mm": 4.7734,
+      "nearest_other_owner": "DC input to switch1"
+    },
+    {
+      "layer": "B.Cu",
+      "net": "+24",
+      "xy": [
+        107.2223,
+        8.4734
+      ],
+      "angle": 72.0,
+      "kind": "notch",
+      "near": "SW1.2",
+      "dist": 1.552,
+      "classification": "component_thermal_relief",
+      "after_submicron_closing_boundary_mm": 0.00039,
+      "actual_smaller_angle_at_010_020_035mm": [
+        72.24,
+        72.12,
+        62.66
+      ],
+      "net_shapes": [
+        [
+          "zone",
+          "24V power domain1"
+        ]
+      ],
+      "near_through_hole_pad": "SW1.2",
+      "nearest_other_copper_mm": 4.7734,
+      "nearest_other_owner": "DC input to switch1"
+    },
+    {
+      "layer": "B.Cu",
+      "net": "+3.3",
+      "xy": [
+        6.6036,
+        83.0307
+      ],
+      "angle": 66.6,
+      "kind": "notch",
+      "near": "P3.5",
+      "dist": 1.05,
+      "classification": "component_thermal_relief",
+      "after_submicron_closing_boundary_mm": 0.000369,
+      "actual_smaller_angle_at_010_020_035mm": [
+        67.76,
+        62.29,
+        56.58
+      ],
+      "net_shapes": [
+        [
+          "zone",
+          "3V3 logic distributionL1"
+        ]
+      ],
+      "near_through_hole_pad": "P3.5",
+      "nearest_other_copper_mm": null,
+      "nearest_other_owner": null
+    },
+    {
+      "layer": "B.Cu",
+      "net": "+3.3",
+      "xy": [
+        5.7964,
+        83.0307
+      ],
+      "angle": 66.6,
+      "kind": "notch",
+      "near": "P3.5",
+      "dist": 1.05,
+      "classification": "component_thermal_relief",
+      "after_submicron_closing_boundary_mm": 0.00036,
+      "actual_smaller_angle_at_010_020_035mm": [
+        67.76,
+        62.29,
+        56.58
+      ],
+      "net_shapes": [
+        [
+          "zone",
+          "3V3 logic distributionL1"
+        ]
+      ],
+      "near_through_hole_pad": "P3.5",
+      "nearest_other_copper_mm": null,
+      "nearest_other_owner": null
+    },
+    {
+      "layer": "B.Cu",
+      "net": "+3.3",
+      "xy": [
+        5.2307,
+        84.4036
+      ],
+      "angle": 66.6,
+      "kind": "notch",
+      "near": "P3.5",
+      "dist": 1.05,
+      "classification": "component_thermal_relief",
+      "after_submicron_closing_boundary_mm": 0.000369,
+      "actual_smaller_angle_at_010_020_035mm": [
+        67.76,
+        62.29,
+        56.58
+      ],
+      "net_shapes": [
+        [
+          "zone",
+          "3V3 logic distributionL1"
+        ]
+      ],
+      "near_through_hole_pad": "P3.5",
+      "nearest_other_copper_mm": 1.1177,
+      "nearest_other_owner": "P3.4"
+    },
+    {
+      "layer": "B.Cu",
+      "net": "+3.3",
+      "xy": [
+        5.2307,
+        83.5964
+      ],
+      "angle": 66.6,
+      "kind": "notch",
+      "near": "P3.5",
+      "dist": 1.05,
+      "classification": "component_thermal_relief",
+      "after_submicron_closing_boundary_mm": 0.00036,
+      "actual_smaller_angle_at_010_020_035mm": [
+        67.76,
+        62.29,
+        56.58
+      ],
+      "net_shapes": [
+        [
+          "zone",
+          "3V3 logic distributionL1"
+        ]
+      ],
+      "near_through_hole_pad": "P3.5",
+      "nearest_other_copper_mm": 1.84197,
+      "nearest_other_owner": "P3.4"
+    },
+    {
+      "layer": "B.Cu",
+      "net": "+3.3",
+      "xy": [
+        7.1693,
+        84.4036
+      ],
+      "angle": 66.6,
+      "kind": "notch",
+      "near": "P3.5",
+      "dist": 1.05,
+      "classification": "component_thermal_relief",
+      "after_submicron_closing_boundary_mm": 0.000369,
+      "actual_smaller_angle_at_010_020_035mm": [
+        67.76,
+        62.29,
+        56.58
+      ],
+      "net_shapes": [
+        [
+          "zone",
+          "3V3 logic distributionL1"
+        ]
+      ],
+      "near_through_hole_pad": "P3.5",
+      "nearest_other_copper_mm": 1.1177,
+      "nearest_other_owner": "P3.4"
+    },
+    {
+      "layer": "B.Cu",
+      "net": "+3.3",
+      "xy": [
+        7.1693,
+        83.5964
+      ],
+      "angle": 66.6,
+      "kind": "notch",
+      "near": "P3.5",
+      "dist": 1.05,
+      "classification": "component_thermal_relief",
+      "after_submicron_closing_boundary_mm": 0.00036,
+      "actual_smaller_angle_at_010_020_035mm": [
+        67.75,
+        62.29,
+        56.58
+      ],
+      "net_shapes": [
+        [
+          "zone",
+          "3V3 logic distributionL1"
+        ]
+      ],
+      "near_through_hole_pad": "P3.5",
+      "nearest_other_copper_mm": 1.84197,
+      "nearest_other_owner": "P3.4"
+    },
+    {
+      "layer": "B.Cu",
+      "net": "+3.3",
+      "xy": [
+        18.6343,
+        95.5936
+      ],
+      "angle": 65.1,
+      "kind": "notch",
+      "near": "RV1.1",
+      "dist": 1.02,
+      "classification": "component_thermal_relief",
+      "after_submicron_closing_boundary_mm": 0.000441,
+      "actual_smaller_angle_at_010_020_035mm": [
+        66.6,
+        61.42,
+        55.91
+      ],
+      "net_shapes": [
+        [
+          "zone",
+          "3V3 logic distributionL1"
+        ]
+      ],
+      "near_through_hole_pad": "RV1.1",
+      "nearest_other_copper_mm": null,
+      "nearest_other_owner": null
+    },
+    {
+      "layer": "B.Cu",
+      "net": "+3.3",
+      "xy": [
+        19.3957,
+        95.5936
+      ],
+      "angle": 65.1,
+      "kind": "notch",
+      "near": "RV1.1",
+      "dist": 1.02,
+      "classification": "component_thermal_relief",
+      "after_submicron_closing_boundary_mm": 0.000441,
+      "actual_smaller_angle_at_010_020_035mm": [
+        66.6,
+        61.42,
+        55.9
+      ],
+      "net_shapes": [
+        [
+          "zone",
+          "3V3 logic distributionL1"
+        ]
+      ],
+      "near_through_hole_pad": "RV1.1",
+      "nearest_other_copper_mm": 1.96378,
+      "nearest_other_owner": "RV1.2"
+    },
+    {
+      "layer": "B.Cu",
+      "net": "+3.3",
+      "xy": [
+        18.0686,
+        96.1593
+      ],
+      "angle": 65.1,
+      "kind": "notch",
+      "near": "RV1.1",
+      "dist": 1.02,
+      "classification": "component_thermal_relief",
+      "after_submicron_closing_boundary_mm": 0.000441,
+      "actual_smaller_angle_at_010_020_035mm": [
+        66.6,
+        61.42,
+        55.91
+      ],
+      "net_shapes": [
+        [
+          "zone",
+          "3V3 logic distributionL1"
+        ]
+      ],
+      "near_through_hole_pad": "RV1.1",
+      "nearest_other_copper_mm": null,
+      "nearest_other_owner": null
+    },
+    {
+      "layer": "B.Cu",
+      "net": "+3.3",
+      "xy": [
+        18.0686,
+        96.9207
+      ],
+      "angle": 65.1,
+      "kind": "notch",
+      "near": "RV1.1",
+      "dist": 1.02,
+      "classification": "component_thermal_relief",
+      "after_submicron_closing_boundary_mm": 0.000441,
+      "actual_smaller_angle_at_010_020_035mm": [
+        66.6,
+        61.42,
+        55.91
+      ],
+      "net_shapes": [
+        [
+          "zone",
+          "3V3 logic distributionL1"
+        ]
+      ],
+      "near_through_hole_pad": "RV1.1",
+      "nearest_other_copper_mm": null,
+      "nearest_other_owner": null
+    },
+    {
+      "layer": "B.Cu",
+      "net": "+3.3",
+      "xy": [
+        19.9614,
+        96.1593
+      ],
+      "angle": 65.1,
+      "kind": "notch",
+      "near": "RV1.1",
+      "dist": 1.02,
+      "classification": "component_thermal_relief",
+      "after_submicron_closing_boundary_mm": 0.000441,
+      "actual_smaller_angle_at_010_020_035mm": [
+        66.6,
+        61.42,
+        55.91
+      ],
+      "net_shapes": [
+        [
+          "zone",
+          "3V3 logic distributionL1"
+        ]
+      ],
+      "near_through_hole_pad": "RV1.1",
+      "nearest_other_copper_mm": 1.96378,
+      "nearest_other_owner": "RV1.2"
+    },
+    {
+      "layer": "B.Cu",
+      "net": "+3.3",
+      "xy": [
+        19.9614,
+        96.9207
+      ],
+      "angle": 65.1,
+      "kind": "notch",
+      "near": "RV1.1",
+      "dist": 1.02,
+      "classification": "component_thermal_relief",
+      "after_submicron_closing_boundary_mm": 0.000441,
+      "actual_smaller_angle_at_010_020_035mm": [
+        66.6,
+        61.42,
+        55.91
+      ],
+      "net_shapes": [
+        [
+          "zone",
+          "3V3 logic distributionL1"
+        ]
+      ],
+      "near_through_hole_pad": "RV1.1",
+      "nearest_other_copper_mm": null,
+      "nearest_other_owner": null
+    },
+    {
+      "layer": "B.Cu",
+      "net": "+3.3",
+      "xy": [
+        18.6343,
+        97.4864
+      ],
+      "angle": 65.1,
+      "kind": "notch",
+      "near": "RV1.1",
+      "dist": 1.02,
+      "classification": "component_thermal_relief",
+      "after_submicron_closing_boundary_mm": 0.000441,
+      "actual_smaller_angle_at_010_020_035mm": [
+        66.6,
+        61.42,
+        55.91
+      ],
+      "net_shapes": [
+        [
+          "zone",
+          "3V3 logic distributionL1"
+        ]
+      ],
+      "near_through_hole_pad": "RV1.1",
+      "nearest_other_copper_mm": null,
+      "nearest_other_owner": null
+    },
+    {
+      "layer": "B.Cu",
+      "net": "+3.3",
+      "xy": [
+        19.3957,
+        97.4864
+      ],
+      "angle": 65.1,
+      "kind": "notch",
+      "near": "RV1.1",
+      "dist": 1.02,
+      "classification": "component_thermal_relief",
+      "after_submicron_closing_boundary_mm": 0.000441,
+      "actual_smaller_angle_at_010_020_035mm": [
+        66.6,
+        61.42,
+        55.91
+      ],
+      "net_shapes": [
+        [
+          "zone",
+          "3V3 logic distributionL1"
+        ]
+      ],
+      "near_through_hole_pad": "RV1.1",
+      "nearest_other_copper_mm": null,
+      "nearest_other_owner": null
+    },
+    {
+      "layer": "B.Cu",
+      "net": "+3.3",
+      "xy": [
+        41.3957,
+        95.5936
+      ],
+      "angle": 65.1,
+      "kind": "notch",
+      "near": "RV2.1",
+      "dist": 1.02,
+      "classification": "component_thermal_relief",
+      "after_submicron_closing_boundary_mm": 0.000441,
+      "actual_smaller_angle_at_010_020_035mm": [
+        66.61,
+        61.42,
+        55.9
+      ],
+      "net_shapes": [
+        [
+          "zone",
+          "3V3 logic distributionR1"
+        ]
+      ],
+      "near_through_hole_pad": "RV2.1",
+      "nearest_other_copper_mm": 1.96378,
+      "nearest_other_owner": "RV2.2"
+    },
+    {
+      "layer": "B.Cu",
+      "net": "+3.3",
+      "xy": [
+        40.6343,
+        95.5936
+      ],
+      "angle": 65.1,
+      "kind": "notch",
+      "near": "RV2.1",
+      "dist": 1.02,
+      "classification": "component_thermal_relief",
+      "after_submicron_closing_boundary_mm": 0.000431,
+      "actual_smaller_angle_at_010_020_035mm": [
+        66.61,
+        61.42,
+        55.91
+      ],
+      "net_shapes": [
+        [
+          "zone",
+          "3V3 logic distributionR1"
+        ]
+      ],
+      "near_through_hole_pad": "RV2.1",
+      "nearest_other_copper_mm": null,
+      "nearest_other_owner": null
+    },
+    {
+      "layer": "B.Cu",
+      "net": "+3.3",
+      "xy": [
+        40.0686,
+        96.1593
+      ],
+      "angle": 65.1,
+      "kind": "notch",
+      "near": "RV2.1",
+      "dist": 1.02,
+      "classification": "component_thermal_relief",
+      "after_submicron_closing_boundary_mm": 0.000441,
+      "actual_smaller_angle_at_010_020_035mm": [
+        66.6,
+        61.42,
+        55.91
+      ],
+      "net_shapes": [
+        [
+          "zone",
+          "3V3 logic distributionR1"
+        ]
+      ],
+      "near_through_hole_pad": "RV2.1",
+      "nearest_other_copper_mm": null,
+      "nearest_other_owner": null
+    },
+    {
+      "layer": "B.Cu",
+      "net": "+3.3",
+      "xy": [
+        40.0686,
+        96.9207
+      ],
+      "angle": 65.1,
+      "kind": "notch",
+      "near": "RV2.1",
+      "dist": 1.02,
+      "classification": "component_thermal_relief",
+      "after_submicron_closing_boundary_mm": 0.000441,
+      "actual_smaller_angle_at_010_020_035mm": [
+        66.61,
+        61.42,
+        55.9
+      ],
+      "net_shapes": [
+        [
+          "zone",
+          "3V3 logic distributionR1"
+        ]
+      ],
+      "near_through_hole_pad": "RV2.1",
+      "nearest_other_copper_mm": null,
+      "nearest_other_owner": null
+    },
+    {
+      "layer": "B.Cu",
+      "net": "+3.3",
+      "xy": [
+        40.6343,
+        97.4864
+      ],
+      "angle": 65.1,
+      "kind": "notch",
+      "near": "RV2.1",
+      "dist": 1.02,
+      "classification": "component_thermal_relief",
+      "after_submicron_closing_boundary_mm": 0.000427,
+      "actual_smaller_angle_at_010_020_035mm": [
+        66.6,
+        61.42,
+        55.9
+      ],
+      "net_shapes": [
+        [
+          "zone",
+          "3V3 logic distributionR1"
+        ]
+      ],
+      "near_through_hole_pad": "RV2.1",
+      "nearest_other_copper_mm": null,
+      "nearest_other_owner": null
+    },
+    {
+      "layer": "B.Cu",
+      "net": "+3.3",
+      "xy": [
+        41.3957,
+        97.4864
+      ],
+      "angle": 65.1,
+      "kind": "notch",
+      "near": "RV2.1",
+      "dist": 1.02,
+      "classification": "component_thermal_relief",
+      "after_submicron_closing_boundary_mm": 0.000441,
+      "actual_smaller_angle_at_010_020_035mm": [
+        66.6,
+        61.42,
+        55.91
+      ],
+      "net_shapes": [
+        [
+          "zone",
+          "3V3 logic distributionR1"
+        ]
+      ],
+      "near_through_hole_pad": "RV2.1",
+      "nearest_other_copper_mm": null,
+      "nearest_other_owner": null
+    },
+    {
+      "layer": "B.Cu",
+      "net": "+3.3",
+      "xy": [
+        41.9614,
+        96.1593
+      ],
+      "angle": 65.1,
+      "kind": "notch",
+      "near": "RV2.1",
+      "dist": 1.02,
+      "classification": "component_thermal_relief",
+      "after_submicron_closing_boundary_mm": 0.000441,
+      "actual_smaller_angle_at_010_020_035mm": [
+        66.6,
+        61.42,
+        55.91
+      ],
+      "net_shapes": [
+        [
+          "zone",
+          "3V3 logic distributionR1"
+        ]
+      ],
+      "near_through_hole_pad": "RV2.1",
+      "nearest_other_copper_mm": 1.96378,
+      "nearest_other_owner": "RV2.2"
+    },
+    {
+      "layer": "B.Cu",
+      "net": "+3.3",
+      "xy": [
+        41.9614,
+        96.9207
+      ],
+      "angle": 65.1,
+      "kind": "notch",
+      "near": "RV2.1",
+      "dist": 1.02,
+      "classification": "component_thermal_relief",
+      "after_submicron_closing_boundary_mm": 0.000441,
+      "actual_smaller_angle_at_010_020_035mm": [
+        66.6,
+        61.42,
+        55.91
+      ],
+      "net_shapes": [
+        [
+          "zone",
+          "3V3 logic distributionR1"
+        ]
+      ],
+      "near_through_hole_pad": "RV2.1",
+      "nearest_other_copper_mm": null,
+      "nearest_other_owner": null
+    },
+    {
+      "layer": "B.Cu",
+      "net": "+3.3",
+      "xy": [
+        62.0686,
+        96.1593
+      ],
+      "angle": 65.1,
+      "kind": "notch",
+      "near": "RV3.1",
+      "dist": 1.02,
+      "classification": "component_thermal_relief",
+      "after_submicron_closing_boundary_mm": 0.000441,
+      "actual_smaller_angle_at_010_020_035mm": [
+        66.6,
+        61.42,
+        55.91
+      ],
+      "net_shapes": [
+        [
+          "zone",
+          "3V3 logic distributionR1"
+        ]
+      ],
+      "near_through_hole_pad": "RV3.1",
+      "nearest_other_copper_mm": null,
+      "nearest_other_owner": null
+    },
+    {
+      "layer": "B.Cu",
+      "net": "+3.3",
+      "xy": [
+        62.0686,
+        96.9207
+      ],
+      "angle": 65.1,
+      "kind": "notch",
+      "near": "RV3.1",
+      "dist": 1.02,
+      "classification": "component_thermal_relief",
+      "after_submicron_closing_boundary_mm": 0.000441,
+      "actual_smaller_angle_at_010_020_035mm": [
+        66.61,
+        61.42,
+        55.9
+      ],
+      "net_shapes": [
+        [
+          "zone",
+          "3V3 logic distributionR1"
+        ]
+      ],
+      "near_through_hole_pad": "RV3.1",
+      "nearest_other_copper_mm": null,
+      "nearest_other_owner": null
+    },
+    {
+      "layer": "B.Cu",
+      "net": "+3.3",
+      "xy": [
+        63.3957,
+        95.5936
+      ],
+      "angle": 65.1,
+      "kind": "notch",
+      "near": "RV3.1",
+      "dist": 1.02,
+      "classification": "component_thermal_relief",
+      "after_submicron_closing_boundary_mm": 0.000441,
+      "actual_smaller_angle_at_010_020_035mm": [
+        66.61,
+        61.42,
+        55.9
+      ],
+      "net_shapes": [
+        [
+          "zone",
+          "3V3 logic distributionR1"
+        ]
+      ],
+      "near_through_hole_pad": "RV3.1",
+      "nearest_other_copper_mm": 1.96378,
+      "nearest_other_owner": "RV3.2"
+    },
+    {
+      "layer": "B.Cu",
+      "net": "+3.3",
+      "xy": [
+        62.6343,
+        95.5936
+      ],
+      "angle": 65.1,
+      "kind": "notch",
+      "near": "RV3.1",
+      "dist": 1.02,
+      "classification": "component_thermal_relief",
+      "after_submicron_closing_boundary_mm": 0.000441,
+      "actual_smaller_angle_at_010_020_035mm": [
+        66.61,
+        61.42,
+        55.91
+      ],
+      "net_shapes": [
+        [
+          "zone",
+          "3V3 logic distributionR1"
+        ]
+      ],
+      "near_through_hole_pad": "RV3.1",
+      "nearest_other_copper_mm": null,
+      "nearest_other_owner": null
+    },
+    {
+      "layer": "B.Cu",
+      "net": "+3.3",
+      "xy": [
+        63.9614,
+        96.1593
+      ],
+      "angle": 65.1,
+      "kind": "notch",
+      "near": "RV3.1",
+      "dist": 1.02,
+      "classification": "component_thermal_relief",
+      "after_submicron_closing_boundary_mm": 0.000441,
+      "actual_smaller_angle_at_010_020_035mm": [
+        66.6,
+        61.42,
+        55.91
+      ],
+      "net_shapes": [
+        [
+          "zone",
+          "3V3 logic distributionR1"
+        ]
+      ],
+      "near_through_hole_pad": "RV3.1",
+      "nearest_other_copper_mm": 1.96378,
+      "nearest_other_owner": "RV3.2"
+    },
+    {
+      "layer": "B.Cu",
+      "net": "+3.3",
+      "xy": [
+        63.9614,
+        96.9207
+      ],
+      "angle": 65.1,
+      "kind": "notch",
+      "near": "RV3.1",
+      "dist": 1.02,
+      "classification": "component_thermal_relief",
+      "after_submicron_closing_boundary_mm": 0.000441,
+      "actual_smaller_angle_at_010_020_035mm": [
+        66.6,
+        61.42,
+        55.91
+      ],
+      "net_shapes": [
+        [
+          "zone",
+          "3V3 logic distributionR1"
+        ]
+      ],
+      "near_through_hole_pad": "RV3.1",
+      "nearest_other_copper_mm": null,
+      "nearest_other_owner": null
+    },
+    {
+      "layer": "B.Cu",
+      "net": "+3.3",
+      "xy": [
+        62.6343,
+        97.4864
+      ],
+      "angle": 65.1,
+      "kind": "notch",
+      "near": "RV3.1",
+      "dist": 1.02,
+      "classification": "component_thermal_relief",
+      "after_submicron_closing_boundary_mm": 0.000427,
+      "actual_smaller_angle_at_010_020_035mm": [
+        66.6,
+        61.42,
+        55.9
+      ],
+      "net_shapes": [
+        [
+          "zone",
+          "3V3 logic distributionR1"
+        ]
+      ],
+      "near_through_hole_pad": "RV3.1",
+      "nearest_other_copper_mm": null,
+      "nearest_other_owner": null
+    },
+    {
+      "layer": "B.Cu",
+      "net": "+3.3",
+      "xy": [
+        63.3957,
+        97.4864
+      ],
+      "angle": 65.1,
+      "kind": "notch",
+      "near": "RV3.1",
+      "dist": 1.02,
+      "classification": "component_thermal_relief",
+      "after_submicron_closing_boundary_mm": 0.000441,
+      "actual_smaller_angle_at_010_020_035mm": [
+        66.6,
+        61.42,
+        55.91
+      ],
+      "net_shapes": [
+        [
+          "zone",
+          "3V3 logic distributionR1"
+        ]
+      ],
+      "near_through_hole_pad": "RV3.1",
+      "nearest_other_copper_mm": null,
+      "nearest_other_owner": null
+    },
+    {
+      "layer": "B.Cu",
+      "net": "/VH",
+      "xy": [
+        75.9912,
+        105.5569
+      ],
+      "angle": 64.8,
+      "kind": "notch",
+      "near": "H1.2",
+      "dist": 1.102,
+      "classification": "component_thermal_relief",
+      "after_submicron_closing_boundary_mm": 0.000356,
+      "actual_smaller_angle_at_010_020_035mm": [
+        65.31,
+        63.99,
+        57.39
+      ],
+      "net_shapes": [
+        [
+          "zone",
+          "Switched printhead supply1"
+        ]
+      ],
+      "near_through_hole_pad": "H1.2",
+      "nearest_other_copper_mm": 1.30607,
+      "nearest_other_owner": "3V3 logic distributionR1"
+    },
+    {
+      "layer": "B.Cu",
+      "net": "/VH",
+      "xy": [
+        75.9912,
+        106.4431
+      ],
+      "angle": 64.8,
+      "kind": "notch",
+      "near": "H1.2",
+      "dist": 1.102,
+      "classification": "component_thermal_relief",
+      "after_submicron_closing_boundary_mm": 0.000356,
+      "actual_smaller_angle_at_010_020_035mm": [
+        65.31,
+        63.99,
+        57.39
+      ],
+      "net_shapes": [
+        [
+          "zone",
+          "Switched printhead supply1"
+        ]
+      ],
+      "near_through_hole_pad": "H1.2",
+      "nearest_other_copper_mm": 2.09488,
+      "nearest_other_owner": "3V3 logic distributionR1"
+    },
+    {
+      "layer": "B.Cu",
+      "net": "/VH",
+      "xy": [
+        75.9912,
+        107.5569
+      ],
+      "angle": 64.8,
+      "kind": "notch",
+      "near": "H1.1",
+      "dist": 1.102,
+      "classification": "component_thermal_relief",
+      "after_submicron_closing_boundary_mm": 0.000356,
+      "actual_smaller_angle_at_010_020_035mm": [
+        65.31,
+        63.99,
+        57.39
+      ],
+      "net_shapes": [
+        [
+          "zone",
+          "Switched printhead supply1"
+        ]
+      ],
+      "near_through_hole_pad": "H1.1",
+      "nearest_other_copper_mm": null,
+      "nearest_other_owner": null
+    },
+    {
+      "layer": "B.Cu",
+      "net": "/VH",
+      "xy": [
+        75.9912,
+        108.4431
+      ],
+      "angle": 64.8,
+      "kind": "notch",
+      "near": "H1.1",
+      "dist": 1.102,
+      "classification": "component_thermal_relief",
+      "after_submicron_closing_boundary_mm": 0.000356,
+      "actual_smaller_angle_at_010_020_035mm": [
+        65.31,
+        63.99,
+        57.39
+      ],
+      "net_shapes": [
+        [
+          "zone",
+          "Switched printhead supply1"
+        ]
+      ],
+      "near_through_hole_pad": "H1.1",
+      "nearest_other_copper_mm": null,
+      "nearest_other_owner": null
+    },
+    {
+      "layer": "B.Cu",
+      "net": "/VH",
+      "xy": [
+        77.4431,
+        109.0088
+      ],
+      "angle": 64.8,
+      "kind": "notch",
+      "near": "H1.1",
+      "dist": 1.102,
+      "classification": "component_thermal_relief",
+      "after_submicron_closing_boundary_mm": 0.000356,
+      "actual_smaller_angle_at_010_020_035mm": [
+        65.31,
+        63.99,
+        57.39
+      ],
+      "net_shapes": [
+        [
+          "zone",
+          "Switched printhead supply1"
+        ]
+      ],
+      "near_through_hole_pad": "H1.1",
+      "nearest_other_copper_mm": null,
+      "nearest_other_owner": null
+    },
+    {
+      "layer": "B.Cu",
+      "net": "/VH",
+      "xy": [
+        76.5569,
+        109.0088
+      ],
+      "angle": 64.8,
+      "kind": "notch",
+      "near": "H1.1",
+      "dist": 1.102,
+      "classification": "component_thermal_relief",
+      "after_submicron_closing_boundary_mm": 0.000356,
+      "actual_smaller_angle_at_010_020_035mm": [
+        65.31,
+        63.99,
+        57.39
+      ],
+      "net_shapes": [
+        [
+          "zone",
+          "Switched printhead supply1"
+        ]
+      ],
+      "near_through_hole_pad": "H1.1",
+      "nearest_other_copper_mm": null,
+      "nearest_other_owner": null
+    },
+    {
+      "layer": "B.Cu",
+      "net": "/VH",
+      "xy": [
+        79.4431,
+        109.0088
+      ],
+      "angle": 64.8,
+      "kind": "notch",
+      "near": "H1.3",
+      "dist": 1.102,
+      "classification": "component_thermal_relief",
+      "after_submicron_closing_boundary_mm": 0.000356,
+      "actual_smaller_angle_at_010_020_035mm": [
+        65.31,
+        63.99,
+        57.39
+      ],
+      "net_shapes": [
+        [
+          "zone",
+          "Switched printhead supply1"
+        ]
+      ],
+      "near_through_hole_pad": "H1.3",
+      "nearest_other_copper_mm": null,
+      "nearest_other_owner": null
+    },
+    {
+      "layer": "B.Cu",
+      "net": "/VH",
+      "xy": [
+        78.5569,
+        109.0088
+      ],
+      "angle": 64.8,
+      "kind": "notch",
+      "near": "H1.3",
+      "dist": 1.102,
+      "classification": "component_thermal_relief",
+      "after_submicron_closing_boundary_mm": 0.000356,
+      "actual_smaller_angle_at_010_020_035mm": [
+        65.31,
+        63.99,
+        57.39
+      ],
+      "net_shapes": [
+        [
+          "zone",
+          "Switched printhead supply1"
+        ]
+      ],
+      "near_through_hole_pad": "H1.3",
+      "nearest_other_copper_mm": null,
+      "nearest_other_owner": null
+    },
+    {
+      "layer": "B.Cu",
+      "net": "/VH",
+      "xy": [
+        81.4431,
+        109.0088
+      ],
+      "angle": 64.8,
+      "kind": "notch",
+      "near": "H1.5",
+      "dist": 1.102,
+      "classification": "component_thermal_relief",
+      "after_submicron_closing_boundary_mm": 0.000356,
+      "actual_smaller_angle_at_010_020_035mm": [
+        65.31,
+        63.99,
+        57.39
+      ],
+      "net_shapes": [
+        [
+          "zone",
+          "Switched printhead supply1"
+        ]
+      ],
+      "near_through_hole_pad": "H1.5",
+      "nearest_other_copper_mm": null,
+      "nearest_other_owner": null
+    },
+    {
+      "layer": "B.Cu",
+      "net": "/VH",
+      "xy": [
+        80.5569,
+        109.0088
+      ],
+      "angle": 64.8,
+      "kind": "notch",
+      "near": "H1.5",
+      "dist": 1.102,
+      "classification": "component_thermal_relief",
+      "after_submicron_closing_boundary_mm": 0.000356,
+      "actual_smaller_angle_at_010_020_035mm": [
+        65.31,
+        63.99,
+        57.39
+      ],
+      "net_shapes": [
+        [
+          "zone",
+          "Switched printhead supply1"
+        ]
+      ],
+      "near_through_hole_pad": "H1.5",
+      "nearest_other_copper_mm": null,
+      "nearest_other_owner": null
+    },
+    {
+      "layer": "B.Cu",
+      "net": "/VH",
+      "xy": [
+        83.4431,
+        109.0088
+      ],
+      "angle": 64.8,
+      "kind": "notch",
+      "near": "H1.7",
+      "dist": 1.102,
+      "classification": "component_thermal_relief",
+      "after_submicron_closing_boundary_mm": 0.000356,
+      "actual_smaller_angle_at_010_020_035mm": [
+        65.31,
+        63.99,
+        57.39
+      ],
+      "net_shapes": [
+        [
+          "zone",
+          "Switched printhead supply1"
+        ]
+      ],
+      "near_through_hole_pad": "H1.7",
+      "nearest_other_copper_mm": 1.05516,
+      "nearest_other_owner": "H1.9"
+    },
+    {
+      "layer": "B.Cu",
+      "net": "/VH",
+      "xy": [
+        82.5569,
+        109.0088
+      ],
+      "angle": 64.8,
+      "kind": "notch",
+      "near": "H1.7",
+      "dist": 1.102,
+      "classification": "component_thermal_relief",
+      "after_submicron_closing_boundary_mm": 0.000356,
+      "actual_smaller_angle_at_010_020_035mm": [
+        65.31,
+        63.99,
+        57.39
+      ],
+      "net_shapes": [
+        [
+          "zone",
+          "Switched printhead supply1"
+        ]
+      ],
+      "near_through_hole_pad": "H1.7",
+      "nearest_other_copper_mm": 1.84318,
+      "nearest_other_owner": "H1.9"
+    },
+    {
+      "layer": "B.Cu",
+      "net": "/VH",
+      "xy": [
+        76.5569,
+        104.9912
+      ],
+      "angle": 64.8,
+      "kind": "notch",
+      "near": "H1.2",
+      "dist": 1.102,
+      "classification": "component_thermal_relief",
+      "after_submicron_closing_boundary_mm": 0.000356,
+      "actual_smaller_angle_at_010_020_035mm": [
+        65.31,
+        63.99,
+        57.39
+      ],
+      "net_shapes": [
+        [
+          "zone",
+          "Switched printhead supply1"
+        ]
+      ],
+      "near_through_hole_pad": "H1.2",
+      "nearest_other_copper_mm": 0.8967,
+      "nearest_other_owner": "3V3 logic distributionR1"
+    },
+    {
+      "layer": "B.Cu",
+      "net": "/VH",
+      "xy": [
+        77.4431,
+        104.9912
+      ],
+      "angle": 64.8,
+      "kind": "notch",
+      "near": "H1.2",
+      "dist": 1.102,
+      "classification": "component_thermal_relief",
+      "after_submicron_closing_boundary_mm": 0.000356,
+      "actual_smaller_angle_at_010_020_035mm": [
+        65.31,
+        63.99,
+        57.39
+      ],
+      "net_shapes": [
+        [
+          "zone",
+          "Switched printhead supply1"
+        ]
+      ],
+      "near_through_hole_pad": "H1.2",
+      "nearest_other_copper_mm": 0.8967,
+      "nearest_other_owner": "3V3 logic distributionR1"
+    },
+    {
+      "layer": "B.Cu",
+      "net": "/VH",
+      "xy": [
+        78.5569,
+        104.9912
+      ],
+      "angle": 64.8,
+      "kind": "notch",
+      "near": "H1.4",
+      "dist": 1.102,
+      "classification": "component_thermal_relief",
+      "after_submicron_closing_boundary_mm": 0.000356,
+      "actual_smaller_angle_at_010_020_035mm": [
+        65.31,
+        63.99,
+        57.39
+      ],
+      "net_shapes": [
+        [
+          "zone",
+          "Switched printhead supply1"
+        ]
+      ],
+      "near_through_hole_pad": "H1.4",
+      "nearest_other_copper_mm": 0.8967,
+      "nearest_other_owner": "3V3 logic distributionR1"
+    },
+    {
+      "layer": "B.Cu",
+      "net": "/VH",
+      "xy": [
+        79.4431,
+        104.9912
+      ],
+      "angle": 64.8,
+      "kind": "notch",
+      "near": "H1.4",
+      "dist": 1.102,
+      "classification": "component_thermal_relief",
+      "after_submicron_closing_boundary_mm": 0.000356,
+      "actual_smaller_angle_at_010_020_035mm": [
+        65.31,
+        63.99,
+        57.39
+      ],
+      "net_shapes": [
+        [
+          "zone",
+          "Switched printhead supply1"
+        ]
+      ],
+      "near_through_hole_pad": "H1.4",
+      "nearest_other_copper_mm": 0.8967,
+      "nearest_other_owner": "3V3 logic distributionR1"
+    },
+    {
+      "layer": "B.Cu",
+      "net": "/VH",
+      "xy": [
+        80.5569,
+        104.9912
+      ],
+      "angle": 64.8,
+      "kind": "notch",
+      "near": "H1.6",
+      "dist": 1.102,
+      "classification": "component_thermal_relief",
+      "after_submicron_closing_boundary_mm": 0.000356,
+      "actual_smaller_angle_at_010_020_035mm": [
+        65.31,
+        63.99,
+        57.39
+      ],
+      "net_shapes": [
+        [
+          "zone",
+          "Switched printhead supply1"
+        ]
+      ],
+      "near_through_hole_pad": "H1.6",
+      "nearest_other_copper_mm": 0.89677,
+      "nearest_other_owner": "3V3 logic distributionR1"
+    },
+    {
+      "layer": "B.Cu",
+      "net": "/VH",
+      "xy": [
+        81.4431,
+        104.9912
+      ],
+      "angle": 64.8,
+      "kind": "notch",
+      "near": "H1.6",
+      "dist": 1.102,
+      "classification": "component_thermal_relief",
+      "after_submicron_closing_boundary_mm": 0.000356,
+      "actual_smaller_angle_at_010_020_035mm": [
+        65.31,
+        63.99,
+        57.39
+      ],
+      "net_shapes": [
+        [
+          "zone",
+          "Switched printhead supply1"
+        ]
+      ],
+      "near_through_hole_pad": "H1.6",
+      "nearest_other_copper_mm": 1.23198,
+      "nearest_other_owner": "3V3 logic distributionR1"
+    },
+    {
+      "layer": "B.Cu",
+      "net": "/VH",
+      "xy": [
+        82.5569,
+        104.9912
+      ],
+      "angle": 64.8,
+      "kind": "notch",
+      "near": "H1.8",
+      "dist": 1.102,
+      "classification": "component_thermal_relief",
+      "after_submicron_closing_boundary_mm": 0.000356,
+      "actual_smaller_angle_at_010_020_035mm": [
+        65.31,
+        63.99,
+        57.39
+      ],
+      "net_shapes": [
+        [
+          "zone",
+          "Switched printhead supply1"
+        ]
+      ],
+      "near_through_hole_pad": "H1.8",
+      "nearest_other_copper_mm": 1.84318,
+      "nearest_other_owner": "H1.10"
+    },
+    {
+      "layer": "B.Cu",
+      "net": "/VH",
+      "xy": [
+        83.4431,
+        104.9912
+      ],
+      "angle": 64.8,
+      "kind": "notch",
+      "near": "H1.8",
+      "dist": 1.102,
+      "classification": "component_thermal_relief",
+      "after_submicron_closing_boundary_mm": 0.000356,
+      "actual_smaller_angle_at_010_020_035mm": [
+        65.31,
+        63.99,
+        57.39
+      ],
+      "net_shapes": [
+        [
+          "zone",
+          "Switched printhead supply1"
+        ]
+      ],
+      "near_through_hole_pad": "H1.8",
+      "nearest_other_copper_mm": 1.05516,
+      "nearest_other_owner": "H1.10"
+    },
+    {
+      "layer": "B.Cu",
+      "net": "Net-(JDC1-T)",
+      "xy": [
+        115.9777,
+        5.7866
+      ],
+      "angle": 72.0,
+      "kind": "notch",
+      "near": "SW1.3",
+      "dist": 1.552,
+      "classification": "component_thermal_relief",
+      "after_submicron_closing_boundary_mm": 0.00039,
+      "actual_smaller_angle_at_010_020_035mm": [
+        72.24,
+        72.12,
+        62.66
+      ],
+      "net_shapes": [
+        [
+          "zone",
+          "DC input to switch1"
+        ]
+      ],
+      "near_through_hole_pad": "SW1.3",
+      "nearest_other_copper_mm": null,
+      "nearest_other_owner": null
+    },
+    {
+      "layer": "B.Cu",
+      "net": "Net-(JDC1-T)",
+      "xy": [
+        114.4223,
+        5.7866
+      ],
+      "angle": 72.0,
+      "kind": "notch",
+      "near": "SW1.3",
+      "dist": 1.552,
+      "classification": "component_thermal_relief",
+      "after_submicron_closing_boundary_mm": 0.00039,
+      "actual_smaller_angle_at_010_020_035mm": [
+        72.24,
+        72.12,
+        62.66
+      ],
+      "net_shapes": [
+        [
+          "zone",
+          "DC input to switch1"
+        ]
+      ],
+      "near_through_hole_pad": "SW1.3",
+      "nearest_other_copper_mm": null,
+      "nearest_other_owner": null
+    }
+  ],
+  "counts": {
+    "boundary_between_touching_pours": 7,
+    "obtuse_or_smooth_on_physical_boundary": 8,
+    "component_thermal_relief": 58
+  }
+}

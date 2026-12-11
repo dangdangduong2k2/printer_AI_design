@@ -1,0 +1,80 @@
+{
+  "result": "PASS_FOR_REQUESTED_RFID_CHANGE",
+  "scope": "P1 12-pin mapping and R99 EN pull-up; unaffected circuit connectivity preserved",
+  "component_count_before": 212,
+  "component_count_after": 213,
+  "non_RFID_connectivity_unchanged": true,
+  "checked_connections": [
+    {
+      "pin": "P1.1",
+      "peer": "D10.2",
+      "net": "+5"
+    },
+    {
+      "pin": "P1.2",
+      "peer": "D10.2",
+      "net": "+5"
+    },
+    {
+      "pin": "P1.3",
+      "peer": "M1.1",
+      "net": "GND"
+    },
+    {
+      "pin": "P1.4",
+      "peer": "M1.1",
+      "net": "GND"
+    },
+    {
+      "pin": "P1.5",
+      "peer": "R99.1",
+      "net": "Net-(P1-EN)"
+    },
+    {
+      "pin": "P1.9",
+      "peer": "R15.1",
+      "net": "Net-(P1-RXD)"
+    },
+    {
+      "pin": "P1.10",
+      "peer": "R16.1",
+      "net": "Net-(P1-TXD)"
+    },
+    {
+      "pin": "R99.2",
+      "peer": "D10.2",
+      "net": "+5"
+    },
+    {
+      "pin": "R15.2",
+      "peer": "M1.39",
+      "net": "/IO1"
+    },
+    {
+      "pin": "R16.2",
+      "peer": "M1.38",
+      "net": "/IO2"
+    }
+  ],
+  "reserved_pins_isolated": [
+    6,
+    7,
+    8,
+    11,
+    12
+  ],
+  "erc_before": {
+    "error": 35,
+    "warning": 1248
+  },
+  "erc_after": {
+    "error": 35,
+    "warning": 1237
+  },
+  "new_erc_errors": 0,
+  "limitations": [
+    "Connector MPN, pitch, mating orientation and current rating not established",
+    "Shared 5V supply capacity, tolerance, transient droop and thermal margin not validated",
+    "No PCB or hardware tests; firmware UART configuration required"
+  ]
+}

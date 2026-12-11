@@ -1,0 +1,152 @@
+{
+  "before": "0a611efa3a77e224599736ee4d545352f4941795f3d8a476132bf82843a98a05",
+  "after": "b7985701d4d6e5f44555d2b2abba7a8387dd2499321f8341e43dae207c86b7f8",
+  "nets_checked": 19,
+  "closed": 13,
+  "remaining": 6,
+  "whole_board_supported": 125,
+  "base_transfers": 214,
+  "total_transfers": 234,
+  "new_ground_vias": [
+    [
+      15.345,
+      61.66
+    ],
+    [
+      32.21,
+      65.85
+    ],
+    [
+      34.076,
+      65.766
+    ],
+    [
+      36.796,
+      57.616
+    ],
+    [
+      39.84,
+      51.45
+    ],
+    [
+      45.3,
+      18.95
+    ],
+    [
+      47.8185,
+      19.75
+    ],
+    [
+      49.005,
+      88.905
+    ],
+    [
+      49.033,
+      87.057
+    ],
+    [
+      49.7375,
+      20.8112
+    ],
+    [
+      53.895,
+      19.825
+    ],
+    [
+      54.05,
+      66.137
+    ],
+    [
+      55.355,
+      67.84
+    ],
+    [
+      60.703,
+      56.442
+    ],
+    [
+      63.83,
+      54.95
+    ],
+    [
+      71.652,
+      63.902
+    ],
+    [
+      80.575,
+      58.577
+    ],
+    [
+      82.105,
+      63.495
+    ],
+    [
+      83.995,
+      55.295
+    ],
+    [
+      84.482,
+      67.102
+    ],
+    [
+      96.1364,
+      106.6808
+    ]
+  ],
+  "new_ground_zones": {
+    "B.Cu": 23,
+    "In2.Cu": 23,
+    "F.Cu": 1
+  },
+  "closed_names": [
+    "/DI1",
+    "/Gap2",
+    "/IO6",
+    "/M1",
+    "/MOTOR_EN",
+    "/MOTOR_TQ",
+    "/ONE16-BIT IO EXPANDER/SPARE5",
+    "/OPTICAL DIGITAL SENSORS/G2_RAW",
+    "/RB",
+    "/STB1",
+    "/TX2",
+    "Net-(R118-Pad1)",
+    "Net-(U9-P04)"
+  ],
+  "pending_names": [
+    "Net-(C37-Pad2)",
+    "Net-(C39-Pad2)",
+    "Net-(J4-Pad10)",
+    "Net-(J4-Pad11)",
+    "Net-(J4-RD+)",
+    "Net-(J4-RD-)"
+  ],
+  "all_ground_pads": 177,
+  "net_count": 131,
+  "exterior_J4_results": {
+    "Net-(C37-Pad2)": true,
+    "Net-(C39-Pad2)": true,
+    "Net-(J4-Pad10)": true,
+    "Net-(J4-Pad11)": true,
+    "Net-(J4-RD+)": true,
+    "Net-(J4-RD-)": true
+  },
+  "unresolved_on_system_side": [],
+  "inside_J4_copper_difference_mm2": {},
+  "pad_via_entries": 1377,
+  "changed_ground_zone_outlines_including_replacements": 47,
+  "net_change_GND_zone_count": 42,
+  "refill_comparison_mm2": 0.0,
+  "J4_ground_to_chassis_clearance_mm": {
+    "F.Cu": 2.056756934206582,
+    "In1.Cu": 2.0405077086868952,
+    "In2.Cu": 2.040507708686897,
+    "B.Cu": 2.040499631087204
+  },
+  "signal_changes": [
+    "/DI1",
+    "/STB1",
+    "/TX2",
+    "Net-(J4-Pad10)"
+  ]
+}

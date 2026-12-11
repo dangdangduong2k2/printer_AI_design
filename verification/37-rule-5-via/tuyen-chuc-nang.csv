@@ -1,0 +1,124 @@
+﻿Tuyến,Nhóm,Chân đầu,Chân cuối,Hai chiều,Via tín hiệu hoặc via vật lý của nhánh nguồn,Trạng thái giới hạn 5,Các đoạn theo schematic,Tọa độ via theo chiều đo (mm)
+DIR,Tín hiệu,M1.33,U3.22,False,13,Vượt,"/DIR (M1.33 → U3.22, 13 via)","(19, 40.625) | (15.875, 43.75) | (9.75, 43.75) | (10.625, 70.5) | (21.875, 70.5) | (23.375, 72) | (29.375, 78) | (41.375, 88.25) | (74.375, 92.875) | (90.625, 91.125) | (106.125, 91.625) | (109.25, 88.5) | (109.25, 83.875)"
+PRINT.STB.IN,Tín hiệu,M1.12,U8.6,False,11,Vượt,"/IO8 (M1.12 → U8.6, 11 via)","(34.125, 50.125) | (37, 53) | (44.625, 62.25) | (40.125, 65.5) | (42, 69.125) | (41.375, 70.25) | (62, 86.125) | (67.875, 88.875) | (69.5, 89) | (81.36, 85.58) | (90.3, 80.365)"
+PULSE,Tín hiệu,M1.32,U3.21,False,10,Vượt,"/PULSE (M1.32 → U3.21, 10 via)","(29.625, 46.625) | (26.625, 49.625) | (9.75, 44.75) | (10.375, 69.25) | (25.875, 71.875) | (34, 71.875) | (55, 83.5) | (90.625, 72.625) | (93.375, 75.375) | (95.25, 77.25)"
+PRINT.LAT.IN,Tín hiệu,M1.7,U8.5,False,10,Vượt,"/IO7 (M1.7 → U8.5, 10 via)","(28.875, 50.125) | (31.375, 47.625) | (35.75, 37.5) | (42.25, 31) | (42.25, 33.125) | (42.25, 38.375) | (43.125, 40.75) | (57.25, 42.875) | (85.25, 73.75) | (85.25, 79.75)"
+PRINT.CLK.IN,Tín hiệu,M1.6,U8.4,False,8,Vượt,"/IO6 (M1.6 → U8.4, 8 via)","(26.625, 50.625) | (29.375, 47.875) | (35, 37) | (42, 30) | (57.875, 29.25) | (66.75, 25.75) | (87, 73.75) | (87, 82.905)"
+PANEL.BUZZ.DRIVE,Tín hiệu,U9.9,Q3.1,False,8,Vượt,"/BZ (U9.9 → R18.2, 6 via) | Net-(Q3-B) (R18.1 → Q3.1, 2 via)","(60.8625, 60.225) | (62.875, 56.25) | (51.25, 55.625) | (46, 61) | (46.375, 64) | (39.125, 68) | (35.25, 66) | (31.25, 66)"
+PANEL.GREEN.DRIVE,Tín hiệu,U9.7,Q2.1,False,7,Vượt,"Net-(U9-P03) (U9.7 → R124.1, 5 via) | /Green (R124.2 → Q2.1, 2 via)","(64.1625, 62.825) | (64.125, 63.5) | (63.875, 67.125) | (55.875, 70.5) | (47.5, 65.9625) | (37.625, 64.75) | (18.25, 78.125)"
+PANEL.KEY,Tín hiệu,P3.2,U9.11,False,7,Vượt,"Net-(P3-Pad2) (P3.2 → R23.1, 1 via) | /KEY (R23.2 → U9.11, 6 via)","(17.5, 73.25) | (31, 78) | (62.5, 79.75) | (73.25, 68.25) | (74.25, 53.5) | (65.75, 54.25) | (65, 60.5)"
+PANEL.COVER,Tín hiệu,P4.2,U9.10,False,7,Vượt,"Net-(P4-Pad2) (P4.2 → R19.1, 1 via) | /CL (R19.2 → U9.10, 6 via)","(9.75, 32.75) | (12.5, 31.75) | (51.5, 60.625) | (52.375, 64.75) | (65.125, 73.375) | (63.25, 68.75) | (64.75, 64.125)"
+BOOT.AUTO,Tín hiệu,U4.6,M1.27,False,7,Vượt,"/CH340_DTR (U4.6 → R134.1, 2 via) | /IO0 (R134.2 → M1.27, 5 via)","(72.25, 19.75) | (81.25, 26.25) | (79.75, 27) | (72.25, 41.25) | (67.5, 46) | (61.75, 46) | (38.5, 36.25)"
+MOTOR.EN,Tín hiệu,U9.13,U3.18,False,6,Vượt,"/MOTOR_EN (U9.13 → U3.18, 6 via)","(55.875, 67.75) | (64, 76.75) | (77.25, 75.375) | (83.375, 75.375) | (90.5, 77.25) | (105.875, 87.875)"
+ETH.IRQ,Tín hiệu,U12.36,M1.23,False,6,Vượt,"/W5500_IRQ (U12.36 → M1.23, 6 via)","(58.5, 34) | (62, 36.125) | (62.75, 38.5) | (52.25, 40.625) | (47.625, 38) | (41.75, 41.125)"
+ETH.RESET,Tín hiệu,M1.24,U12.37,False,6,Vượt,"/W5500_RST (M1.24 → U12.37, 6 via)","(39.5, 39.25) | (41, 39.5) | (55.625, 45.875) | (59.5, 44.75) | (62.5, 45) | (66.25, 41.25)"
+PRINT.DI2.IN,Tín hiệu,M1.35,U8.3,False,6,Vượt,"/IO42 (M1.35 → U8.3, 6 via)","(34, 32) | (38.4375, 48.5625) | (67.875, 55) | (69.625, 55) | (84.5, 71.25) | (84.5, 81.5)"
+PRINT.HEAT.EN,Tín hiệu,M1.31,Q5.1,False,6,Vượt,"/IO38 (M1.31 → R48.2, 6 via) | Net-(Q5-B) (R48.1 → Q5.1, 0 via)","(30.5, 36.75) | (61.125, 28.25) | (65.375, 28.5) | (67.75, 25) | (92, 64.75) | (95.75, 97)"
+RESET.AUTO,Tín hiệu,U4.4,M1.3,False,6,Vượt,"Net-(U4-RTS#) (U4.4 → D6.2, 2 via) | /EN (D6.1 → M1.3, 4 via)","(73.75, 21.25) | (75.75, 22) | (79.75, 25.75) | (40.25, 58.25) | (34.625, 60) | (31.25, 60.25)"
+I2C.SDA,Tín hiệu,M1.25,U9.23,True,6,Vượt,"/SDA (M1.25 → U9.23, 6 via)","(39, 38) | (39.75, 47.25) | (62.5, 54.25) | (47, 56) | (50.25, 55.75) | (59.3375, 65.925)"
+SPARE4,Cấu hình / phân cực,R127.2,U9.17,False,6,Vượt,"/ONE16-BIT IO EXPANDER/SPARE4 (R127.2 → U9.17, 6 via)","(72.625, 65) | (79.875, 58.125) | (81.875, 55) | (74.625, 52.75) | (64.75, 54.125) | (58.3375, 62.175)"
+MODE3,Tín hiệu,U9.4,U3.9,False,5,Trong giới hạn,"/M2 (U9.4 → U3.9, 5 via)","(62.45, 69.5875) | (70.25, 70.25) | (80, 60.5) | (83.5, 57) | (95.75, 53.25)"
+MOTOR.TQ,Tín hiệu,U9.15,U3.3,False,5,Trong giới hạn,"/MOTOR_TQ (U9.15 → U3.3, 5 via)","(61.5, 61.75) | (70.75, 65.75) | (74.75, 61.75) | (86.5, 61) | (91.75, 61)"
+RS232.MCU.RX,Tín hiệu,U2.9,M1.9,False,5,Trong giới hạn,"/RX2 (U2.9 → M1.9, 5 via)","(33, 20) | (37.4, 32.2) | (30.2, 39.4) | (25, 41.6) | (29, 51.4)"
+RS232.MCU.TX,Tín hiệu,M1.11,U2.10,False,5,Trong giới hạn,"/TX2 (M1.11 → U2.10, 5 via)","(38.9, 60.4) | (41.9, 55.6) | (33.5, 48.9) | (23.2, 20.8) | (32.175, 20.025)"
+RFID.RX,Tín hiệu,M1.39,P1.9,False,5,Trong giới hạn,"/IO1 (M1.39 → R15.2, 3 via) | Net-(P1-RXD) (R15.1 → P1.9, 2 via)","(19.5, 37.75) | (11.875, 45.875) | (12.5, 61) | (12.5, 62.75) | (11, 64.25)"
+ETH.CS,Tín hiệu,M1.22,U12.32,False,5,Trong giới hạn,"/W5500_CS (M1.22 → U12.32, 5 via)","(40, 42.25) | (43, 36.75) | (41.75, 27.875) | (54, 32.25) | (54.75, 31.83)"
+MODE2,Tín hiệu,U9.5,U3.8,False,4,Trong giới hạn,"/M1 (U9.5 → U3.8, 4 via)","(60.8625, 63.975) | (61.75, 56.25) | (77.5, 38) | (114.75, 51.75)"
+MOTOR.RESET,Tín hiệu,U9.14,U3.19,False,4,Trong giới hạn,"/MOTOR_RESET (U9.14 → U3.19, 4 via)","(54.3875, 60.825) | (67.25, 76.75) | (77.25, 76.75) | (103.25, 79)"
+RFID.TX,Tín hiệu,P1.10,M1.38,False,4,Trong giới hạn,"Net-(P1-TXD) (P1.10 → R16.1, 2 via) | /IO2 (R16.2 → M1.38, 2 via)","(10.75, 68.5) | (12.5, 66.75) | (12.5, 65.25) | (18.25, 42.5)"
+I2C.SCL,Tín hiệu,M1.10,U9.22,False,4,Trong giới hạn,"/SCL (M1.10 → U9.22, 4 via)","(31, 51.25) | (37.25, 52) | (47.25, 57.5) | (58.6375, 65.275)"
+ETH.MISO,Tín hiệu,U12.34,M1.20,False,4,Trong giới hạn,"/W5500_MISO (U12.34 → M1.20, 4 via)","(56.9, 32.52) | (62.75, 34) | (67.25, 34) | (39.5, 44.5)"
+PRINT.TEMPERATURE,Tín hiệu,H1.13,M1.5,False,4,Trong giới hạn,"/TM1 (H1.13 → R45.1, 1 via) | /IO5 (R45.2 → M1.5, 3 via)","(86.25, 110) | (26.625, 63.5) | (26.625, 60.625) | (24, 58)"
+PANEL.RED.DRIVE,Tín hiệu,U9.8,Q4.1,False,4,Trong giới hạn,"Net-(U9-P04) (U9.8 → R125.1, 2 via) | /Red (R125.2 → Q4.1, 2 via)","(64.0625, 62.075) | (48.75, 69.25) | (43.25, 70) | (14.75, 83.75)"
+BOOT.BUTTON,Tín hiệu,S1.1,M1.27,False,4,Trong giới hạn,"/IO0 (S1.1 → M1.27, 4 via)","(19.5, 46.875) | (21.125, 45.25) | (33.25, 41.5) | (38.5, 36.25)"
+GAP1.DIGITAL,Tín hiệu,U13.1,M1.17,False,4,Trong giới hạn,"Net-(U13-OUT) (U13.1 → R37.1, 0 via) | /Gap1 (R37.2 → M1.17, 4 via)","(19.2, 78.2) | (19.6, 75) | (19.6, 54) | (34.2, 45.2)"
+GAP2.DIGITAL,Tín hiệu,U14.1,M1.18,False,4,Trong giới hạn,"Net-(U14-OUT) (U14.1 → R32.1, 0 via) | /Gap2 (R32.2 → M1.18, 4 via)","(38.25, 73.25) | (38.25, 57.25) | (32.25, 51.25) | (35.75, 47)"
+STRAP.DTR,Cấu hình / phân cực,U4.6,U4.5,False,4,Trong giới hạn,"/CH340_DTR (U4.6 → R28.1, 2 via) | Net-(U4-CTS#) (R28.2 → U4.5, 2 via)","(72.25, 19.75) | (81.25, 26.25) | (76.75, 20.5) | (73, 20.5)"
+SPARE3,Cấu hình / phân cực,R126.2,U9.16,False,4,Trong giới hạn,"/ONE16-BIT IO EXPANDER/SPARE3 (R126.2 → U9.16, 4 via)","(68.5, 56.5) | (65.25, 55.875) | (61.5, 59.125) | (58.3375, 61.425)"
+SPARE5,Cấu hình / phân cực,R128.2,U9.18,False,4,Trong giới hạn,"/ONE16-BIT IO EXPANDER/SPARE5 (R128.2 → U9.18, 4 via)","(69.625, 67.75) | (54, 72.25) | (50.75, 67.625) | (55.875, 65.5)"
+SPARE7,Cấu hình / phân cực,R130.2,U9.20,False,4,Trong giới hạn,"/ONE16-BIT IO EXPANDER/SPARE7 (R130.2 → U9.20, 4 via)","(67.5, 62.375) | (67.875, 57.625) | (59.25, 57.25) | (59.0375, 63.725)"
+MODE1,Tín hiệu,U9.6,U3.7,False,3,Trong giới hạn,"/M0 (U9.6 → U3.7, 3 via)","(61.2125, 62.775) | (66.25, 55.75) | (75.5, 55.75)"
+GAP1.COLLECTOR,Tín hiệu,P8.2,U13.4,False,3,Trong giới hạn,"/OPTICAL DIGITAL SENSORS/G1_RAW (P8.2 → R100.1, 1 via) | /OPTICAL DIGITAL SENSORS/G1_SENSE (R100.2 → U13.4, 2 via)","(28.75, 86.25) | (33, 87) | (24.75, 84)"
+GAP2.COLLECTOR,Tín hiệu,P5.3,U14.4,False,3,Trong giới hạn,"/OPTICAL DIGITAL SENSORS/G2_RAW (P5.3 → R103.1, 1 via) | /OPTICAL DIGITAL SENSORS/G2_SENSE (R103.2 → U14.4, 2 via)","(50.75, 86.25) | (55, 87) | (46.75, 83.75)"
+RIBBON.COLLECTOR,Tín hiệu,P6.2,U15.4,False,3,Trong giới hạn,"/OPTICAL DIGITAL SENSORS/RB_RAW (P6.2 → R106.1, 1 via) | /OPTICAL DIGITAL SENSORS/RB_SENSE (R106.2 → U15.4, 2 via)","(74.5, 82) | (70, 82.75) | (68.1375, 80.1)"
+RIBBON.DIGITAL,Tín hiệu,U15.1,M1.4,False,3,Trong giới hạn,"Net-(U15-OUT) (U15.1 → R38.1, 0 via) | /RB (R38.2 → M1.4, 3 via)","(65.2, 78.2) | (32.6, 65.2) | (22.8, 54.4)"
+PRINT.DO2.LOOPBACK,Tín hiệu,H1.11,H1.10,False,3,Phụ thuộc chế độ đầu in,"/DO2 (H1.11 → R55.1, 2 via) | /DI1 (R55.2 → H1.10, 1 via)","(94.375, 110) | (95.875, 109.5) | (92.04, 105.11)"
+PRINT.DO2.SHARED,Chế độ đầu in,U8.18,H1.11,False,3,Phụ thuộc chế độ đầu in,"Net-(U8-B0) (U8.18 → R59.2, 0 via) | /DI1 (R59.1 → R55.2, 1 via) | /DO2 (R55.1 → H1.11, 2 via)","(92.04, 105.11) | (95.875, 109.5) | (94.375, 110)"
+GAP1.LED.ADJ,Nguồn / tải,R36.2,RV4.1,False,3,Nguồn / tải công suất,"/OPTICAL DIGITAL SENSORS/G1_LED_ADJ (R36.2 → RV4.1, 3 via)","(27.25, 78.75) | (24, 87.25) | (26, 91.25)"
+GAP2.LED.ADJ,Nguồn / tải,R31.2,RV5.1,False,3,Nguồn / tải công suất,"/OPTICAL DIGITAL SENSORS/G2_LED_ADJ (R31.2 → RV5.1, 3 via)","(55, 82.5) | (49.75, 88.5) | (48, 91.25)"
+UART0.RX,Tín hiệu,U4.8,M1.36,False,2,Trong giới hạn,"/RX (U4.8 → M1.36, 2 via)","(74, 28.5) | (24.445, 37.145)"
+UART0.TX,Tín hiệu,M1.37,U4.9,False,2,Trong giới hạn,"/TX (M1.37 → U4.9, 2 via)","(23.175, 37.175) | (74.5, 25.5)"
+RS232.PHY.RX,Tín hiệu,J2.3,U2.8,False,2,Trong giới hạn,"Net-(D7-Pad1) (J2.3 → R13.2, 0 via) | Net-(U2-R2IN) (R13.1 → U2.8, 2 via)","(36.125, 24.25) | (34.25, 26.125)"
+ETH.SCLK,Tín hiệu,M1.21,U12.33,False,2,Trong giới hạn,"/W5500_CLK (M1.21 → U12.33, 2 via)","(43.5, 43) | (56.1, 31.83)"
+ETH.MOSI,Tín hiệu,M1.19,U12.35,False,2,Trong giới hạn,"/W5500_MOSI (M1.19 → U12.35, 2 via)","(39.5, 45.75) | (65.625, 40.5)"
+ETH.LINK,Tín hiệu,U12.25,J4.10,False,2,Trong giới hạn,"/LINK (U12.25 → R66.2, 2 via) | Net-(J4-Pad10) (R66.1 → J4.10, 0 via)","(57, 31.5) | (66, 31.5)"
+ETH.ACT,Tín hiệu,U12.27,J4.11,False,2,Trong giới hạn,"/ACT (U12.27 → R69.2, 2 via) | Net-(J4-Pad11) (R69.1 → J4.11, 0 via)","(53.25, 32.75) | (41, 23.75)"
+PRINT.DI1.IN,Tín hiệu,M1.34,U8.2,False,2,Trong giới hạn,"/IO41 (M1.34 → U8.2, 2 via)","(82.5, 76.25) | (82.5, 80.75)"
+PRINT.STB1,Tín hiệu,U8.14,H1.18,False,2,Trong giới hạn,"/STB_5V (U8.14 → R4.2, 0 via) | /STB1 (R4.1 → H1.18, 2 via)","(97.05, 83.75) | (98.04, 105.11)"
+PRINT.BUF.EN,Tín hiệu,M1.8,Q6.1,False,2,Trong giới hạn,"/IO15 (M1.8 → R78.2, 2 via) | Net-(Q6-B) (R78.1 → Q6.1, 0 via)","(30, 57.8) | (33.6, 60.9)"
+MOTOR.ALERT,Tín hiệu,U3.1,TP2.1,False,2,Trong giới hạn,"Net-(U3-ALERT) (U3.1 → TP2.1, 2 via)","(91.5, 57) | (90, 55.5)"
+RFID.ENABLE,Cấu hình / phân cực,R99.1,P1.5,False,2,Trong giới hạn,"Net-(P1-EN) (R99.1 → P1.5, 2 via)","(12.5, 58.75) | (11, 62.25)"
+SPARE6,Cấu hình / phân cực,R129.2,U9.19,False,2,Trong giới hạn,"/ONE16-BIT IO EXPANDER/SPARE6 (R129.2 → U9.19, 2 via)","(53.625, 64.875) | (58.3375, 62.975)"
+ETH.TX_CT,Phân cực hồi tiếp,R68.1,J4.4,False,2,Trong giới hạn,"Net-(C39-Pad2) (R68.1 → J4.4, 2 via)","(43.35, 22.9125) | (46.25, 17.05)"
+RIBBON.LED.ADJ,Nguồn / tải,R41.2,RV6.1,False,2,Nguồn / tải công suất,"/OPTICAL DIGITAL SENSORS/RB_LED_ADJ (R41.2 → RV6.1, 2 via)","(76.75, 78.5) | (70.25, 94)"
+RS232.PHY.TX,Tín hiệu,U2.7,J2.2,False,1,Trong giới hạn,"Net-(U2-T2OUT) (U2.7 → R14.1, 0 via) | Net-(D8-Pad2) (R14.2 → J2.2, 1 via)","(26.75, 11)"
+PRINT.STB2,Tín hiệu,U8.14,H1.20,False,1,Trong giới hạn,"/STB_5V (U8.14 → R44.2, 0 via) | /STB2 (R44.1 → H1.20, 1 via)","(96.4, 83.1)"
+PRINT.STB3,Tín hiệu,U8.14,H1.21,False,1,Trong giới hạn,"/STB_5V (U8.14 → R49.2, 0 via) | /STB3 (R49.1 → H1.21, 1 via)","(107.5, 107.5)"
+MOTOR.MO,Tín hiệu,U3.25,TP3.1,False,1,Trong giới hạn,"Net-(U3-MO) (U3.25 → TP3.1, 1 via)","(105.95, 90.7)"
+GAP2.THRESHOLD,Ngưỡng analog,RV2.2,U14.3,False,1,Trong giới hạn,"/OPTICAL DIGITAL SENSORS/G2_SET (RV2.2 → R104.1, 1 via) | Net-(U14-IN+) (R104.2 → U14.3, 0 via)","(43.25, 88.5)"
+MOTOR.VREF,Ngưỡng analog,RV7.2,U3.5,False,1,Trong giới hạn,"/MOTOR TB6600HG/VREF (RV7.2 → U3.5, 1 via)","(91.5, 63)"
+MOTOR.VREF.TEST,Ngưỡng analog,RV7.2,TP1.1,False,1,Trong giới hạn,"/MOTOR TB6600HG/VREF (RV7.2 → TP1.1, 1 via)","(88.5, 66)"
+MOTOR.VREF.TOP,Linh kiện cục bộ,R8.2,RV7.1,False,1,Trong giới hạn,"Net-(R118-Pad1) (R8.2 → RV7.1, 1 via)","(80.3, 53.6375)"
+MOTOR.VREF.BOTTOM,Linh kiện cục bộ,R9.1,RV7.3,False,1,Trong giới hạn,"Net-(R119-Pad2) (R9.1 → RV7.3, 1 via)","(86.5, 59.25)"
+ETH.RX_BIAS.POS,Phân cực hồi tiếp,U12.6,J4.5,False,1,Trong giới hạn,"/RX+ (U12.6 → R62.1, 0 via) | Net-(C37-Pad2) (R62.2 → J4.5, 1 via)","(48.825, 18.95)"
+ETH.RX_BIAS.NEG,Phân cực hồi tiếp,U12.5,J4.5,False,1,Trong giới hạn,"/RX- (U12.5 → R60.2, 0 via) | Net-(C37-Pad2) (R60.1 → J4.5, 1 via)","(54.75, 19.825)"
+PANEL.GREEN.LED,Nguồn / tải,Q2.3,P3.4,False,1,Nguồn / tải công suất,"Net-(Q2-C) (Q2.3 → R20.2, 0 via) | Net-(P3-Pad4) (R20.1 → P3.4, 1 via)","(14.5, 82)"
+PANEL.BUZZER,Nguồn / tải,Q3.3,B1.2,False,1,Nguồn / tải công suất,"Net-(Q3-C) (Q3.3 → B1.2, 1 via)","(32.6, 67.2)"
+ETH.TX+,Tín hiệu,U12.2,J4.1,False,0,Trong giới hạn,"/TX+ (U12.2 → J4.1, 0 via)",
+ETH.TX-,Tín hiệu,U12.1,J4.2,False,0,Trong giới hạn,"/TX- (U12.1 → J4.2, 0 via)",
+ETH.RX+,Tín hiệu,J4.3,U12.6,False,0,Trong giới hạn,"Net-(J4-RD+) (J4.3 → C36.1, 0 via) | /RX+ (C36.2 → U12.6, 0 via)",
+ETH.RX-,Tín hiệu,J4.6,U12.5,False,0,Trong giới hạn,"Net-(J4-RD-) (J4.6 → C30.1, 0 via) | /RX- (C30.2 → U12.5, 0 via)",
+PRINT.DI1,Tín hiệu,U8.18,H1.10,False,0,Trong giới hạn,"Net-(U8-B0) (U8.18 → R59.2, 0 via) | /DI1 (R59.1 → H1.10, 0 via)",
+PRINT.DI2,Tín hiệu,U8.17,H1.9,False,0,Trong giới hạn,"Net-(U8-B1) (U8.17 → R64.2, 0 via) | /DI2 (R64.1 → H1.9, 0 via)",
+PRINT.CLK,Tín hiệu,U8.16,H1.16,False,0,Trong giới hạn,"Net-(U8-B2) (U8.16 → R70.2, 0 via) | /CLK (R70.1 → H1.16, 0 via)",
+PRINT.LAT,Tín hiệu,U8.15,H1.14,False,0,Trong giới hạn,"Net-(U8-B3) (U8.15 → R74.2, 0 via) | /LAT (R74.1 → H1.14, 0 via)",
+PRINT.STB4,Tín hiệu,U8.14,H1.19,False,0,Trong giới hạn,"/STB_5V (U8.14 → R52.2, 0 via) | /STB4 (R52.1 → H1.19, 0 via)",
+PRINT.HEAT.GATE,Tín hiệu,Q5.3,Q1.1,False,0,Trong giới hạn,"Net-(Q5-C) (Q5.3 → R46.1, 0 via) | Net-(D2-A) (R46.2 → Q1.1, 0 via)",
+PRINT.BUF.OE,Tín hiệu,Q6.3,U8.19,False,0,Trong giới hạn,"Net-(Q6-C) (Q6.3 → U8.19, 0 via)",
+RESET.BUTTON,Tín hiệu,S2.1,M1.3,False,0,Trong giới hạn,"/EN (S2.1 → M1.3, 0 via)",
+USB.NATIVE.D+,Tín hiệu,M1.14,J3.3,True,0,Trong giới hạn,"/D_P (M1.14 → R86.1, 0 via) | Net-(J3-D+) (R86.2 → J3.3, 0 via)",
+USB.NATIVE.D-,Tín hiệu,M1.13,J3.2,True,0,Trong giới hạn,"/D_N (M1.13 → R84.1, 0 via) | Net-(J3-D-) (R84.2 → J3.2, 0 via)",
+USB.BRIDGE.D+,Tín hiệu,U4.1,PUSB1.3,True,0,Trong giới hạn,"/CH340_D+ (U4.1 → PUSB1.3, 0 via)",
+USB.BRIDGE.D-,Tín hiệu,U4.2,PUSB1.2,True,0,Trong giới hạn,"/CH340_D- (U4.2 → PUSB1.2, 0 via)",
+BUCK.FB,Hồi tiếp,R2.1,U1.4,False,0,Trong giới hạn,"Net-(U1-VSENSE) (R2.1 → U1.4, 0 via)",
+GAP1.HYSTERESIS,Hồi tiếp,U13.1,U13.3,False,0,Trong giới hạn,"Net-(U13-OUT) (U13.1 → R102.2, 0 via) | Net-(U13-IN+) (R102.1 → U13.3, 0 via)",
+GAP2.HYSTERESIS,Hồi tiếp,U14.1,U14.3,False,0,Trong giới hạn,"Net-(U14-OUT) (U14.1 → R105.2, 0 via) | Net-(U14-IN+) (R105.1 → U14.3, 0 via)",
+RIBBON.HYSTERESIS,Hồi tiếp,U15.1,U15.3,False,0,Trong giới hạn,"Net-(U15-OUT) (U15.1 → R108.2, 0 via) | Net-(U15-IN+) (R108.1 → U15.3, 0 via)",
+GAP1.THRESHOLD,Ngưỡng analog,RV1.2,U13.3,False,0,Trong giới hạn,"/OPTICAL DIGITAL SENSORS/G1_SET (RV1.2 → R101.1, 0 via) | Net-(U13-IN+) (R101.2 → U13.3, 0 via)",
+RIBBON.THRESHOLD,Ngưỡng analog,RV3.2,U15.3,False,0,Trong giới hạn,"/OPTICAL DIGITAL SENSORS/RB_SET (RV3.2 → R107.1, 0 via) | Net-(U15-IN+) (R107.2 → U15.3, 0 via)",
+BUCK.ENABLE,Cấu hình / phân cực,R82.1,U1.5,False,0,Trong giới hạn,"Net-(U1-ENA) (R82.1 → U1.5, 0 via)",
+TCA.A0,Cấu hình / phân cực,R131.2,U9.21,False,0,Trong giới hạn,"Net-(U9-A0) (R131.2 → U9.21, 0 via)",
+TCA.A1,Cấu hình / phân cực,R132.2,U9.2,False,0,Trong giới hạn,"Net-(U9-A1) (R132.2 → U9.2, 0 via)",
+TCA.A2,Cấu hình / phân cực,R133.2,U9.3,False,0,Trong giới hạn,"Net-(U9-A2) (R133.2 → U9.3, 0 via)",
+ETH.PMODE0,Cấu hình / phân cực,R54.2,U12.45,False,0,Trong giới hạn,"Net-(U12-PMODE0) (R54.2 → U12.45, 0 via)",
+ETH.PMODE1,Cấu hình / phân cực,R56.2,U12.44,False,0,Trong giới hạn,"Net-(U12-PMODE1) (R56.2 → U12.44, 0 via)",
+ETH.PMODE2,Cấu hình / phân cực,R58.2,U12.43,False,0,Trong giới hạn,"Net-(U12-PMODE2) (R58.2 → U12.43, 0 via)",
+ETH.RESERVED,Cấu hình / phân cực,R72.1,U12.23,False,0,Trong giới hạn,"Net-(R72-Pad1) (R72.1 → U12.23, 0 via)",
+ETH.XO,Linh kiện cục bộ,U12.31,U5.3,False,0,Trong giới hạn,"/XO (U12.31 → U5.3, 0 via)",
+ETH.XI,Linh kiện cục bộ,U5.1,U12.30,False,0,Trong giới hạn,"/XI (U5.1 → U12.30, 0 via)",
+ETH.EXRES,Linh kiện cục bộ,R61.1,U12.10,False,0,Trong giới hạn,"Net-(U12-EXRES1) (R61.1 → U12.10, 0 via)",
+MOTOR.OSC,Linh kiện cục bộ,R120.1,U3.23,False,0,Trong giới hạn,"Net-(U3-OSC) (R120.1 → U3.23, 0 via)",
+MOTOR.SENSE.A,Linh kiện cục bộ,U3.15,R11.1,False,0,Trong giới hạn,"Net-(U3-NFA) (U3.15 → R11.1, 0 via)",
+MOTOR.SENSE.B,Linh kiện cục bộ,U3.11,R12.1,False,0,Trong giới hạn,"Net-(U3-NFB) (U3.11 → R12.1, 0 via)",
+XTAL.DC_FEEDBACK,Phân cực hồi tiếp,U12.31,U12.30,False,0,Trong giới hạn,"/XO (U12.31 → R57.2, 0 via) | /XI (R57.1 → U12.30, 0 via)",
+PANEL.RED.LED,Nguồn / tải,Q4.3,P3.3,False,0,Nguồn / tải công suất,"Net-(Q4-C) (Q4.3 → R21.2, 0 via) | Net-(P3-Pad3) (R21.1 → P3.3, 0 via)",
+MOTOR.OUT1A,Nguồn / tải,U3.16,P2.4,False,0,Nguồn / tải công suất,"/MOTOR TB6600HG/A1 (U3.16 → P2.4, 0 via)",
+MOTOR.OUT2A,Nguồn / tải,U3.14,P2.3,False,0,Nguồn / tải công suất,"/MOTOR TB6600HG/A2 (U3.14 → P2.3, 0 via)",
+MOTOR.OUT1B,Nguồn / tải,U3.12,P2.1,False,0,Nguồn / tải công suất,"/MOTOR TB6600HG/B2 (U3.12 → P2.1, 0 via)",
+MOTOR.OUT2B,Nguồn / tải,U3.10,P2.2,False,0,Nguồn / tải công suất,"/MOTOR TB6600HG/B1 (U3.10 → P2.2, 0 via)",
+GAP1.LED.OUT.2,Nguồn / tải,RV4.2,P7.2,False,0,Nguồn / tải công suất,"/OPTICAL DIGITAL SENSORS/G1_LED_A (RV4.2 → P7.2, 0 via)",
+GAP1.LED.OUT.3,Nguồn / tải,RV4.3,P7.2,False,0,Nguồn / tải công suất,"/OPTICAL DIGITAL SENSORS/G1_LED_A (RV4.3 → P7.2, 0 via)",
+GAP2.LED.OUT.2,Nguồn / tải,RV5.2,P5.4,False,0,Nguồn / tải công suất,"/OPTICAL DIGITAL SENSORS/G2_LED_A (RV5.2 → P5.4, 0 via)",
+GAP2.LED.OUT.3,Nguồn / tải,RV5.3,P5.4,False,0,Nguồn / tải công suất,"/OPTICAL DIGITAL SENSORS/G2_LED_A (RV5.3 → P5.4, 0 via)",
+RIBBON.LED.OUT.2,Nguồn / tải,RV6.2,P6.3,False,0,Nguồn / tải công suất,"/OPTICAL DIGITAL SENSORS/RB_LED_A (RV6.2 → P6.3, 0 via)",
+RIBBON.LED.OUT.3,Nguồn / tải,RV6.3,P6.3,False,0,Nguồn / tải công suất,"/OPTICAL DIGITAL SENSORS/RB_LED_A (RV6.3 → P6.3, 0 via)",

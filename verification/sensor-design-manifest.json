@@ -1,0 +1,1312 @@
+{
+  "source": "C:\\Users\\Duong\\Documents\\Codex\\2026-12-08\\https-github-com-aklofas-kicad-happy\\outputs\\schematic-kicad-zk7180m",
+  "root_uuid": "d3857afa-276e-4843-8fa1-99f6ea487a56",
+  "child_uuid": "2fbdddc1-4d8a-41b8-a7ba-40ef7936f526",
+  "channels": [
+    {
+      "key": "G1",
+      "name": "GAP1 - SEPARATE EMITTER / RECEIVER",
+      "y": 66.04,
+      "led": "R36",
+      "load": "R34",
+      "series": "R37",
+      "dec": "C67",
+      "u": "U13",
+      "out": "Gap1",
+      "gpio": 9,
+      "threshold": "RV1",
+      "drive": "RV4",
+      "rf": "R100",
+      "rr": "R101",
+      "rh": "R102",
+      "cf": "C70"
+    },
+    {
+      "key": "G2",
+      "name": "GAP2 - ITR8307/TR8 REFLECTIVE",
+      "y": 142.24,
+      "led": "R31",
+      "load": "R35",
+      "series": "R32",
+      "dec": "C66",
+      "u": "U14",
+      "out": "Gap2",
+      "gpio": 10,
+      "threshold": "RV2",
+      "drive": "RV5",
+      "rf": "R103",
+      "rr": "R104",
+      "rh": "R105",
+      "cf": "C71"
+    },
+    {
+      "key": "RB",
+      "name": "RIBBON - ITR8307/TR8 REFLECTIVE",
+      "y": 218.44,
+      "led": "R41",
+      "load": "R33",
+      "series": "R38",
+      "dec": "C65",
+      "u": "U15",
+      "out": "RB",
+      "gpio": 4,
+      "threshold": "RV3",
+      "drive": "RV6",
+      "rf": "R106",
+      "rr": "R107",
+      "rh": "R108",
+      "cf": "C72"
+    }
+  ],
+  "parts": [
+    {
+      "Reference": "D17",
+      "Value": "TSAL4400",
+      "Symbol": "TSAL4400_External",
+      "MPN": "TSAL4400",
+      "Manufacturer": "Vishay",
+      "Footprint": "",
+      "Assembly": "EXTERNAL_SENSOR",
+      "Notes": "Selected reference emitter; mounted opposite Q7, paper between. Not a mainboard PCB component.",
+      "pins": {
+        "1": "GND",
+        "2": "G1_LED_A"
+      },
+      "DNP": "no"
+    },
+    {
+      "Reference": "Q7",
+      "Value": "TEFT4300",
+      "Symbol": "TEFT4300_External",
+      "MPN": "TEFT4300",
+      "Manufacturer": "Vishay",
+      "Footprint": "",
+      "Assembly": "EXTERNAL_SENSOR",
+      "Notes": "Selected reference phototransistor; verify lead E/C physically, not a photodiode. Not a mainboard PCB component.",
+      "pins": {
+        "1": "GND",
+        "2": "G1_RAW"
+      },
+      "DNP": "no"
+    },
+    {
+      "Reference": "P7",
+      "Value": "HY2.0 2P",
+      "Symbol": "HY20_2P",
+      "MPN": "",
+      "Manufacturer": "",
+      "Footprint": "",
+      "Assembly": "MAIN_BOARD",
+      "Notes": "Original HY2.0 2P retained. P7:1=K/GND,2=A/LED+; P8:1=E/GND,2=C/RAW. Footprint requires original connector geometry.",
+      "pins": {
+        "1": "GND",
+        "2": "G1_LED_A"
+      },
+      "DNP": "no"
+    },
+    {
+      "Reference": "P8",
+      "Value": "HY2.0 2P",
+      "Symbol": "HY20_2P",
+      "MPN": "",
+      "Manufacturer": "",
+      "Footprint": "",
+      "Assembly": "MAIN_BOARD",
+      "Notes": "Original HY2.0 2P retained. P7:1=K/GND,2=A/LED+; P8:1=E/GND,2=C/RAW. Footprint requires original connector geometry.",
+      "pins": {
+        "1": "GND",
+        "2": "G1_RAW"
+      },
+      "DNP": "no"
+    },
+    {
+      "Reference": "R36",
+      "Value": "100R",
+      "Symbol": "R_H",
+      "MPN": "",
+      "Manufacturer": "",
+      "Footprint": "Resistor_SMD:R_0805_2012Metric",
+      "Assembly": "MAIN_BOARD",
+      "Notes": "Hard current limit; 0805 1% >=0.125W. Never bypass this resistor.",
+      "pins": {
+        "1": "V3V3",
+        "2": "G1_LED_ADJ"
+      },
+      "DNP": "no"
+    },
+    {
+      "Reference": "RV4",
+      "Value": "1k LED",
+      "Symbol": "RV_V",
+      "MPN": "3386P-1-102LF",
+      "Manufacturer": "Bourns",
+      "Footprint": "Potentiometer_THT:Potentiometer_Bourns_3386P_Vertical",
+      "Assembly": "MAIN_BOARD",
+      "Notes": "LED current adjust. Wiper2 tied to end3; open wiper leaves full series resistance. Start at maximum resistance. TUNE_ONLY: after calibration remove this pot and populate R111; never fit both options.",
+      "pins": {
+        "1": "G1_LED_ADJ",
+        "2": "G1_LED_A",
+        "3": "G1_LED_A"
+      },
+      "Assembly_Option": "TUNE_ONLY",
+      "Replace_With": "R111",
+      "DNP": "no"
+    },
+    {
+      "Reference": "R34",
+      "Value": "10k",
+      "Symbol": "R_V",
+      "MPN": "",
+      "Manufacturer": "",
+      "Footprint": "Resistor_SMD:R_0805_2012Metric",
+      "Assembly": "MAIN_BOARD",
+      "Notes": "Receiver load default10k; tune4.7k-22k only if LED trim cannot avoid saturation / improve contrast.",
+      "pins": {
+        "1": "V3V3",
+        "2": "G1_RAW"
+      },
+      "DNP": "no"
+    },
+    {
+      "Reference": "R100",
+      "Value": "1k",
+      "Symbol": "R_H",
+      "MPN": "",
+      "Manufacturer": "",
+      "Footprint": "Resistor_SMD:R_0805_2012Metric",
+      "Assembly": "MAIN_BOARD",
+      "Notes": "Input filter series resistance",
+      "pins": {
+        "1": "G1_RAW",
+        "2": "G1_SENSE"
+      },
+      "DNP": "no"
+    },
+    {
+      "Reference": "C70",
+      "Value": "22nF",
+      "Symbol": "C_V",
+      "MPN": "",
+      "Manufacturer": "",
+      "Footprint": "Capacitor_SMD:C_0805_2012Metric",
+      "Assembly": "MAIN_BOARD",
+      "Notes": "Receiver RC; dark-state tau=(10k+1k)*22nF=242us nominal.",
+      "pins": {
+        "1": "G1_SENSE",
+        "2": "GND"
+      },
+      "DNP": "no"
+    },
+    {
+      "Reference": "RV1",
+      "Value": "10k THRESH",
+      "Symbol": "RV_V",
+      "MPN": "3386P-1-103LF",
+      "Manufacturer": "Bourns",
+      "Footprint": "Potentiometer_THT:Potentiometer_Bourns_3386P_Vertical",
+      "Assembly": "MAIN_BOARD",
+      "Notes": "Independent switching threshold. Start near midpoint; calibrate with actual media. TUNE_ONLY: after calibration remove this pot and populate R109+R110; never fit both options.",
+      "pins": {
+        "1": "V3V3",
+        "2": "G1_SET",
+        "3": "GND"
+      },
+      "Assembly_Option": "TUNE_ONLY",
+      "Replace_With": "R109+R110",
+      "DNP": "no"
+    },
+    {
+      "Reference": "R101",
+      "Value": "22k",
+      "Symbol": "R_H",
+      "MPN": "",
+      "Manufacturer": "",
+      "Footprint": "Resistor_SMD:R_0805_2012Metric",
+      "Assembly": "MAIN_BOARD",
+      "Notes": "Threshold isolation resistor for positive feedback; 1%",
+      "pins": {
+        "1": "G1_SET",
+        "2": "G1_TH"
+      },
+      "DNP": "no"
+    },
+    {
+      "Reference": "U13",
+      "Value": "TLV7031DBVR",
+      "Symbol": "TLV7031DBVR",
+      "MPN": "TLV7031DBVR",
+      "Manufacturer": "Texas Instruments",
+      "Footprint": "Package_TO_SOT_SMD:SOT-23-5",
+      "Assembly": "MAIN_BOARD",
+      "Notes": "Push-pull3.3V output. IN-=sensor; IN+=adjustable threshold plus positive feedback. HIGH=more received light.",
+      "pins": {
+        "1": "G1_DIG",
+        "2": "GND",
+        "3": "G1_TH",
+        "4": "G1_SENSE",
+        "5": "V3V3"
+      },
+      "DNP": "no"
+    },
+    {
+      "Reference": "R102",
+      "Value": "1M",
+      "Symbol": "R_H",
+      "MPN": "",
+      "Manufacturer": "",
+      "Footprint": "Resistor_SMD:R_0805_2012Metric",
+      "Assembly": "MAIN_BOARD",
+      "Notes": "External hysteresis ~71-79mV ideal, plus comparator internal hysteresis; 1%",
+      "pins": {
+        "1": "G1_TH",
+        "2": "G1_DIG"
+      },
+      "DNP": "no"
+    },
+    {
+      "Reference": "R37",
+      "Value": "100R",
+      "Symbol": "R_H",
+      "MPN": "",
+      "Manufacturer": "",
+      "Footprint": "Resistor_SMD:R_0805_2012Metric",
+      "Assembly": "MAIN_BOARD",
+      "Notes": "Series damping/protection to existing ESP32 digital input; no ADC required",
+      "pins": {
+        "1": "G1_DIG",
+        "2": "Gap1"
+      },
+      "DNP": "no"
+    },
+    {
+      "Reference": "C67",
+      "Value": "100nF",
+      "Symbol": "C_V",
+      "MPN": "",
+      "Manufacturer": "",
+      "Footprint": "Capacitor_SMD:C_0805_2012Metric",
+      "Assembly": "MAIN_BOARD",
+      "Notes": "Local comparator bypass; place at pins5/2",
+      "pins": {
+        "1": "V3V3",
+        "2": "GND"
+      },
+      "DNP": "no"
+    },
+    {
+      "Reference": "U16",
+      "Value": "ITR8307/TR8",
+      "Symbol": "ITR8307_TR8",
+      "MPN": "ITR8307/TR8",
+      "Manufacturer": "Everlight",
+      "Footprint": "OptoDevice:Everlight_ITR8307",
+      "Assembly": "EXTERNAL_SENSOR",
+      "Notes": "External sensor PCB/cable. Logical pins exactly match vendor:1K,2A,3C,4E. Standard library footprint is a PCB-cutout mounting style; confirm mechanics on sensor PCB.",
+      "pins": {
+        "1": "GND",
+        "2": "G2_LED_A",
+        "3": "G2_RAW",
+        "4": "GND"
+      },
+      "DNP": "no"
+    },
+    {
+      "Reference": "P5",
+      "Value": "HY2.0 4P",
+      "Symbol": "HY20_4P",
+      "MPN": "",
+      "Manufacturer": "",
+      "Footprint": "",
+      "Assembly": "MAIN_BOARD",
+      "Notes": "Original P5 HY2.0 4P pinout:1=K/GND,2=E/GND,3=C/RAW,4=A/current-limited LED supply. Sensor pad numbers differ from connector pin numbers. Footprint requires original geometry.",
+      "pins": {
+        "1": "GND",
+        "2": "GND",
+        "3": "G2_RAW",
+        "4": "G2_LED_A"
+      },
+      "DNP": "no"
+    },
+    {
+      "Reference": "R31",
+      "Value": "100R",
+      "Symbol": "R_H",
+      "MPN": "",
+      "Manufacturer": "",
+      "Footprint": "Resistor_SMD:R_0805_2012Metric",
+      "Assembly": "MAIN_BOARD",
+      "Notes": "Hard current limit; 0805 1% >=0.125W. Never bypass this resistor.",
+      "pins": {
+        "1": "V3V3",
+        "2": "G2_LED_ADJ"
+      },
+      "DNP": "no"
+    },
+    {
+      "Reference": "RV5",
+      "Value": "1k LED",
+      "Symbol": "RV_V",
+      "MPN": "3386P-1-102LF",
+      "Manufacturer": "Bourns",
+      "Footprint": "Potentiometer_THT:Potentiometer_Bourns_3386P_Vertical",
+      "Assembly": "MAIN_BOARD",
+      "Notes": "LED current adjust. Wiper2 tied to end3; open wiper leaves full series resistance. Start at maximum resistance. TUNE_ONLY: after calibration remove this pot and populate R114; never fit both options.",
+      "pins": {
+        "1": "G2_LED_ADJ",
+        "2": "G2_LED_A",
+        "3": "G2_LED_A"
+      },
+      "Assembly_Option": "TUNE_ONLY",
+      "Replace_With": "R114",
+      "DNP": "no"
+    },
+    {
+      "Reference": "R35",
+      "Value": "10k",
+      "Symbol": "R_V",
+      "MPN": "",
+      "Manufacturer": "",
+      "Footprint": "Resistor_SMD:R_0805_2012Metric",
+      "Assembly": "MAIN_BOARD",
+      "Notes": "Receiver load default10k; tune4.7k-22k only if LED trim cannot avoid saturation / improve contrast.",
+      "pins": {
+        "1": "V3V3",
+        "2": "G2_RAW"
+      },
+      "DNP": "no"
+    },
+    {
+      "Reference": "R103",
+      "Value": "1k",
+      "Symbol": "R_H",
+      "MPN": "",
+      "Manufacturer": "",
+      "Footprint": "Resistor_SMD:R_0805_2012Metric",
+      "Assembly": "MAIN_BOARD",
+      "Notes": "Input filter series resistance",
+      "pins": {
+        "1": "G2_RAW",
+        "2": "G2_SENSE"
+      },
+      "DNP": "no"
+    },
+    {
+      "Reference": "C71",
+      "Value": "22nF",
+      "Symbol": "C_V",
+      "MPN": "",
+      "Manufacturer": "",
+      "Footprint": "Capacitor_SMD:C_0805_2012Metric",
+      "Assembly": "MAIN_BOARD",
+      "Notes": "Receiver RC; dark-state tau=(10k+1k)*22nF=242us nominal.",
+      "pins": {
+        "1": "G2_SENSE",
+        "2": "GND"
+      },
+      "DNP": "no"
+    },
+    {
+      "Reference": "RV2",
+      "Value": "10k THRESH",
+      "Symbol": "RV_V",
+      "MPN": "3386P-1-103LF",
+      "Manufacturer": "Bourns",
+      "Footprint": "Potentiometer_THT:Potentiometer_Bourns_3386P_Vertical",
+      "Assembly": "MAIN_BOARD",
+      "Notes": "Independent switching threshold. Start near midpoint; calibrate with actual media. TUNE_ONLY: after calibration remove this pot and populate R112+R113; never fit both options.",
+      "pins": {
+        "1": "V3V3",
+        "2": "G2_SET",
+        "3": "GND"
+      },
+      "Assembly_Option": "TUNE_ONLY",
+      "Replace_With": "R112+R113",
+      "DNP": "no"
+    },
+    {
+      "Reference": "R104",
+      "Value": "22k",
+      "Symbol": "R_H",
+      "MPN": "",
+      "Manufacturer": "",
+      "Footprint": "Resistor_SMD:R_0805_2012Metric",
+      "Assembly": "MAIN_BOARD",
+      "Notes": "Threshold isolation resistor for positive feedback; 1%",
+      "pins": {
+        "1": "G2_SET",
+        "2": "G2_TH"
+      },
+      "DNP": "no"
+    },
+    {
+      "Reference": "U14",
+      "Value": "TLV7031DBVR",
+      "Symbol": "TLV7031DBVR",
+      "MPN": "TLV7031DBVR",
+      "Manufacturer": "Texas Instruments",
+      "Footprint": "Package_TO_SOT_SMD:SOT-23-5",
+      "Assembly": "MAIN_BOARD",
+      "Notes": "Push-pull3.3V output. IN-=sensor; IN+=adjustable threshold plus positive feedback. HIGH=more received light.",
+      "pins": {
+        "1": "G2_DIG",
+        "2": "GND",
+        "3": "G2_TH",
+        "4": "G2_SENSE",
+        "5": "V3V3"
+      },
+      "DNP": "no"
+    },
+    {
+      "Reference": "R105",
+      "Value": "1M",
+      "Symbol": "R_H",
+      "MPN": "",
+      "Manufacturer": "",
+      "Footprint": "Resistor_SMD:R_0805_2012Metric",
+      "Assembly": "MAIN_BOARD",
+      "Notes": "External hysteresis ~71-79mV ideal, plus comparator internal hysteresis; 1%",
+      "pins": {
+        "1": "G2_TH",
+        "2": "G2_DIG"
+      },
+      "DNP": "no"
+    },
+    {
+      "Reference": "R32",
+      "Value": "100R",
+      "Symbol": "R_H",
+      "MPN": "",
+      "Manufacturer": "",
+      "Footprint": "Resistor_SMD:R_0805_2012Metric",
+      "Assembly": "MAIN_BOARD",
+      "Notes": "Series damping/protection to existing ESP32 digital input; no ADC required",
+      "pins": {
+        "1": "G2_DIG",
+        "2": "Gap2"
+      },
+      "DNP": "no"
+    },
+    {
+      "Reference": "C66",
+      "Value": "100nF",
+      "Symbol": "C_V",
+      "MPN": "",
+      "Manufacturer": "",
+      "Footprint": "Capacitor_SMD:C_0805_2012Metric",
+      "Assembly": "MAIN_BOARD",
+      "Notes": "Local comparator bypass; place at pins5/2",
+      "pins": {
+        "1": "V3V3",
+        "2": "GND"
+      },
+      "DNP": "no"
+    },
+    {
+      "Reference": "U17",
+      "Value": "ITR8307/TR8",
+      "Symbol": "ITR8307_TR8",
+      "MPN": "ITR8307/TR8",
+      "Manufacturer": "Everlight",
+      "Footprint": "OptoDevice:Everlight_ITR8307",
+      "Assembly": "EXTERNAL_SENSOR",
+      "Notes": "External sensor PCB/cable. Logical pins exactly match vendor:1K,2A,3C,4E. Standard library footprint is a PCB-cutout mounting style; confirm mechanics on sensor PCB.",
+      "pins": {
+        "1": "GND",
+        "2": "RB_LED_A",
+        "3": "RB_RAW",
+        "4": "GND"
+      },
+      "DNP": "no"
+    },
+    {
+      "Reference": "P6",
+      "Value": "HY2.0 3P",
+      "Symbol": "HY20_3P",
+      "MPN": "",
+      "Manufacturer": "",
+      "Footprint": "",
+      "Assembly": "MAIN_BOARD",
+      "Notes": "Original P6 HY2.0 3P count/roles retained:1=common K+E return/GND,2=C/RAW,3=A/LED supply. Tie sensor pads1+4 at external head. R41 moved from return to supply, so pin1 is now direct GND and pin3 is current-limited (not a general +3.3V rail). Footprint requires original geometry.",
+      "pins": {
+        "1": "GND",
+        "2": "RB_RAW",
+        "3": "RB_LED_A"
+      },
+      "DNP": "no"
+    },
+    {
+      "Reference": "R41",
+      "Value": "100R",
+      "Symbol": "R_H",
+      "MPN": "",
+      "Manufacturer": "",
+      "Footprint": "Resistor_SMD:R_0805_2012Metric",
+      "Assembly": "MAIN_BOARD",
+      "Notes": "Hard current limit; 0805 1% >=0.125W. Never bypass this resistor.",
+      "pins": {
+        "1": "V3V3",
+        "2": "RB_LED_ADJ"
+      },
+      "DNP": "no"
+    },
+    {
+      "Reference": "RV6",
+      "Value": "1k LED",
+      "Symbol": "RV_V",
+      "MPN": "3386P-1-102LF",
+      "Manufacturer": "Bourns",
+      "Footprint": "Potentiometer_THT:Potentiometer_Bourns_3386P_Vertical",
+      "Assembly": "MAIN_BOARD",
+      "Notes": "LED current adjust. Wiper2 tied to end3; open wiper leaves full series resistance. Start at maximum resistance. TUNE_ONLY: after calibration remove this pot and populate R117; never fit both options.",
+      "pins": {
+        "1": "RB_LED_ADJ",
+        "2": "RB_LED_A",
+        "3": "RB_LED_A"
+      },
+      "Assembly_Option": "TUNE_ONLY",
+      "Replace_With": "R117",
+      "DNP": "no"
+    },
+    {
+      "Reference": "R33",
+      "Value": "10k",
+      "Symbol": "R_V",
+      "MPN": "",
+      "Manufacturer": "",
+      "Footprint": "Resistor_SMD:R_0805_2012Metric",
+      "Assembly": "MAIN_BOARD",
+      "Notes": "Receiver load default10k; tune4.7k-22k only if LED trim cannot avoid saturation / improve contrast.",
+      "pins": {
+        "1": "V3V3",
+        "2": "RB_RAW"
+      },
+      "DNP": "no"
+    },
+    {
+      "Reference": "R106",
+      "Value": "1k",
+      "Symbol": "R_H",
+      "MPN": "",
+      "Manufacturer": "",
+      "Footprint": "Resistor_SMD:R_0805_2012Metric",
+      "Assembly": "MAIN_BOARD",
+      "Notes": "Input filter series resistance",
+      "pins": {
+        "1": "RB_RAW",
+        "2": "RB_SENSE"
+      },
+      "DNP": "no"
+    },
+    {
+      "Reference": "C72",
+      "Value": "22nF",
+      "Symbol": "C_V",
+      "MPN": "",
+      "Manufacturer": "",
+      "Footprint": "Capacitor_SMD:C_0805_2012Metric",
+      "Assembly": "MAIN_BOARD",
+      "Notes": "Receiver RC; dark-state tau=(10k+1k)*22nF=242us nominal.",
+      "pins": {
+        "1": "RB_SENSE",
+        "2": "GND"
+      },
+      "DNP": "no"
+    },
+    {
+      "Reference": "RV3",
+      "Value": "10k THRESH",
+      "Symbol": "RV_V",
+      "MPN": "3386P-1-103LF",
+      "Manufacturer": "Bourns",
+      "Footprint": "Potentiometer_THT:Potentiometer_Bourns_3386P_Vertical",
+      "Assembly": "MAIN_BOARD",
+      "Notes": "Independent switching threshold. Start near midpoint; calibrate with actual media. TUNE_ONLY: after calibration remove this pot and populate R115+R116; never fit both options.",
+      "pins": {
+        "1": "V3V3",
+        "2": "RB_SET",
+        "3": "GND"
+      },
+      "Assembly_Option": "TUNE_ONLY",
+      "Replace_With": "R115+R116",
+      "DNP": "no"
+    },
+    {
+      "Reference": "R107",
+      "Value": "22k",
+      "Symbol": "R_H",
+      "MPN": "",
+      "Manufacturer": "",
+      "Footprint": "Resistor_SMD:R_0805_2012Metric",
+      "Assembly": "MAIN_BOARD",
+      "Notes": "Threshold isolation resistor for positive feedback; 1%",
+      "pins": {
+        "1": "RB_SET",
+        "2": "RB_TH"
+      },
+      "DNP": "no"
+    },
+    {
+      "Reference": "U15",
+      "Value": "TLV7031DBVR",
+      "Symbol": "TLV7031DBVR",
+      "MPN": "TLV7031DBVR",
+      "Manufacturer": "Texas Instruments",
+      "Footprint": "Package_TO_SOT_SMD:SOT-23-5",
+      "Assembly": "MAIN_BOARD",
+      "Notes": "Push-pull3.3V output. IN-=sensor; IN+=adjustable threshold plus positive feedback. HIGH=more received light.",
+      "pins": {
+        "1": "RB_DIG",
+        "2": "GND",
+        "3": "RB_TH",
+        "4": "RB_SENSE",
+        "5": "V3V3"
+      },
+      "DNP": "no"
+    },
+    {
+      "Reference": "R108",
+      "Value": "1M",
+      "Symbol": "R_H",
+      "MPN": "",
+      "Manufacturer": "",
+      "Footprint": "Resistor_SMD:R_0805_2012Metric",
+      "Assembly": "MAIN_BOARD",
+      "Notes": "External hysteresis ~71-79mV ideal, plus comparator internal hysteresis; 1%",
+      "pins": {
+        "1": "RB_TH",
+        "2": "RB_DIG"
+      },
+      "DNP": "no"
+    },
+    {
+      "Reference": "R38",
+      "Value": "100R",
+      "Symbol": "R_H",
+      "MPN": "",
+      "Manufacturer": "",
+      "Footprint": "Resistor_SMD:R_0805_2012Metric",
+      "Assembly": "MAIN_BOARD",
+      "Notes": "Series damping/protection to existing ESP32 digital input; no ADC required",
+      "pins": {
+        "1": "RB_DIG",
+        "2": "RB"
+      },
+      "DNP": "no"
+    },
+    {
+      "Reference": "C65",
+      "Value": "100nF",
+      "Symbol": "C_V",
+      "MPN": "",
+      "Manufacturer": "",
+      "Footprint": "Capacitor_SMD:C_0805_2012Metric",
+      "Assembly": "MAIN_BOARD",
+      "Notes": "Local comparator bypass; place at pins5/2",
+      "pins": {
+        "1": "V3V3",
+        "2": "GND"
+      },
+      "DNP": "no"
+    },
+    {
+      "Reference": "R109",
+      "Value": "TUNE",
+      "Symbol": "R_H",
+      "MPN": "",
+      "Manufacturer": "",
+      "Footprint": "Resistor_SMD:R_0805_2012Metric",
+      "Assembly": "MAIN_BOARD",
+      "DNP": "yes",
+      "Notes": "Fixed option for RV1: upper divider resistor. After tuning, power off, remove pot, measure terminals1-2 off circuit. Fit measured value, 0805 1%. Fit R110 together; never populate with the pot.",
+      "pins": {
+        "1": "V3V3",
+        "2": "G1_SET"
+      },
+      "Assembly_Option": "FIXED_ONLY",
+      "Replaces": "RV1",
+      "Tuned_Value_Ohm": ""
+    },
+    {
+      "Reference": "R110",
+      "Value": "TUNE",
+      "Symbol": "R_H",
+      "MPN": "",
+      "Manufacturer": "",
+      "Footprint": "Resistor_SMD:R_0805_2012Metric",
+      "Assembly": "MAIN_BOARD",
+      "DNP": "yes",
+      "Notes": "Fixed option for RV1: lower divider resistor. After tuning, power off, remove pot, measure terminals2-3 off circuit. Fit measured value, 0805 1%. Fit R109 together. Preserve both absolute values to retain source impedance and hysteresis.",
+      "pins": {
+        "1": "G1_SET",
+        "2": "GND"
+      },
+      "Assembly_Option": "FIXED_ONLY",
+      "Replaces": "RV1",
+      "Tuned_Value_Ohm": ""
+    },
+    {
+      "Reference": "R111",
+      "Value": "TUNE",
+      "Symbol": "R_H",
+      "MPN": "",
+      "Manufacturer": "",
+      "Footprint": "Resistor_SMD:R_0805_2012Metric",
+      "Assembly": "MAIN_BOARD",
+      "DNP": "yes",
+      "Notes": "Fixed option for rheostat RV4. After tuning, power off and remove pot. Measure terminal1 to tied terminals2+3 off circuit; fit this resistance, 0805 1% >=0.125W. Retain fixed 100-ohm limiter R36. Never populate with the pot.",
+      "pins": {
+        "1": "G1_LED_ADJ",
+        "2": "G1_LED_A"
+      },
+      "Assembly_Option": "FIXED_ONLY",
+      "Replaces": "RV4",
+      "Tuned_Value_Ohm": ""
+    },
+    {
+      "Reference": "R112",
+      "Value": "TUNE",
+      "Symbol": "R_H",
+      "MPN": "",
+      "Manufacturer": "",
+      "Footprint": "Resistor_SMD:R_0805_2012Metric",
+      "Assembly": "MAIN_BOARD",
+      "DNP": "yes",
+      "Notes": "Fixed option for RV2: upper divider resistor. After tuning, power off, remove pot, measure terminals1-2 off circuit. Fit measured value, 0805 1%. Fit R113 together; never populate with the pot.",
+      "pins": {
+        "1": "V3V3",
+        "2": "G2_SET"
+      },
+      "Assembly_Option": "FIXED_ONLY",
+      "Replaces": "RV2",
+      "Tuned_Value_Ohm": ""
+    },
+    {
+      "Reference": "R113",
+      "Value": "TUNE",
+      "Symbol": "R_H",
+      "MPN": "",
+      "Manufacturer": "",
+      "Footprint": "Resistor_SMD:R_0805_2012Metric",
+      "Assembly": "MAIN_BOARD",
+      "DNP": "yes",
+      "Notes": "Fixed option for RV2: lower divider resistor. After tuning, power off, remove pot, measure terminals2-3 off circuit. Fit measured value, 0805 1%. Fit R112 together. Preserve both absolute values to retain source impedance and hysteresis.",
+      "pins": {
+        "1": "G2_SET",
+        "2": "GND"
+      },
+      "Assembly_Option": "FIXED_ONLY",
+      "Replaces": "RV2",
+      "Tuned_Value_Ohm": ""
+    },
+    {
+      "Reference": "R114",
+      "Value": "TUNE",
+      "Symbol": "R_H",
+      "MPN": "",
+      "Manufacturer": "",
+      "Footprint": "Resistor_SMD:R_0805_2012Metric",
+      "Assembly": "MAIN_BOARD",
+      "DNP": "yes",
+      "Notes": "Fixed option for rheostat RV5. After tuning, power off and remove pot. Measure terminal1 to tied terminals2+3 off circuit; fit this resistance, 0805 1% >=0.125W. Retain fixed 100-ohm limiter R31. Never populate with the pot.",
+      "pins": {
+        "1": "G2_LED_ADJ",
+        "2": "G2_LED_A"
+      },
+      "Assembly_Option": "FIXED_ONLY",
+      "Replaces": "RV5",
+      "Tuned_Value_Ohm": ""
+    },
+    {
+      "Reference": "R115",
+      "Value": "TUNE",
+      "Symbol": "R_H",
+      "MPN": "",
+      "Manufacturer": "",
+      "Footprint": "Resistor_SMD:R_0805_2012Metric",
+      "Assembly": "MAIN_BOARD",
+      "DNP": "yes",
+      "Notes": "Fixed option for RV3: upper divider resistor. After tuning, power off, remove pot, measure terminals1-2 off circuit. Fit measured value, 0805 1%. Fit R116 together; never populate with the pot.",
+      "pins": {
+        "1": "V3V3",
+        "2": "RB_SET"
+      },
+      "Assembly_Option": "FIXED_ONLY",
+      "Replaces": "RV3",
+      "Tuned_Value_Ohm": ""
+    },
+    {
+      "Reference": "R116",
+      "Value": "TUNE",
+      "Symbol": "R_H",
+      "MPN": "",
+      "Manufacturer": "",
+      "Footprint": "Resistor_SMD:R_0805_2012Metric",
+      "Assembly": "MAIN_BOARD",
+      "DNP": "yes",
+      "Notes": "Fixed option for RV3: lower divider resistor. After tuning, power off, remove pot, measure terminals2-3 off circuit. Fit measured value, 0805 1%. Fit R115 together. Preserve both absolute values to retain source impedance and hysteresis.",
+      "pins": {
+        "1": "RB_SET",
+        "2": "GND"
+      },
+      "Assembly_Option": "FIXED_ONLY",
+      "Replaces": "RV3",
+      "Tuned_Value_Ohm": ""
+    },
+    {
+      "Reference": "R117",
+      "Value": "TUNE",
+      "Symbol": "R_H",
+      "MPN": "",
+      "Manufacturer": "",
+      "Footprint": "Resistor_SMD:R_0805_2012Metric",
+      "Assembly": "MAIN_BOARD",
+      "DNP": "yes",
+      "Notes": "Fixed option for rheostat RV6. After tuning, power off and remove pot. Measure terminal1 to tied terminals2+3 off circuit; fit this resistance, 0805 1% >=0.125W. Retain fixed 100-ohm limiter R41. Never populate with the pot.",
+      "pins": {
+        "1": "RB_LED_ADJ",
+        "2": "RB_LED_A"
+      },
+      "Assembly_Option": "FIXED_ONLY",
+      "Replaces": "RV6",
+      "Tuned_Value_Ohm": ""
+    }
+  ],
+  "connectors": {
+    "P7": {
+      "1": "GND",
+      "2": "G1_LED_A"
+    },
+    "P8": {
+      "1": "GND",
+      "2": "G1_RAW"
+    },
+    "P5": {
+      "1": "GND",
+      "2": "GND",
+      "3": "G2_RAW",
+      "4": "G2_LED_A"
+    },
+    "P6": {
+      "1": "GND",
+      "2": "RB_RAW",
+      "3": "RB_LED_A"
+    }
+  },
+  "removed_refs": [
+    "#PWR006",
+    "#PWR008",
+    "P8",
+    "R31",
+    "#PWR014",
+    "R35",
+    "#PWR016",
+    "#PWR019",
+    "C65",
+    "C66",
+    "#PWR040",
+    "R37",
+    "P5",
+    "#PWR054",
+    "#PWR059",
+    "R32",
+    "#PWR068",
+    "P6",
+    "C67",
+    "P7",
+    "R33",
+    "R41",
+    "#PWR094",
+    "R38",
+    "#PWR110",
+    "#PWR112",
+    "#PWR116",
+    "R36",
+    "#PWR121",
+    "R34",
+    "#PWR129"
+  ],
+  "removed_objects": [
+    {
+      "type": "text",
+      "uuid": "2045328f-209a-427e-81d6-f94ea824d7c9"
+    },
+    {
+      "type": "text",
+      "uuid": "35775902-b705-41d9-a548-f356a75f33b2"
+    },
+    {
+      "type": "text",
+      "uuid": "49dee2ea-947f-45b6-82a0-0fe80ca16ecf"
+    },
+    {
+      "type": "junction",
+      "uuid": "25ef265f-99f6-44bf-b90f-bd25c858a0f3"
+    },
+    {
+      "type": "junction",
+      "uuid": "b4a8ea87-7e88-4198-9202-96f2c0e2d148"
+    },
+    {
+      "type": "junction",
+      "uuid": "e2070f76-b76d-453b-a248-2e41e9f675c8"
+    },
+    {
+      "type": "junction",
+      "uuid": "fcaf463f-a6a8-4689-8f9b-c779081e2e99"
+    },
+    {
+      "type": "junction",
+      "uuid": "fef21bd7-2499-46aa-8e6c-43e7cec5a477"
+    },
+    {
+      "type": "wire",
+      "uuid": "05ff596e-11fa-4ced-84de-3d901abe8aa9"
+    },
+    {
+      "type": "wire",
+      "uuid": "0a63de19-7b04-4e5b-98d5-a5163f4cdfd6"
+    },
+    {
+      "type": "wire",
+      "uuid": "0ea5d95f-080d-4da8-822a-c47091fc8223"
+    },
+    {
+      "type": "wire",
+      "uuid": "0ff537ee-4f8d-403b-9f0e-a689ca420f00"
+    },
+    {
+      "type": "wire",
+      "uuid": "13a677b8-9c8a-482f-b2b0-9e617d75db82"
+    },
+    {
+      "type": "wire",
+      "uuid": "1f6b7abf-372c-43f2-86b8-ec505fefc4f0"
+    },
+    {
+      "type": "wire",
+      "uuid": "237791f8-836b-4cd4-bcf1-060509537964"
+    },
+    {
+      "type": "wire",
+      "uuid": "3122947a-9e71-4589-bce6-d3253e5e96ff"
+    },
+    {
+      "type": "wire",
+      "uuid": "35f9161d-53ef-4731-bed6-5170d79144b4"
+    },
+    {
+      "type": "wire",
+      "uuid": "3a25ffc4-cc37-4e6b-9a51-b89cf47fd277"
+    },
+    {
+      "type": "wire",
+      "uuid": "45bc38b3-b17c-4d60-b48c-12b52fdefaee"
+    },
+    {
+      "type": "wire",
+      "uuid": "4d2b61dc-e082-4fa9-9a81-261d90d01c37"
+    },
+    {
+      "type": "wire",
+      "uuid": "54548c82-4631-4c1b-abaf-beb7a791f28f"
+    },
+    {
+      "type": "wire",
+      "uuid": "67bd59c3-d4be-4ef2-bf88-fc1448d2f320"
+    },
+    {
+      "type": "wire",
+      "uuid": "7faa702a-2baf-42a1-a9e6-0035c5de8824"
+    },
+    {
+      "type": "wire",
+      "uuid": "82f310b5-1290-44fb-b802-4d752e5db9f8"
+    },
+    {
+      "type": "wire",
+      "uuid": "853dbc94-10f4-42e7-8bad-d518ed891f65"
+    },
+    {
+      "type": "wire",
+      "uuid": "86a2ed1a-ff1e-4bcf-9366-6d205b3a500c"
+    },
+    {
+      "type": "wire",
+      "uuid": "878ce928-67d8-4123-b371-899a27a141ab"
+    },
+    {
+      "type": "wire",
+      "uuid": "959638d5-9014-4bf9-818e-62f6c9a0d904"
+    },
+    {
+      "type": "wire",
+      "uuid": "9c82a4af-4634-441e-824b-07c0421f6c75"
+    },
+    {
+      "type": "wire",
+      "uuid": "b2b7cfb7-c958-428c-bb6e-ff76b3eb21d0"
+    },
+    {
+      "type": "wire",
+      "uuid": "b37f7095-cd0a-4df6-b8e3-7a12d44aadeb"
+    },
+    {
+      "type": "wire",
+      "uuid": "c846118e-fec1-4256-9f24-a6c4cbc5da2b"
+    },
+    {
+      "type": "wire",
+      "uuid": "c8c3767d-6f3d-4cf1-92c4-1fcaf3ec69d6"
+    },
+    {
+      "type": "wire",
+      "uuid": "d49c216d-e5af-41cb-8959-45e1fae29565"
+    },
+    {
+      "type": "wire",
+      "uuid": "da265c26-04d8-4241-bf4c-c29c2ca8651d"
+    },
+    {
+      "type": "wire",
+      "uuid": "e4d41caa-9182-4d77-a8e7-d2cfb09ed3e7"
+    },
+    {
+      "type": "wire",
+      "uuid": "e7ed9292-f6d7-41f8-9357-e4e25d6600ff"
+    },
+    {
+      "type": "wire",
+      "uuid": "ef17220b-d750-480c-8a2e-b7367f898b26"
+    },
+    {
+      "type": "wire",
+      "uuid": "f2a515a6-74e9-4e9f-b12c-c1d9ca14a7ff"
+    },
+    {
+      "type": "wire",
+      "uuid": "fb9f28fd-e4f8-468d-80d9-426fd738433a"
+    },
+    {
+      "type": "wire",
+      "uuid": "fc5c7667-8143-4d30-a006-69631869b53c"
+    },
+    {
+      "type": "wire",
+      "uuid": "fcab1c73-ed64-45d2-8bf0-eeecee5abbb1"
+    },
+    {
+      "type": "label",
+      "uuid": "8026e8dc-66c7-4af8-b756-90e9340a92d4"
+    },
+    {
+      "type": "label",
+      "uuid": "80b3813c-1ee6-4c83-8de2-b210b4ab6dd1"
+    },
+    {
+      "type": "label",
+      "uuid": "81ce46b2-d88e-4b5c-a1a7-1605b858a457"
+    },
+    {
+      "type": "symbol",
+      "uuid": "096775f6-291c-4492-baa9-3557e01dcbea"
+    },
+    {
+      "type": "symbol",
+      "uuid": "0bf0d77a-5bff-450b-bc0d-4fe235ab7b3a"
+    },
+    {
+      "type": "symbol",
+      "uuid": "14edcf20-18cc-43d8-9a87-1f265ccc0a26"
+    },
+    {
+      "type": "symbol",
+      "uuid": "1736b29c-fb83-4732-9499-2f4476d2291a"
+    },
+    {
+      "type": "symbol",
+      "uuid": "18a18671-1836-4d86-91de-9d8387e7ab76"
+    },
+    {
+      "type": "symbol",
+      "uuid": "19aa5d5d-1147-42b7-b167-ad47386a44f9"
+    },
+    {
+      "type": "symbol",
+      "uuid": "1c0d46fd-68cc-48e8-9122-97d11fd0caf1"
+    },
+    {
+      "type": "symbol",
+      "uuid": "23029480-04f7-4dc8-9fb2-84cc3e9b2bf5"
+    },
+    {
+      "type": "symbol",
+      "uuid": "2d688572-30a8-483d-8936-ec66669ad22c"
+    },
+    {
+      "type": "symbol",
+      "uuid": "486fa9bb-c965-4617-8cb5-1e8121f6f1ae"
+    },
+    {
+      "type": "symbol",
+      "uuid": "4d1cadcd-d7b8-4622-96fa-ada55ab3a94b"
+    },
+    {
+      "type": "symbol",
+      "uuid": "54717c78-5c71-40f3-a6db-a993dfada8f7"
+    },
+    {
+      "type": "symbol",
+      "uuid": "54fc0d43-4168-408e-a58d-03a058742f01"
+    },
+    {
+      "type": "symbol",
+      "uuid": "662903de-cef2-4371-8c71-a5e9df0d101f"
+    },
+    {
+      "type": "symbol",
+      "uuid": "73bd73d9-b15e-4ce0-995c-b0ad85a512d6"
+    },
+    {
+      "type": "symbol",
+      "uuid": "8aae0f79-567f-4394-b456-3b4536565258"
+    },
+    {
+      "type": "symbol",
+      "uuid": "8ac95b40-4357-4ba1-8f03-261837b8cb60"
+    },
+    {
+      "type": "symbol",
+      "uuid": "a856e10e-f1cc-4ae9-aa3f-1df9bbff9eab"
+    },
+    {
+      "type": "symbol",
+      "uuid": "abb75334-83fb-4073-ab74-68192f444d5b"
+    },
+    {
+      "type": "symbol",
+      "uuid": "b6a5d9c9-e193-43a2-896b-b96b4823eae9"
+    },
+    {
+      "type": "symbol",
+      "uuid": "bfd2066b-7b26-43cf-9dba-0bb4a334f81b"
+    },
+    {
+      "type": "symbol",
+      "uuid": "c60264ff-a863-42d6-9bdb-03edffc1157f"
+    },
+    {
+      "type": "symbol",
+      "uuid": "c6e5afa2-ad6c-4e46-88ca-05745e06a47c"
+    },
+    {
+      "type": "symbol",
+      "uuid": "cba38661-b55d-4373-957c-d94ca6f4fd05"
+    },
+    {
+      "type": "symbol",
+      "uuid": "d6e7fe65-5785-4dd5-8f89-815567b02ce5"
+    },
+    {
+      "type": "symbol",
+      "uuid": "d8760e60-8670-4968-b44c-d5b5a42542e6"
+    },
+    {
+      "type": "symbol",
+      "uuid": "e38b4196-2c8b-497f-8ffa-d079a2626f8d"
+    },
+    {
+      "type": "symbol",
+      "uuid": "e6bb0f3c-4289-4df4-b12e-66dea9a10471"
+    },
+    {
+      "type": "symbol",
+      "uuid": "eb1d240a-6f9b-4fbd-902b-27ffdbcc2564"
+    },
+    {
+      "type": "symbol",
+      "uuid": "f44127dd-eeda-4d62-96ab-5249cd5fe337"
+    },
+    {
+      "type": "symbol",
+      "uuid": "f6f2f1f7-7ecd-4e21-a531-a06dea6c4983"
+    }
+  ],
+  "source_sha256": "57df8b986abe7ffc568c86b7e16e199ecdb43b9fa9094449d62e94cb50e245fc",
+  "fixed_replacements": [
+    {
+      "Channel": "G1",
+      "Pot": "RV1",
+      "Type": "DIVIDER",
+      "Resistors": [
+        "R109",
+        "R110"
+      ],
+      "Pins": {
+        "upper": "1-2",
+        "lower": "2-3"
+      }
+    },
+    {
+      "Channel": "G1",
+      "Pot": "RV4",
+      "Type": "RHEOSTAT",
+      "Resistors": [
+        "R111"
+      ],
+      "Pins": {
+        "resistance": "1 to tied 2+3"
+      },
+      "Keep": "R36"
+    },
+    {
+      "Channel": "G2",
+      "Pot": "RV2",
+      "Type": "DIVIDER",
+      "Resistors": [
+        "R112",
+        "R113"
+      ],
+      "Pins": {
+        "upper": "1-2",
+        "lower": "2-3"
+      }
+    },
+    {
+      "Channel": "G2",
+      "Pot": "RV5",
+      "Type": "RHEOSTAT",
+      "Resistors": [
+        "R114"
+      ],
+      "Pins": {
+        "resistance": "1 to tied 2+3"
+      },
+      "Keep": "R31"
+    },
+    {
+      "Channel": "RB",
+      "Pot": "RV3",
+      "Type": "DIVIDER",
+      "Resistors": [
+        "R115",
+        "R116"
+      ],
+      "Pins": {
+        "upper": "1-2",
+        "lower": "2-3"
+      }
+    },
+    {
+      "Channel": "RB",
+      "Pot": "RV6",
+      "Type": "RHEOSTAT",
+      "Resistors": [
+        "R117"
+      ],
+      "Pins": {
+        "resistance": "1 to tied 2+3"
+      },
+      "Keep": "R41"
+    }
+  ]
+}

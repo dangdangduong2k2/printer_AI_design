@@ -1,0 +1,110 @@
+{
+  "baseline": "4925275d8b503db7f6acaab2fdf1b56c9f2cb8bd33c445b0ba91e6d642d36c9d",
+  "candidate": "56b5b2692a55257540a0f129943fd570d1d583750e444af9c813e7a5397509dc",
+  "drc": {
+    "violations": 0,
+    "unconnected_items": 0,
+    "schematic_parity": 0
+  },
+  "all_pad_groups_unchanged": true,
+  "all_foreign_fixed_copper_unchanged": true,
+  "footprints": 266,
+  "en_pads": [
+    "C16.2",
+    "D6.1",
+    "M1.3",
+    "R40.2",
+    "S2.1"
+  ],
+  "before": {
+    "count": {
+      "pad": 5,
+      "segment": 45,
+      "via": 6,
+      "drawing": 28
+    },
+    "vias": [
+      [
+        23.5,
+        58.75
+      ],
+      [
+        34.625,
+        60.0
+      ],
+      [
+        31.25,
+        60.25
+      ],
+      [
+        40.25,
+        58.25
+      ],
+      [
+        32.5,
+        57.875
+      ],
+      [
+        79.75,
+        25.75
+      ]
+    ],
+    "tracks_by_layer_mm": {
+      "F.Cu": 53.418439,
+      "B.Cu": 69.363961,
+      "In2.Cu": 5.669417
+    },
+    "unique_tracks_by_layer_mm": {
+      "F.Cu": 43.899961,
+      "B.Cu": 69.363961,
+      "In2.Cu": 5.669417
+    }
+  },
+  "after": {
+    "count": {
+      "pad": 5,
+      "segment": 29,
+      "via": 4,
+      "drawing": 16
+    },
+    "vias": [
+      [
+        34.625,
+        60.0
+      ],
+      [
+        40.25,
+        58.25
+      ],
+      [
+        32.25,
+        57.625
+      ],
+      [
+        79.75,
+        25.75
+      ]
+    ],
+    "tracks_by_layer_mm": {
+      "F.Cu": 34.06764,
+      "B.Cu": 69.363961,
+      "In2.Cu": 3.358757
+    },
+    "unique_tracks_by_layer_mm": {
+      "F.Cu": 34.06764,
+      "B.Cu": 69.363961,
+      "In2.Cu": 3.358757
+    }
+  },
+  "S2_1_pad_shoulder_width_mm": {
+    "28.1": 0.2,
+    "28.3": 0.4,
+    "28.5": 0.8,
+    "28.7": 1.3089,
+    "29.2": 1.4,
+    "29.7": 1.3089,
+    "29.9": 0.8,
+    "30.1": 0.4,
+    "30.3": 0.2
+  }
+}

@@ -1,0 +1,90 @@
+(footprint "TGIC_CDRH104R_220_10.4x10.3_P9.0"
+	(version 20260206)
+	(generator "kcp")
+	(layer "F.Cu")
+	(descr "L1 selected per user from TGIC CDRH104/1038-220. Attached AIT CDRH104R PDF: body10.4x10.3x4; lands1.7x3.6; innergap7.3; centres9.0. Shop rates3.6A but PDF22uH row2.9A; do not claim3.6A validated.")
+	(property "Reference" "REF**"
+		(at 0 -2.5 0)
+		(layer "F.SilkS")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "TGIC_CDRH104R_220_10.4x10.3_P9.0"
+		(at 0 2.5 0)
+		(layer "F.Fab")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr smd)
+	(fp_rect
+		(start -5.7 -5.5)
+		(end 5.7 5.5)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.CrtYd")
+	)
+	(embedded_fonts no)
+	(pad "1" smd rect
+		(at -4.5 0)
+		(size 1.7 3.6)
+		(layers "F.Cu" "F.Paste" "F.Mask")
+	)
+	(pad "2" smd rect
+		(at 4.5 0)
+		(size 1.7 3.6)
+		(layers "F.Cu" "F.Paste" "F.Mask")
+	)
+	(model "${KIPRJMOD}/libraries/3dmodels/simplified/L1_CDRH104R.wrl"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
+	(fp_line
+		(start -5.2 -5.15)
+		(end 5.2 -5.15)
+		(stroke
+			(width 0.15)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "0373aac5-6faa-5150-909c-ee36cf96d7ed")
+	)
+	(fp_line
+		(start -5.2 5.15)
+		(end 5.2 5.15)
+		(stroke
+			(width 0.15)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "f354e9df-1945-5568-81cd-053ebdd500ff")
+	)
+	(fp_rect
+		(start -5.2 -5.15)
+		(end 5.2 5.15)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.Fab")
+		(uuid "38266e44-26ea-589a-adb2-3c9245b46a5c")
+	)
+)

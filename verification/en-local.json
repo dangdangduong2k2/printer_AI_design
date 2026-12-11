@@ -1,0 +1,390 @@
+{
+  "before": "4925275d8b503db7f6acaab2fdf1b56c9f2cb8bd33c445b0ba91e6d642d36c9d",
+  "after": "56b5b2692a55257540a0f129943fd570d1d583750e444af9c813e7a5397509dc",
+  "en_before": {
+    "pads": [
+      "C16.2",
+      "D6.1",
+      "M1.3",
+      "R40.2",
+      "S2.1"
+    ],
+    "vias": [
+      [
+        23.5,
+        58.75
+      ],
+      [
+        34.625,
+        60.0
+      ],
+      [
+        31.25,
+        60.25
+      ],
+      [
+        40.25,
+        58.25
+      ],
+      [
+        32.5,
+        57.875
+      ],
+      [
+        79.75,
+        25.75
+      ]
+    ],
+    "segments": 45,
+    "sum_copper_centerlines_mm": 128.45182,
+    "paths": {
+      "C16.2 / D6.1": {
+        "via_min": 2,
+        "via_max": 2,
+        "via_xy": [
+          [
+            40.25,
+            58.25
+          ],
+          [
+            79.75,
+            25.75
+          ]
+        ],
+        "complete": true
+      },
+      "C16.2 / M1.3": {
+        "via_min": 2,
+        "via_max": 2,
+        "via_xy": [
+          [
+            34.625,
+            60.0
+          ],
+          [
+            31.25,
+            60.25
+          ]
+        ],
+        "complete": true
+      },
+      "C16.2 / R40.2": {
+        "via_min": 2,
+        "via_max": 2,
+        "via_xy": [
+          [
+            34.625,
+            60.0
+          ],
+          [
+            31.25,
+            60.25
+          ]
+        ],
+        "complete": true
+      },
+      "C16.2 / S2.1": {
+        "via_min": 2,
+        "via_max": 2,
+        "via_xy": [
+          [
+            34.625,
+            60.0
+          ],
+          [
+            31.25,
+            60.25
+          ]
+        ],
+        "complete": true
+      },
+      "D6.1 / M1.3": {
+        "via_min": 4,
+        "via_max": 4,
+        "via_xy": [
+          [
+            79.75,
+            25.75
+          ],
+          [
+            40.25,
+            58.25
+          ],
+          [
+            34.625,
+            60.0
+          ],
+          [
+            31.25,
+            60.25
+          ]
+        ],
+        "complete": true
+      },
+      "D6.1 / R40.2": {
+        "via_min": 4,
+        "via_max": 4,
+        "via_xy": [
+          [
+            79.75,
+            25.75
+          ],
+          [
+            40.25,
+            58.25
+          ],
+          [
+            34.625,
+            60.0
+          ],
+          [
+            31.25,
+            60.25
+          ]
+        ],
+        "complete": true
+      },
+      "D6.1 / S2.1": {
+        "via_min": 4,
+        "via_max": 4,
+        "via_xy": [
+          [
+            79.75,
+            25.75
+          ],
+          [
+            40.25,
+            58.25
+          ],
+          [
+            34.625,
+            60.0
+          ],
+          [
+            31.25,
+            60.25
+          ]
+        ],
+        "complete": true
+      },
+      "M1.3 / R40.2": {
+        "via_min": 0,
+        "via_max": 0,
+        "via_xy": [],
+        "complete": true
+      },
+      "M1.3 / S2.1": {
+        "via_min": 0,
+        "via_max": 0,
+        "via_xy": [],
+        "complete": true
+      },
+      "R40.2 / S2.1": {
+        "via_min": 0,
+        "via_max": 0,
+        "via_xy": [],
+        "complete": true
+      }
+    }
+  },
+  "en_after": {
+    "pads": [
+      "C16.2",
+      "D6.1",
+      "M1.3",
+      "R40.2",
+      "S2.1"
+    ],
+    "vias": [
+      [
+        34.625,
+        60.0
+      ],
+      [
+        40.25,
+        58.25
+      ],
+      [
+        32.25,
+        57.625
+      ],
+      [
+        79.75,
+        25.75
+      ]
+    ],
+    "segments": 29,
+    "sum_copper_centerlines_mm": 106.79036,
+    "paths": {
+      "C16.2 / D6.1": {
+        "via_min": 2,
+        "via_max": 2,
+        "via_xy": [
+          [
+            40.25,
+            58.25
+          ],
+          [
+            79.75,
+            25.75
+          ]
+        ],
+        "complete": true
+      },
+      "C16.2 / M1.3": {
+        "via_min": 2,
+        "via_max": 2,
+        "via_xy": [
+          [
+            34.625,
+            60.0
+          ],
+          [
+            32.25,
+            57.625
+          ]
+        ],
+        "complete": true
+      },
+      "C16.2 / R40.2": {
+        "via_min": 2,
+        "via_max": 2,
+        "via_xy": [
+          [
+            34.625,
+            60.0
+          ],
+          [
+            32.25,
+            57.625
+          ]
+        ],
+        "complete": true
+      },
+      "C16.2 / S2.1": {
+        "via_min": 2,
+        "via_max": 2,
+        "via_xy": [
+          [
+            34.625,
+            60.0
+          ],
+          [
+            32.25,
+            57.625
+          ]
+        ],
+        "complete": true
+      },
+      "D6.1 / M1.3": {
+        "via_min": 4,
+        "via_max": 4,
+        "via_xy": [
+          [
+            79.75,
+            25.75
+          ],
+          [
+            40.25,
+            58.25
+          ],
+          [
+            34.625,
+            60.0
+          ],
+          [
+            32.25,
+            57.625
+          ]
+        ],
+        "complete": true
+      },
+      "D6.1 / R40.2": {
+        "via_min": 4,
+        "via_max": 4,
+        "via_xy": [
+          [
+            79.75,
+            25.75
+          ],
+          [
+            40.25,
+            58.25
+          ],
+          [
+            34.625,
+            60.0
+          ],
+          [
+            32.25,
+            57.625
+          ]
+        ],
+        "complete": true
+      },
+      "D6.1 / S2.1": {
+        "via_min": 4,
+        "via_max": 4,
+        "via_xy": [
+          [
+            79.75,
+            25.75
+          ],
+          [
+            40.25,
+            58.25
+          ],
+          [
+            34.625,
+            60.0
+          ],
+          [
+            32.25,
+            57.625
+          ]
+        ],
+        "complete": true
+      },
+      "M1.3 / R40.2": {
+        "via_min": 0,
+        "via_max": 0,
+        "via_xy": [],
+        "complete": true
+      },
+      "M1.3 / S2.1": {
+        "via_min": 0,
+        "via_max": 0,
+        "via_xy": [],
+        "complete": true
+      },
+      "R40.2 / S2.1": {
+        "via_min": 0,
+        "via_max": 0,
+        "via_xy": [],
+        "complete": true
+      }
+    }
+  },
+  "RTS_to_D6_vias": 2,
+  "reset_auto_series_before": 6,
+  "reset_auto_series_after": 6,
+  "all_components_pins_connected_as_saved": true,
+  "all_non_EN_fixed_copper_matches_saved_board": true,
+  "preserved_manual_edits": {
+    "Net-(J3-D+)": {
+      "previous_measured_mm": 82.729252,
+      "user_saved_mm": 82.522145,
+      "after_en_edit_mm": 82.522145
+    },
+    "Net-(J3-D-)": {
+      "previous_measured_mm": 82.323323,
+      "user_saved_mm": 82.116217,
+      "after_en_edit_mm": 82.116217
+    },
+    "/IO42": {
+      "previous_measured_mm": 105.862246,
+      "user_saved_mm": 100.516945,
+      "after_en_edit_mm": 100.516945
+    }
+  }
+}

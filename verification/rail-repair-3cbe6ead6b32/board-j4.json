@@ -1,0 +1,79 @@
+{
+ "sha": "3cbe6ead6b32a6726944dd49b20fddad1a0c8bd48fb331ac232b0abb62a2ffc7",
+ "keepout_four_layers_unchanged": true,
+ "per_layer": {
+  "F.Cu": {
+   "changed_mm2": 0.0,
+   "ground_to_chassis_mm": 2.056756934206582
+  },
+  "In1.Cu": {
+   "changed_mm2": 0.0,
+   "ground_to_chassis_mm": 2.0405077086868952
+  },
+  "In2.Cu": {
+   "changed_mm2": 0.0,
+   "ground_to_chassis_mm": 2.040507708686897
+  },
+  "B.Cu": {
+   "changed_mm2": 0.0,
+   "ground_to_chassis_mm": 2.040499631087204
+  }
+ },
+ "pins": {
+  "L4.2": "+3.3_MCU_Ex",
+  "L4.1": "3.3VA",
+  "C74.2": "3.3VA",
+  "C74.1": "GND",
+  "U12.28": "+3.3_MCU_Ex",
+  "C31.2": "+3.3_MCU_Ex",
+  "C40.2": "Net-(U12-1V2O)",
+  "C41.2": "Net-(U12-TOCAP)",
+  "C73.1": "/ETH_CHASSIS",
+  "C73.2": "GND",
+  "U12.4": "3.3VA",
+  "U12.8": "3.3VA",
+  "U12.11": "3.3VA",
+  "U12.15": "3.3VA",
+  "U12.17": "3.3VA",
+  "U12.21": "3.3VA",
+  "U12.3": "GND",
+  "U12.9": "GND",
+  "U12.14": "GND",
+  "U12.16": "GND",
+  "U12.19": "GND",
+  "U12.29": "GND",
+  "U12.48": "GND",
+  "J4.8": "/ETH_CHASSIS",
+  "J4.SH1": "/ETH_CHASSIS",
+  "J4.SH2": "/ETH_CHASSIS",
+  "U5.2": "GND",
+  "U5.4": "GND",
+  "C29.2": "GND",
+  "C32.2": "GND"
+ },
+ "clock": {
+  "/XI": {
+   "pins": [
+    "U12.30",
+    "R57.1",
+    "U5.1",
+    "C29.1"
+   ],
+   "total_track_length_mm": 10.653170631985086,
+   "vias": 0,
+   "ic_to_crystal_center_mm": 6.245610958905462
+  },
+  "/XO": {
+   "pins": [
+    "U12.31",
+    "R57.2",
+    "U5.3",
+    "C32.1"
+   ],
+   "total_track_length_mm": 7.139581528017131,
+   "vias": 0,
+   "ic_to_crystal_center_mm": 4.5672920040216365
+  }
+ },
+ "filter_separation_mm": 0.4600000000000008
+}

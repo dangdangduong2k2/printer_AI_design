@@ -1,0 +1,7470 @@
+{
+  "source_sha256": "459f508e29c2b619a3c4b47c20229cf43b925792c879990557813b0eb7c690b3",
+  "texts": [
+    {
+      "text": "USB HOST",
+      "at": [
+        1.6,
+        10.0
+      ],
+      "angle": 90,
+      "size": 1,
+      "thickness": 0.15,
+      "kind": "label",
+      "ref": null,
+      "layer": "F.SilkS"
+    },
+    {
+      "text": "RS232",
+      "at": [
+        28.0,
+        33.0
+      ],
+      "angle": 0,
+      "size": 1,
+      "thickness": 0.15,
+      "kind": "label",
+      "ref": null,
+      "layer": "F.SilkS"
+    },
+    {
+      "text": "ETHERNET",
+      "at": [
+        44.5,
+        8.0
+      ],
+      "angle": 90,
+      "size": 1,
+      "thickness": 0.15,
+      "kind": "label",
+      "ref": null,
+      "layer": "F.SilkS"
+    },
+    {
+      "text": "USB-B",
+      "at": [
+        74.0,
+        32.5
+      ],
+      "angle": 0,
+      "size": 1,
+      "thickness": 0.15,
+      "kind": "label",
+      "ref": null,
+      "layer": "F.SilkS"
+    },
+    {
+      "text": "24V IN",
+      "at": [
+        88.0,
+        14.0
+      ],
+      "angle": 0,
+      "size": 1,
+      "thickness": 0.15,
+      "kind": "label",
+      "ref": null,
+      "layer": "F.SilkS"
+    },
+    {
+      "text": "POWER SW",
+      "at": [
+        108.0,
+        11.0
+      ],
+      "angle": 0,
+      "size": 1,
+      "thickness": 0.15,
+      "kind": "label",
+      "ref": null,
+      "layer": "F.SilkS"
+    },
+    {
+      "text": "P4 CL",
+      "at": [
+        6.0,
+        39.5
+      ],
+      "angle": 0,
+      "size": 1,
+      "thickness": 0.15,
+      "kind": "label",
+      "ref": null,
+      "layer": "F.SilkS"
+    },
+    {
+      "text": "P1 RFID",
+      "at": [
+        6.0,
+        52.5
+      ],
+      "angle": 0,
+      "size": 1,
+      "thickness": 0.15,
+      "kind": "label",
+      "ref": null,
+      "layer": "F.SilkS"
+    },
+    {
+      "text": "P3 PANEL",
+      "at": [
+        6.0,
+        97.0
+      ],
+      "angle": 0,
+      "size": 1,
+      "thickness": 0.15,
+      "kind": "label",
+      "ref": null,
+      "layer": "F.SilkS"
+    },
+    {
+      "text": "BOOT",
+      "at": [
+        26.8,
+        59.0
+      ],
+      "angle": 90,
+      "size": 1,
+      "thickness": 0.15,
+      "kind": "label",
+      "ref": null,
+      "layer": "F.SilkS"
+    },
+    {
+      "text": "RESET",
+      "at": [
+        38.7,
+        60.0
+      ],
+      "angle": 90,
+      "size": 1,
+      "thickness": 0.15,
+      "kind": "label",
+      "ref": null,
+      "layer": "F.SilkS"
+    },
+    {
+      "text": "ESP32",
+      "at": [
+        40.0,
+        45.0
+      ],
+      "angle": 90,
+      "size": 1,
+      "thickness": 0.15,
+      "kind": "label",
+      "ref": null,
+      "layer": "F.SilkS"
+    },
+    {
+      "text": "I2C IO",
+      "at": [
+        60.0,
+        74.0
+      ],
+      "angle": 0,
+      "size": 1,
+      "thickness": 0.15,
+      "kind": "label",
+      "ref": null,
+      "layer": "F.SilkS"
+    },
+    {
+      "text": "P7 GAP1 LED",
+      "at": [
+        19.0,
+        112.5
+      ],
+      "angle": 0,
+      "size": 1,
+      "thickness": 0.15,
+      "kind": "label",
+      "ref": null,
+      "layer": "F.SilkS"
+    },
+    {
+      "text": "P8 GAP1 RX",
+      "at": [
+        30.45,
+        113.95
+      ],
+      "angle": 0,
+      "size": 1,
+      "thickness": 0.15,
+      "kind": "label",
+      "ref": null,
+      "layer": "F.SilkS"
+    },
+    {
+      "text": "P5 GAP2",
+      "at": [
+        46.0,
+        113.0
+      ],
+      "angle": 0,
+      "size": 1,
+      "thickness": 0.15,
+      "kind": "label",
+      "ref": null,
+      "layer": "F.SilkS"
+    },
+    {
+      "text": "P6 RIBBON",
+      "at": [
+        65.0,
+        113.0
+      ],
+      "angle": 0,
+      "size": 1,
+      "thickness": 0.15,
+      "kind": "label",
+      "ref": null,
+      "layer": "F.SilkS"
+    },
+    {
+      "text": "H1 PRINTHEAD",
+      "at": [
+        90.0,
+        113.0
+      ],
+      "angle": 0,
+      "size": 1,
+      "thickness": 0.15,
+      "kind": "label",
+      "ref": null,
+      "layer": "F.SilkS"
+    },
+    {
+      "text": "P2 MOTOR",
+      "at": [
+        113.0,
+        100.5
+      ],
+      "angle": 0,
+      "size": 1,
+      "thickness": 0.15,
+      "kind": "label",
+      "ref": null,
+      "layer": "F.SilkS"
+    },
+    {
+      "text": "I SET",
+      "at": [
+        84.0,
+        72.25
+      ],
+      "angle": 0,
+      "size": 1,
+      "thickness": 0.15,
+      "kind": "label",
+      "ref": null,
+      "layer": "F.SilkS"
+    },
+    {
+      "text": "THR",
+      "at": [
+        19.0,
+        100.5
+      ],
+      "angle": 0,
+      "size": 1,
+      "thickness": 0.15,
+      "kind": "label",
+      "ref": "RV1",
+      "layer": "F.SilkS"
+    },
+    {
+      "text": "LED",
+      "at": [
+        30.0,
+        100.5
+      ],
+      "angle": 0,
+      "size": 1,
+      "thickness": 0.15,
+      "kind": "label",
+      "ref": "RV4",
+      "layer": "F.SilkS"
+    },
+    {
+      "text": "THR",
+      "at": [
+        41.0,
+        100.5
+      ],
+      "angle": 0,
+      "size": 1,
+      "thickness": 0.15,
+      "kind": "label",
+      "ref": "RV2",
+      "layer": "F.SilkS"
+    },
+    {
+      "text": "LED",
+      "at": [
+        52.0,
+        100.5
+      ],
+      "angle": 0,
+      "size": 1,
+      "thickness": 0.15,
+      "kind": "label",
+      "ref": "RV5",
+      "layer": "F.SilkS"
+    },
+    {
+      "text": "THR",
+      "at": [
+        63.0,
+        100.5
+      ],
+      "angle": 0,
+      "size": 1,
+      "thickness": 0.15,
+      "kind": "label",
+      "ref": "RV3",
+      "layer": "F.SilkS"
+    },
+    {
+      "text": "LED",
+      "at": [
+        74.0,
+        100.5
+      ],
+      "angle": 0,
+      "size": 1,
+      "thickness": 0.15,
+      "kind": "label",
+      "ref": "RV6",
+      "layer": "F.SilkS"
+    },
+    {
+      "text": "VREF",
+      "at": [
+        94.25,
+        65.0
+      ],
+      "angle": 0,
+      "size": 1,
+      "thickness": 0.15,
+      "kind": "label",
+      "ref": "TP1",
+      "layer": "F.SilkS"
+    },
+    {
+      "text": "ALERT",
+      "at": [
+        89.0,
+        50.0
+      ],
+      "angle": 0,
+      "size": 1,
+      "thickness": 0.15,
+      "kind": "label",
+      "ref": "TP2",
+      "layer": "F.SilkS"
+    },
+    {
+      "text": "MO",
+      "at": [
+        103.75,
+        92.25
+      ],
+      "angle": 0,
+      "size": 1,
+      "thickness": 0.15,
+      "kind": "label",
+      "ref": "TP3",
+      "layer": "F.SilkS"
+    },
+    {
+      "text": "GND",
+      "at": [
+        116.75,
+        92.25
+      ],
+      "angle": 0,
+      "size": 1,
+      "thickness": 0.15,
+      "kind": "label",
+      "ref": "TP4",
+      "layer": "F.SilkS"
+    },
+    {
+      "text": "P5",
+      "at": [
+        46,
+        108
+      ],
+      "angle": 0,
+      "size": 1,
+      "thickness": 0.15,
+      "kind": "reference",
+      "ref": "P5",
+      "layer": "F.SilkS"
+    },
+    {
+      "text": "C50",
+      "at": [
+        118.0,
+        73.7001
+      ],
+      "angle": 90,
+      "size": 1,
+      "thickness": 0.15,
+      "kind": "reference",
+      "ref": "C50",
+      "layer": "F.SilkS"
+    },
+    {
+      "text": "R71",
+      "at": [
+        59.05,
+        24.0
+      ],
+      "angle": 0,
+      "size": 1,
+      "thickness": 0.15,
+      "kind": "reference",
+      "ref": "R71",
+      "layer": "F.SilkS"
+    },
+    {
+      "text": "R111",
+      "at": [
+        26.4999,
+        82.4251
+      ],
+      "angle": 0,
+      "size": 1,
+      "thickness": 0.15,
+      "kind": "reference",
+      "ref": "R111",
+      "layer": "F.SilkS"
+    },
+    {
+      "text": "PUSB1",
+      "at": [
+        66.1051,
+        3.45
+      ],
+      "angle": 90,
+      "size": 1,
+      "thickness": 0.15,
+      "kind": "reference",
+      "ref": "PUSB1",
+      "layer": "F.SilkS"
+    },
+    {
+      "text": "C44",
+      "at": [
+        23.1799,
+        19.5
+      ],
+      "angle": 90,
+      "size": 1,
+      "thickness": 0.15,
+      "kind": "reference",
+      "ref": "C44",
+      "layer": "F.SilkS"
+    },
+    {
+      "text": "C64",
+      "at": [
+        88.0001,
+        100.7999
+      ],
+      "angle": 0,
+      "size": 1,
+      "thickness": 0.15,
+      "kind": "reference",
+      "ref": "C64",
+      "layer": "F.SilkS"
+    },
+    {
+      "text": "RV6",
+      "at": [
+        77.0001,
+        88.1601
+      ],
+      "angle": 0,
+      "size": 1,
+      "thickness": 0.15,
+      "kind": "reference",
+      "ref": "RV6",
+      "layer": "F.SilkS"
+    },
+    {
+      "text": "R110",
+      "at": [
+        24.325,
+        86.5001
+      ],
+      "angle": 90,
+      "size": 1,
+      "thickness": 0.15,
+      "kind": "reference",
+      "ref": "R110",
+      "layer": "F.SilkS"
+    },
+    {
+      "text": "R102",
+      "at": [
+        20.325,
+        79.5
+      ],
+      "angle": 90,
+      "size": 1,
+      "thickness": 0.15,
+      "kind": "reference",
+      "ref": "R102",
+      "layer": "F.SilkS"
+    },
+    {
+      "text": "C48",
+      "at": [
+        32.8001,
+        19.0
+      ],
+      "angle": 0,
+      "size": 1,
+      "thickness": 0.15,
+      "kind": "reference",
+      "ref": "C48",
+      "layer": "F.SilkS"
+    },
+    {
+      "text": "J3",
+      "at": [
+        6.5001,
+        16.9051
+      ],
+      "angle": 0,
+      "size": 1,
+      "thickness": 0.15,
+      "kind": "reference",
+      "ref": "J3",
+      "layer": "F.SilkS"
+    },
+    {
+      "text": "C14",
+      "at": [
+        18.935,
+        55.8
+      ],
+      "angle": 90,
+      "size": 1,
+      "thickness": 0.15,
+      "kind": "reference",
+      "ref": "C14",
+      "layer": "F.SilkS"
+    },
+    {
+      "text": "R39",
+      "at": [
+        16.45,
+        56.8
+      ],
+      "angle": 0,
+      "size": 1,
+      "thickness": 0.15,
+      "kind": "reference",
+      "ref": "R39",
+      "layer": "F.SilkS"
+    },
+    {
+      "text": "R121",
+      "at": [
+        88.0001,
+        73.5751
+      ],
+      "angle": 0,
+      "size": 1,
+      "thickness": 0.15,
+      "kind": "reference",
+      "ref": "R121",
+      "layer": "F.SilkS"
+    },
+    {
+      "text": "TP1",
+      "at": [
+        91.0,
+        62.7
+      ],
+      "angle": 90,
+      "size": 1,
+      "thickness": 0.15,
+      "kind": "reference",
+      "ref": "TP1",
+      "layer": "F.SilkS"
+    },
+    {
+      "text": "RV3",
+      "at": [
+        60.0001,
+        100.8151
+      ],
+      "angle": 90,
+      "size": 1,
+      "thickness": 0.15,
+      "kind": "reference",
+      "ref": "RV3",
+      "layer": "F.SilkS"
+    },
+    {
+      "text": "R119",
+      "at": [
+        83.5,
+        73.5751
+      ],
+      "angle": 0,
+      "size": 1,
+      "thickness": 0.15,
+      "kind": "reference",
+      "ref": "R119",
+      "layer": "F.SilkS"
+    },
+    {
+      "text": "R101",
+      "at": [
+        13.875,
+        87.5
+      ],
+      "angle": 0,
+      "size": 1,
+      "thickness": 0.15,
+      "kind": "reference",
+      "ref": "R101",
+      "layer": "F.SilkS"
+    },
+    {
+      "text": "R109",
+      "at": [
+        10.975,
+        89.0001
+      ],
+      "angle": 0,
+      "size": 1,
+      "thickness": 0.15,
+      "kind": "reference",
+      "ref": "R109",
+      "layer": "F.SilkS"
+    },
+    {
+      "text": "R51",
+      "at": [
+        100.9,
+        84.0999
+      ],
+      "angle": 90,
+      "size": 1,
+      "thickness": 0.15,
+      "kind": "reference",
+      "ref": "R51",
+      "layer": "F.SilkS"
+    },
+    {
+      "text": "C68",
+      "at": [
+        54.2,
+        60.9251
+      ],
+      "angle": 90,
+      "size": 1,
+      "thickness": 0.15,
+      "kind": "reference",
+      "ref": "C68",
+      "layer": "F.SilkS"
+    },
+    {
+      "text": "D10",
+      "at": [
+        108.075,
+        40.9999
+      ],
+      "angle": 90,
+      "size": 1,
+      "thickness": 0.15,
+      "kind": "reference",
+      "ref": "D10",
+      "layer": "F.SilkS"
+    },
+    {
+      "text": "R67",
+      "at": [
+        46.175,
+        21.5
+      ],
+      "angle": 90,
+      "size": 1,
+      "thickness": 0.15,
+      "kind": "reference",
+      "ref": "R67",
+      "layer": "F.SilkS"
+    },
+    {
+      "text": "R46",
+      "at": [
+        101.0001,
+        90.8499
+      ],
+      "angle": 90,
+      "size": 1,
+      "thickness": 0.15,
+      "kind": "reference",
+      "ref": "R46",
+      "layer": "F.SilkS"
+    },
+    {
+      "text": "R79",
+      "at": [
+        89.225,
+        98.4999
+      ],
+      "angle": 90,
+      "size": 1,
+      "thickness": 0.15,
+      "kind": "reference",
+      "ref": "R79",
+      "layer": "F.SilkS"
+    },
+    {
+      "text": "R75",
+      "at": [
+        82.6251,
+        98.4999
+      ],
+      "angle": 90,
+      "size": 1,
+      "thickness": 0.15,
+      "kind": "reference",
+      "ref": "R75",
+      "layer": "F.SilkS"
+    },
+    {
+      "text": "C63",
+      "at": [
+        84.5001,
+        100.7999
+      ],
+      "angle": 0,
+      "size": 1,
+      "thickness": 0.15,
+      "kind": "reference",
+      "ref": "C63",
+      "layer": "F.SilkS"
+    },
+    {
+      "text": "RV2",
+      "at": [
+        37.9999,
+        100.8151
+      ],
+      "angle": 90,
+      "size": 1,
+      "thickness": 0.15,
+      "kind": "reference",
+      "ref": "RV2",
+      "layer": "F.SilkS"
+    },
+    {
+      "text": "C26",
+      "at": [
+        118.0,
+        59.6999
+      ],
+      "angle": 90,
+      "size": 1,
+      "thickness": 0.15,
+      "kind": "reference",
+      "ref": "C26",
+      "layer": "F.SilkS"
+    },
+    {
+      "text": "C51",
+      "at": [
+        118.0,
+        86.3001
+      ],
+      "angle": 90,
+      "size": 1,
+      "thickness": 0.15,
+      "kind": "reference",
+      "ref": "C51",
+      "layer": "F.SilkS"
+    },
+    {
+      "text": "R77",
+      "at": [
+        85.925,
+        98.4999
+      ],
+      "angle": 90,
+      "size": 1,
+      "thickness": 0.15,
+      "kind": "reference",
+      "ref": "R77",
+      "layer": "F.SilkS"
+    },
+    {
+      "text": "R55",
+      "at": [
+        91.5001,
+        100.8249
+      ],
+      "angle": 0,
+      "size": 1,
+      "thickness": 0.15,
+      "kind": "reference",
+      "ref": "R55",
+      "layer": "F.SilkS"
+    },
+    {
+      "text": "R47",
+      "at": [
+        90.525,
+        84.7999
+      ],
+      "angle": 90,
+      "size": 1,
+      "thickness": 0.15,
+      "kind": "reference",
+      "ref": "R47",
+      "layer": "F.SilkS"
+    },
+    {
+      "text": "R10",
+      "at": [
+        90.9999,
+        88.3499
+      ],
+      "angle": 90,
+      "size": 1,
+      "thickness": 0.15,
+      "kind": "reference",
+      "ref": "R10",
+      "layer": "F.SilkS"
+    },
+    {
+      "text": "C10",
+      "at": [
+        98.5001,
+        22.775
+      ],
+      "angle": 0,
+      "size": 1,
+      "thickness": 0.15,
+      "kind": "reference",
+      "ref": "C10",
+      "layer": "F.SilkS"
+    },
+    {
+      "text": "RV5",
+      "at": [
+        50.4999,
+        87.1851
+      ],
+      "angle": 90,
+      "size": 1,
+      "thickness": 0.15,
+      "kind": "reference",
+      "ref": "RV5",
+      "layer": "F.SilkS"
+    },
+    {
+      "text": "SW1",
+      "at": [
+        95.15,
+        2.405
+      ],
+      "angle": 0,
+      "size": 1,
+      "thickness": 0.15,
+      "kind": "reference",
+      "ref": "SW1",
+      "layer": "F.SilkS"
+    },
+    {
+      "text": "C70",
+      "at": [
+        29.3249,
+        84.0001
+      ],
+      "angle": 90,
+      "size": 1,
+      "thickness": 0.15,
+      "kind": "reference",
+      "ref": "C70",
+      "layer": "F.SilkS"
+    },
+    {
+      "text": "RV4",
+      "at": [
+        27.9999,
+        87.1851
+      ],
+      "angle": 90,
+      "size": 1,
+      "thickness": 0.15,
+      "kind": "reference",
+      "ref": "RV4",
+      "layer": "F.SilkS"
+    },
+    {
+      "text": "C71",
+      "at": [
+        48.9999,
+        82.3001
+      ],
+      "angle": 0,
+      "size": 1,
+      "thickness": 0.15,
+      "kind": "reference",
+      "ref": "C71",
+      "layer": "F.SilkS"
+    },
+    {
+      "text": "R114",
+      "at": [
+        46.3249,
+        86.5001
+      ],
+      "angle": 90,
+      "size": 1,
+      "thickness": 0.15,
+      "kind": "reference",
+      "ref": "R114",
+      "layer": "F.SilkS"
+    },
+    {
+      "text": "R105",
+      "at": [
+        40.8749,
+        80.5
+      ],
+      "angle": 0,
+      "size": 1,
+      "thickness": 0.15,
+      "kind": "reference",
+      "ref": "R105",
+      "layer": "F.SilkS"
+    },
+    {
+      "text": "R60",
+      "at": [
+        65.5001,
+        16.175
+      ],
+      "angle": 0,
+      "size": 1,
+      "thickness": 0.15,
+      "kind": "reference",
+      "ref": "R60",
+      "layer": "F.SilkS"
+    },
+    {
+      "text": "R12",
+      "at": [
+        101.0001,
+        65.3251
+      ],
+      "angle": 0,
+      "size": 1,
+      "thickness": 0.15,
+      "kind": "reference",
+      "ref": "R12",
+      "layer": "F.SilkS"
+    },
+    {
+      "text": "R44",
+      "at": [
+        91.8,
+        73.3001
+      ],
+      "angle": 0,
+      "size": 1,
+      "thickness": 0.15,
+      "kind": "reference",
+      "ref": "R44",
+      "layer": "F.SilkS"
+    },
+    {
+      "text": "R49",
+      "at": [
+        95.4,
+        73.2251
+      ],
+      "angle": 0,
+      "size": 1,
+      "thickness": 0.15,
+      "kind": "reference",
+      "ref": "R49",
+      "layer": "F.SilkS"
+    },
+    {
+      "text": "D2",
+      "at": [
+        97.8751,
+        94.0001
+      ],
+      "angle": 0,
+      "size": 1,
+      "thickness": 0.15,
+      "kind": "reference",
+      "ref": "D2",
+      "layer": "F.SilkS"
+    },
+    {
+      "text": "R43",
+      "at": [
+        76.3001,
+        102.4999
+      ],
+      "angle": 0,
+      "size": 1,
+      "thickness": 0.15,
+      "kind": "reference",
+      "ref": "R43",
+      "layer": "F.SilkS"
+    },
+    {
+      "text": "R45",
+      "at": [
+        80.0001,
+        100.8249
+      ],
+      "angle": 0,
+      "size": 1,
+      "thickness": 0.15,
+      "kind": "reference",
+      "ref": "R45",
+      "layer": "F.SilkS"
+    },
+    {
+      "text": "R73",
+      "at": [
+        81.0001,
+        104.0749
+      ],
+      "angle": 0,
+      "size": 1,
+      "thickness": 0.15,
+      "kind": "reference",
+      "ref": "R73",
+      "layer": "F.SilkS"
+    },
+    {
+      "text": "D12",
+      "at": [
+        72.135,
+        20.0
+      ],
+      "angle": 90,
+      "size": 1,
+      "thickness": 0.15,
+      "kind": "reference",
+      "ref": "D12",
+      "layer": "F.SilkS"
+    },
+    {
+      "text": "C17",
+      "at": [
+        43.4499,
+        24.5
+      ],
+      "angle": 0,
+      "size": 1,
+      "thickness": 0.15,
+      "kind": "reference",
+      "ref": "C17",
+      "layer": "F.SilkS"
+    },
+    {
+      "text": "R4",
+      "at": [
+        91.4999,
+        74.9751
+      ],
+      "angle": 0,
+      "size": 1,
+      "thickness": 0.15,
+      "kind": "reference",
+      "ref": "R4",
+      "layer": "F.SilkS"
+    },
+    {
+      "text": "R123",
+      "at": [
+        95.0001,
+        68.6751
+      ],
+      "angle": 0,
+      "size": 1,
+      "thickness": 0.15,
+      "kind": "reference",
+      "ref": "R123",
+      "layer": "F.SilkS"
+    },
+    {
+      "text": "R6",
+      "at": [
+        97.5751,
+        65.5001
+      ],
+      "angle": 0,
+      "size": 1,
+      "thickness": 0.15,
+      "kind": "reference",
+      "ref": "R6",
+      "layer": "F.SilkS"
+    },
+    {
+      "text": "R122",
+      "at": [
+        94.8751,
+        75.0001
+      ],
+      "angle": 0,
+      "size": 1,
+      "thickness": 0.15,
+      "kind": "reference",
+      "ref": "R122",
+      "layer": "F.SilkS"
+    },
+    {
+      "text": "S1",
+      "at": [
+        20.5,
+        62.6249
+      ],
+      "angle": 0,
+      "size": 1,
+      "thickness": 0.15,
+      "kind": "reference",
+      "ref": "S1",
+      "layer": "F.SilkS"
+    },
+    {
+      "text": "R50",
+      "at": [
+        95.0001,
+        102.6501
+      ],
+      "angle": 90,
+      "size": 1,
+      "thickness": 0.15,
+      "kind": "reference",
+      "ref": "R50",
+      "layer": "F.SilkS"
+    },
+    {
+      "text": "D4",
+      "at": [
+        35.8749,
+        64.0001
+      ],
+      "angle": 0,
+      "size": 1,
+      "thickness": 0.15,
+      "kind": "reference",
+      "ref": "D4",
+      "layer": "F.SilkS"
+    },
+    {
+      "text": "S2",
+      "at": [
+        27.4749,
+        61.9999
+      ],
+      "angle": 0,
+      "size": 1,
+      "thickness": 0.15,
+      "kind": "reference",
+      "ref": "S2",
+      "layer": "F.SilkS"
+    },
+    {
+      "text": "C15",
+      "at": [
+        31.2999,
+        54.3
+      ],
+      "angle": 0,
+      "size": 1,
+      "thickness": 0.15,
+      "kind": "reference",
+      "ref": "C15",
+      "layer": "F.SilkS"
+    },
+    {
+      "text": "R64",
+      "at": [
+        82.6251,
+        94.4999
+      ],
+      "angle": 90,
+      "size": 1,
+      "thickness": 0.15,
+      "kind": "reference",
+      "ref": "R64",
+      "layer": "F.SilkS"
+    },
+    {
+      "text": "R74",
+      "at": [
+        89.225,
+        94.4999
+      ],
+      "angle": 90,
+      "size": 1,
+      "thickness": 0.15,
+      "kind": "reference",
+      "ref": "R74",
+      "layer": "F.SilkS"
+    },
+    {
+      "text": "R106",
+      "at": [
+        67.925,
+        84.0001
+      ],
+      "angle": 90,
+      "size": 1,
+      "thickness": 0.15,
+      "kind": "reference",
+      "ref": "R106",
+      "layer": "F.SilkS"
+    },
+    {
+      "text": "R108",
+      "at": [
+        62.8751,
+        80.5
+      ],
+      "angle": 0,
+      "size": 1,
+      "thickness": 0.15,
+      "kind": "reference",
+      "ref": "R108",
+      "layer": "F.SilkS"
+    },
+    {
+      "text": "R117",
+      "at": [
+        71.0001,
+        82.4251
+      ],
+      "angle": 0,
+      "size": 1,
+      "thickness": 0.15,
+      "kind": "reference",
+      "ref": "R117",
+      "layer": "F.SilkS"
+    },
+    {
+      "text": "JDC1",
+      "at": [
+        82.9749,
+        3.9
+      ],
+      "angle": 90,
+      "size": 1,
+      "thickness": 0.15,
+      "kind": "reference",
+      "ref": "JDC1",
+      "layer": "F.SilkS"
+    },
+    {
+      "text": "C11",
+      "at": [
+        31.6749,
+        29.9999
+      ],
+      "angle": 0,
+      "size": 1,
+      "thickness": 0.15,
+      "kind": "reference",
+      "ref": "C11",
+      "layer": "F.SilkS"
+    },
+    {
+      "text": "D11",
+      "at": [
+        109.05,
+        45.9999
+      ],
+      "angle": 0,
+      "size": 1,
+      "thickness": 0.15,
+      "kind": "reference",
+      "ref": "D11",
+      "layer": "F.SilkS"
+    },
+    {
+      "text": "U2",
+      "at": [
+        35.5249,
+        24.5
+      ],
+      "angle": 0,
+      "size": 1,
+      "thickness": 0.15,
+      "kind": "reference",
+      "ref": "U2",
+      "layer": "F.SilkS"
+    },
+    {
+      "text": "R132",
+      "at": [
+        57.3249,
+        54.9999
+      ],
+      "angle": 90,
+      "size": 1,
+      "thickness": 0.15,
+      "kind": "reference",
+      "ref": "R132",
+      "layer": "F.SilkS"
+    },
+    {
+      "text": "U12",
+      "at": [
+        66.0499,
+        26.9999
+      ],
+      "angle": 0,
+      "size": 1,
+      "thickness": 0.15,
+      "kind": "reference",
+      "ref": "U12",
+      "layer": "F.SilkS"
+    },
+    {
+      "text": "J2",
+      "at": [
+        27.5001,
+        10.5939
+      ],
+      "angle": 0,
+      "size": 1,
+      "thickness": 0.15,
+      "kind": "reference",
+      "ref": "J2",
+      "layer": "F.SilkS"
+    },
+    {
+      "text": "C24",
+      "at": [
+        104.0,
+        61.2999
+      ],
+      "angle": 0,
+      "size": 1,
+      "thickness": 0.15,
+      "kind": "reference",
+      "ref": "C24",
+      "layer": "F.SilkS"
+    },
+    {
+      "text": "R70",
+      "at": [
+        85.925,
+        94.4999
+      ],
+      "angle": 90,
+      "size": 1,
+      "thickness": 0.15,
+      "kind": "reference",
+      "ref": "R70",
+      "layer": "F.SilkS"
+    },
+    {
+      "text": "R5",
+      "at": [
+        104.0,
+        58.6749
+      ],
+      "angle": 0,
+      "size": 1,
+      "thickness": 0.15,
+      "kind": "reference",
+      "ref": "R5",
+      "layer": "F.SilkS"
+    },
+    {
+      "text": "R48",
+      "at": [
+        98.0001,
+        102.3001
+      ],
+      "angle": 90,
+      "size": 1,
+      "thickness": 0.15,
+      "kind": "reference",
+      "ref": "R48",
+      "layer": "F.SilkS"
+    },
+    {
+      "text": "C32",
+      "at": [
+        58.2,
+        36.175
+      ],
+      "angle": 0,
+      "size": 1,
+      "thickness": 0.15,
+      "kind": "reference",
+      "ref": "C32",
+      "layer": "F.SilkS"
+    },
+    {
+      "text": "C46",
+      "at": [
+        52.6999,
+        51.9999
+      ],
+      "angle": 0,
+      "size": 1,
+      "thickness": 0.15,
+      "kind": "reference",
+      "ref": "C46",
+      "layer": "F.SilkS"
+    },
+    {
+      "text": "U8",
+      "at": [
+        84.0001,
+        88.4751
+      ],
+      "angle": 0,
+      "size": 1,
+      "thickness": 0.15,
+      "kind": "reference",
+      "ref": "U8",
+      "layer": "F.SilkS"
+    },
+    {
+      "text": "R65",
+      "at": [
+        82.0001,
+        92.1749
+      ],
+      "angle": 0,
+      "size": 1,
+      "thickness": 0.15,
+      "kind": "reference",
+      "ref": "R65",
+      "layer": "F.SilkS"
+    },
+    {
+      "text": "R59",
+      "at": [
+        85.0001,
+        91.1999
+      ],
+      "angle": 90,
+      "size": 1,
+      "thickness": 0.15,
+      "kind": "reference",
+      "ref": "R59",
+      "layer": "F.SilkS"
+    },
+    {
+      "text": "C35",
+      "at": [
+        70.6751,
+        105.0
+      ],
+      "angle": 90,
+      "size": 1,
+      "thickness": 0.15,
+      "kind": "reference",
+      "ref": "C35",
+      "layer": "F.SilkS"
+    },
+    {
+      "text": "R15",
+      "at": [
+        12.125,
+        61.9999
+      ],
+      "angle": 90,
+      "size": 1,
+      "thickness": 0.15,
+      "kind": "reference",
+      "ref": "R15",
+      "layer": "F.SilkS"
+    },
+    {
+      "text": "RV1",
+      "at": [
+        12.185,
+        94.0001
+      ],
+      "angle": 0,
+      "size": 1,
+      "thickness": 0.15,
+      "kind": "reference",
+      "ref": "RV1",
+      "layer": "F.SilkS"
+    },
+    {
+      "text": "C16",
+      "at": [
+        35.9999,
+        54.2999
+      ],
+      "angle": 0,
+      "size": 1,
+      "thickness": 0.15,
+      "kind": "reference",
+      "ref": "C16",
+      "layer": "F.SilkS"
+    },
+    {
+      "text": "R40",
+      "at": [
+        39.5499,
+        55.9999
+      ],
+      "angle": 0,
+      "size": 1,
+      "thickness": 0.15,
+      "kind": "reference",
+      "ref": "R40",
+      "layer": "F.SilkS"
+    },
+    {
+      "text": "R94",
+      "at": [
+        63.6499,
+        70.5
+      ],
+      "angle": 0,
+      "size": 1,
+      "thickness": 0.15,
+      "kind": "reference",
+      "ref": "R94",
+      "layer": "F.SilkS"
+    },
+    {
+      "text": "R99",
+      "at": [
+        12.125,
+        57.9999
+      ],
+      "angle": 90,
+      "size": 1,
+      "thickness": 0.15,
+      "kind": "reference",
+      "ref": "R99",
+      "layer": "F.SilkS"
+    },
+    {
+      "text": "U9",
+      "at": [
+        59.9999,
+        58.0249
+      ],
+      "angle": 0,
+      "size": 1,
+      "thickness": 0.15,
+      "kind": "reference",
+      "ref": "U9",
+      "layer": "F.SilkS"
+    },
+    {
+      "text": "C6",
+      "at": [
+        96.0,
+        92.575
+      ],
+      "angle": 0,
+      "size": 1,
+      "thickness": 0.15,
+      "kind": "reference",
+      "ref": "C6",
+      "layer": "F.SilkS"
+    },
+    {
+      "text": "Q5",
+      "at": [
+        92.4251,
+        96.0001
+      ],
+      "angle": 90,
+      "size": 1,
+      "thickness": 0.15,
+      "kind": "reference",
+      "ref": "Q5",
+      "layer": "F.SilkS"
+    },
+    {
+      "text": "LED1",
+      "at": [
+        100.0001,
+        12.05
+      ],
+      "angle": 0,
+      "size": 1,
+      "thickness": 0.15,
+      "kind": "reference",
+      "ref": "LED1",
+      "layer": "F.SilkS"
+    },
+    {
+      "text": "C40",
+      "at": [
+        44.2,
+        33.4
+      ],
+      "angle": 0,
+      "size": 1,
+      "thickness": 0.15,
+      "kind": "reference",
+      "ref": "C40",
+      "layer": "F.SilkS"
+    },
+    {
+      "text": "C19",
+      "at": [
+        40.925,
+        26.5001
+      ],
+      "angle": 90,
+      "size": 1,
+      "thickness": 0.15,
+      "kind": "reference",
+      "ref": "C19",
+      "layer": "F.SilkS"
+    },
+    {
+      "text": "R131",
+      "at": [
+        51.8749,
+        54.9999
+      ],
+      "angle": 0,
+      "size": 1,
+      "thickness": 0.15,
+      "kind": "reference",
+      "ref": "R131",
+      "layer": "F.SilkS"
+    },
+    {
+      "text": "C29",
+      "at": [
+        49.125,
+        40.6999
+      ],
+      "angle": 0,
+      "size": 1,
+      "thickness": 0.15,
+      "kind": "reference",
+      "ref": "C29",
+      "layer": "F.SilkS"
+    },
+    {
+      "text": "R52",
+      "at": [
+        102.25,
+        77.3001
+      ],
+      "angle": 0,
+      "size": 1,
+      "thickness": 0.15,
+      "kind": "reference",
+      "ref": "R52",
+      "layer": "F.SilkS"
+    },
+    {
+      "text": "R11",
+      "at": [
+        105.4751,
+        73.0001
+      ],
+      "angle": 90,
+      "size": 1,
+      "thickness": 0.15,
+      "kind": "reference",
+      "ref": "R11",
+      "layer": "F.SilkS"
+    },
+    {
+      "text": "D14",
+      "at": [
+        11.8349,
+        20.0
+      ],
+      "angle": 90,
+      "size": 1,
+      "thickness": 0.15,
+      "kind": "reference",
+      "ref": "D14",
+      "layer": "F.SilkS"
+    },
+    {
+      "text": "D3",
+      "at": [
+        2.675,
+        22.5
+      ],
+      "angle": 0,
+      "size": 1,
+      "thickness": 0.15,
+      "kind": "reference",
+      "ref": "D3",
+      "layer": "F.SilkS"
+    },
+    {
+      "text": "D15",
+      "at": [
+        2.9901,
+        24.0
+      ],
+      "angle": 0,
+      "size": 1,
+      "thickness": 0.15,
+      "kind": "reference",
+      "ref": "D15",
+      "layer": "F.SilkS"
+    },
+    {
+      "text": "C12",
+      "at": [
+        25.5001,
+        28.2999
+      ],
+      "angle": 0,
+      "size": 1,
+      "thickness": 0.15,
+      "kind": "reference",
+      "ref": "C12",
+      "layer": "F.SilkS"
+    },
+    {
+      "text": "TP3",
+      "at": [
+        107.3,
+        90.0
+      ],
+      "angle": 0,
+      "size": 1,
+      "thickness": 0.15,
+      "kind": "reference",
+      "ref": "TP3",
+      "layer": "F.SilkS"
+    },
+    {
+      "text": "H1",
+      "at": [
+        91.0001,
+        110.075
+      ],
+      "angle": 0,
+      "size": 1,
+      "thickness": 0.15,
+      "kind": "reference",
+      "ref": "H1",
+      "layer": "F.SilkS"
+    },
+    {
+      "text": "D7",
+      "at": [
+        25.0,
+        12.4
+      ],
+      "angle": 0,
+      "size": 1,
+      "thickness": 0.15,
+      "kind": "reference",
+      "ref": "D7",
+      "layer": "F.SilkS"
+    },
+    {
+      "text": "R120",
+      "at": [
+        104.0,
+        82.825
+      ],
+      "angle": 0,
+      "size": 1,
+      "thickness": 0.15,
+      "kind": "reference",
+      "ref": "R120",
+      "layer": "F.SilkS"
+    },
+    {
+      "text": "R81",
+      "at": [
+        61.9999,
+        35.3249
+      ],
+      "angle": 0,
+      "size": 1,
+      "thickness": 0.15,
+      "kind": "reference",
+      "ref": "R81",
+      "layer": "F.SilkS"
+    },
+    {
+      "text": "U13",
+      "at": [
+        23.0,
+        76.5001
+      ],
+      "angle": 90,
+      "size": 1,
+      "thickness": 0.15,
+      "kind": "reference",
+      "ref": "U13",
+      "layer": "F.SilkS"
+    },
+    {
+      "text": "R53",
+      "at": [
+        102.25,
+        80.7999
+      ],
+      "angle": 0,
+      "size": 1,
+      "thickness": 0.15,
+      "kind": "reference",
+      "ref": "R53",
+      "layer": "F.SilkS"
+    },
+    {
+      "text": "R42",
+      "at": [
+        101.0001,
+        100.6751
+      ],
+      "angle": 0,
+      "size": 1,
+      "thickness": 0.15,
+      "kind": "reference",
+      "ref": "R42",
+      "layer": "F.SilkS"
+    },
+    {
+      "text": "C18",
+      "at": [
+        54.9999,
+        20.825
+      ],
+      "angle": 90,
+      "size": 1,
+      "thickness": 0.15,
+      "kind": "reference",
+      "ref": "C18",
+      "layer": "F.SilkS"
+    },
+    {
+      "text": "J4",
+      "at": [
+        46.4911,
+        7.825
+      ],
+      "angle": 90,
+      "size": 1,
+      "thickness": 0.15,
+      "kind": "reference",
+      "ref": "J4",
+      "layer": "F.SilkS"
+    },
+    {
+      "text": "C36",
+      "at": [
+        62.2,
+        21.0
+      ],
+      "angle": 90,
+      "size": 1,
+      "thickness": 0.15,
+      "kind": "reference",
+      "ref": "C36",
+      "layer": "F.SilkS"
+    },
+    {
+      "text": "D16",
+      "at": [
+        9.4099,
+        23.0
+      ],
+      "angle": 0,
+      "size": 1,
+      "thickness": 0.15,
+      "kind": "reference",
+      "ref": "D16",
+      "layer": "F.SilkS"
+    },
+    {
+      "text": "R54",
+      "at": [
+        62.5,
+        25.3249
+      ],
+      "angle": 0,
+      "size": 1,
+      "thickness": 0.15,
+      "kind": "reference",
+      "ref": "R54",
+      "layer": "F.SilkS"
+    },
+    {
+      "text": "C30",
+      "at": [
+        62.6749,
+        24.0
+      ],
+      "angle": 0,
+      "size": 1,
+      "thickness": 0.15,
+      "kind": "reference",
+      "ref": "C30",
+      "layer": "F.SilkS"
+    },
+    {
+      "text": "C37",
+      "at": [
+        65.5,
+        24.675
+      ],
+      "angle": 90,
+      "size": 1,
+      "thickness": 0.15,
+      "kind": "reference",
+      "ref": "C37",
+      "layer": "F.SilkS"
+    },
+    {
+      "text": "R89",
+      "at": [
+        47.7,
+        60.0001
+      ],
+      "angle": 0,
+      "size": 1,
+      "thickness": 0.15,
+      "kind": "reference",
+      "ref": "R89",
+      "layer": "F.SilkS"
+    },
+    {
+      "text": "R104",
+      "at": [
+        37.8749,
+        83.5
+      ],
+      "angle": 0,
+      "size": 1,
+      "thickness": 0.15,
+      "kind": "reference",
+      "ref": "R104",
+      "layer": "F.SilkS"
+    },
+    {
+      "text": "R113",
+      "at": [
+        37.9749,
+        85.0001
+      ],
+      "angle": 0,
+      "size": 1,
+      "thickness": 0.15,
+      "kind": "reference",
+      "ref": "R113",
+      "layer": "F.SilkS"
+    },
+    {
+      "text": "R107",
+      "at": [
+        59.8749,
+        83.5
+      ],
+      "angle": 0,
+      "size": 1,
+      "thickness": 0.15,
+      "kind": "reference",
+      "ref": "R107",
+      "layer": "F.SilkS"
+    },
+    {
+      "text": "R116",
+      "at": [
+        59.9751,
+        85.0001
+      ],
+      "angle": 0,
+      "size": 1,
+      "thickness": 0.15,
+      "kind": "reference",
+      "ref": "R116",
+      "layer": "F.SilkS"
+    },
+    {
+      "text": "MH2",
+      "at": [
+        115.5,
+        24.875
+      ],
+      "angle": 0,
+      "size": 1,
+      "thickness": 0.15,
+      "kind": "reference",
+      "ref": "MH2",
+      "layer": "F.SilkS"
+    },
+    {
+      "text": "R13",
+      "at": [
+        36.9999,
+        21.325
+      ],
+      "angle": 0,
+      "size": 1,
+      "thickness": 0.15,
+      "kind": "reference",
+      "ref": "R13",
+      "layer": "F.SilkS"
+    },
+    {
+      "text": "Q6",
+      "at": [
+        76.0001,
+        76.5751
+      ],
+      "angle": 0,
+      "size": 1,
+      "thickness": 0.15,
+      "kind": "reference",
+      "ref": "Q6",
+      "layer": "F.SilkS"
+    },
+    {
+      "text": "R33",
+      "at": [
+        77.5,
+        81.2001
+      ],
+      "angle": 90,
+      "size": 1,
+      "thickness": 0.15,
+      "kind": "reference",
+      "ref": "R33",
+      "layer": "F.SilkS"
+    },
+    {
+      "text": "C61",
+      "at": [
+        79.7499,
+        89.55
+      ],
+      "angle": 90,
+      "size": 1,
+      "thickness": 0.15,
+      "kind": "reference",
+      "ref": "C61",
+      "layer": "F.SilkS"
+    },
+    {
+      "text": "R41",
+      "at": [
+        73.0001,
+        77.2001
+      ],
+      "angle": 90,
+      "size": 1,
+      "thickness": 0.15,
+      "kind": "reference",
+      "ref": "R41",
+      "layer": "F.SilkS"
+    },
+    {
+      "text": "C65",
+      "at": [
+        71.0001,
+        77.3251
+      ],
+      "angle": 90,
+      "size": 1,
+      "thickness": 0.15,
+      "kind": "reference",
+      "ref": "C65",
+      "layer": "F.SilkS"
+    },
+    {
+      "text": "C72",
+      "at": [
+        69.5001,
+        76.8251
+      ],
+      "angle": 90,
+      "size": 1,
+      "thickness": 0.15,
+      "kind": "reference",
+      "ref": "C72",
+      "layer": "F.SilkS"
+    },
+    {
+      "text": "R24",
+      "at": [
+        18.65,
+        74.0001
+      ],
+      "angle": 0,
+      "size": 1,
+      "thickness": 0.15,
+      "kind": "reference",
+      "ref": "R24",
+      "layer": "F.SilkS"
+    },
+    {
+      "text": "R37",
+      "at": [
+        18.5,
+        75.3251
+      ],
+      "angle": 0,
+      "size": 1,
+      "thickness": 0.15,
+      "kind": "reference",
+      "ref": "R37",
+      "layer": "F.SilkS"
+    },
+    {
+      "text": "TP4",
+      "at": [
+        115.0,
+        87.675
+      ],
+      "angle": 0,
+      "size": 1,
+      "thickness": 0.15,
+      "kind": "reference",
+      "ref": "TP4",
+      "layer": "F.SilkS"
+    },
+    {
+      "text": "F1",
+      "at": [
+        104.0,
+        51.5799
+      ],
+      "angle": 0,
+      "size": 1,
+      "thickness": 0.15,
+      "kind": "reference",
+      "ref": "F1",
+      "layer": "F.SilkS"
+    },
+    {
+      "text": "R68",
+      "at": [
+        41.85,
+        22.0
+      ],
+      "angle": 0,
+      "size": 1,
+      "thickness": 0.15,
+      "kind": "reference",
+      "ref": "R68",
+      "layer": "F.SilkS"
+    },
+    {
+      "text": "R3",
+      "at": [
+        96.0001,
+        12.325
+      ],
+      "angle": 0,
+      "size": 1,
+      "thickness": 0.15,
+      "kind": "reference",
+      "ref": "R3",
+      "layer": "F.SilkS"
+    },
+    {
+      "text": "C39",
+      "at": [
+        42.3249,
+        18.0
+      ],
+      "angle": 0,
+      "size": 1,
+      "thickness": 0.15,
+      "kind": "reference",
+      "ref": "C39",
+      "layer": "F.SilkS"
+    },
+    {
+      "text": "IC2",
+      "at": [
+        54.4999,
+        42.6749
+      ],
+      "angle": 0,
+      "size": 1,
+      "thickness": 0.15,
+      "kind": "reference",
+      "ref": "IC2",
+      "layer": "F.SilkS"
+    },
+    {
+      "text": "R7",
+      "at": [
+        106.825,
+        87.0001
+      ],
+      "angle": 0,
+      "size": 1,
+      "thickness": 0.15,
+      "kind": "reference",
+      "ref": "R7",
+      "layer": "F.SilkS"
+    },
+    {
+      "text": "R91",
+      "at": [
+        51.5,
+        70.6751
+      ],
+      "angle": 0,
+      "size": 1,
+      "thickness": 0.15,
+      "kind": "reference",
+      "ref": "R91",
+      "layer": "F.SilkS"
+    },
+    {
+      "text": "R92",
+      "at": [
+        54.9999,
+        68.175
+      ],
+      "angle": 0,
+      "size": 1,
+      "thickness": 0.15,
+      "kind": "reference",
+      "ref": "R92",
+      "layer": "F.SilkS"
+    },
+    {
+      "text": "C69",
+      "at": [
+        58.75,
+        68.0749
+      ],
+      "angle": 0,
+      "size": 1,
+      "thickness": 0.15,
+      "kind": "reference",
+      "ref": "C69",
+      "layer": "F.SilkS"
+    },
+    {
+      "text": "R93",
+      "at": [
+        55.9999,
+        73.8
+      ],
+      "angle": 90,
+      "size": 1,
+      "thickness": 0.15,
+      "kind": "reference",
+      "ref": "R93",
+      "layer": "F.SilkS"
+    },
+    {
+      "text": "Q4",
+      "at": [
+        14.0,
+        82.4251
+      ],
+      "angle": 0,
+      "size": 1,
+      "thickness": 0.15,
+      "kind": "reference",
+      "ref": "Q4",
+      "layer": "F.SilkS"
+    },
+    {
+      "text": "C13",
+      "at": [
+        15.5,
+        53.15
+      ],
+      "angle": 0,
+      "size": 1,
+      "thickness": 0.15,
+      "kind": "reference",
+      "ref": "C13",
+      "layer": "F.SilkS"
+    },
+    {
+      "text": "C45",
+      "at": [
+        19.075,
+        25.5001
+      ],
+      "angle": 0,
+      "size": 1,
+      "thickness": 0.15,
+      "kind": "reference",
+      "ref": "C45",
+      "layer": "F.SilkS"
+    },
+    {
+      "text": "U14",
+      "at": [
+        44.9999,
+        76.5001
+      ],
+      "angle": 90,
+      "size": 1,
+      "thickness": 0.15,
+      "kind": "reference",
+      "ref": "U14",
+      "layer": "F.SilkS"
+    },
+    {
+      "text": "U15",
+      "at": [
+        67.0001,
+        76.5001
+      ],
+      "angle": 90,
+      "size": 1,
+      "thickness": 0.15,
+      "kind": "reference",
+      "ref": "U15",
+      "layer": "F.SilkS"
+    },
+    {
+      "text": "C21",
+      "at": [
+        47.5,
+        37.4
+      ],
+      "angle": 0,
+      "size": 1,
+      "thickness": 0.15,
+      "kind": "reference",
+      "ref": "C21",
+      "layer": "F.SilkS"
+    },
+    {
+      "text": "C31",
+      "at": [
+        50.9999,
+        38.1
+      ],
+      "angle": 0,
+      "size": 1,
+      "thickness": 0.15,
+      "kind": "reference",
+      "ref": "C31",
+      "layer": "F.SilkS"
+    },
+    {
+      "text": "U5",
+      "at": [
+        57.926,
+        42.201
+      ],
+      "angle": 0,
+      "size": 1,
+      "thickness": 0.15,
+      "kind": "reference",
+      "ref": "U5",
+      "layer": "F.SilkS"
+    },
+    {
+      "text": "R57",
+      "at": [
+        61.5499,
+        39.2999
+      ],
+      "angle": 0,
+      "size": 1,
+      "thickness": 0.15,
+      "kind": "reference",
+      "ref": "R57",
+      "layer": "F.SilkS"
+    },
+    {
+      "text": "C1",
+      "at": [
+        91.7999,
+        17.8
+      ],
+      "angle": 0,
+      "size": 1,
+      "thickness": 0.15,
+      "kind": "reference",
+      "ref": "C1",
+      "layer": "F.SilkS"
+    },
+    {
+      "text": "C67",
+      "at": [
+        26.9999,
+        78.3001
+      ],
+      "angle": 0,
+      "size": 1,
+      "thickness": 0.15,
+      "kind": "reference",
+      "ref": "C67",
+      "layer": "F.SilkS"
+    },
+    {
+      "text": "R128",
+      "at": [
+        71.275,
+        64.0001
+      ],
+      "angle": 0,
+      "size": 1,
+      "thickness": 0.15,
+      "kind": "reference",
+      "ref": "R128",
+      "layer": "F.SilkS"
+    },
+    {
+      "text": "C52",
+      "at": [
+        97.4999,
+        48.2999
+      ],
+      "angle": 0,
+      "size": 1,
+      "thickness": 0.15,
+      "kind": "reference",
+      "ref": "C52",
+      "layer": "F.SilkS"
+    },
+    {
+      "text": "C53",
+      "at": [
+        98.6999,
+        51.9999
+      ],
+      "angle": 0,
+      "size": 1,
+      "thickness": 0.15,
+      "kind": "reference",
+      "ref": "C53",
+      "layer": "F.SilkS"
+    },
+    {
+      "text": "C25",
+      "at": [
+        96.0,
+        54.9351
+      ],
+      "angle": 0,
+      "size": 1,
+      "thickness": 0.15,
+      "kind": "reference",
+      "ref": "C25",
+      "layer": "F.SilkS"
+    },
+    {
+      "text": "C9",
+      "at": [
+        95.8001,
+        28.8
+      ],
+      "angle": 0,
+      "size": 1,
+      "thickness": 0.15,
+      "kind": "reference",
+      "ref": "C9",
+      "layer": "F.SilkS"
+    },
+    {
+      "text": "R16",
+      "at": [
+        16.45,
+        66.0001
+      ],
+      "angle": 0,
+      "size": 1,
+      "thickness": 0.15,
+      "kind": "reference",
+      "ref": "R16",
+      "layer": "F.SilkS"
+    },
+    {
+      "text": "R34",
+      "at": [
+        33.6499,
+        84.0001
+      ],
+      "angle": 0,
+      "size": 1,
+      "thickness": 0.15,
+      "kind": "reference",
+      "ref": "R34",
+      "layer": "F.SilkS"
+    },
+    {
+      "text": "R100",
+      "at": [
+        34.7749,
+        87.0001
+      ],
+      "angle": 0,
+      "size": 1,
+      "thickness": 0.15,
+      "kind": "reference",
+      "ref": "R100",
+      "layer": "F.SilkS"
+    },
+    {
+      "text": "R112",
+      "at": [
+        37.9999,
+        81.8251
+      ],
+      "angle": 0,
+      "size": 1,
+      "thickness": 0.15,
+      "kind": "reference",
+      "ref": "R112",
+      "layer": "F.SilkS"
+    },
+    {
+      "text": "R35",
+      "at": [
+        55.6499,
+        84.0001
+      ],
+      "angle": 0,
+      "size": 1,
+      "thickness": 0.15,
+      "kind": "reference",
+      "ref": "R35",
+      "layer": "F.SilkS"
+    },
+    {
+      "text": "R103",
+      "at": [
+        56.7749,
+        87.0001
+      ],
+      "angle": 0,
+      "size": 1,
+      "thickness": 0.15,
+      "kind": "reference",
+      "ref": "R103",
+      "layer": "F.SilkS"
+    },
+    {
+      "text": "R115",
+      "at": [
+        59.9999,
+        81.8251
+      ],
+      "angle": 0,
+      "size": 1,
+      "thickness": 0.15,
+      "kind": "reference",
+      "ref": "R115",
+      "layer": "F.SilkS"
+    },
+    {
+      "text": "L1",
+      "at": [
+        105.7001,
+        19.7749
+      ],
+      "angle": 0,
+      "size": 1,
+      "thickness": 0.15,
+      "kind": "reference",
+      "ref": "L1",
+      "layer": "F.SilkS"
+    },
+    {
+      "text": "U1",
+      "at": [
+        93.0001,
+        27.525
+      ],
+      "angle": 0,
+      "size": 1,
+      "thickness": 0.15,
+      "kind": "reference",
+      "ref": "U1",
+      "layer": "F.SilkS"
+    },
+    {
+      "text": "R56",
+      "at": [
+        68.05,
+        32.5001
+      ],
+      "angle": 0,
+      "size": 1,
+      "thickness": 0.15,
+      "kind": "reference",
+      "ref": "R56",
+      "layer": "F.SilkS"
+    },
+    {
+      "text": "R84",
+      "at": [
+        2.45,
+        26.9999
+      ],
+      "angle": 0,
+      "size": 1,
+      "thickness": 0.15,
+      "kind": "reference",
+      "ref": "R84",
+      "layer": "F.SilkS"
+    },
+    {
+      "text": "C66",
+      "at": [
+        48.9999,
+        78.3001
+      ],
+      "angle": 0,
+      "size": 1,
+      "thickness": 0.15,
+      "kind": "reference",
+      "ref": "C66",
+      "layer": "F.SilkS"
+    },
+    {
+      "text": "R127",
+      "at": [
+        71.275,
+        61.5
+      ],
+      "angle": 0,
+      "size": 1,
+      "thickness": 0.15,
+      "kind": "reference",
+      "ref": "R127",
+      "layer": "F.SilkS"
+    },
+    {
+      "text": "C58",
+      "at": [
+        73.0001,
+        109.1999
+      ],
+      "angle": 0,
+      "size": 1,
+      "thickness": 0.15,
+      "kind": "reference",
+      "ref": "C58",
+      "layer": "F.SilkS"
+    },
+    {
+      "text": "C5",
+      "at": [
+        89.9999,
+        35.2001
+      ],
+      "angle": 0,
+      "size": 1,
+      "thickness": 0.15,
+      "kind": "reference",
+      "ref": "C5",
+      "layer": "F.SilkS"
+    },
+    {
+      "text": "C57",
+      "at": [
+        77.7001,
+        19.3
+      ],
+      "angle": 0,
+      "size": 1,
+      "thickness": 0.15,
+      "kind": "reference",
+      "ref": "C57",
+      "layer": "F.SilkS"
+    },
+    {
+      "text": "D5",
+      "at": [
+        75.0001,
+        19.675
+      ],
+      "angle": 90,
+      "size": 1,
+      "thickness": 0.15,
+      "kind": "reference",
+      "ref": "D5",
+      "layer": "F.SilkS"
+    },
+    {
+      "text": "D13",
+      "at": [
+        76.5,
+        23.56
+      ],
+      "angle": 90,
+      "size": 1,
+      "thickness": 0.15,
+      "kind": "reference",
+      "ref": "D13",
+      "layer": "F.SilkS"
+    },
+    {
+      "text": "D9",
+      "at": [
+        79.635,
+        16.5
+      ],
+      "angle": 0,
+      "size": 1,
+      "thickness": 0.15,
+      "kind": "reference",
+      "ref": "D9",
+      "layer": "F.SilkS"
+    },
+    {
+      "text": "D1",
+      "at": [
+        98.795,
+        21.075
+      ],
+      "angle": 0,
+      "size": 1,
+      "thickness": 0.15,
+      "kind": "reference",
+      "ref": "D1",
+      "layer": "F.SilkS"
+    },
+    {
+      "text": "U4",
+      "at": [
+        70.9251,
+        25.0
+      ],
+      "angle": 0,
+      "size": 1,
+      "thickness": 0.15,
+      "kind": "reference",
+      "ref": "U4",
+      "layer": "F.SilkS"
+    },
+    {
+      "text": "C56",
+      "at": [
+        69.5001,
+        20.325
+      ],
+      "angle": 90,
+      "size": 1,
+      "thickness": 0.15,
+      "kind": "reference",
+      "ref": "C56",
+      "layer": "F.SilkS"
+    },
+    {
+      "text": "R62",
+      "at": [
+        69.0,
+        15.7
+      ],
+      "angle": 90,
+      "size": 1,
+      "thickness": 0.15,
+      "kind": "reference",
+      "ref": "R62",
+      "layer": "F.SilkS"
+    },
+    {
+      "text": "C47",
+      "at": [
+        59.9999,
+        50.2999
+      ],
+      "angle": 0,
+      "size": 1,
+      "thickness": 0.15,
+      "kind": "reference",
+      "ref": "C47",
+      "layer": "F.SilkS"
+    },
+    {
+      "text": "Q2",
+      "at": [
+        14.0,
+        77.4251
+      ],
+      "angle": 0,
+      "size": 1,
+      "thickness": 0.15,
+      "kind": "reference",
+      "ref": "Q2",
+      "layer": "F.SilkS"
+    },
+    {
+      "text": "R20",
+      "at": [
+        18.675,
+        80.0001
+      ],
+      "angle": 90,
+      "size": 1,
+      "thickness": 0.15,
+      "kind": "reference",
+      "ref": "R20",
+      "layer": "F.SilkS"
+    },
+    {
+      "text": "R21",
+      "at": [
+        10.85,
+        82.5001
+      ],
+      "angle": 0,
+      "size": 1,
+      "thickness": 0.15,
+      "kind": "reference",
+      "ref": "R21",
+      "layer": "F.SilkS"
+    },
+    {
+      "text": "D8",
+      "at": [
+        32.9999,
+        12.4
+      ],
+      "angle": 0,
+      "size": 1,
+      "thickness": 0.15,
+      "kind": "reference",
+      "ref": "D8",
+      "layer": "F.SilkS"
+    },
+    {
+      "text": "R66",
+      "at": [
+        66.0001,
+        29.3249
+      ],
+      "angle": 0,
+      "size": 1,
+      "thickness": 0.15,
+      "kind": "reference",
+      "ref": "R66",
+      "layer": "F.SilkS"
+    },
+    {
+      "text": "R58",
+      "at": [
+        62.5,
+        33.6749
+      ],
+      "angle": 0,
+      "size": 1,
+      "thickness": 0.15,
+      "kind": "reference",
+      "ref": "R58",
+      "layer": "F.SilkS"
+    },
+    {
+      "text": "R69",
+      "at": [
+        69.3001,
+        33.9999
+      ],
+      "angle": 0,
+      "size": 1,
+      "thickness": 0.15,
+      "kind": "reference",
+      "ref": "R69",
+      "layer": "F.SilkS"
+    },
+    {
+      "text": "R126",
+      "at": [
+        67.5,
+        57.3249
+      ],
+      "angle": 0,
+      "size": 1,
+      "thickness": 0.15,
+      "kind": "reference",
+      "ref": "R126",
+      "layer": "F.SilkS"
+    },
+    {
+      "text": "R129",
+      "at": [
+        71.275,
+        66.5
+      ],
+      "angle": 0,
+      "size": 1,
+      "thickness": 0.15,
+      "kind": "reference",
+      "ref": "R129",
+      "layer": "F.SilkS"
+    },
+    {
+      "text": "M1",
+      "at": [
+        16.8499,
+        43.9999
+      ],
+      "angle": 0,
+      "size": 1,
+      "thickness": 0.15,
+      "kind": "reference",
+      "ref": "M1",
+      "layer": "F.SilkS"
+    },
+    {
+      "text": "RV7",
+      "at": [
+        84.0001,
+        57.1599
+      ],
+      "angle": 0,
+      "size": 1,
+      "thickness": 0.15,
+      "kind": "reference",
+      "ref": "RV7",
+      "layer": "F.SilkS"
+    },
+    {
+      "text": "R18",
+      "at": [
+        36.9999,
+        66.3251
+      ],
+      "angle": 0,
+      "size": 1,
+      "thickness": 0.15,
+      "kind": "reference",
+      "ref": "R18",
+      "layer": "F.SilkS"
+    },
+    {
+      "text": "Q3",
+      "at": [
+        34.5749,
+        69.5001
+      ],
+      "angle": 0,
+      "size": 1,
+      "thickness": 0.15,
+      "kind": "reference",
+      "ref": "Q3",
+      "layer": "F.SilkS"
+    },
+    {
+      "text": "R85",
+      "at": [
+        76.0001,
+        67.3251
+      ],
+      "angle": 0,
+      "size": 1,
+      "thickness": 0.15,
+      "kind": "reference",
+      "ref": "R85",
+      "layer": "F.SilkS"
+    },
+    {
+      "text": "R125",
+      "at": [
+        45.825,
+        68.0001
+      ],
+      "angle": 90,
+      "size": 1,
+      "thickness": 0.15,
+      "kind": "reference",
+      "ref": "R125",
+      "layer": "F.SilkS"
+    },
+    {
+      "text": "R90",
+      "at": [
+        49.0,
+        70.15
+      ],
+      "angle": 90,
+      "size": 1,
+      "thickness": 0.15,
+      "kind": "reference",
+      "ref": "R90",
+      "layer": "F.SilkS"
+    },
+    {
+      "text": "R23",
+      "at": [
+        11.825,
+        74.0001
+      ],
+      "angle": 90,
+      "size": 1,
+      "thickness": 0.15,
+      "kind": "reference",
+      "ref": "R23",
+      "layer": "F.SilkS"
+    },
+    {
+      "text": "C60",
+      "at": [
+        41.9999,
+        64.8
+      ],
+      "angle": 0,
+      "size": 1,
+      "thickness": 0.15,
+      "kind": "reference",
+      "ref": "C60",
+      "layer": "F.SilkS"
+    },
+    {
+      "text": "R87",
+      "at": [
+        51.5,
+        57.3249
+      ],
+      "angle": 0,
+      "size": 1,
+      "thickness": 0.15,
+      "kind": "reference",
+      "ref": "R87",
+      "layer": "F.SilkS"
+    },
+    {
+      "text": "R88",
+      "at": [
+        48.2,
+        61.5
+      ],
+      "angle": 0,
+      "size": 1,
+      "thickness": 0.15,
+      "kind": "reference",
+      "ref": "R88",
+      "layer": "F.SilkS"
+    },
+    {
+      "text": "R124",
+      "at": [
+        45.825,
+        63.5001
+      ],
+      "angle": 90,
+      "size": 1,
+      "thickness": 0.15,
+      "kind": "reference",
+      "ref": "R124",
+      "layer": "F.SilkS"
+    },
+    {
+      "text": "C43",
+      "at": [
+        46.9999,
+        45.2999
+      ],
+      "angle": 0,
+      "size": 1,
+      "thickness": 0.15,
+      "kind": "reference",
+      "ref": "C43",
+      "layer": "F.SilkS"
+    },
+    {
+      "text": "R130",
+      "at": [
+        67.5,
+        70.6751
+      ],
+      "angle": 0,
+      "size": 1,
+      "thickness": 0.15,
+      "kind": "reference",
+      "ref": "R130",
+      "layer": "F.SilkS"
+    },
+    {
+      "text": "TP2",
+      "at": [
+        85.7,
+        53.0
+      ],
+      "angle": 0,
+      "size": 1,
+      "thickness": 0.15,
+      "kind": "reference",
+      "ref": "TP2",
+      "layer": "F.SilkS"
+    },
+    {
+      "text": "C59",
+      "at": [
+        41.9999,
+        61.2999
+      ],
+      "angle": 0,
+      "size": 1,
+      "thickness": 0.15,
+      "kind": "reference",
+      "ref": "C59",
+      "layer": "F.SilkS"
+    },
+    {
+      "text": "R86",
+      "at": [
+        10.25,
+        26.9999
+      ],
+      "angle": 0,
+      "size": 1,
+      "thickness": 0.15,
+      "kind": "reference",
+      "ref": "R86",
+      "layer": "F.SilkS"
+    },
+    {
+      "text": "B1",
+      "at": [
+        23.0,
+        73.5751
+      ],
+      "angle": 0,
+      "size": 1,
+      "thickness": 0.15,
+      "kind": "reference",
+      "ref": "B1",
+      "layer": "F.SilkS"
+    },
+    {
+      "text": "R14",
+      "at": [
+        36.9999,
+        27.6749
+      ],
+      "angle": 0,
+      "size": 1,
+      "thickness": 0.15,
+      "kind": "reference",
+      "ref": "R14",
+      "layer": "F.SilkS"
+    },
+    {
+      "text": "R61",
+      "at": [
+        41.95,
+        20.2
+      ],
+      "angle": 0,
+      "size": 1,
+      "thickness": 0.15,
+      "kind": "reference",
+      "ref": "R61",
+      "layer": "F.SilkS"
+    },
+    {
+      "text": "R78",
+      "at": [
+        72.0001,
+        72.3251
+      ],
+      "angle": 0,
+      "size": 1,
+      "thickness": 0.15,
+      "kind": "reference",
+      "ref": "R78",
+      "layer": "F.SilkS"
+    },
+    {
+      "text": "R76",
+      "at": [
+        78.3251,
+        71.3001
+      ],
+      "angle": 90,
+      "size": 1,
+      "thickness": 0.15,
+      "kind": "reference",
+      "ref": "R76",
+      "layer": "F.SilkS"
+    },
+    {
+      "text": "R118",
+      "at": [
+        76.375,
+        66.0001
+      ],
+      "angle": 0,
+      "size": 1,
+      "thickness": 0.15,
+      "kind": "reference",
+      "ref": "R118",
+      "layer": "F.SilkS"
+    },
+    {
+      "text": "R82",
+      "at": [
+        87.0001,
+        27.3249
+      ],
+      "angle": 0,
+      "size": 1,
+      "thickness": 0.15,
+      "kind": "reference",
+      "ref": "R82",
+      "layer": "F.SilkS"
+    },
+    {
+      "text": "R2",
+      "at": [
+        84.1751,
+        25.5001
+      ],
+      "angle": 0,
+      "size": 1,
+      "thickness": 0.15,
+      "kind": "reference",
+      "ref": "R2",
+      "layer": "F.SilkS"
+    },
+    {
+      "text": "Q1",
+      "at": [
+        104.225,
+        96.0001
+      ],
+      "angle": 90,
+      "size": 1,
+      "thickness": 0.15,
+      "kind": "reference",
+      "ref": "Q1",
+      "layer": "F.SilkS"
+    },
+    {
+      "text": "R83",
+      "at": [
+        83.7001,
+        31.5001
+      ],
+      "angle": 0,
+      "size": 1,
+      "thickness": 0.15,
+      "kind": "reference",
+      "ref": "R83",
+      "layer": "F.SilkS"
+    },
+    {
+      "text": "C42",
+      "at": [
+        43.6999,
+        49.9999
+      ],
+      "angle": 0,
+      "size": 1,
+      "thickness": 0.15,
+      "kind": "reference",
+      "ref": "C42",
+      "layer": "F.SilkS"
+    },
+    {
+      "text": "C49",
+      "at": [
+        36.3249,
+        19.0
+      ],
+      "angle": 0,
+      "size": 1,
+      "thickness": 0.15,
+      "kind": "reference",
+      "ref": "C49",
+      "layer": "F.SilkS"
+    },
+    {
+      "text": "P2",
+      "at": [
+        113.0026,
+        104.1748
+      ],
+      "angle": 0,
+      "size": 1,
+      "thickness": 0.15,
+      "kind": "reference",
+      "ref": "P2",
+      "layer": "F.SilkS"
+    },
+    {
+      "text": "C28",
+      "at": [
+        94.8,
+        34.9249
+      ],
+      "angle": 0,
+      "size": 1,
+      "thickness": 0.15,
+      "kind": "reference",
+      "ref": "C28",
+      "layer": "F.SilkS"
+    },
+    {
+      "text": "C8",
+      "at": [
+        113.0001,
+        35.275
+      ],
+      "angle": 0,
+      "size": 1,
+      "thickness": 0.15,
+      "kind": "reference",
+      "ref": "C8",
+      "layer": "F.SilkS"
+    },
+    {
+      "text": "C3",
+      "at": [
+        108.3,
+        34.2999
+      ],
+      "angle": 90,
+      "size": 1,
+      "thickness": 0.15,
+      "kind": "reference",
+      "ref": "C3",
+      "layer": "F.SilkS"
+    },
+    {
+      "text": "C2",
+      "at": [
+        99.275,
+        35.0001
+      ],
+      "angle": 0,
+      "size": 1,
+      "thickness": 0.15,
+      "kind": "reference",
+      "ref": "C2",
+      "layer": "F.SilkS"
+    },
+    {
+      "text": "P1",
+      "at": [
+        5.751,
+        54.0748
+      ],
+      "angle": 0,
+      "size": 1,
+      "thickness": 0.15,
+      "kind": "reference",
+      "ref": "P1",
+      "layer": "F.SilkS"
+    },
+    {
+      "text": "C22",
+      "at": [
+        43.6001,
+        27.1
+      ],
+      "angle": 0,
+      "size": 1,
+      "thickness": 0.15,
+      "kind": "reference",
+      "ref": "C22",
+      "layer": "F.SilkS"
+    },
+    {
+      "text": "C20",
+      "at": [
+        44.2,
+        30.8
+      ],
+      "angle": 0,
+      "size": 1,
+      "thickness": 0.15,
+      "kind": "reference",
+      "ref": "C20",
+      "layer": "F.SilkS"
+    },
+    {
+      "text": "C41",
+      "at": [
+        44.2,
+        35.1
+      ],
+      "angle": 0,
+      "size": 1,
+      "thickness": 0.15,
+      "kind": "reference",
+      "ref": "C41",
+      "layer": "F.SilkS"
+    },
+    {
+      "text": "R28",
+      "at": [
+        76.3501,
+        28.9999
+      ],
+      "angle": 0,
+      "size": 1,
+      "thickness": 0.15,
+      "kind": "reference",
+      "ref": "R28",
+      "layer": "F.SilkS"
+    },
+    {
+      "text": "D6",
+      "at": [
+        79.0001,
+        22.675
+      ],
+      "angle": 0,
+      "size": 1,
+      "thickness": 0.15,
+      "kind": "reference",
+      "ref": "D6",
+      "layer": "F.SilkS"
+    },
+    {
+      "text": "R63",
+      "at": [
+        65.8,
+        38.6749
+      ],
+      "angle": 0,
+      "size": 1,
+      "thickness": 0.15,
+      "kind": "reference",
+      "ref": "R63",
+      "layer": "F.SilkS"
+    },
+    {
+      "text": "R1",
+      "at": [
+        87.0001,
+        21.325
+      ],
+      "angle": 0,
+      "size": 1,
+      "thickness": 0.15,
+      "kind": "reference",
+      "ref": "R1",
+      "layer": "F.SilkS"
+    },
+    {
+      "text": "R38",
+      "at": [
+        61.9999,
+        75.3251
+      ],
+      "angle": 0,
+      "size": 1,
+      "thickness": 0.15,
+      "kind": "reference",
+      "ref": "R38",
+      "layer": "F.SilkS"
+    },
+    {
+      "text": "C38",
+      "at": [
+        47.9999,
+        53.6999
+      ],
+      "angle": 0,
+      "size": 1,
+      "thickness": 0.15,
+      "kind": "reference",
+      "ref": "C38",
+      "layer": "F.SilkS"
+    },
+    {
+      "text": "C55",
+      "at": [
+        109.4999,
+        48.2999
+      ],
+      "angle": 0,
+      "size": 1,
+      "thickness": 0.15,
+      "kind": "reference",
+      "ref": "C55",
+      "layer": "F.SilkS"
+    },
+    {
+      "text": "C54",
+      "at": [
+        108.4999,
+        52.6749
+      ],
+      "angle": 90,
+      "size": 1,
+      "thickness": 0.15,
+      "kind": "reference",
+      "ref": "C54",
+      "layer": "F.SilkS"
+    },
+    {
+      "text": "P4",
+      "at": [
+        5.7499,
+        30.1724
+      ],
+      "angle": 0,
+      "size": 1,
+      "thickness": 0.15,
+      "kind": "reference",
+      "ref": "P4",
+      "layer": "F.SilkS"
+    },
+    {
+      "text": "R22",
+      "at": [
+        31.9999,
+        73.6751
+      ],
+      "angle": 0,
+      "size": 1,
+      "thickness": 0.15,
+      "kind": "reference",
+      "ref": "R22",
+      "layer": "F.SilkS"
+    },
+    {
+      "text": "P6",
+      "at": [
+        65.0027,
+        107.9249
+      ],
+      "angle": 0,
+      "size": 1,
+      "thickness": 0.15,
+      "kind": "reference",
+      "ref": "P6",
+      "layer": "F.SilkS"
+    },
+    {
+      "text": "R17",
+      "at": [
+        11.35,
+        35.9999
+      ],
+      "angle": 0,
+      "size": 1,
+      "thickness": 0.15,
+      "kind": "reference",
+      "ref": "R17",
+      "layer": "F.SilkS"
+    },
+    {
+      "text": "MH1",
+      "at": [
+        17.0,
+        15.175
+      ],
+      "angle": 0,
+      "size": 1,
+      "thickness": 0.15,
+      "kind": "reference",
+      "ref": "MH1",
+      "layer": "F.SilkS"
+    },
+    {
+      "text": "R36",
+      "at": [
+        33.6499,
+        80.0001
+      ],
+      "angle": 0,
+      "size": 1,
+      "thickness": 0.15,
+      "kind": "reference",
+      "ref": "R36",
+      "layer": "F.SilkS"
+    },
+    {
+      "text": "U3",
+      "at": [
+        111.995,
+        55.2749
+      ],
+      "angle": 90,
+      "size": 1,
+      "thickness": 0.15,
+      "kind": "reference",
+      "ref": "U3",
+      "layer": "F.SilkS"
+    },
+    {
+      "text": "R31",
+      "at": [
+        55.6499,
+        80.0001
+      ],
+      "angle": 0,
+      "size": 1,
+      "thickness": 0.15,
+      "kind": "reference",
+      "ref": "R31",
+      "layer": "F.SilkS"
+    },
+    {
+      "text": "IC1",
+      "at": [
+        82.0001,
+        34.6749
+      ],
+      "angle": 0,
+      "size": 1,
+      "thickness": 0.15,
+      "kind": "reference",
+      "ref": "IC1",
+      "layer": "F.SilkS"
+    },
+    {
+      "text": "R32",
+      "at": [
+        39.9999,
+        75.3251
+      ],
+      "angle": 0,
+      "size": 1,
+      "thickness": 0.15,
+      "kind": "reference",
+      "ref": "R32",
+      "layer": "F.SilkS"
+    },
+    {
+      "text": "C62",
+      "at": [
+        41.9999,
+        71.8
+      ],
+      "angle": 0,
+      "size": 1,
+      "thickness": 0.15,
+      "kind": "reference",
+      "ref": "C62",
+      "layer": "F.SilkS"
+    },
+    {
+      "text": "P7",
+      "at": [
+        19.0027,
+        107.9249
+      ],
+      "angle": 0,
+      "size": 1,
+      "thickness": 0.15,
+      "kind": "reference",
+      "ref": "P7",
+      "layer": "F.SilkS"
+    },
+    {
+      "text": "P3",
+      "at": [
+        5.75,
+        81.1723
+      ],
+      "angle": 0,
+      "size": 1,
+      "thickness": 0.15,
+      "kind": "reference",
+      "ref": "P3",
+      "layer": "F.SilkS"
+    },
+    {
+      "text": "R19",
+      "at": [
+        11.35,
+        31.9999
+      ],
+      "angle": 0,
+      "size": 1,
+      "thickness": 0.15,
+      "kind": "reference",
+      "ref": "R19",
+      "layer": "F.SilkS"
+    },
+    {
+      "text": "R95",
+      "at": [
+        68.15,
+        54.9999
+      ],
+      "angle": 0,
+      "size": 1,
+      "thickness": 0.15,
+      "kind": "reference",
+      "ref": "R95",
+      "layer": "F.SilkS"
+    },
+    {
+      "text": "R133",
+      "at": [
+        61.3249,
+        54.9999
+      ],
+      "angle": 90,
+      "size": 1,
+      "thickness": 0.15,
+      "kind": "reference",
+      "ref": "R133",
+      "layer": "F.SilkS"
+    },
+    {
+      "text": "P8",
+      "at": [
+        30.0027,
+        107.9249
+      ],
+      "angle": 0,
+      "size": 1,
+      "thickness": 0.15,
+      "kind": "reference",
+      "ref": "P8",
+      "layer": "F.SilkS"
+    },
+    {
+      "text": "R96",
+      "at": [
+        76.45,
+        54.9999
+      ],
+      "angle": 0,
+      "size": 1,
+      "thickness": 0.15,
+      "kind": "reference",
+      "ref": "R96",
+      "layer": "F.SilkS"
+    },
+    {
+      "text": "R8",
+      "at": [
+        82.675,
+        55.5
+      ],
+      "angle": 0,
+      "size": 1,
+      "thickness": 0.15,
+      "kind": "reference",
+      "ref": "R8",
+      "layer": "F.SilkS"
+    },
+    {
+      "text": "R9",
+      "at": [
+        88.675,
+        55.5
+      ],
+      "angle": 0,
+      "size": 1,
+      "thickness": 0.15,
+      "kind": "reference",
+      "ref": "R9",
+      "layer": "F.SilkS"
+    },
+    {
+      "text": "C4",
+      "at": [
+        75.5,
+        39.5999
+      ],
+      "angle": 0,
+      "size": 1,
+      "thickness": 0.15,
+      "kind": "reference",
+      "ref": "C4",
+      "layer": "F.SilkS"
+    },
+    {
+      "text": "L4",
+      "at": [
+        42.0499,
+        38.5001
+      ],
+      "angle": 0,
+      "size": 1,
+      "thickness": 0.15,
+      "kind": "reference",
+      "ref": "L4",
+      "layer": "F.SilkS"
+    },
+    {
+      "text": "R72",
+      "at": [
+        64.0001,
+        41.3249
+      ],
+      "angle": 0,
+      "size": 1,
+      "thickness": 0.15,
+      "kind": "reference",
+      "ref": "R72",
+      "layer": "F.SilkS"
+    },
+    {
+      "text": "P1 RFID - FPC12 / PIN NUMBERS",
+      "at": [
+        31.0,
+        46.0
+      ],
+      "angle": 0,
+      "size": 1,
+      "thickness": 0.15,
+      "kind": "label",
+      "ref": null,
+      "layer": "B.SilkS"
+    },
+    {
+      "text": "1,2:+5V  3,4:GND  5:EN",
+      "at": [
+        31.0,
+        48.0
+      ],
+      "angle": 0,
+      "size": 1,
+      "thickness": 0.15,
+      "kind": "label",
+      "ref": null,
+      "layer": "B.SilkS"
+    },
+    {
+      "text": "9:RXD(module)  10:TXD(module)",
+      "at": [
+        31.0,
+        50.0
+      ],
+      "angle": 0,
+      "size": 1,
+      "thickness": 0.15,
+      "kind": "label",
+      "ref": null,
+      "layer": "B.SilkS"
+    },
+    {
+      "text": "6,7,8,11,12:NC",
+      "at": [
+        31.0,
+        52.0
+      ],
+      "angle": 0,
+      "size": 1,
+      "thickness": 0.15,
+      "kind": "label",
+      "ref": null,
+      "layer": "B.SilkS"
+    },
+    {
+      "text": "P3 PANEL: 1:GND 2:KEY 3:RED 4:GREEN 5:3V3",
+      "at": [
+        34.0,
+        71.5
+      ],
+      "angle": 0,
+      "size": 1,
+      "thickness": 0.15,
+      "kind": "label",
+      "ref": null,
+      "layer": "B.SilkS"
+    },
+    {
+      "text": "P4 CL: 1:GND 2:CL",
+      "at": [
+        29.0,
+        32.0
+      ],
+      "angle": 0,
+      "size": 1,
+      "thickness": 0.15,
+      "kind": "label",
+      "ref": null,
+      "layer": "B.SilkS"
+    },
+    {
+      "text": "GAP1: P7 1:K/GND 2:A/LED",
+      "at": [
+        27.0,
+        83.0
+      ],
+      "angle": 0,
+      "size": 1,
+      "thickness": 0.15,
+      "kind": "label",
+      "ref": null,
+      "layer": "B.SilkS"
+    },
+    {
+      "text": "GAP1: P8 1:E/GND 2:C/RX",
+      "at": [
+        27.0,
+        86.5
+      ],
+      "angle": 0,
+      "size": 1,
+      "thickness": 0.15,
+      "kind": "label",
+      "ref": null,
+      "layer": "B.SilkS"
+    },
+    {
+      "text": "GAP2 P5: 1:K/GND 2:E/GND 3:C/RX 4:A/LED",
+      "at": [
+        31.0,
+        103.0
+      ],
+      "angle": 0,
+      "size": 1,
+      "thickness": 0.15,
+      "kind": "label",
+      "ref": null,
+      "layer": "B.SilkS"
+    },
+    {
+      "text": "RIBBON P6: 1:K+E/GND 2:C/RX 3:A/LED",
+      "at": [
+        72.0,
+        102.5
+      ],
+      "angle": 0,
+      "size": 1,
+      "thickness": 0.15,
+      "kind": "label",
+      "ref": null,
+      "layer": "B.SilkS"
+    },
+    {
+      "text": "P2 MOTOR: 1:B2 2:B1 3:A2 4:A1",
+      "at": [
+        98.0,
+        94.5
+      ],
+      "angle": 0,
+      "size": 1,
+      "thickness": 0.15,
+      "kind": "label",
+      "ref": null,
+      "layer": "B.SilkS"
+    },
+    {
+      "text": "DC 24V: CENTER + / SLEEVE GND",
+      "at": [
+        91.0,
+        19.0
+      ],
+      "angle": 0,
+      "size": 1,
+      "thickness": 0.15,
+      "kind": "label",
+      "ref": null,
+      "layer": "B.SilkS"
+    },
+    {
+      "text": "H1: 1-8:VH  9:DI2 10:DI1 11:DO2 12:NC",
+      "at": [
+        76.0,
+        25.5
+      ],
+      "angle": 0,
+      "size": 1,
+      "thickness": 0.15,
+      "kind": "label",
+      "ref": null,
+      "layer": "B.SilkS"
+    },
+    {
+      "text": "13:TM1 14:LAT 15:GND 16:CLK 17:+5V",
+      "at": [
+        72.0,
+        29.5
+      ],
+      "angle": 0,
+      "size": 1,
+      "thickness": 0.15,
+      "kind": "label",
+      "ref": null,
+      "layer": "B.SilkS"
+    },
+    {
+      "text": "18:STB1 19:STB4 20:STB2 21:STB3",
+      "at": [
+        76.0,
+        55.5
+      ],
+      "angle": 0,
+      "size": 1,
+      "thickness": 0.15,
+      "kind": "label",
+      "ref": null,
+      "layer": "B.SilkS"
+    },
+    {
+      "text": "22-30:GND",
+      "at": [
+        76.0,
+        31.0
+      ],
+      "angle": 0,
+      "size": 1,
+      "thickness": 0.15,
+      "kind": "label",
+      "ref": null,
+      "layer": "B.SilkS"
+    },
+    {
+      "text": "R109-R119: DNP / FIXED TRIM OPTIONS",
+      "at": [
+        37.0,
+        76.0
+      ],
+      "angle": 0,
+      "size": 1,
+      "thickness": 0.15,
+      "kind": "label",
+      "ref": null,
+      "layer": "B.SilkS"
+    },
+    {
+      "text": "THR = THRESHOLD / LED = LED CURRENT",
+      "at": [
+        38.0,
+        78.0
+      ],
+      "angle": 0,
+      "size": 1,
+      "thickness": 0.15,
+      "kind": "label",
+      "ref": null,
+      "layer": "B.SilkS"
+    }
+  ],
+  "pin1_markers": [
+    {
+      "ref": "P1",
+      "pad": "1",
+      "pad_at": [
+        8.76,
+        58.9
+      ],
+      "triangle": [
+        [
+          10.059999999999999,
+          58.9
+        ],
+        [
+          10.809999999999999,
+          59.199999999999996
+        ],
+        [
+          10.809999999999999,
+          58.6
+        ]
+      ]
+    },
+    {
+      "ref": "P2",
+      "pad": "1",
+      "pad_at": [
+        110.0,
+        108.0
+      ],
+      "triangle": [
+        [
+          107.7,
+          108.0
+        ],
+        [
+          106.95,
+          107.7
+        ],
+        [
+          106.95,
+          108.3
+        ]
+      ]
+    },
+    {
+      "ref": "P3",
+      "pad": "1",
+      "pad_at": [
+        6.2,
+        92.0
+      ],
+      "triangle": [
+        [
+          6.2,
+          94.3
+        ],
+        [
+          5.9,
+          95.05
+        ],
+        [
+          6.5,
+          95.05
+        ]
+      ]
+    },
+    {
+      "ref": "P4",
+      "pad": "1",
+      "pad_at": [
+        6.2,
+        35.0
+      ],
+      "triangle": [
+        [
+          6.2,
+          37.300000000000004
+        ],
+        [
+          5.9,
+          38.050000000000004
+        ],
+        [
+          6.5,
+          38.050000000000004
+        ]
+      ]
+    },
+    {
+      "ref": "P5",
+      "pad": "1",
+      "pad_at": [
+        43.0,
+        105.0
+      ],
+      "triangle": [
+        [
+          40.699999999999996,
+          105.0
+        ],
+        [
+          39.949999999999996,
+          104.7
+        ],
+        [
+          39.949999999999996,
+          105.3
+        ]
+      ]
+    },
+    {
+      "ref": "P6",
+      "pad": "1",
+      "pad_at": [
+        63.0,
+        105.0
+      ],
+      "triangle": [
+        [
+          60.699999999999996,
+          105.0
+        ],
+        [
+          59.949999999999996,
+          104.7
+        ],
+        [
+          59.949999999999996,
+          105.3
+        ]
+      ]
+    },
+    {
+      "ref": "P7",
+      "pad": "1",
+      "pad_at": [
+        18.0,
+        105.0
+      ],
+      "triangle": [
+        [
+          15.700000000000001,
+          105.0
+        ],
+        [
+          14.950000000000001,
+          104.7
+        ],
+        [
+          14.950000000000001,
+          105.3
+        ]
+      ]
+    },
+    {
+      "ref": "P8",
+      "pad": "1",
+      "pad_at": [
+        29.0,
+        105.0
+      ],
+      "triangle": [
+        [
+          26.7,
+          105.0
+        ],
+        [
+          25.95,
+          104.7
+        ],
+        [
+          25.95,
+          105.3
+        ]
+      ]
+    },
+    {
+      "ref": "H1",
+      "pad": "1",
+      "pad_at": [
+        77.0,
+        108.0
+      ],
+      "triangle": [
+        [
+          75.7,
+          108.0
+        ],
+        [
+          74.95,
+          107.7
+        ],
+        [
+          74.95,
+          108.3
+        ]
+      ]
+    },
+    {
+      "ref": "J2",
+      "pad": "1",
+      "pad_at": [
+        21.96,
+        7.62
+      ],
+      "triangle": [
+        [
+          21.96,
+          9.92
+        ],
+        [
+          21.66,
+          10.67
+        ],
+        [
+          22.26,
+          10.67
+        ]
+      ]
+    },
+    {
+      "ref": "J3",
+      "pad": "1",
+      "pad_at": [
+        6.5,
+        8.86
+      ],
+      "triangle": [
+        [
+          10.549999999999999,
+          8.86
+        ],
+        [
+          11.299999999999999,
+          9.16
+        ],
+        [
+          11.299999999999999,
+          8.559999999999999
+        ]
+      ]
+    },
+    {
+      "ref": "J4",
+      "pad": "1",
+      "pad_at": [
+        59.95,
+        14.45
+      ],
+      "triangle": [
+        [
+          64.0,
+          14.45
+        ],
+        [
+          64.75,
+          14.75
+        ],
+        [
+          64.75,
+          14.149999999999999
+        ]
+      ]
+    },
+    {
+      "ref": "PUSB1",
+      "pad": "1",
+      "pad_at": [
+        72.75,
+        12.21
+      ],
+      "triangle": [
+        [
+          76.04089653438086,
+          14.110000000000001
+        ],
+        [
+          76.54041558721919,
+          14.744807621135333
+        ],
+        [
+          76.8404155872192,
+          14.22519237886467
+        ]
+      ]
+    },
+    {
+      "ref": "JDC1",
+      "pad": "1",
+      "pad_at": [
+        88.5,
+        10.9
+      ],
+      "triangle": [
+        [
+          90.4918584287042,
+          12.05
+        ],
+        [
+          90.99137748154253,
+          12.684807621135333
+        ],
+        [
+          91.29137748154254,
+          12.165192378864669
+        ]
+      ]
+    }
+  ],
+  "clipped_graphics": [],
+  "failures": [],
+  "courtyard_overlaps": [],
+  "moves": {
+    "R57": {
+      "from": [
+        55.0,
+        36.3
+      ],
+      "to": [
+        55.0,
+        36.3
+      ]
+    },
+    "U5": {
+      "from": [
+        55.0,
+        39.2
+      ],
+      "to": [
+        55.0,
+        39.2
+      ]
+    }
+  },
+  "body_bounds_xyz_mm": {
+    "C55": [
+      [
+        108.4999079934,
+        49.3749000054,
+        0.056489529080000045
+      ],
+      [
+        110.4999080066,
+        50.62489999459999,
+        1.2500009291999998
+      ]
+    ],
+    "R127": [
+      [
+        66.4999919934,
+        60.9000040062,
+        0.4050009427999999
+      ],
+      [
+        68.4999920066,
+        62.100003993799994,
+        0.450000929
+      ]
+    ],
+    "R16": [
+      [
+        13.19999413299892,
+        65.00011978948372,
+        0.4050009427999999
+      ],
+      [
+        14.40000146700108,
+        67.00012421051629,
+        0.450000929
+      ]
+    ],
+    "R91": [
+      [
+        50.5000239934,
+        68.40011600620001,
+        0.4050009427999999
+      ],
+      [
+        52.5000240066,
+        69.6001159938,
+        0.450000929
+      ]
+    ],
+    "R109": [
+      [
+        16.9999893934,
+        86.40008000620001,
+        0.4050009427999999
+      ],
+      [
+        18.9999894066,
+        87.60007999380001,
+        0.450000929
+      ]
+    ],
+    "R1": [
+      [
+        86.00007999340002,
+        22.400004806200002,
+        0.4050009427999999
+      ],
+      [
+        88.0000800066,
+        23.6000047938,
+        0.450000929
+      ]
+    ],
+    "R36": [
+      [
+        30.39993433299892,
+        79.0000917894837,
+        0.4050009427999999
+      ],
+      [
+        31.599941667001083,
+        81.00009621051629,
+        0.450000929
+      ]
+    ],
+    "J2": [
+      [
+        12.100043617369373,
+        -5.891041104821587,
+        0.05105493999999999
+      ],
+      [
+        42.900108825976545,
+        9.518908735595803,
+        12.50010294
+      ]
+    ],
+    "R20": [
+      [
+        16.399987732998923,
+        79.0000917894837,
+        0.4050009427999999
+      ],
+      [
+        17.599995067001082,
+        81.00009621051629,
+        0.450000929
+      ]
+    ],
+    "C47": [
+      [
+        58.9998799934,
+        51.374896005400004,
+        0.056489529080000045
+      ],
+      [
+        60.9998800066,
+        52.624895994599996,
+        1.2500009291999998
+      ]
+    ],
+    "C13": [
+      [
+        14.499994393400002,
+        54.2250300054,
+        0.056489529080000045
+      ],
+      [
+        16.4999944066,
+        55.4750299946,
+        1.2500009291999998
+      ]
+    ],
+    "U4": [
+      [
+        72.50010122764353,
+        22.54999666546075,
+        0.06346138457999984
+      ],
+      [
+        75.50011077235648,
+        27.45000493453925,
+        1.1000009497999998
+      ]
+    ],
+    "R42": [
+      [
+        100.00005199340002,
+        98.4000560062,
+        0.4050009427999999
+      ],
+      [
+        102.0000520066,
+        99.6000559938,
+        0.450000929
+      ]
+    ],
+    "C58": [
+      [
+        72.00010799340001,
+        106.8749120054,
+        0.056489529080000045
+      ],
+      [
+        74.0001080066,
+        108.1249119946,
+        1.2500009291999998
+      ]
+    ],
+    "R130": [
+      [
+        66.4999919934,
+        68.40011600620001,
+        0.4050009427999999
+      ],
+      [
+        68.4999920066,
+        69.6001159938,
+        0.450000929
+      ]
+    ],
+    "R125": [
+      [
+        46.90002833299893,
+        67.00011578948371,
+        0.4050009427999999
+      ],
+      [
+        48.10003566700108,
+        69.00012021051629,
+        0.450000929
+      ]
+    ],
+    "R19": [
+      [
+        13.39999373299892,
+        30.999933789483705,
+        0.4050009427999999
+      ],
+      [
+        14.60000106700108,
+        32.9999382105163,
+        0.450000929
+      ]
+    ],
+    "C4": [
+      [
+        74.4999759934,
+        40.6748920054,
+        0.056489529080000045
+      ],
+      [
+        76.4999760066,
+        41.924891994599996,
+        1.2500009291999998
+      ]
+    ],
+    "C44": [
+      [
+        24.504901993399997,
+        18.3749874054,
+        0.056489529080000045
+      ],
+      [
+        26.504902006600002,
+        19.6249873946,
+        1.2500009291999998
+      ]
+    ],
+    "C29": [
+      [
+        51.174994332199084,
+        39.69994169765357,
+        0.056489529080000045
+      ],
+      [
+        52.42500166780091,
+        41.699946302346426,
+        1.2500009291999998
+      ]
+    ],
+    "R128": [
+      [
+        66.4999919934,
+        63.400126006200004,
+        0.4050009427999999
+      ],
+      [
+        68.4999920066,
+        64.60012599379999,
+        0.450000929
+      ]
+    ],
+    "C42": [
+      [
+        45.999905993400006,
+        49.3749000054,
+        0.056489529080000045
+      ],
+      [
+        47.99990600660001,
+        50.62489999459999,
+        1.2500009291999998
+      ]
+    ],
+    "R33": [
+      [
+        73.89997433299892,
+        83.00008378948371,
+        0.4050009427999999
+      ],
+      [
+        75.09998166700107,
+        85.0000882105163,
+        0.450000929
+      ]
+    ],
+    "R119": [
+      [
+        85.89995033299893,
+        69.00011178948371,
+        0.4050009427999999
+      ],
+      [
+        87.09995766700109,
+        71.0001162105163,
+        0.450000929
+      ]
+    ],
+    "R82": [
+      [
+        86.00007999340002,
+        28.3999420062,
+        0.4050009427999999
+      ],
+      [
+        88.0000800066,
+        29.599941993799995,
+        0.450000929
+      ]
+    ],
+    "C11": [
+      [
+        28.374938332199086,
+        28.99993769765358,
+        0.056489529080000045
+      ],
+      [
+        29.62494566780091,
+        30.999942302346422,
+        1.2500009291999998
+      ]
+    ],
+    "D8": [
+      [
+        30.349933966000002,
+        13.724994394,
+        0.07333427313999996
+      ],
+      [
+        35.649934034000005,
+        17.274994406,
+        2.1500009326000002
+      ]
+    ],
+    "RV7": [
+      [
+        79.2350714,
+        58.23487464000001,
+        1.00000148
+      ],
+      [
+        88.76507265999999,
+        67.76487336,
+        5.0149998
+      ]
+    ],
+    "R61": [
+      [
+        46.5000319934,
+        23.6000024062,
+        0.4050009427999999
+      ],
+      [
+        48.5000320066,
+        24.800002393799996,
+        0.450000929
+      ]
+    ],
+    "C28": [
+      [
+        89.80004392000001,
+        35.99991784,
+        0.30000034
+      ],
+      [
+        99.80004424,
+        45.99991816,
+        20.0400015
+      ]
+    ],
+    "C20": [
+      [
+        46.5000319934,
+        28.175044005399997,
+        0.056489529080000045
+      ],
+      [
+        48.5000320066,
+        29.4250439946,
+        1.2500009291999998
+      ]
+    ],
+    "R96": [
+      [
+        73.19995033299892,
+        53.999887789483715,
+        0.4050009427999999
+      ],
+      [
+        74.39995766700108,
+        55.99989221051629,
+        0.450000929
+      ]
+    ],
+    "R2": [
+      [
+        86.00007840124967,
+        24.900073352612303,
+        0.4050009427999999
+      ],
+      [
+        88.00008159875036,
+        26.1000786473877,
+        0.450000929
+      ]
+    ],
+    "C21": [
+      [
+        46.5000319934,
+        35.074954005399995,
+        0.056489529080000045
+      ],
+      [
+        48.5000320066,
+        36.3249539946,
+        1.2500009291999998
+      ]
+    ],
+    "R66": [
+      [
+        65.0001219934,
+        30.399938006200003,
+        0.4050009427999999
+      ],
+      [
+        67.00012200660001,
+        31.5999379938,
+        0.450000929
+      ]
+    ],
+    "R101": [
+      [
+        18.399983732998923,
+        82.49995778948372,
+        0.4050009427999999
+      ],
+      [
+        19.59999106700108,
+        84.4999622105163,
+        0.450000929
+      ]
+    ],
+    "C12": [
+      [
+        24.5000759934,
+        29.3749400054,
+        0.056489529080000045
+      ],
+      [
+        26.500076006600004,
+        30.624939994600002,
+        1.2500009291999998
+      ]
+    ],
+    "R84": [
+      [
+        4.49998613299892,
+        25.999943789483705,
+        0.4050009427999999
+      ],
+      [
+        5.69999346700108,
+        27.999948210516294,
+        0.450000929
+      ]
+    ],
+    "R5": [
+      [
+        103.00004599340001,
+        56.3998860062,
+        0.4050009427999999
+      ],
+      [
+        105.00004600659999,
+        57.599885993799994,
+        0.450000929
+      ]
+    ],
+    "R21": [
+      [
+        16.399987732998923,
+        83.00008378948371,
+        0.4050009427999999
+      ],
+      [
+        17.599995067001082,
+        85.0000882105163,
+        0.450000929
+      ]
+    ],
+    "R38": [
+      [
+        60.9998759934,
+        76.4001000062,
+        0.4050009427999999
+      ],
+      [
+        62.999876006600005,
+        77.6000999938,
+        0.450000929
+      ]
+    ],
+    "RV1": [
+      [
+        14.2349982,
+        89.23506664,
+        1.00000148
+      ],
+      [
+        23.76499946,
+        98.76506536000001,
+        5.0149998
+      ]
+    ],
+    "R60": [
+      [
+        64.40012033299892,
+        17.499986189483707,
+        0.4050009427999999
+      ],
+      [
+        65.60012766700108,
+        19.499990610516292,
+        0.450000929
+      ]
+    ],
+    "R95": [
+      [
+        70.19995633299892,
+        53.999887789483715,
+        0.4050009427999999
+      ],
+      [
+        71.39996366700107,
+        55.99989221051629,
+        0.450000929
+      ]
+    ],
+    "C17": [
+      [
+        49.999897993400005,
+        22.8750038054,
+        0.056489529080000045
+      ],
+      [
+        51.999898006600006,
+        24.1250037946,
+        1.2500009291999998
+      ]
+    ],
+    "J3": [
+      [
+        2.9399880709995014,
+        -3.6199158468958044,
+        0.07696293999999992
+      ],
+      [
+        10.060116866982378,
+        16.08008612778869,
+        14.61211294
+      ]
+    ],
+    "B1": [
+      [
+        18.500003640000003,
+        63.50011684,
+        0.30000034
+      ],
+      [
+        27.500005960000003,
+        72.50011916,
+        5.54500128
+      ]
+    ],
+    "C67": [
+      [
+        25.999945993399997,
+        79.3750940054,
+        0.056489529080000045
+      ],
+      [
+        27.9999460066,
+        80.6250939946,
+        1.2500009291999998
+      ]
+    ],
+    "Q6": [
+      [
+        74.75010201079999,
+        72.50010600280001,
+        0.058489829879999955
+      ],
+      [
+        77.2501019892,
+        75.5001059972,
+        1.2000009275999999
+      ]
+    ],
+    "P6": [
+      [
+        61.00266629450413,
+        101.99978538566963,
+        0.40004839999999997
+      ],
+      [
+        69.00266382795905,
+        107.09987261432757,
+        8.1000584
+      ]
+    ],
+    "L1": [
+      [
+        100.35006854,
+        20.849948140000002,
+        0.24000046000000008
+      ],
+      [
+        111.05006746,
+        31.14994786,
+        4.00000056
+      ]
+    ],
+    "C15": [
+      [
+        26.9999439934,
+        55.1749900054,
+        0.056489529080000045
+      ],
+      [
+        28.999944006600003,
+        56.4249899946,
+        1.2500009291999998
+      ]
+    ],
+    "RV3": [
+      [
+        58.23511340000001,
+        89.23506664,
+        1.00000148
+      ],
+      [
+        67.76511466000001,
+        98.76506536000001,
+        5.0149998
+      ]
+    ],
+    "R55": [
+      [
+        91.00006999340002,
+        101.89992200620001,
+        0.4050009427999999
+      ],
+      [
+        93.0000700066,
+        103.09992199380001,
+        0.450000929
+      ]
+    ],
+    "C6": [
+      [
+        92.00000142,
+        83.49995238,
+        0.30000034
+      ],
+      [
+        100.00000319999998,
+        91.49995162,
+        12.03999972
+      ]
+    ],
+    "R100": [
+      [
+        29.9999379934,
+        86.40008000620001,
+        0.4050009427999999
+      ],
+      [
+        31.999938006600004,
+        87.60007999380001,
+        0.450000929
+      ]
+    ],
+    "C68": [
+      [
+        53.20004233490992,
+        62.97507335181239,
+        0.056489529080000045
+      ],
+      [
+        55.20004566509009,
+        64.2250786481876,
+        1.2500009291999998
+      ]
+    ],
+    "R10": [
+      [
+        90.89994033299892,
+        79.7999377894837,
+        0.4050009427999999
+      ],
+      [
+        92.09994766700109,
+        81.79994221051629,
+        0.450000929
+      ]
+    ],
+    "R40": [
+      [
+        30.999935993399998,
+        55.3998880062,
+        0.4050009427999999
+      ],
+      [
+        32.9999360066,
+        56.599887993799996,
+        0.450000929
+      ]
+    ],
+    "U9": [
+      [
+        56.7998702184612,
+        59.0998684728867,
+        0.058489829879999955
+      ],
+      [
+        63.1998897815388,
+        66.89987952711331,
+        0.9700009303999999
+      ]
+    ],
+    "R72": [
+      [
+        63.0001259934,
+        42.3999140062,
+        0.4050009427999999
+      ],
+      [
+        65.0001260066,
+        43.599913993799994,
+        0.450000929
+      ]
+    ],
+    "R3": [
+      [
+        95.0000619934,
+        13.399997406199999,
+        0.4050009427999999
+      ],
+      [
+        97.00006200659999,
+        14.599997393799999,
+        0.450000929
+      ]
+    ],
+    "U2": [
+      [
+        24.049935474094312,
+        20.999985623616148,
+        0.07018760683999992
+      ],
+      [
+        33.94994852590568,
+        27.00001997638385,
+        1.7500009451999998
+      ]
+    ],
+    "C30": [
+      [
+        57.37488033219908,
+        20.00000649765358,
+        0.056489529080000045
+      ],
+      [
+        58.62488766780091,
+        22.000011102346424,
+        1.2500009291999998
+      ]
+    ],
+    "R43": [
+      [
+        72.00010799340001,
+        101.89992200620001,
+        0.4050009427999999
+      ],
+      [
+        74.0001080066,
+        103.09992199380001,
+        0.450000929
+      ]
+    ],
+    "R83": [
+      [
+        86.00007999340002,
+        30.900064006200004,
+        0.4050009427999999
+      ],
+      [
+        88.0000800066,
+        32.1000639938,
+        0.450000929
+      ]
+    ],
+    "R131": [
+      [
+        54.399886332998925,
+        53.999887789483715,
+        0.4050009427999999
+      ],
+      [
+        55.59989366700108,
+        55.99989221051629,
+        0.450000929
+      ]
+    ],
+    "P8": [
+      [
+        27.00273429450061,
+        101.99978803925411,
+        0.4000509400000001
+      ],
+      [
+        33.00273582796257,
+        107.09986996074308,
+        8.100060939999999
+      ]
+    ],
+    "U13": [
+      [
+        21.600004806000005,
+        78.5500940044,
+        0.058489829879999955
+      ],
+      [
+        24.400004794,
+        81.4500939956,
+        1.5500009388
+      ]
+    ],
+    "C40": [
+      [
+        46.5000319934,
+        32.7749840054,
+        0.056489529080000045
+      ],
+      [
+        48.5000320066,
+        34.0249839946,
+        1.2500009291999998
+      ]
+    ],
+    "C41": [
+      [
+        46.5000319934,
+        30.4750140054,
+        0.056489529080000045
+      ],
+      [
+        48.5000320066,
+        31.7250139946,
+        1.2500009291999998
+      ]
+    ],
+    "R6": [
+      [
+        94.00006399340002,
+        66.4001200062,
+        0.4050009427999999
+      ],
+      [
+        96.0000640066,
+        67.60011999379999,
+        0.450000929
+      ]
+    ],
+    "R132": [
+      [
+        58.399878332998924,
+        53.999887789483715,
+        0.4050009427999999
+      ],
+      [
+        59.59988566700108,
+        55.99989221051629,
+        0.450000929
+      ]
+    ],
+    "C49": [
+      [
+        38.37491833219909,
+        17.99998509765358,
+        0.056489529080000045
+      ],
+      [
+        39.624925667800916,
+        19.999989702346426,
+        1.2500009291999998
+      ]
+    ],
+    "C66": [
+      [
+        47.9999019934,
+        79.3750940054,
+        0.056489529080000045
+      ],
+      [
+        49.9999020066,
+        80.6250939946,
+        1.2500009291999998
+      ]
+    ],
+    "R121": [
+      [
+        88.40007233299893,
+        70.00010978948372,
+        0.4050009427999999
+      ],
+      [
+        89.60007966700108,
+        72.00011421051629,
+        0.450000929
+      ]
+    ],
+    "C37": [
+      [
+        64.4999959934,
+        21.375006805399998,
+        0.056489529080000045
+      ],
+      [
+        66.4999960066,
+        22.6250067946,
+        1.2500009291999998
+      ]
+    ],
+    "C61": [
+      [
+        76.12490633219909,
+        84.49995369765358,
+        0.056489529080000045
+      ],
+      [
+        77.37491366780091,
+        86.49995830234641,
+        1.2500009291999998
+      ]
+    ],
+    "C70": [
+      [
+        25.999945993399997,
+        83.37508600540001,
+        0.056489529080000045
+      ],
+      [
+        27.9999460066,
+        84.6250859946,
+        1.2500009291999998
+      ]
+    ],
+    "R12": [
+      [
+        97.85004770426744,
+        66.40010964079765,
+        0.06000093937999984
+      ],
+      [
+        104.15005629573258,
+        69.60012635920235,
+        0.6000009337999999
+      ]
+    ],
+    "RV6": [
+      [
+        69.2350914,
+        89.23506664,
+        1.00000148
+      ],
+      [
+        78.76509266000001,
+        98.76506536000001,
+        5.0149998
+      ]
+    ],
+    "C8": [
+      [
+        109.85009526,
+        36.35004922,
+        0.30000034
+      ],
+      [
+        116.15009282,
+        42.65004678,
+        7.0400021
+      ]
+    ],
+    "R39": [
+      [
+        23.000002793399997,
+        55.1999900062,
+        0.4050009427999999
+      ],
+      [
+        25.0000028066,
+        56.3999899938,
+        0.450000929
+      ]
+    ],
+    "C56": [
+      [
+        69.0001139934,
+        22.3750048054,
+        0.056489529080000045
+      ],
+      [
+        71.0001140066,
+        23.625004794600002,
+        1.2500009291999998
+      ]
+    ],
+    "Q2": [
+      [
+        12.749997410799999,
+        78.5000940028,
+        0.058489829879999955
+      ],
+      [
+        15.249997389199999,
+        81.5000939972,
+        1.2000009275999999
+      ]
+    ],
+    "PUSB1": [
+      [
+        67.68010594,
+        -2.7999944,
+        0.40000013999999995
+      ],
+      [
+        80.32010606,
+        13.70000562,
+        10.60000006
+      ]
+    ],
+    "C18": [
+      [
+        53.999889993400004,
+        22.8750038054,
+        0.056489529080000045
+      ],
+      [
+        55.999890006600005,
+        24.1250037946,
+        1.2500009291999998
+      ]
+    ],
+    "C50": [
+      [
+        117.37501433219909,
+        76.00009769765357,
+        0.056489529080000045
+      ],
+      [
+        118.62502166780091,
+        78.00010230234643,
+        1.2500009291999998
+      ]
+    ],
+    "R93": [
+      [
+        57.39988033299892,
+        69.49998378948371,
+        0.4050009427999999
+      ],
+      [
+        58.59988766700107,
+        71.49998821051629,
+        0.450000929
+      ]
+    ],
+    "R115": [
+      [
+        60.9998759934,
+        86.40008000620001,
+        0.4050009427999999
+      ],
+      [
+        62.999876006600005,
+        87.60007999380001,
+        0.450000929
+      ]
+    ],
+    "R70": [
+      [
+        87.00002433299892,
+        93.49993578948371,
+        0.4050009427999999
+      ],
+      [
+        88.20003166700107,
+        95.4999402105163,
+        0.450000929
+      ]
+    ],
+    "C48": [
+      [
+        28.5000679934,
+        18.3749874054,
+        0.056489529080000045
+      ],
+      [
+        30.500068006600003,
+        19.6249873946,
+        1.2500009291999998
+      ]
+    ],
+    "R112": [
+      [
+        38.9999199934,
+        86.40008000620001,
+        0.4050009427999999
+      ],
+      [
+        40.99992000659999,
+        87.60007999380001,
+        0.450000929
+      ]
+    ],
+    "S1": [
+      [
+        16.80000958,
+        58.19988106,
+        0.30000034
+      ],
+      [
+        25.20000802,
+        61.79987894,
+        2.50000102
+      ]
+    ],
+    "R54": [
+      [
+        61.50000040124966,
+        26.399943352612297,
+        0.4050009427999999
+      ],
+      [
+        63.50000359875035,
+        27.5999486473877,
+        0.450000929
+      ]
+    ],
+    "C65": [
+      [
+        70.0001119934,
+        79.3750940054,
+        0.056489529080000045
+      ],
+      [
+        72.0001120066,
+        80.6250939946,
+        1.2500009291999998
+      ]
+    ],
+    "R24": [
+      [
+        15.399989732998922,
+        73.00010378948372,
+        0.4050009427999999
+      ],
+      [
+        16.59999706700108,
+        75.00010821051629,
+        0.450000929
+      ]
+    ],
+    "C52": [
+      [
+        96.49993199340001,
+        49.3749000054,
+        0.056489529080000045
+      ],
+      [
+        98.4999320066,
+        50.62489999459999,
+        1.2500009291999998
+      ]
+    ],
+    "P5": [
+      [
+        41.002706294507654,
+        101.99978273208514,
+        0.4000509400000001
+      ],
+      [
+        51.00269982795553,
+        107.09987526791205,
+        8.100060939999999
+      ]
+    ],
+    "R106": [
+      [
+        72.4999799934,
+        86.40008000620001,
+        0.4050009427999999
+      ],
+      [
+        74.49998000660001,
+        87.60007999380001,
+        0.450000929
+      ]
+    ],
+    "D12": [
+      [
+        70.69023077124886,
+        19.48997796404073,
+        0.05867493999999995
+      ],
+      [
+        71.30999322875114,
+        20.510043635959267,
+        0.3898909399999999
+      ]
+    ],
+    "C24": [
+      [
+        103.0000443349099,
+        62.374871351812395,
+        0.056489529080000045
+      ],
+      [
+        105.00004766509008,
+        63.62487664818761,
+        1.2500009291999998
+      ]
+    ],
+    "R110": [
+      [
+        21.000006793399997,
+        86.40008000620001,
+        0.4050009427999999
+      ],
+      [
+        23.000006806600002,
+        87.60007999380001,
+        0.450000929
+      ]
+    ],
+    "R116": [
+      [
+        65.0001219934,
+        86.40008000620001,
+        0.4050009427999999
+      ],
+      [
+        67.00012200660001,
+        87.60007999380001,
+        0.450000929
+      ]
+    ],
+    "D3": [
+      [
+        4.000012396200001,
+        18.1500118076,
+        0.07333427313999996
+      ],
+      [
+        9.0000124038,
+        20.8500117924,
+        2.220000945
+      ]
+    ],
+    "C54": [
+      [
+        104.49991599340002,
+        49.3749000054,
+        0.056489529080000045
+      ],
+      [
+        106.4999160066,
+        50.62489999459999,
+        1.2500009291999998
+      ]
+    ],
+    "C39": [
+      [
+        44.37490633219909,
+        16.999987097653577,
+        0.056489529080000045
+      ],
+      [
+        45.62491366780091,
+        18.999991702346424,
+        1.2500009291999998
+      ]
+    ],
+    "R108": [
+      [
+        65.40011833299893,
+        82.49995778948372,
+        0.4050009427999999
+      ],
+      [
+        66.60012566700108,
+        84.4999622105163,
+        0.450000929
+      ]
+    ],
+    "C43": [
+      [
+        45.999905993400006,
+        46.37490600540001,
+        0.056489529080000045
+      ],
+      [
+        47.99990600660001,
+        47.6249059946,
+        1.2500009291999998
+      ]
+    ],
+    "R56": [
+      [
+        61.50000040124966,
+        28.9000653526123,
+        0.4050009427999999
+      ],
+      [
+        63.50000359875035,
+        30.1000706473877,
+        0.450000929
+      ]
+    ],
+    "R48": [
+      [
+        97.40005433299893,
+        98.0000537894837,
+        0.4050009427999999
+      ],
+      [
+        98.60006166700109,
+        100.00005821051629,
+        0.450000929
+      ]
+    ],
+    "RV4": [
+      [
+        25.2349254,
+        89.23506664,
+        1.00000148
+      ],
+      [
+        34.76492666,
+        98.76506536000001,
+        5.0149998
+      ]
+    ],
+    "R32": [
+      [
+        38.9999199934,
+        76.4001000062,
+        0.4050009427999999
+      ],
+      [
+        40.99992000659999,
+        77.6000999938,
+        0.450000929
+      ]
+    ],
+    "C53": [
+      [
+        100.4999239934,
+        49.3749000054,
+        0.056489529080000045
+      ],
+      [
+        102.4999240066,
+        50.62489999459999,
+        1.2500009291999998
+      ]
+    ],
+    "R69": [
+      [
+        65.0001219934,
+        33.399932006200004,
+        0.4050009427999999
+      ],
+      [
+        67.00012200660001,
+        34.5999319938,
+        0.450000929
+      ]
+    ],
+    "C10": [
+      [
+        97.3750543321991,
+        24.099998297653578,
+        0.056489529080000045
+      ],
+      [
+        98.62506166780092,
+        26.100002902346425,
+        1.2500009291999998
+      ]
+    ],
+    "R86": [
+      [
+        7.0000065329989205,
+        25.999943789483705,
+        0.4050009427999999
+      ],
+      [
+        8.20001386700108,
+        27.999948210516294,
+        0.450000929
+      ]
+    ],
+    "R92": [
+      [
+        54.399886332998925,
+        69.49998378948371,
+        0.4050009427999999
+      ],
+      [
+        55.59989366700108,
+        71.49998821051629,
+        0.450000929
+      ]
+    ],
+    "R11": [
+      [
+        97.85004770426744,
+        71.40009964079766,
+        0.06000093937999984
+      ],
+      [
+        104.15005629573258,
+        74.60011635920236,
+        0.6000009337999999
+      ]
+    ],
+    "R63": [
+      [
+        64.7999699934,
+        36.399926006200005,
+        0.4050009427999999
+      ],
+      [
+        66.7999700066,
+        37.5999259938,
+        0.450000929
+      ]
+    ],
+    "C63": [
+      [
+        83.00008599340002,
+        101.87492200540001,
+        0.056489529080000045
+      ],
+      [
+        85.0000860066,
+        103.1249219946,
+        1.2500009291999998
+      ]
+    ],
+    "R103": [
+      [
+        51.9998939934,
+        86.40008000620001,
+        0.4050009427999999
+      ],
+      [
+        53.9998940066,
+        87.60007999380001,
+        0.450000929
+      ]
+    ],
+    "Q1": [
+      [
+        105.050011896,
+        92.75006189599999,
+        0.08779024625999998
+      ],
+      [
+        114.950011908,
+        99.250062104,
+        2.3200009481999997
+      ]
+    ],
+    "D9": [
+      [
+        77.69021677124887,
+        15.98995956404073,
+        0.05867493999999995
+      ],
+      [
+        78.30997922875113,
+        17.01002523595927,
+        0.3898909399999999
+      ]
+    ],
+    "C72": [
+      [
+        70.0001119934,
+        83.37508600540001,
+        0.056489529080000045
+      ],
+      [
+        72.0001120066,
+        84.6250859946,
+        1.2500009291999998
+      ]
+    ],
+    "R133": [
+      [
+        62.39987033299892,
+        53.999887789483715,
+        0.4050009427999999
+      ],
+      [
+        63.59987766700108,
+        55.99989221051629,
+        0.450000929
+      ]
+    ],
+    "C16": [
+      [
+        34.9999279934,
+        55.3748880054,
+        0.056489529080000045
+      ],
+      [
+        36.9999280066,
+        56.624887994599995,
+        1.2500009291999998
+      ]
+    ],
+    "R17": [
+      [
+        13.39999373299892,
+        34.999925789483704,
+        0.4050009427999999
+      ],
+      [
+        14.60000106700108,
+        36.9999302105163,
+        0.450000929
+      ]
+    ],
+    "R78": [
+      [
+        71.0001099934,
+        73.4001060062,
+        0.4050009427999999
+      ],
+      [
+        73.0001100066,
+        74.6001059938,
+        0.450000929
+      ]
+    ],
+    "R14": [
+      [
+        35.9999259934,
+        25.399948006200002,
+        0.4050009427999999
+      ],
+      [
+        37.999926006600006,
+        26.599947993799997,
+        0.450000929
+      ]
+    ],
+    "C9": [
+      [
+        97.3750543321991,
+        27.800041697653576,
+        0.056489529080000045
+      ],
+      [
+        98.62506166780092,
+        29.800046302346423,
+        1.2500009291999998
+      ]
+    ],
+    "D10": [
+      [
+        101.50004599619999,
+        39.6499180076,
+        0.07333427313999996
+      ],
+      [
+        106.5000460038,
+        42.349917992399995,
+        2.220000945
+      ]
+    ],
+    "D7": [
+      [
+        22.350000766,
+        13.724994394,
+        0.07333427313999996
+      ],
+      [
+        27.650000834,
+        17.274994406,
+        2.1500009326000002
+      ]
+    ],
+    "R45": [
+      [
+        79.0000939934,
+        101.89992200620001,
+        0.4050009427999999
+      ],
+      [
+        81.0000940066,
+        103.09992199380001,
+        0.450000929
+      ]
+    ],
+    "D14": [
+      [
+        10.390122771248866,
+        19.48997796404073,
+        0.05867493999999995
+      ],
+      [
+        11.009885228751136,
+        20.510043635959267,
+        0.3898909399999999
+      ]
+    ],
+    "U3": [
+      [
+        107.78994939987184,
+        56.59989531087589,
+        2.97000008
+      ],
+      [
+        116.20004565563796,
+        85.3999126600995,
+        18.9700011
+      ]
+    ],
+    "R90": [
+      [
+        49.5000259934,
+        65.8999940062,
+        0.4050009427999999
+      ],
+      [
+        51.50002600660001,
+        67.0999939938,
+        0.450000929
+      ]
+    ],
+    "R22": [
+      [
+        30.999935993399998,
+        71.4001100062,
+        0.4050009427999999
+      ],
+      [
+        32.9999360066,
+        72.60010999379999,
+        0.450000929
+      ]
+    ],
+    "R44": [
+      [
+        93.59996033299892,
+        76.30007178948371,
+        0.4050009427999999
+      ],
+      [
+        94.79996766700107,
+        78.3000762105163,
+        0.450000929
+      ]
+    ],
+    "C32": [
+      [
+        57.575032332199086,
+        37.50004769765358,
+        0.056489529080000045
+      ],
+      [
+        58.825039667800915,
+        39.500052302346425,
+        1.2500009291999998
+      ]
+    ],
+    "R31": [
+      [
+        52.39989033299892,
+        79.0000917894837,
+        0.4050009427999999
+      ],
+      [
+        53.59989766700107,
+        81.00009621051629,
+        0.450000929
+      ]
+    ],
+    "C59": [
+      [
+        40.999915993399995,
+        62.3748740054,
+        0.056489529080000045
+      ],
+      [
+        42.9999160066,
+        63.6248739946,
+        1.2500009291999998
+      ]
+    ],
+    "F1": [
+      [
+        100.95004702,
+        52.654890879999996,
+        2.70000062
+      ],
+      [
+        107.05004498,
+        55.344893119999995,
+        2.70000062
+      ]
+    ],
+    "C64": [
+      [
+        87.0000779934,
+        101.87492200540001,
+        0.056489529080000045
+      ],
+      [
+        89.00007800659999,
+        103.1249219946,
+        1.2500009291999998
+      ]
+    ],
+    "R107": [
+      [
+        62.39987033299892,
+        82.49995778948372,
+        0.4050009427999999
+      ],
+      [
+        63.59987766700108,
+        84.4999622105163,
+        0.450000929
+      ]
+    ],
+    "C60": [
+      [
+        40.999915993399995,
+        65.87499400540001,
+        0.056489529080000045
+      ],
+      [
+        42.9999160066,
+        67.1249939946,
+        1.2500009291999998
+      ]
+    ],
+    "R51": [
+      [
+        96.29998033299893,
+        79.7999377894837,
+        0.4050009427999999
+      ],
+      [
+        97.49998766700108,
+        81.79994221051629,
+        0.450000929
+      ]
+    ],
+    "R35": [
+      [
+        52.39989033299892,
+        83.00008378948371,
+        0.4050009427999999
+      ],
+      [
+        53.59989766700107,
+        85.0000882105163,
+        0.450000929
+      ]
+    ],
+    "C71": [
+      [
+        47.9999019934,
+        83.37508600540001,
+        0.056489529080000045
+      ],
+      [
+        49.9999020066,
+        84.6250859946,
+        1.2500009291999998
+      ]
+    ],
+    "R74": [
+      [
+        90.29999233299893,
+        93.49993578948371,
+        0.4050009427999999
+      ],
+      [
+        91.49999966700108,
+        95.4999402105163,
+        0.450000929
+      ]
+    ],
+    "C62": [
+      [
+        40.999915993399995,
+        72.8749800054,
+        0.056489529080000045
+      ],
+      [
+        42.9999160066,
+        74.1249799946,
+        1.2500009291999998
+      ]
+    ],
+    "R120": [
+      [
+        103.00004599340001,
+        83.8999580062,
+        0.4050009427999999
+      ],
+      [
+        105.00004600659999,
+        85.09995799379999,
+        0.450000929
+      ]
+    ],
+    "R75": [
+      [
+        83.70005633299893,
+        97.4999277894837,
+        0.4050009427999999
+      ],
+      [
+        84.90006366700108,
+        99.49993221051629,
+        0.450000929
+      ]
+    ],
+    "R23": [
+      [
+        12.899994732998922,
+        73.00010378948372,
+        0.4050009427999999
+      ],
+      [
+        14.10000206700108,
+        75.00010821051629,
+        0.450000929
+      ]
+    ],
+    "U1": [
+      [
+        90.30006806599998,
+        21.550002797799998,
+        0.08056922184000004
+      ],
+      [
+        95.700067934,
+        26.4500028022,
+        1.1000009497999998
+      ]
+    ],
+    "R81": [
+      [
+        60.9998759934,
+        36.399926006200005,
+        0.4050009427999999
+      ],
+      [
+        62.999876006600005,
+        37.5999259938,
+        0.450000929
+      ]
+    ],
+    "IC2": [
+      [
+        50.499891888,
+        43.749905896,
+        0.10000094065999998
+      ],
+      [
+        57.499892112,
+        50.24990610400001,
+        1.7000009436000003
+      ]
+    ],
+    "R34": [
+      [
+        30.39993433299892,
+        83.00008378948371,
+        0.4050009427999999
+      ],
+      [
+        31.599941667001083,
+        85.0000882105163,
+        0.450000929
+      ]
+    ],
+    "R87": [
+      [
+        50.5000239934,
+        58.3998820062,
+        0.4050009427999999
+      ],
+      [
+        52.5000240066,
+        59.599881993800004,
+        0.450000929
+      ]
+    ],
+    "U15": [
+      [
+        65.600120006,
+        78.5500940044,
+        0.058489829879999955
+      ],
+      [
+        68.40011999400001,
+        81.4500939956,
+        1.5500009388
+      ]
+    ],
+    "Q4": [
+      [
+        12.749997410799999,
+        83.5000840028,
+        0.058489829879999955
+      ],
+      [
+        15.249997389199999,
+        86.5000839972,
+        1.2000009275999999
+      ]
+    ],
+    "C35": [
+      [
+        72.00010799340001,
+        104.3750440054,
+        0.056489529080000045
+      ],
+      [
+        74.0001080066,
+        105.62504399459999,
+        1.2500009291999998
+      ]
+    ],
+    "C57": [
+      [
+        76.7001223349099,
+        20.375006151812393,
+        0.056489529080000045
+      ],
+      [
+        78.70012566509008,
+        21.62501144818761,
+        1.2500009291999998
+      ]
+    ],
+    "R77": [
+      [
+        87.00002433299892,
+        97.4999277894837,
+        0.4050009427999999
+      ],
+      [
+        88.20003166700107,
+        99.49993221051629,
+        0.450000929
+      ]
+    ],
+    "C45": [
+      [
+        21.124990932199086,
+        24.50007369765358,
+        0.056489529080000045
+      ],
+      [
+        22.374998267800912,
+        26.500078302346424,
+        1.2500009291999998
+      ]
+    ],
+    "C25": [
+      [
+        92.00000200419998,
+        56.010071622,
+        0.05857958332000002
+      ],
+      [
+        100.00000193,
+        63.993198404000005,
+        8.000000941999998
+      ]
+    ],
+    "D2": [
+      [
+        99.20005199320002,
+        95.30006200300001,
+        0.05000093906000003
+      ],
+      [
+        102.8000520068,
+        96.70006199699999,
+        1.4000009340000001
+      ]
+    ],
+    "R37": [
+      [
+        16.9999893934,
+        76.4001000062,
+        0.4050009427999999
+      ],
+      [
+        18.9999894066,
+        77.6000999938,
+        0.450000929
+      ]
+    ],
+    "C14": [
+      [
+        20.01000713219909,
+        54.79998769765357,
+        0.056489529080000045
+      ],
+      [
+        21.260014467800914,
+        56.799992302346425,
+        1.2500009291999998
+      ]
+    ],
+    "R85": [
+      [
+        75.0001019934,
+        68.40011600620001,
+        0.4050009427999999
+      ],
+      [
+        77.0001020066,
+        69.6001159938,
+        0.450000929
+      ]
+    ],
+    "C26": [
+      [
+        117.37501433219909,
+        61.999871697653575,
+        0.056489529080000045
+      ],
+      [
+        118.62502166780091,
+        63.99987630234643,
+        1.2500009291999998
+      ]
+    ],
+    "R47": [
+      [
+        93.59996033299892,
+        79.7999377894837,
+        0.4050009427999999
+      ],
+      [
+        94.79996766700107,
+        81.79994221051629,
+        0.450000929
+      ]
+    ],
+    "R99": [
+      [
+        13.19999413299892,
+        56.99988178948371,
+        0.4050009427999999
+      ],
+      [
+        14.40000146700108,
+        58.99988621051629,
+        0.450000929
+      ]
+    ],
+    "C46": [
+      [
+        54.9998879934,
+        51.374896005400004,
+        0.056489529080000045
+      ],
+      [
+        56.9998880066,
+        52.624895994599996,
+        1.2500009291999998
+      ]
+    ],
+    "R52": [
+      [
+        99.00000033299892,
+        76.30007178948371,
+        0.4050009427999999
+      ],
+      [
+        100.20000766700109,
+        78.3000762105163,
+        0.450000929
+      ]
+    ],
+    "C38": [
+      [
+        46.999903993400004,
+        51.374896005400004,
+        0.056489529080000045
+      ],
+      [
+        48.999904006600005,
+        52.624895994599996,
+        1.2500009291999998
+      ]
+    ],
+    "R118": [
+      [
+        79.89996233299892,
+        69.00011178948371,
+        0.4050009427999999
+      ],
+      [
+        81.09996966700108,
+        71.0001162105163,
+        0.450000929
+      ]
+    ],
+    "R111": [
+      [
+        25.39994433299892,
+        86.00007778948371,
+        0.4050009427999999
+      ],
+      [
+        26.599951667001083,
+        88.0000822105163,
+        0.450000929
+      ]
+    ],
+    "R9": [
+      [
+        85.89995033299893,
+        54.50001378948371,
+        0.4050009427999999
+      ],
+      [
+        87.09995766700109,
+        56.500018210516295,
+        0.450000929
+      ]
+    ],
+    "R88": [
+      [
+        50.5000239934,
+        60.9000040062,
+        0.4050009427999999
+      ],
+      [
+        52.5000240066,
+        62.100003993799994,
+        0.450000929
+      ]
+    ],
+    "R4": [
+      [
+        90.89994033299892,
+        76.30007178948371,
+        0.4050009427999999
+      ],
+      [
+        92.09994766700109,
+        78.3000762105163,
+        0.450000929
+      ]
+    ],
+    "R113": [
+      [
+        42.999911993400005,
+        86.40008000620001,
+        0.4050009427999999
+      ],
+      [
+        44.999912006600006,
+        87.60007999380001,
+        0.450000929
+      ]
+    ],
+    "U12": [
+      [
+        50.49987960466332,
+        25.499929604663315,
+        0.0678480509399999
+      ],
+      [
+        59.49990039533669,
+        34.49995039533669,
+        1.5000009371999996
+      ]
+    ],
+    "C3": [
+      [
+        109.37503033219909,
+        33.299903697653576,
+        0.056489529080000045
+      ],
+      [
+        110.62503766780091,
+        35.299908302346424,
+        1.2500009291999998
+      ]
+    ],
+    "C5": [
+      [
+        87.17492233219907,
+        34.20007969765358,
+        0.056489529080000045
+      ],
+      [
+        88.42492966780091,
+        36.200084302346426,
+        1.2500009291999998
+      ]
+    ],
+    "R57": [
+      [
+        53.999889993400004,
+        35.6999020062,
+        0.4050009427999999
+      ],
+      [
+        55.999890006600005,
+        36.8999019938,
+        0.450000929
+      ]
+    ],
+    "R123": [
+      [
+        94.40006033299893,
+        70.00010978948372,
+        0.4050009427999999
+      ],
+      [
+        95.60006766700108,
+        72.00011421051629,
+        0.450000929
+      ]
+    ],
+    "R46": [
+      [
+        100.00005199340002,
+        92.8999400062,
+        0.4050009427999999
+      ],
+      [
+        102.0000520066,
+        94.09993999379999,
+        0.450000929
+      ]
+    ],
+    "U14": [
+      [
+        43.599910005999995,
+        78.5500940044,
+        0.058489829879999955
+      ],
+      [
+        46.399909994000005,
+        81.4500939956,
+        1.5500009388
+      ]
+    ],
+    "R71": [
+      [
+        51.5000219934,
+        20.400008806200002,
+        0.4050009427999999
+      ],
+      [
+        53.5000220066,
+        21.6000087938,
+        0.450000929
+      ]
+    ],
+    "D5": [
+      [
+        71.5001059962,
+        15.1499924076,
+        0.07333427313999996
+      ],
+      [
+        76.5001060038,
+        17.8499923924,
+        2.220000945
+      ]
+    ],
+    "L4": [
+      [
+        43.37490833219909,
+        37.50004769765358,
+        0.056489529080000045
+      ],
+      [
+        44.62491566780091,
+        39.500052302346425,
+        1.2500009291999998
+      ]
+    ],
+    "R15": [
+      [
+        13.19999413299892,
+        60.999873789483715,
+        0.4050009427999999
+      ],
+      [
+        14.40000146700108,
+        62.99987821051629,
+        0.450000929
+      ]
+    ],
+    "P7": [
+      [
+        16.002654694500613,
+        101.99978803925411,
+        0.4000509400000001
+      ],
+      [
+        22.002656227962568,
+        107.09986996074308,
+        8.100060939999999
+      ]
+    ],
+    "R129": [
+      [
+        66.4999919934,
+        65.8999940062,
+        0.4050009427999999
+      ],
+      [
+        68.4999920066,
+        67.0999939938,
+        0.450000929
+      ]
+    ],
+    "D4": [
+      [
+        30.1999359932,
+        63.300126002999995,
+        0.05000093906000003
+      ],
+      [
+        33.7999360068,
+        64.700125997,
+        1.4000009340000001
+      ]
+    ],
+    "P2": [
+      [
+        108.00257229450764,
+        104.99977673208514,
+        0.4000509400000001
+      ],
+      [
+        118.00256582795552,
+        110.09986926791206,
+        8.100060939999999
+      ]
+    ],
+    "C51": [
+      [
+        117.37501433219909,
+        82.00008569765357,
+        0.056489529080000045
+      ],
+      [
+        118.62502166780091,
+        84.00009030234642,
+        1.2500009291999998
+      ]
+    ],
+    "R7": [
+      [
+        103.00004599340001,
+        86.40008000620001,
+        0.4050009427999999
+      ],
+      [
+        105.00004600659999,
+        87.60007999380001,
+        0.450000929
+      ]
+    ],
+    "C19": [
+      [
+        46.5000319934,
+        25.8750740054,
+        0.056489529080000045
+      ],
+      [
+        48.5000320066,
+        27.1250739946,
+        1.2500009291999998
+      ]
+    ],
+    "R28": [
+      [
+        78.40009233299892,
+        27.999939789483705,
+        0.4050009427999999
+      ],
+      [
+        79.60009966700107,
+        29.999944210516293,
+        0.450000929
+      ]
+    ],
+    "IC1": [
+      [
+        78.50008988799999,
+        35.749921896000004,
+        0.10000094065999998
+      ],
+      [
+        85.500090112,
+        42.249922104,
+        1.7000009436000003
+      ]
+    ],
+    "D15": [
+      [
+        4.790108571248866,
+        22.489971964040734,
+        0.05867493999999995
+      ],
+      [
+        5.409871028751135,
+        23.510037635959268,
+        0.3898909399999999
+      ]
+    ],
+    "Q5": [
+      [
+        93.75006401080002,
+        94.5000620028,
+        0.058489829879999955
+      ],
+      [
+        96.2500639892,
+        97.50006199719999,
+        1.2000009275999999
+      ]
+    ],
+    "R59": [
+      [
+        80.40008833299893,
+        93.49993578948371,
+        0.4050009427999999
+      ],
+      [
+        81.60009566700109,
+        95.4999402105163,
+        0.450000929
+      ]
+    ],
+    "C69": [
+      [
+        53.20004233490992,
+        65.94992135181239,
+        0.056489529080000045
+      ],
+      [
+        55.20004566509009,
+        67.19992664818761,
+        1.2500009291999998
+      ]
+    ],
+    "R76": [
+      [
+        75.0001019934,
+        70.70008600620001,
+        0.4050009427999999
+      ],
+      [
+        77.0001020066,
+        71.9000859938,
+        0.450000929
+      ]
+    ],
+    "P4": [
+      [
+        3.1998809804212343,
+        30.997390102225218,
+        0.4000509400000001
+      ],
+      [
+        8.29996901957337,
+        36.997396835773195,
+        8.100060939999999
+      ]
+    ],
+    "R58": [
+      [
+        61.50000040124966,
+        31.3999333526123,
+        0.4050009427999999
+      ],
+      [
+        63.50000359875035,
+        32.5999386473877,
+        0.450000929
+      ]
+    ],
+    "R73": [
+      [
+        80.40008833299893,
+        97.4999277894837,
+        0.4050009427999999
+      ],
+      [
+        81.60009566700109,
+        99.49993221051629,
+        0.450000929
+      ]
+    ],
+    "M1": [
+      [
+        18.174865821219644,
+        34.99987695728761,
+        0.70000208
+      ],
+      [
+        37.374934178780364,
+        52.99994704271239,
+        3.2000021600000004
+      ]
+    ],
+    "R117": [
+      [
+        69.40011033299892,
+        86.00007778948371,
+        0.4050009427999999
+      ],
+      [
+        70.60011766700109,
+        88.0000822105163,
+        0.450000929
+      ]
+    ],
+    "R67": [
+      [
+        47.5000299934,
+        20.400008806200002,
+        0.4050009427999999
+      ],
+      [
+        49.5000300066,
+        21.6000087938,
+        0.450000929
+      ]
+    ],
+    "D13": [
+      [
+        73.19009877124887,
+        19.48997796404073,
+        0.05867493999999995
+      ],
+      [
+        73.80986122875113,
+        20.510043635959267,
+        0.3898909399999999
+      ]
+    ],
+    "S2": [
+      [
+        28.799934780000005,
+        58.19988106,
+        0.30000034
+      ],
+      [
+        37.19993322,
+        61.79987894,
+        2.50000102
+      ]
+    ],
+    "R94": [
+      [
+        60.39987433299892,
+        69.49998378948371,
+        0.4050009427999999
+      ],
+      [
+        61.59988166700108,
+        71.49998821051629,
+        0.450000929
+      ]
+    ],
+    "R49": [
+      [
+        96.29998033299893,
+        76.30007178948371,
+        0.4050009427999999
+      ],
+      [
+        97.49998766700108,
+        78.3000762105163,
+        0.450000929
+      ]
+    ],
+    "R89": [
+      [
+        49.5000259934,
+        63.400126006200004,
+        0.4050009427999999
+      ],
+      [
+        51.50002600660001,
+        64.60012599379999,
+        0.450000929
+      ]
+    ],
+    "U5": [
+      [
+        53.400589287,
+        37.950567862999996,
+        0.40000092740000004
+      ],
+      [
+        56.60101765880001,
+        40.451407082799996,
+        0.64000093
+      ]
+    ],
+    "J4": [
+      [
+        47.56605430856601,
+        -2.9749190337884275,
+        0.07493094
+      ],
+      [
+        63.43394285513372,
+        18.625012927048314,
+        13.839952940000002
+      ]
+    ],
+    "R18": [
+      [
+        35.9999259934,
+        67.4001180062,
+        0.4050009427999999
+      ],
+      [
+        37.999926006600006,
+        68.6001179938,
+        0.450000929
+      ]
+    ],
+    "P3": [
+      [
+        3.1998953608279574,
+        81.99728810597742,
+        0.4000509400000001
+      ],
+      [
+        8.300005439166634,
+        93.99728283948492,
+        8.100060939999999
+      ]
+    ],
+    "R64": [
+      [
+        83.70005633299893,
+        93.49993578948371,
+        0.4050009427999999
+      ],
+      [
+        84.90006366700108,
+        95.4999402105163,
+        0.450000929
+      ]
+    ],
+    "R50": [
+      [
+        94.00006399340002,
+        99.40005400620001,
+        0.4050009427999999
+      ],
+      [
+        96.0000640066,
+        100.6000539938,
+        0.450000929
+      ]
+    ],
+    "SW1": [
+      [
+        97.20003674,
+        -2.6699921199999994,
+        0.4999999399999999
+      ],
+      [
+        118.80003926,
+        7.4800079,
+        15.00000142
+      ]
+    ],
+    "H1": [
+      [
+        76.000102,
+        105.000044,
+        0.4999999399999999
+      ],
+      [
+        106.000042,
+        109.000036,
+        4.00011994
+      ]
+    ],
+    "D11": [
+      [
+        101.50004599619999,
+        44.649908007600004,
+        0.07333427313999996
+      ],
+      [
+        106.5000460038,
+        47.34990799239999,
+        2.220000945
+      ]
+    ],
+    "C2": [
+      [
+        100.84998118001549,
+        32.35005390302374,
+        0.30000034
+      ],
+      [
+        107.14997873999332,
+        38.65005146300156,
+        7.0400021
+      ]
+    ],
+    "R122": [
+      [
+        91.40006633299893,
+        70.00010978948372,
+        0.4050009427999999
+      ],
+      [
+        92.60007366700108,
+        72.00011421051629,
+        0.450000929
+      ]
+    ],
+    "R126": [
+      [
+        66.4999919934,
+        58.3998820062,
+        0.4050009427999999
+      ],
+      [
+        68.4999920066,
+        59.599881993800004,
+        0.450000929
+      ]
+    ],
+    "R114": [
+      [
+        47.399900332998925,
+        86.00007778948371,
+        0.4050009427999999
+      ],
+      [
+        48.59990766700108,
+        88.0000822105163,
+        0.450000929
+      ]
+    ],
+    "D1": [
+      [
+        95.54489400000001,
+        15.999993400000001,
+        0.05994493999999995
+      ],
+      [
+        102.045008,
+        19.9999854,
+        1.00990494
+      ]
+    ],
+    "D16": [
+      [
+        6.990129571248866,
+        22.489971964040734,
+        0.05867493999999995
+      ],
+      [
+        7.609892028751133,
+        23.510037635959268,
+        0.3898909399999999
+      ]
+    ],
+    "P1": [
+      [
+        2.3509637041901548,
+        54.89979475612786,
+        0.050038939999999976
+      ],
+      [
+        9.151107262076724,
+        73.90001846999486,
+        2.50012294
+      ]
+    ],
+    "C36": [
+      [
+        59.87500233219909,
+        20.00000649765358,
+        0.056489529080000045
+      ],
+      [
+        61.12500966780091,
+        22.000011102346424,
+        1.2500009291999998
+      ]
+    ],
+    "C1": [
+      [
+        90.79991799340002,
+        18.8750118054,
+        0.056489529080000045
+      ],
+      [
+        92.7999180066,
+        20.125011794600002,
+        1.2500009291999998
+      ]
+    ],
+    "U8": [
+      [
+        78.8500701767663,
+        74.60008261343913,
+        0.07018760683999992
+      ],
+      [
+        89.1501018232337,
+        87.40010138656088,
+        2.750001028
+      ]
+    ],
+    "R41": [
+      [
+        74.40010033299892,
+        79.0000917894837,
+        0.4050009427999999
+      ],
+      [
+        75.60010766700108,
+        81.00009621051629,
+        0.450000929
+      ]
+    ],
+    "D6": [
+      [
+        78.3750932321344,
+        23.750000167997538,
+        0.05147116217999992
+      ],
+      [
+        79.6250987678656,
+        26.250001432002467,
+        1.1100009298
+      ]
+    ],
+    "R13": [
+      [
+        35.9999259934,
+        22.400004806200002,
+        0.4050009427999999
+      ],
+      [
+        37.999926006600006,
+        23.6000047938,
+        0.450000929
+      ]
+    ],
+    "R68": [
+      [
+        43.90003433299892,
+        21.000004589483705,
+        0.4050009427999999
+      ],
+      [
+        45.10004166700108,
+        23.000009010516294,
+        0.450000929
+      ]
+    ],
+    "R65": [
+      [
+        81.0000899934,
+        89.8999460062,
+        0.4050009427999999
+      ],
+      [
+        83.00009000659999,
+        91.09994599379999,
+        0.450000929
+      ]
+    ],
+    "R79": [
+      [
+        90.29999233299893,
+        97.4999277894837,
+        0.4050009427999999
+      ],
+      [
+        91.49999966700108,
+        99.49993221051629,
+        0.450000929
+      ]
+    ],
+    "JDC1": [
+      [
+        83.79993400000001,
+        -2.7999944,
+        0.050038939999999976
+      ],
+      [
+        93.000068,
+        11.600027600000002,
+        10.99997894
+      ]
+    ],
+    "RV5": [
+      [
+        47.234881400000006,
+        89.23506664,
+        1.00000148
+      ],
+      [
+        56.764882660000005,
+        98.76506536000001,
+        5.0149998
+      ]
+    ],
+    "LED1": [
+      [
+        99.00005399340002,
+        13.374997405399998,
+        0.46500094979999984
+      ],
+      [
+        101.0000540066,
+        14.624997394600001,
+        1.1000009497999998
+      ]
+    ],
+    "R104": [
+      [
+        40.39991433299892,
+        82.49995778948372,
+        0.4050009427999999
+      ],
+      [
+        41.59992166700108,
+        84.4999622105163,
+        0.450000929
+      ]
+    ],
+    "R124": [
+      [
+        46.90002833299893,
+        63.00012378948371,
+        0.4050009427999999
+      ],
+      [
+        48.10003566700108,
+        65.0001282105163,
+        0.450000929
+      ]
+    ],
+    "Q3": [
+      [
+        30.7499360108,
+        66.50011800280001,
+        0.058489829879999955
+      ],
+      [
+        33.249935989200004,
+        69.5001179972,
+        1.2000009275999999
+      ]
+    ],
+    "C31": [
+      [
+        49.999897993400005,
+        35.7749780054,
+        0.056489529080000045
+      ],
+      [
+        51.999898006600006,
+        37.0249779946,
+        1.2500009291999998
+      ]
+    ],
+    "R105": [
+      [
+        43.399908332998926,
+        82.49995778948372,
+        0.4050009427999999
+      ],
+      [
+        44.59991566700108,
+        84.4999622105163,
+        0.450000929
+      ]
+    ],
+    "R8": [
+      [
+        79.89996233299892,
+        54.50001378948371,
+        0.4050009427999999
+      ],
+      [
+        81.09996966700108,
+        56.500018210516295,
+        0.450000929
+      ]
+    ],
+    "RV2": [
+      [
+        36.2349034,
+        89.23506664,
+        1.00000148
+      ],
+      [
+        45.764904660000006,
+        98.76506536000001,
+        5.0149998
+      ]
+    ],
+    "R62": [
+      [
+        66.89998833299893,
+        17.499986189483707,
+        0.4050009427999999
+      ],
+      [
+        68.09999566700108,
+        19.499990610516292,
+        0.450000929
+      ]
+    ],
+    "C22": [
+      [
+        42.6001159934,
+        28.175044005399997,
+        0.056489529080000045
+      ],
+      [
+        44.600116006600004,
+        29.4250439946,
+        1.2500009291999998
+      ]
+    ],
+    "R102": [
+      [
+        21.40000313299892,
+        82.49995778948372,
+        0.4050009427999999
+      ],
+      [
+        22.60001046700108,
+        84.4999622105163,
+        0.450000929
+      ]
+    ],
+    "R53": [
+      [
+        99.00000033299892,
+        79.7999377894837,
+        0.4050009427999999
+      ],
+      [
+        100.20000766700109,
+        81.79994221051629,
+        0.450000929
+      ]
+    ]
+  },
+  "board_sha256": "da7f79594765716be4acc65102cc543ac2188e7f147c61bb70c7b5a4669dc6ee"
+}

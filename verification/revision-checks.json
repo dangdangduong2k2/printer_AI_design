@@ -1,0 +1,44 @@
+{
+  "portable_generator_matches_board": false,
+  "p1_mpn": "F-FPC1M12P-B310",
+  "p1_signal_pad_count": 12,
+  "p1_retention_unnumbered_no_net": 2,
+  "p1_pitch_mm": 1,
+  "p1_pin1_at_top_when_viewed_from_component_side": true,
+  "aod407_pad_map": {
+    "1": "G / D2-A",
+    "2": "D / VH",
+    "3": "S / +24"
+  },
+  "module_holes_count": 0,
+  "extension_removed_per_user": true,
+  "main_body_mm": [
+    120,
+    115
+  ],
+  "overall_mm": [
+    120,
+    115
+  ],
+  "remaining_unverified_footprint": null,
+  "models_missing": 0,
+  "limits": [
+    "FFC orientation/current and ZK thermal design still require validation",
+    "Left main mounting holeY20 remains unconfirmed",
+    "Power routing only; signals/GND and 36 existing footprint DRC violations remain."
+  ],
+  "overlay_rebuild_matches_board": false,
+  "silkscreen_violations": 0,
+  "references_on_top": 263,
+  "r57_above_crystal": true,
+  "board_sha256": "da7f79594765716be4acc65102cc543ac2188e7f147c61bb70c7b5a4669dc6ee",
+  "db9_flange_at_board_edge": true,
+  "switch_right_angle_model": true,
+  "switch_model_still_illustrative": true,
+  "routing_readiness": "POWER_POLYGON_REVIEW_PENDING",
+  "power_rebuild_matches_board": true,
+  "all_components_top": true,
+  "tracks": 209,
+  "vias": 112,
+  "zones": 27
+}

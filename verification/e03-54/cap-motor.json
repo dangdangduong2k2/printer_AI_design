@@ -1,0 +1,57 @@
+{
+  "board_sha256": "0a611efa3a77e224599736ee4d545352f4941795f3d8a476132bf82843a98a05",
+  "decoupling_branches": [
+    {
+      "vcc_pin": "U3.6",
+      "cap": "C26.1",
+      "input_bank_vias": 12,
+      "via_contacts_by_layer": {
+        "In2.Cu": 12,
+        "B.Cu": 0
+      },
+      "no_direct_inner_or_bottom_connection": true,
+      "no_F_Cu_path_around_cap_land": true
+    },
+    {
+      "vcc_pin": "U3.20",
+      "cap": "C50.1",
+      "input_bank_vias": 12,
+      "via_contacts_by_layer": {
+        "In2.Cu": 12,
+        "B.Cu": 0
+      },
+      "no_direct_inner_or_bottom_connection": true,
+      "no_F_Cu_path_around_cap_land": true
+    }
+  ],
+  "via_banks": [
+    {
+      "name": "F1 input",
+      "net": "+24",
+      "from_layer": "F.Cu",
+      "to_layer": "B.Cu",
+      "count": 10
+    },
+    {
+      "name": "F1 output",
+      "net": "/MOTOR TB6600HG/VMOTOR",
+      "from_layer": "F.Cu",
+      "to_layer": "In2.Cu",
+      "count": 10
+    },
+    {
+      "name": "R11 return",
+      "net": "GND",
+      "from_layer": "F.Cu",
+      "to_layer": "In1.Cu",
+      "count": 10
+    },
+    {
+      "name": "R12 return",
+      "net": "GND",
+      "from_layer": "F.Cu",
+      "to_layer": "In1.Cu",
+      "count": 10
+    }
+  ]
+}

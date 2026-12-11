@@ -1,0 +1,604 @@
+{
+  "board_sha256": "892cf1acbe08bc189cffe26fcd5eddddcb1226ac20fc81972cd11ea235aebd30",
+  "approved_power_board_sha256": "da7f79594765716be4acc65102cc543ac2188e7f147c61bb70c7b5a4669dc6ee",
+  "post_VIN_revision_board_sha256": "1c736fee2771e13dbfbab61308368a14bf50ce2dd5f1d79209652caca6a90da9",
+  "printer_nets": {
+    "/CLK": [
+      "H1.16",
+      "R70.1",
+      "R77.1"
+    ],
+    "/DI1": [
+      "H1.10",
+      "R55.2",
+      "R59.1",
+      "R73.1"
+    ],
+    "/DI2": [
+      "H1.9",
+      "R64.1",
+      "R75.1"
+    ],
+    "/DO2": [
+      "H1.11",
+      "R55.1"
+    ],
+    "/IO5": [
+      "M1.5",
+      "R45.2"
+    ],
+    "/IO6": [
+      "M1.6",
+      "U8.4"
+    ],
+    "/IO7": [
+      "M1.7",
+      "U8.5"
+    ],
+    "/IO8": [
+      "M1.12",
+      "R65.1",
+      "U8.6"
+    ],
+    "/IO15": [
+      "M1.8",
+      "R78.2"
+    ],
+    "/IO38": [
+      "M1.31",
+      "R48.2"
+    ],
+    "/IO41": [
+      "M1.34",
+      "U8.2"
+    ],
+    "/IO42": [
+      "M1.35",
+      "U8.3"
+    ],
+    "/LAT": [
+      "H1.14",
+      "R74.1",
+      "R79.1"
+    ],
+    "/STB1": [
+      "H1.18",
+      "R10.1",
+      "R4.1"
+    ],
+    "/STB2": [
+      "H1.20",
+      "R44.1",
+      "R47.1"
+    ],
+    "/STB3": [
+      "H1.21",
+      "R49.1",
+      "R51.1"
+    ],
+    "/STB4": [
+      "H1.19",
+      "R52.1",
+      "R53.1"
+    ],
+    "/STB_5V": [
+      "R4.2",
+      "R44.2",
+      "R49.2",
+      "R52.2",
+      "U8.14"
+    ],
+    "/TM1": [
+      "C35.2",
+      "C58.2",
+      "H1.13",
+      "R43.2",
+      "R45.1"
+    ],
+    "Net-(D2-A)": [
+      "D2.2",
+      "Q1.1",
+      "R42.1",
+      "R46.2"
+    ],
+    "Net-(Q5-B)": [
+      "Q5.1",
+      "R48.1",
+      "R50.1"
+    ],
+    "Net-(Q5-C)": [
+      "Q5.3",
+      "R46.1"
+    ],
+    "Net-(Q6-B)": [
+      "Q6.1",
+      "R78.1",
+      "R85.1"
+    ],
+    "Net-(Q6-C)": [
+      "Q6.3",
+      "R76.2",
+      "U8.19"
+    ],
+    "Net-(U8-B0)": [
+      "R59.2",
+      "U8.18"
+    ],
+    "Net-(U8-B1)": [
+      "R64.2",
+      "U8.17"
+    ],
+    "Net-(U8-B2)": [
+      "R70.2",
+      "U8.16"
+    ],
+    "Net-(U8-B3)": [
+      "R74.2",
+      "U8.15"
+    ]
+  },
+  "VIN_width_mm": 1.2,
+  "placement_and_pin_mapping_identical": true,
+  "reserved_In1_Cu": true,
+  "printer_unconnected_items": 0,
+  "power_unconnected_items": 0,
+  "signal_copper_added": {
+    "arc": 0,
+    "segment": 338,
+    "via": 31,
+    "zone": 160
+  },
+  "drc_existing_by_type": {
+    "annular_width": 2,
+    "clearance": 20,
+    "drill_out_of_range": 12,
+    "padstack": 2
+  },
+  "drc_new": 0,
+  "schematic_parity_count": 4,
+  "unconnected_before": 436,
+  "unconnected_remaining": 387,
+  "other_unconnected_by_net": {
+    "GND": 176,
+    "/ONE16-BIT IO EXPANDER/SPARE4": 1,
+    "Net-(P1-TXD)": 1,
+    "/IO2": 1,
+    "/Green": 2,
+    "/OPTICAL DIGITAL SENSORS/G1_SET": 3,
+    "Net-(U1-VSENSE)": 2,
+    "/OPTICAL DIGITAL SENSORS/G1_LED_ADJ": 2,
+    "Net-(D8-Pad2)": 2,
+    "Net-(D7-Pad1)": 2,
+    "Net-(P3-Pad4)": 1,
+    "Net-(Q2-C)": 1,
+    "/CH340_D+": 2,
+    "/CH340_D-": 2,
+    "Net-(U4-RTS#)": 1,
+    "Net-(U4-CTS#)": 1,
+    "/IO0": 5,
+    "/RX": 1,
+    "/TX": 1,
+    "/ONE16-BIT IO EXPANDER/SPARE7": 1,
+    "Net-(U9-P04)": 1,
+    "/Red": 2,
+    "Net-(P4-Pad2)": 2,
+    "/CL": 2,
+    "/XI": 3,
+    "/ONE16-BIT IO EXPANDER/SPARE5": 1,
+    "/OPTICAL DIGITAL SENSORS/RB_RAW": 2,
+    "Net-(U3-ALERT)": 2,
+    "/MOTOR TB6600HG/VREF": 6,
+    "Net-(R119-Pad2)": 2,
+    "Net-(U1-ENA)": 2,
+    "Net-(U2-V+)": 1,
+    "Net-(R118-Pad1)": 2,
+    "Net-(U12-EXRES1)": 1,
+    "Net-(U3-MO)": 2,
+    "/SDA": 2,
+    "Net-(J4-Pad10)": 1,
+    "/LINK": 1,
+    "Net-(U13-IN+)": 2,
+    "Net-(U2-C1-)": 1,
+    "Net-(U2-C1+)": 1,
+    "/D_N": 1,
+    "Net-(J3-D-)": 2,
+    "Net-(P3-Pad3)": 1,
+    "Net-(Q4-C)": 1,
+    "Net-(U15-OUT)": 2,
+    "/RB": 1,
+    "Net-(C37-Pad2)": 3,
+    "/RX-": 2,
+    "/SCL": 2,
+    "Net-(D3-A)": 1,
+    "Net-(J3-D+)": 2,
+    "Net-(Q3-C)": 2,
+    "/OPTICAL DIGITAL SENSORS/RB_LED_A": 3,
+    "/OPTICAL DIGITAL SENSORS/RB_SET": 3,
+    "/OPTICAL DIGITAL SENSORS/G1_RAW": 2,
+    "/OPTICAL DIGITAL SENSORS/G1_SENSE": 2,
+    "/EN": 4,
+    "Net-(U9-A1)": 1,
+    "Net-(U9-A2)": 1,
+    "/M2": 2,
+    "/M1": 2,
+    "/M0": 2,
+    "Net-(U9-P03)": 1,
+    "/BZ": 2,
+    "/KEY": 2,
+    "/MOTOR_EN": 2,
+    "/MOTOR_RESET": 2,
+    "/MOTOR_TQ": 2,
+    "/ONE16-BIT IO EXPANDER/SPARE3": 1,
+    "/ONE16-BIT IO EXPANDER/SPARE6": 1,
+    "Net-(U9-A0)": 1,
+    "Net-(R72-Pad1)": 1,
+    "Net-(LED1-Pad2)": 1,
+    "Net-(U2-C2+)": 1,
+    "Net-(U2-C2-)": 1,
+    "Net-(U2-V-)": 1,
+    "Net-(U2-T2OUT)": 1,
+    "Net-(U2-R2IN)": 1,
+    "/RX2": 1,
+    "/TX2": 1,
+    "Net-(J4-RD-)": 1,
+    "Net-(U13-OUT)": 2,
+    "Net-(U12-1V2O)": 1,
+    "Net-(U12-TOCAP)": 1,
+    "Net-(U3-NFB)": 1,
+    "/OPTICAL DIGITAL SENSORS/RB_LED_ADJ": 2,
+    "Net-(D5-A)": 1,
+    "/OPTICAL DIGITAL SENSORS/G2_SET": 3,
+    "Net-(U12-PMODE0)": 1,
+    "Net-(P3-Pad2)": 2,
+    "/OPTICAL DIGITAL SENSORS/G2_RAW": 2,
+    "/OPTICAL DIGITAL SENSORS/G2_LED_A": 3,
+    "/OPTICAL DIGITAL SENSORS/RB_SENSE": 2,
+    "Net-(C39-Pad2)": 2,
+    "Net-(U15-IN+)": 2,
+    "Net-(U12-PMODE1)": 1,
+    "/OPTICAL DIGITAL SENSORS/G1_LED_A": 3,
+    "Net-(U14-OUT)": 2,
+    "/Gap2": 1,
+    "Net-(J4-Pad11)": 1,
+    "/ACT": 1,
+    "/D_P": 1,
+    "Net-(U3-NFA)": 1,
+    "/W5500_RST": 2,
+    "/OPTICAL DIGITAL SENSORS/G2_SENSE": 2,
+    "/MOTOR TB6600HG/B1": 1,
+    "/MOTOR TB6600HG/B2": 1,
+    "/MOTOR TB6600HG/A2": 1,
+    "/MOTOR TB6600HG/A1": 1,
+    "/PULSE": 1,
+    "/DIR": 1,
+    "Net-(U3-OSC)": 1,
+    "Net-(Q3-B)": 2,
+    "/XO": 3,
+    "/OPTICAL DIGITAL SENSORS/G2_LED_ADJ": 2,
+    "/W5500_IRQ": 2,
+    "/Gap1": 1,
+    "Net-(P1-EN)": 1,
+    "/TX-": 2,
+    "/TX+": 2,
+    "/RX+": 2,
+    "/W5500_CS": 1,
+    "/W5500_CLK": 1,
+    "/W5500_MISO": 1,
+    "/W5500_MOSI": 1,
+    "Net-(U12-PMODE2)": 1,
+    "Net-(U14-IN+)": 2,
+    "Net-(P1-RXD)": 1,
+    "/IO1": 1,
+    "Net-(J4-RD+)": 1
+  },
+  "previous_printer_sha256": "7fd33774c2a6fd0fe55a08cb7eb7d6bcc22ef03149848c2c5ec1c0837a9c0432",
+  "historical_zone_clearance_at_signal_routing": {
+    "sha256": "7fd33774c2a6fd0fe55a08cb7eb7d6bcc22ef03149848c2c5ec1c0837a9c0432",
+    "effects": [
+      {
+        "net": "+3.3",
+        "layer": "B.Cu",
+        "zone_uuid": "73a35be0-c771-5879-b648-149842311b3e",
+        "area_removed_mm2": 12.628661,
+        "area_added_mm2": 0.0,
+        "native_far_arc_roundoff_area_mm2": 6.386e-07,
+        "localized_signal_crossing": null,
+        "signal_vias_near_changed_fill_mm": [
+          [
+            87.0,
+            73.75
+          ],
+          [
+            87.0,
+            82.905
+          ],
+          [
+            85.25,
+            79.75
+          ],
+          [
+            85.25,
+            73.75
+          ],
+          [
+            68.0,
+            30.0
+          ],
+          [
+            42.25,
+            31.0
+          ],
+          [
+            69.5,
+            89.0
+          ],
+          [
+            46.25,
+            62.25
+          ],
+          [
+            81.36,
+            85.58
+          ],
+          [
+            82.5,
+            76.25
+          ],
+          [
+            82.5,
+            80.75
+          ],
+          [
+            84.5,
+            81.5
+          ],
+          [
+            84.5,
+            71.25
+          ]
+        ]
+      },
+      {
+        "net": "/VH",
+        "layer": "B.Cu",
+        "zone_uuid": "a8eb3a95-c2c9-5e4c-a6ff-b95134d29697",
+        "area_removed_mm2": 0.010255,
+        "area_added_mm2": 0.0,
+        "signal_vias_near_changed_fill_mm": [],
+        "native_far_arc_roundoff_area_mm2": 0,
+        "localized_signal_crossing": null,
+        "H1_edge_spans_mm": [
+          [
+            84.7,
+            92.55
+          ],
+          [
+            92.7,
+            98.7
+          ]
+        ],
+        "maximum_edge_recession_limit_mm": 0.002
+      },
+      {
+        "net": "+5",
+        "layer": "In2.Cu",
+        "zone_uuid": "4b2125dd-ba3f-553e-bc8b-89b63b8745da",
+        "area_removed_mm2": 5.539267,
+        "area_added_mm2": 2.3e-05,
+        "native_far_arc_roundoff_area_mm2": 9.4971e-05,
+        "localized_signal_crossing": {
+          "net": "/IO8",
+          "layer": "In2.Cu",
+          "centerline_overlap_mm": 0.905097,
+          "bounds_mm": [
+            81.26,
+            84.79857864376268,
+            82.08142135623731,
+            85.67999999999999
+          ],
+          "local_5V_corridor_minimum_mm": 4.5,
+          "corridor_test_anchors_mm": [
+            [
+              79.5,
+              82.8
+            ],
+            [
+              87,
+              89.5
+            ]
+          ]
+        },
+        "signal_vias_near_changed_fill_mm": [
+          [
+            92.04,
+            105.11
+          ],
+          [
+            67.75,
+            25.0
+          ],
+          [
+            68.0,
+            30.0
+          ],
+          [
+            69.5,
+            89.0
+          ],
+          [
+            81.36,
+            85.58
+          ],
+          [
+            35.25,
+            51.25
+          ],
+          [
+            37.0,
+            53.0
+          ],
+          [
+            82.5,
+            76.25
+          ],
+          [
+            82.5,
+            80.75
+          ]
+        ]
+      }
+    ]
+  },
+  "current_power_copper": "q1-via-copper.json",
+  "current_power_corridors": "plane-width-audit.json",
+  "current_power_topology": "decoupling-topology.json",
+  "preserved_signal_tracks_except_local_gate_compensation": true,
+  "gate_signal_track_delta_mm": {
+    "before": [
+      {
+        "uuid": "4c70c550-9f7d-5c1e-a1fb-0a57a2f85a2b",
+        "width_mm": 0.2,
+        "endpoints_mm": [
+          [
+            102.75,
+            95.0975
+          ],
+          [
+            102.75,
+            96.0
+          ]
+        ]
+      },
+      {
+        "uuid": "83705c0f-a228-5fba-a1e2-08c96e3e1e5f",
+        "width_mm": 0.2,
+        "endpoints_mm": [
+          [
+            101.9125,
+            93.5
+          ],
+          [
+            101.9125,
+            94.26
+          ]
+        ]
+      },
+      {
+        "uuid": "d4a2a25f-a2f7-53b8-be04-2f31409f563d",
+        "width_mm": 0.2,
+        "endpoints_mm": [
+          [
+            101.9125,
+            94.26
+          ],
+          [
+            102.75,
+            95.0975
+          ]
+        ]
+      }
+    ],
+    "after": [
+      {
+        "uuid": "4c70c550-9f7d-5c1e-a1fb-0a57a2f85a2b",
+        "width_mm": 0.2,
+        "endpoints_mm": [
+          [
+            102.75,
+            94.9475
+          ],
+          [
+            102.75,
+            96.0
+          ]
+        ]
+      },
+      {
+        "uuid": "6d65cff6-25b6-575c-bda5-19b13cb42142",
+        "width_mm": 0.2,
+        "endpoints_mm": [
+          [
+            102.42,
+            94.6175
+          ],
+          [
+            102.75,
+            94.9475
+          ]
+        ]
+      },
+      {
+        "uuid": "83705c0f-a228-5fba-a1e2-08c96e3e1e5f",
+        "width_mm": 0.2,
+        "endpoints_mm": [
+          [
+            101.9125,
+            93.5
+          ],
+          [
+            101.9125,
+            94.31
+          ]
+        ]
+      },
+      {
+        "uuid": "d4a2a25f-a2f7-53b8-be04-2f31409f563d",
+        "width_mm": 0.2,
+        "endpoints_mm": [
+          [
+            101.9125,
+            94.31
+          ],
+          [
+            102.22,
+            94.6175
+          ]
+        ]
+      },
+      {
+        "uuid": "fdff8a1b-2944-5bbf-98bf-5f7310c7edcd",
+        "width_mm": 0.2,
+        "endpoints_mm": [
+          [
+            102.22,
+            94.6175
+          ],
+          [
+            102.42,
+            94.6175
+          ]
+        ]
+      }
+    ]
+  },
+  "printer_taper_profiles_rechecked_after_refill": true,
+  "printer_taper_local_fill_changes": [
+    {
+      "zone": "Printer pad exit Q1.1 F.Cu -1.000,0.000",
+      "net": "Net-(D2-A)",
+      "edge_displacement_mm": 0.0077669,
+      "symmetric_difference_mm2": 0.00064304,
+      "zone_definition_adjusted": false
+    },
+    {
+      "zone": "Printer pad exit D2.2 F.Cu 0.000,-1.000",
+      "net": "Net-(D2-A)",
+      "edge_displacement_mm": 0.0077669,
+      "symmetric_difference_mm2": 0.0003279,
+      "zone_definition_adjusted": false
+    },
+    {
+      "zone": "Printer pad exit D2.2 F.Cu -1.000,0.000",
+      "net": "Net-(D2-A)",
+      "edge_displacement_mm": 0.0077669,
+      "symmetric_difference_mm2": 0.00043611,
+      "zone_definition_adjusted": false
+    }
+  ],
+  "verified_printer_pads": 77,
+  "verified_VH_pads": 9,
+  "VH_vias": 12,
+  "current_revision_checks": {
+    "3v3-pad-corner.json": "d51c7ea9dba460c8899837b58b52a0df2bb3a2cb61fa0f8daade8cf42bf1c165"
+  }
+}

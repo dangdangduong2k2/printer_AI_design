@@ -1,0 +1,376 @@
+{
+  "old_sha": "334195c81583a48ac7a7eb776cfb8b78cd8b51b3d781bd674129821599dc26a5",
+  "new_sha": "d9e67cb2939c9e0dfa2257b710ecffb029e551fc5edef436eb04489b9847ff0b",
+  "same_components": true,
+  "same_native_connectivity": true,
+  "added": {
+    "segment /BZ": 15,
+    "drawing /DIR": 14,
+    "segment /MOTOR_EN": 16,
+    "segment /IO38": 17,
+    "segment /SDA": 30,
+    "via /IO7": 4,
+    "via /MOTOR_EN": 1,
+    "segment /IO6": 25,
+    "segment /IO0": 42,
+    "segment /DIR": 26,
+    "segment /IO42": 23,
+    "segment /PULSE": 25,
+    "drawing /IO42": 19,
+    "drawing /BZ": 7,
+    "drawing /SDA": 13,
+    "drawing /IO38": 25,
+    "via GND": 16,
+    "segment /W5500_IRQ": 19,
+    "segment /CL": 4,
+    "segment Net-(J3-D+)": 15,
+    "segment /KEY": 21,
+    "segment /ONE16-BIT IO EXPANDER/SPARE4": 17,
+    "via /IO0": 6,
+    "segment /IO8": 28,
+    "segment /W5500_RST": 12,
+    "drawing /PULSE": 13,
+    "via /SDA": 5,
+    "via /BZ": 4,
+    "drawing /IO8": 31,
+    "via /IO42": 4,
+    "segment Net-(U9-P03)": 2,
+    "segment /EN": 9,
+    "via /IO8": 6,
+    "segment Net-(Q3-B)": 10,
+    "drawing /EN": 5,
+    "segment Net-(J3-D-)": 15,
+    "segment /IO7": 24,
+    "via +5": 4,
+    "via /IO38": 5,
+    "drawing /IO0": 21,
+    "via /DIR": 5,
+    "drawing /W5500_IRQ": 26,
+    "drawing /CH340_DTR": 2,
+    "drawing Net-(Q3-B)": 8,
+    "via /IO6": 5,
+    "via /KEY": 4,
+    "drawing /KEY": 12,
+    "zone GND": 5,
+    "drawing /IO6": 17,
+    "drawing /IO7": 15,
+    "segment Net-(U4-RTS#)": 7,
+    "drawing /W5500_RST": 8,
+    "segment /CH340_DTR": 9,
+    "drawing /MOTOR_EN": 4,
+    "via /PULSE": 4,
+    "drawing /ONE16-BIT IO EXPANDER/SPARE4": 7,
+    "drawing GND": 2,
+    "zone /W5500_MOSI": 1,
+    "zone +5": 1,
+    "via /W5500_IRQ": 4,
+    "via /W5500_RST": 2,
+    "via /ONE16-BIT IO EXPANDER/SPARE4": 2,
+    "drawing +3.3": 2,
+    "drawing Net-(U4-RTS#)": 1
+  },
+  "removed": {
+    "via /IO6": 8,
+    "zone /IO38": 11,
+    "segment /PULSE": 38,
+    "segment /DIR": 32,
+    "drawing /ONE16-BIT IO EXPANDER/SPARE4": 13,
+    "segment /EN": 27,
+    "via /IO38": 6,
+    "segment /IO6": 30,
+    "segment /SDA": 18,
+    "via /IO42": 6,
+    "zone /IO8": 13,
+    "segment /ONE16-BIT IO EXPANDER/SPARE4": 23,
+    "segment /W5500_RST": 16,
+    "segment /IO8": 32,
+    "zone /IO6": 12,
+    "zone /W5500_RST": 14,
+    "via /W5500_RST": 9,
+    "drawing /IO0": 30,
+    "drawing /IO6": 5,
+    "via /CL": 2,
+    "segment /W5500_MOSI": 12,
+    "segment /KEY": 26,
+    "zone /IO42": 14,
+    "drawing Net-(Q3-B)": 11,
+    "drawing /BZ": 17,
+    "via /IO7": 10,
+    "via /KEY": 6,
+    "segment /W5500_IRQ": 20,
+    "segment /CL": 7,
+    "segment /IO0": 44,
+    "segment /IO38": 27,
+    "segment /IO42": 16,
+    "via /IO0": 10,
+    "drawing /SDA": 16,
+    "segment Net-(J3-D-)": 15,
+    "drawing Net-(U4-RTS#)": 5,
+    "drawing /CH340_DTR": 6,
+    "via /IO8": 11,
+    "zone /IO7": 10,
+    "segment Net-(U4-RTS#)": 6,
+    "segment /IO7": 24,
+    "via /MOTOR_EN": 3,
+    "segment /CH340_DTR": 8,
+    "drawing /IO38": 5,
+    "drawing /KEY": 16,
+    "via /W5500_IRQ": 7,
+    "drawing /W5500_RST": 6,
+    "segment /MOTOR_EN": 11,
+    "segment /BZ": 18,
+    "via /BZ": 6,
+    "segment Net-(U9-P03)": 6,
+    "drawing /IO7": 8,
+    "zone /W5500_IRQ": 8,
+    "segment Net-(J3-D+)": 15,
+    "drawing /IO8": 15,
+    "segment Net-(Q3-B)": 8,
+    "drawing /DIR": 2,
+    "drawing /CL": 4,
+    "drawing /MOTOR_EN": 6,
+    "zone /W5500_MOSI": 5,
+    "via /PULSE": 10,
+    "drawing /EN": 17,
+    "via /SDA": 6,
+    "via /W5500_MOSI": 3,
+    "segment +5": 2,
+    "via /DIR": 13,
+    "via /EN": 2,
+    "via /ONE16-BIT IO EXPANDER/SPARE4": 6,
+    "drawing /W5500_IRQ": 10,
+    "via Net-(U9-P03)": 2,
+    "segment GND": 3,
+    "via /CH340_DTR": 2,
+    "via Net-(U4-RTS#)": 2,
+    "drawing +5": 2,
+    "via +5": 2,
+    "drawing /W5500_MOSI": 3,
+    "via Net-(Q3-B)": 2,
+    "segment /OPTICAL DIGITAL SENSORS/RB_SENSE": 1,
+    "drawing Net-(U9-P03)": 3,
+    "segment Net-(Q3-C)": 1
+  },
+  "changed": {
+    "zone +3.3_MCU_Ex": 2,
+    "zone GND": 54,
+    "via /EN": 1,
+    "zone /W5500_MISO": 2,
+    "zone /IO41": 1,
+    "zone +24": 1,
+    "drawing Net-(U4-RTS#)": 2,
+    "zone +5": 2,
+    "segment /W5500_MOSI": 3,
+    "zone /IO7": 1,
+    "zone 3.3VA": 1,
+    "zone +3.3": 2,
+    "zone /XO": 1,
+    "zone /W5500_MOSI": 1,
+    "zone /MOTOR TB6600HG/VMOTOR": 1,
+    "zone /W5500_RST": 1,
+    "zone /LINK": 1
+  },
+  "files_unchanged": {
+    "io-expander.kicad_sch": true,
+    "motor-tb6600.kicad_sch": true,
+    "optical-digital.kicad_sch": true,
+    "schematic.kicad_sch": true,
+    "bom-current.csv": true,
+    "schematic.kicad_pro": true
+  },
+  "local_copper_symmetric_difference_mm2": {
+    "C9,C10,D1,U1 +24": {
+      "F.Cu": 0.0,
+      "In1.Cu": 0.0,
+      "In2.Cu": 0.0,
+      "B.Cu": 0.0
+    },
+    "C9,C10,D1,U1 GND": {
+      "F.Cu": 0.0,
+      "In1.Cu": 0.0,
+      "In2.Cu": 0.0,
+      "B.Cu": 0.0
+    },
+    "C26,C50,U3 /MOTOR TB6600HG/VMOTOR": {
+      "F.Cu": 0.0,
+      "In1.Cu": 0.0,
+      "In2.Cu": 2.2e-06,
+      "B.Cu": 0.0
+    },
+    "C26,C50,U3 GND": {
+      "F.Cu": 0.0,
+      "In1.Cu": 0.0,
+      "In2.Cu": 5.0144265,
+      "B.Cu": 0.000256
+    },
+    "C40,C41,U12,L4,C74,J4,C73 3.3VA": {
+      "F.Cu": 0.0,
+      "In1.Cu": 0.0,
+      "In2.Cu": 18.1070829,
+      "B.Cu": 0.0
+    },
+    "C40,C41,U12,L4,C74,J4,C73 GND": {
+      "F.Cu": 0.0,
+      "In1.Cu": 7.3341915,
+      "In2.Cu": 19.0724016,
+      "B.Cu": 23.5646195
+    },
+    "C40,C41,U12,L4,C74,J4,C73 /ETH_CHASSIS": {
+      "F.Cu": 0.0,
+      "In1.Cu": 0.0,
+      "In2.Cu": 0.0,
+      "B.Cu": 0.0
+    },
+    "Q1 +24": {
+      "F.Cu": 0.0,
+      "In1.Cu": 0.0,
+      "In2.Cu": 0.0,
+      "B.Cu": 0.0
+    },
+    "Q1 /VH": {
+      "F.Cu": 0.0,
+      "In1.Cu": 0.0,
+      "In2.Cu": 0.0,
+      "B.Cu": 0.0
+    }
+  },
+  "P1_actual_pad_polygon": {
+    "+5": {
+      "concave_contacts_xy_angle": [
+        [
+          9.61,
+          59.6,
+          135.0
+        ],
+        [
+          9.78,
+          59.43,
+          135.0
+        ],
+        [
+          9.78,
+          59.37,
+          135.0
+        ],
+        [
+          9.61,
+          59.2,
+          135.0
+        ],
+        [
+          9.54,
+          58.6,
+          135.0
+        ],
+        [
+          9.76,
+          58.38,
+          135.0
+        ]
+      ],
+      "minimum_deg": 135.0
+    },
+    "GND": {
+      "concave_contacts_xy_angle": [
+        [
+          9.68,
+          60.6,
+          135.0
+        ],
+        [
+          12.0495,
+          60.940685,
+          165.0
+        ],
+        [
+          12.0495,
+          61.059312,
+          165.0
+        ],
+        [
+          11.39,
+          61.67,
+          135.0
+        ],
+        [
+          10.88,
+          61.67,
+          135.001
+        ],
+        [
+          10.692688,
+          61.849498,
+          165.008
+        ],
+        [
+          10.692678,
+          61.849506,
+          168.691
+        ],
+        [
+          10.642815,
+          61.89281,
+          167.136
+        ],
+        [
+          9.61,
+          61.6,
+          135.0
+        ],
+        [
+          9.78,
+          61.43,
+          135.0
+        ],
+        [
+          9.78,
+          61.37,
+          135.0
+        ],
+        [
+          9.61,
+          61.2,
+          135.0
+        ]
+      ],
+      "minimum_deg": 135.0
+    }
+  },
+  "net_examples": {
+    "/MOTOR TB6600HG/VREG_5V": [
+      "C51.1",
+      "R5.2",
+      "R7.2",
+      "U3.24"
+    ],
+    "Net-(U12-TOCAP)": [
+      "C41.2",
+      "U12.20"
+    ],
+    "Net-(U12-1V2O)": [
+      "C40.2",
+      "U12.22"
+    ],
+    "3.3VA": [
+      "C17.2",
+      "C18.2",
+      "C19.2",
+      "C20.2",
+      "C21.2",
+      "C22.2",
+      "C74.2",
+      "J4.12",
+      "J4.9",
+      "L4.1",
+      "R67.1",
+      "R68.2",
+      "R71.2",
+      "U12.11",
+      "U12.15",
+      "U12.17",
+      "U12.21",
+      "U12.4",
+      "U12.8"
+    ]
+  }
+}

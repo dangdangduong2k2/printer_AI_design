@@ -1,0 +1,25 @@
+{
+  "sha": "f7afc61f8cc6e4e20688c2ad2301481cd60d9319889096f43dc65b6d5f73356a",
+  "original": "b016449cdbf503a1590ee0baeac725588c5dd092c9c9b0a497c8236d503211de",
+  "rules": {
+    "PASS": 23,
+    "PENDING": 14
+  },
+  "ground": {
+    "center_pending_nets": 42,
+    "strip_pending_nets": 49,
+    "transfer_pending_nets": 38,
+    "pending_nets": 56,
+    "pending_transfers": 81,
+    "supported_nets": 75,
+    "supported_transfers": 153,
+    "fixed_layer_reference_pending_nets": 28
+  },
+  "drc": 0,
+  "opens": 0,
+  "parity": 0,
+  "erc": 0,
+  "optional_warning": "U1 footprint_type_mismatch",
+  "smd_entries": 667,
+  "probed_junctions": 24
+}

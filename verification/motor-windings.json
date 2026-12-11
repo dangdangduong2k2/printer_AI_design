@@ -1,0 +1,167 @@
+{
+  "board_sha256": "f03b64325be02114f2ddd94293810642f82b7361d114ea1621d863ebb1078f66",
+  "coil_routes": {
+    "A2": {
+      "from": "U3.14",
+      "to": "P2.3",
+      "layer": "B.Cu",
+      "width_mm": 1.04,
+      "via_count": 0,
+      "length_mm": 43.5605
+    },
+    "A1": {
+      "from": "U3.16",
+      "to": "P2.4",
+      "layer": "F.Cu",
+      "width_mm": 1.04,
+      "via_count": 0,
+      "length_mm": 39.8507
+    },
+    "B2": {
+      "from": "U3.12",
+      "to": "P2.1",
+      "layer": "In2.Cu",
+      "width_mm": 1.04,
+      "via_count": 0,
+      "length_mm": 40.8597
+    },
+    "B1": {
+      "from": "U3.10",
+      "to": "P2.2",
+      "layer": "In2.Cu",
+      "width_mm": 1.04,
+      "via_count": 0,
+      "length_mm": 43.0917
+    }
+  },
+  "pair_geometry": {
+    "A": {
+      "common_y_span_mm": [
+        74.0,
+        108.0
+      ],
+      "projected_enclosed_area_mm2": 87.62,
+      "max_horizontal_separation_mm": 8.62,
+      "median_horizontal_separation_mm": 0.8,
+      "fraction_within_3mm_on_common_y": 0.64,
+      "coincident_projection_mm": 17.14
+    },
+    "B": {
+      "common_y_span_mm": [
+        70.0,
+        108.0
+      ],
+      "projected_enclosed_area_mm2": 55.537,
+      "max_horizontal_separation_mm": 2.12,
+      "median_horizontal_separation_mm": 1.28,
+      "fraction_within_3mm_on_common_y": 1.0,
+      "coincident_projection_mm": 0.0
+    }
+  },
+  "sense_routes": {
+    "A": {
+      "from_to": [
+        "R11.1",
+        "U3.15"
+      ],
+      "F_Cu_mm": 4.0375,
+      "width_mm": [
+        1.48
+      ],
+      "vias": 0
+    },
+    "B": {
+      "from_to": [
+        "R12.1",
+        "U3.11"
+      ],
+      "F_Cu_mm": 4.4517,
+      "width_mm": [
+        1.48
+      ],
+      "vias": 0
+    }
+  },
+  "shunt_and_pgnd_ground_group": [
+    "C25.2",
+    "C26.2",
+    "C50.2",
+    "U3.2",
+    "U3.4",
+    "U3.13",
+    "U3.17",
+    "R11.2",
+    "R12.2"
+  ],
+  "local_pgnd_continuous_corridor_test_mm": 1.0,
+  "local_pgnd_probe_pts_mm": [
+    [
+      100.95,
+      69.9
+    ],
+    [
+      100.95,
+      74.9
+    ],
+    [
+      108.75,
+      71.0
+    ],
+    [
+      108.75,
+      75.0
+    ],
+    [
+      97.75,
+      61.0
+    ]
+  ],
+  "shared_fused_rail": {
+    "layer": "In2.Cu",
+    "continuous_width_verified_mm": 1.2,
+    "probe_pts_mm": [
+      [
+        110.3,
+        55.5
+      ],
+      [
+        118.08,
+        70.5
+      ],
+      [
+        116.46,
+        75.9
+      ]
+    ],
+    "source": "F1.2",
+    "local_load_banks": [
+      "C26 12 vias",
+      "C50 12 vias"
+    ],
+    "B_Cu_power_bridge_count": 0
+  },
+  "trace_dc_estimate": {
+    "copper_thickness_mm": {
+      "F.Cu": 0.035,
+      "In2.Cu": 0.0152,
+      "B.Cu": 0.035
+    },
+    "rho_ohm_mm_at_20C": 1.724e-05,
+    "evaluation_current_A": 0.817,
+    "basis": "maximum nominal adjustable peak at TQ=1, independent of the 2-A input limit; actual motor rating not known",
+    "limits": "uniform centerline conductor; excludes terminal, cable, coil, shunt and driver losses; no thermal rise predicted",
+    "phase_loops": {
+      "A": {
+        "R_pair_mohm_at_20C": 39.506,
+        "drop_mV_at_0p817A": 32.276,
+        "instantaneous_pair_copper_loss_mW_at_0p817A": 26.37
+      },
+      "B": {
+        "R_pair_mohm_at_20C": 91.556,
+        "drop_mV_at_0p817A": 74.802,
+        "instantaneous_pair_copper_loss_mW_at_0p817A": 61.113
+      }
+    },
+    "instantaneous_shunt_W_at_0p817A": 0.3137
+  }
+}

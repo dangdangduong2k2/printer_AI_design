@@ -1,0 +1,152 @@
+{
+  "sha": "3cbe6ead6b32a6726944dd49b20fddad1a0c8bd48fb331ac232b0abb62a2ffc7",
+  "paths": [
+    {
+      "net": "+24",
+      "layer": "B.Cu",
+      "width_mm": 2,
+      "from": [
+        108,
+        12
+      ],
+      "to": [
+        100,
+        94
+      ],
+      "continuous": true,
+      "before": 0.601,
+      "after": 2.14
+    },
+    {
+      "net": "/VH",
+      "layer": "B.Cu",
+      "width_mm": 2,
+      "from": [
+        115.8,
+        98.5
+      ],
+      "to": [
+        83,
+        103
+      ],
+      "continuous": true,
+      "before": 2.773,
+      "after": 2.773
+    },
+    {
+      "net": "/MOTOR TB6600HG/VMOTOR",
+      "layer": "In2.Cu",
+      "width_mm": 1.2,
+      "from": [
+        110.3,
+        55.5
+      ],
+      "to": [
+        110.3,
+        77
+      ],
+      "continuous": true,
+      "before": 1.283,
+      "after": 1.283
+    },
+    {
+      "net": "+5",
+      "layer": "In2.Cu",
+      "width_mm": 5,
+      "from": [
+        100,
+        45
+      ],
+      "to": [
+        71,
+        52
+      ],
+      "continuous": true,
+      "before": 4.422,
+      "after": 5.119
+    },
+    {
+      "net": "+5",
+      "layer": "In2.Cu",
+      "width_mm": 3,
+      "from": [
+        71,
+        52
+      ],
+      "to": [
+        12,
+        52
+      ],
+      "continuous": true,
+      "before": 3.236,
+      "after": 3.236
+    },
+    {
+      "net": "+3.3",
+      "layer": "B.Cu",
+      "width_mm": 1,
+      "from": [
+        84.5,
+        38.5
+      ],
+      "to": [
+        16.45,
+        55.5
+      ],
+      "continuous": true,
+      "before": 1.044,
+      "after": 1.044
+    }
+  ],
+  "vias": [
+    {
+      "id": "516d83eb-e930-4eed-8011-3a9e39ab8668",
+      "old": [
+        108.0,
+        13.0
+      ],
+      "new": [
+        108.5,
+        13.7
+      ],
+      "net": "+24",
+      "layer": "B.Cu",
+      "contacts": [
+        "F.Cu",
+        "In1.Cu",
+        "In2.Cu"
+      ],
+      "final_contact_mm2": {
+        "F.Cu": 0.3764,
+        "In1.Cu": 0.3764,
+        "In2.Cu": 0.3764,
+        "B.Cu": 0.0
+      }
+    },
+    {
+      "id": "ae20ae7e-8e5a-4814-bbd0-ff2672950f2f",
+      "old": [
+        93.0,
+        47.0
+      ],
+      "new": [
+        92.3,
+        46.9
+      ],
+      "net": "+5",
+      "layer": "In2.Cu",
+      "contacts": [
+        "F.Cu",
+        "In1.Cu",
+        "B.Cu"
+      ],
+      "final_contact_mm2": {
+        "F.Cu": 0.3764,
+        "In1.Cu": 0.3764,
+        "In2.Cu": 0.0,
+        "B.Cu": 0.3764
+      }
+    }
+  ],
+  "gnd_connected": 177
+}

@@ -1,0 +1,11 @@
+{
+  "revision": "single-io16",
+  "result": "PASS; verified together with shared I/O block",
+  "motor_parts": 26,
+  "motor_sheet_erc": {
+    "errors": 0,
+    "warnings": 0
+  },
+  "current_report": "io-verification.json",
+  "motor_rated_current": "Still unconfirmed from photograph"
+}

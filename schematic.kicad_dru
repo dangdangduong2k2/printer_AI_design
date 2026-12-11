@@ -1,0 +1,16 @@
+(version 1)
+(rule "W5500 MDI - route on the component side"
+    (condition "(A.NetName == '/TX+' || A.NetName == '/TX-' || A.NetName == '/RX+' || A.NetName == '/RX-' || A.NetName == 'Net-(J4-RD+)' || A.NetName == 'Net-(J4-RD-)') && A.Layer != 'F.Cu'")
+    (constraint disallow track))
+(rule "W5500 MDI - via-free"
+    (condition "A.NetName == '/TX+' || A.NetName == '/TX-' || A.NetName == '/RX+' || A.NetName == '/RX-' || A.NetName == 'Net-(J4-RD+)' || A.NetName == 'Net-(J4-RD-)'")
+    (constraint disallow via))
+(rule "W5500 MDI - route width"
+    (condition "A.NetName == '/TX+' || A.NetName == '/TX-' || A.NetName == '/RX+' || A.NetName == '/RX-' || A.NetName == 'Net-(J4-RD+)' || A.NetName == 'Net-(J4-RD-)'")
+    (constraint track_width (min 0.215mm) (opt 0.215mm) (max 0.215mm)))
+(rule "W5500 chassis separation to system GND"
+    (condition "(A.NetName == '/ETH_CHASSIS' && B.NetName == 'GND') || (B.NetName == '/ETH_CHASSIS' && A.NetName == 'GND')")
+    (constraint clearance (min 2.04mm)))
+(rule "W5500 transmit pair to receive pair"
+    (condition "(A.NetName == '/TX+' || A.NetName == '/TX-') && (B.NetName == '/RX+' || B.NetName == '/RX-' || B.NetName == 'Net-(J4-RD+)' || B.NetName == 'Net-(J4-RD-)') || (B.NetName == '/TX+' || B.NetName == '/TX-') && (A.NetName == '/RX+' || A.NetName == '/RX-' || A.NetName == 'Net-(J4-RD+)' || A.NetName == 'Net-(J4-RD-)')")
+    (constraint clearance (min 0.508mm)))
